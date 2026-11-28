@@ -6,7 +6,7 @@ Site : https://alsenytech.github.io/mathnexus-terminale/
 
 - `index.html` : page d'accueil
 - `etude-de-fonction.html` : parcours Étude de fonction (partie 1 : domaine et limites)
-- `nombres-complexes.html` : parcours Nombres complexes (parties 1 et 2 : forme algébrique, équations), sans les transformations du plan
+- `nombres-complexes.html` : parcours Nombres complexes (parties 1 à 3 : forme algébrique, équations, module, argument et formes), sans les transformations du plan
 - `physique/` : site de sciences physiques (P1 Cinématique, P2 Dynamique), avec son générateur et ses séries PDF : voir `physique/README.md`
 - `assets/` : MathJax, polices et logo, pour que le site fonctionne aussi sans connexion
 

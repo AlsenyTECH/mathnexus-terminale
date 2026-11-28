@@ -229,6 +229,18 @@ mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%}
 .video figcaption{display:block}
 .video figcaption .tag{margin-right:6px}
 
+/* ---------- test d'entrée (QCM) ---------- */
+.qcm{border:2px dashed var(--pen);border-radius:4px;background:var(--surface);padding:12px 16px;display:flex;flex-direction:column;gap:12px}
+.qcm .lab{color:var(--pen)}
+.qcm-q p{margin:0 0 6px}
+.qcm-os{display:flex;gap:8px;flex-wrap:wrap}
+.qcm-o{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:6px 14px;border-radius:4px;cursor:pointer;font:inherit;font-weight:600;min-height:40px}
+.qcm-o:disabled{cursor:default}
+.qcm-o.is-ok{border-color:var(--prof);background:var(--prof-bg);color:var(--prof)}
+.qcm-o.is-ko{border-color:var(--rouge);background:var(--rouge-bg);color:var(--rouge)}
+.qcm-why{margin:6px 0 0 !important;color:var(--muted);font-size:.95rem}
+.qcm-res{margin:0;font-weight:700;color:var(--pen)}
+
 </style>
 
 </head>
@@ -269,12 +281,15 @@ mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%}
 <ul class="plan">
   <li><div><p><strong>Partie 1 · La forme algébrique</strong></p><p class="what">Calculs dans \(\C\), conjugué, quotients, affixes de points et de vecteurs, milieu, barycentre, alignement.</p></div><span class="badge ok">Disponible</span></li>
   <li><div><p><strong>Partie 2 · Les équations</strong></p><p class="what">Racines carrées d'un complexe, équations du second degré, équations de degré 3 avec une racine réelle ou imaginaire pure.</p></div><span class="badge ok">Disponible</span></li>
-  <li><div><p><strong>Partie 3 · Module, argument et formes</strong></p><p class="what">Module, argument, formes trigonométrique et exponentielle, Moivre, Euler, linéarisation, valeurs exactes de \(\cos\frac{\pi}{12}\).</p></div><span class="badge soon">Bientôt</span></li>
+  <li><div><p><strong>Partie 3 · Module, argument et formes</strong></p><p class="what">Module, argument, formes trigonométrique et exponentielle, Moivre, Euler, linéarisation, valeurs exactes de \(\cos\frac{\pi}{12}\).</p></div><span class="badge ok">Disponible</span></li>
   <li><div><p><strong>Partie 4 · Racines \(n\)-ièmes</strong></p><p class="what">Racines \(n\)-ièmes de l'unité et d'un complexe, polygones réguliers, somme des racines, calcul de \(\cos\frac{2\pi}{5}\).</p></div><span class="badge soon">Bientôt</span></li>
   <li><div><p><strong>Partie 5 · Complexes et géométrie</strong></p><p class="what">Distances et angles, nature d'un triangle, points cocycliques, ensembles de points.</p></div><span class="badge soon">Bientôt</span></li>
   <li><div><p><strong>Partie 6 · Complexes et suites</strong></p><p class="what">Suites de complexes \((z_n)\), suites du module et de l'argument, produits \(z_0z_1\cdots z_n\).</p></div><span class="badge soon">Bientôt</span></li>
   <li><div><p><strong>Pour finir</strong></p><p class="what">Ce que le correcteur attend, puis des exercices complets type bac, corrigés.</p></div><span class="badge soon">Bientôt</span></li>
 </ul>
+
+<h3>Un test d'entrée au début de chaque étape</h3>
+<p>À partir de la partie 3, chaque étape commence par trois questions rapides. Elles vérifient que tu as les outils nécessaires ; si tu te trompes, l'explication te dit quoi revoir.</p>
 
 <h3>Une évaluation à la fin de chaque partie</h3>
 <p>Chaque partie se termine par une évaluation chronométrée, notée sur 20, qui reprend <strong>toute la partie</strong>. Le sujet s'affiche au lancement du chronomètre ; le corrigé et le barème apparaissent à la fin. Tu te notes toi-même, et ta meilleure note est gardée sur cet appareil.</p>
@@ -776,6 +791,438 @@ mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%}
 <div class="ev-score"><p class="ev-note">Ta note : <strong>0</strong> / 20</p><p class="ev-avis"></p><button type="button" class="btn ghost ev-again">Recommencer l'évaluation</button></div></div>
 </div>
 </div></section>
+<section class="lesson" id="module" data-part="Partie 3 · Module, argument et formes" data-title="Le module" hidden><header class="lhead"><p class="eyebrow">Partie 3 · Module, argument et formes · Étape 10<span class="meta">14 min</span></p><h2>Le module</h2></header><div class="lbody">
+<p class="objectif">Calculer le module d'un complexe, le lire comme une distance, et utiliser ses propriétés pour éviter les longs calculs.</p>
+
+<div class="qcm"><p class="lab">Avant de commencer · 2 minutes</p>
+<div class="qcm-q" data-ok="b"><p>1. Le conjugué de \(3-4i\) est :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(-3+4i\)</button><button type="button" class="qcm-o" data-v="b">\(3+4i\)</button><button type="button" class="qcm-o" data-v="c">\(-3-4i\)</button></div><p class="qcm-why" hidden>On garde la partie réelle et on change le signe de la partie imaginaire : \(\overline{3-4i}=3+4i\).</p></div>
+<div class="qcm-q" data-ok="b"><p>2. \((3-4i)(3+4i)\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(-7\)</button><button type="button" class="qcm-o" data-v="b">\(25\)</button><button type="button" class="qcm-o" data-v="c">\(9+16i\)</button></div><p class="qcm-why" hidden>\((a-ib)(a+ib)=a^2+b^2\), donc \(9+16=25\). Ce calcul est au cœur de l'étape.</p></div>
+<div class="qcm-q" data-ok="a"><p>3. La distance entre \(A(1\,;2)\) et \(B(4\,;6)\) est :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(5\)</button><button type="button" class="qcm-o" data-v="b">\(7\)</button><button type="button" class="qcm-o" data-v="c">\(\sqrt7\)</button></div><p class="qcm-why" hidden>\(AB=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5\).</p></div>
+<p class="qcm-res" hidden></p></div>
+
+<h3>Le module : la distance à l'origine</h3>
+<p>Soit \(z=a+ib\), avec \(a\) et \(b\) réels, et \(M\) son point image. Par Pythagore, la distance \(OM\) vaut \(\sqrt{a^2+b^2}\). C'est ce nombre qu'on appelle le module de \(z\).</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li>\(|z|=|a+ib|=\sqrt{a^2+b^2}=OM\). Le module est un <strong>réel positif</strong>.</li>
+<li>\(z\bar z=a^2+b^2=|z|^2\).</li>
+<li>Si \(A\) et \(B\) ont pour affixes \(z_A\) et \(z_B\) : \(AB=|z_B-z_A|\).</li>
+</ul></div>
+<p>Par exemple, \(|-2+i|=\sqrt{4+1}=\sqrt5\) et \(|-3|=3\) : pour un réel, le module est la valeur absolue.</p>
+
+<h3>Les propriétés qui font gagner du temps</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Pour tous complexes \(z\) et \(z'\), et tout entier naturel \(n\) :</p>
+\[|zz'|=|z|\,|z'|\qquad\left|\frac{z}{z'}\right|=\frac{|z|}{|z'|}\ (z'\neq0)\qquad|z^n|=|z|^n\qquad|\bar z|=|-z|=|z|\]
+</div>
+<p>Grâce à ces règles, on calcule le module d'un produit ou d'un quotient <strong>sans le développer</strong>.</p>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Module de \(Z=\dfrac{(\sqrt3+i)^4}{(1-i)^3}\).</p>
+<p>\(|\sqrt3+i|\)<wbr>\({}=\sqrt{3+1}\)<wbr>\({}=2\) et \(|1-i|\)<wbr>\({}=\sqrt{1+1}\)<wbr>\({}=\sqrt2\).</p>
+<p>\(|Z|\)<wbr>\({}=\dfrac{|\sqrt3+i|^4}{|1-i|^3}\)<wbr>\({}=\dfrac{2^4}{(\sqrt2)^3}\)<wbr>\({}=\dfrac{16}{2\sqrt2}\)<wbr>\({}=\dfrac{8}{\sqrt2}\)<wbr>\({}=4\sqrt2\).</p>
+<p><u>\(|Z|=4\sqrt2\).</u></p></div>
+
+<h3>Calculer des longueurs</h3>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>\(A\), \(B\), \(C\) ont pour affixes \(1+i\), \(3+2i\) et \(2+3i\). Nature du triangle \(ABC\) ?</p>
+<p>\(AB\)<wbr>\({}=|z_B-z_A|\)<wbr>\({}=|2+i|\)<wbr>\({}=\sqrt5\) ; \(AC\)<wbr>\({}=|z_C-z_A|\)<wbr>\({}=|1+2i|\)<wbr>\({}=\sqrt5\) ; \(BC\)<wbr>\({}=|z_C-z_B|\)<wbr>\({}=|-1+i|\)<wbr>\({}=\sqrt2\).</p>
+<p><u>\(AB=AC\) : le triangle \(ABC\) est isocèle en \(A\).</u></p></div>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Écrire \(|3-4i|=\sqrt{3^2+(-4i)^2}\). Le \(i\) ne rentre jamais dans la racine : \(|a+ib|=\sqrt{a^2+b^2}\), avec \(a\) et \(b\) <strong>réels</strong>.</li>
+<li>Trouver un module négatif ou complexe : c'est le signe d'une erreur.</li>
+<li>Croire que \(|z+z'|=|z|+|z'|\). C'est faux en général : \(|1+(-1)|=0\) alors que \(|1|+|-1|=2\).</li>
+<li>Développer \((\sqrt3+i)^4\) pour en calculer le module. Les propriétés donnent le résultat en une ligne.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Calcule le module de : <strong>a.</strong> \(3-4i\) &nbsp; <strong>b.</strong> \(-2i\) &nbsp; <strong>c.</strong> \(1-i\sqrt3\) &nbsp; <strong>d.</strong> \((1+i)^6\) &nbsp; <strong>e.</strong> \(\dfrac{3+4i}{1-2i}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(|3-4i|=\sqrt{9+16}=5\). &nbsp; b. \(|-2i|=\sqrt{0+4}=2\). &nbsp; c. \(|1-i\sqrt3|=\sqrt{1+3}=2\).</p>
+<p>d. \(|1+i|=\sqrt2\), donc \(|(1+i)^6|\)<wbr>\({}=(\sqrt2)^6\)<wbr>\({}=8\).</p>
+<p>e. \(\left|\dfrac{3+4i}{1-2i}\right|\)<wbr>\({}=\dfrac{|3+4i|}{|1-2i|}\)<wbr>\({}=\dfrac{5}{\sqrt5}\)<wbr>\({}=\sqrt5\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Soit \(A\), \(B\), \(C\) les points d'affixes \(-1+2i\), \(3+5i\) et \(2-2i\). Calcule \(AB\), \(AC\) et \(BC\), puis donne la nature du triangle \(ABC\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(AB\)<wbr>\({}=|4+3i|\)<wbr>\({}=5\) ; \(AC\)<wbr>\({}=|3-4i|\)<wbr>\({}=5\) ; \(BC\)<wbr>\({}=|-1-7i|\)<wbr>\({}=\sqrt{50}\)<wbr>\({}=5\sqrt2\).</p>
+<p>\(AB=AC\), et \(AB^2+AC^2\)<wbr>\({}=25+25\)<wbr>\({}=50\)<wbr>\({}=BC^2\) : d'après la réciproque de Pythagore, le triangle est rectangle en \(A\).</p>
+<p>\(ABC\) est rectangle et isocèle en \(A\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>On sait que \(|z|=2\). Calcule, sans connaître \(z\) : <strong>a.</strong> \(|iz^3|\) &nbsp; <strong>b.</strong> \(\left|\dfrac{1}{\bar z}\right|\) &nbsp; <strong>c.</strong> \(\left|\dfrac{\bar z^{\,2}}{1+i}\right|\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(|iz^3|\)<wbr>\({}=|i|\,|z|^3\)<wbr>\({}=1\times8\)<wbr>\({}=8\).</p>
+<p>b. \(\left|\dfrac{1}{\bar z}\right|\)<wbr>\({}=\dfrac{1}{|\bar z|}\)<wbr>\({}=\dfrac{1}{|z|}\)<wbr>\({}=\dfrac12\).</p>
+<p>c. \(\left|\dfrac{\bar z^{\,2}}{1+i}\right|\)<wbr>\({}=\dfrac{|z|^2}{|1+i|}\)<wbr>\({}=\dfrac{4}{\sqrt2}\)<wbr>\({}=2\sqrt2\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 4</p><div class="exo-q"><p>Soit \(z\) un complexe de module \(1\). Montre que \(\dfrac1z=\bar z\). Application : écris l'inverse de \(\dfrac35+\dfrac45i\) sous forme algébrique.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(z\bar z=|z|^2=1\), et \(z\neq0\) puisque \(|z|=1\). En divisant par \(z\) : \(\bar z=\dfrac1z\).</p>
+<p>Application : \(\left|\dfrac35+\dfrac45i\right|\)<wbr>\({}=\sqrt{\dfrac{9}{25}+\dfrac{16}{25}}\)<wbr>\({}=1\). Son inverse est donc son conjugué : \(\dfrac35-\dfrac45i\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Ce résultat sert souvent : pour un complexe de module 1, inverser revient à conjuguer.</p></div></details></article>
+</div></section>
+<section class="lesson" id="argument" data-part="Partie 3 · Module, argument et formes" data-title="L'argument" hidden><header class="lhead"><p class="eyebrow">Partie 3 · Module, argument et formes · Étape 11<span class="meta">16 min</span></p><h2>L'argument</h2></header><div class="lbody">
+<p class="objectif">Trouver un argument d'un complexe, utiliser les règles de calcul sur les arguments et lire un argument comme un angle orienté.</p>
+
+<div class="qcm"><p class="lab">Avant de commencer · 2 minutes</p>
+<div class="qcm-q" data-ok="b"><p>1. \(\cos\dfrac\pi3\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(\dfrac{\sqrt3}{2}\)</button><button type="button" class="qcm-o" data-v="b">\(\dfrac12\)</button><button type="button" class="qcm-o" data-v="c">\(\dfrac{\sqrt2}{2}\)</button></div><p class="qcm-why" hidden>\(\cos\dfrac\pi3=\dfrac12\) et \(\sin\dfrac\pi3=\dfrac{\sqrt3}{2}\). Revois le tableau des valeurs remarquables ci-dessous.</p></div>
+<div class="qcm-q" data-ok="a"><p>2. \(\sin\dfrac{5\pi}{6}\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(\dfrac12\)</button><button type="button" class="qcm-o" data-v="b">\(-\dfrac12\)</button><button type="button" class="qcm-o" data-v="c">\(\dfrac{\sqrt3}{2}\)</button></div><p class="qcm-why" hidden>\(\sin(\pi-x)=\sin x\), donc \(\sin\dfrac{5\pi}{6}=\sin\dfrac\pi6=\dfrac12\).</p></div>
+<div class="qcm-q" data-ok="a"><p>3. \(|-1+i\sqrt3|\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(2\)</button><button type="button" class="qcm-o" data-v="b">\(4\)</button><button type="button" class="qcm-o" data-v="c">\(\sqrt2\)</button></div><p class="qcm-why" hidden>\(\sqrt{(-1)^2+(\sqrt3)^2}=\sqrt4=2\). Voir l'étape précédente.</p></div>
+<p class="qcm-res" hidden></p></div>
+
+<h3>L'argument : un angle</h3>
+<p>Le module dit <strong>à quelle distance</strong> de \(O\) se trouve le point \(M\). L'argument dit <strong>dans quelle direction</strong>.</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Soit \(z\) un complexe <strong>non nul</strong> et \(M\) son point image. On appelle argument de \(z\) toute mesure, en radians, de l'angle orienté \((\vec u,\vect{OM})\). On note \(\arg z=\theta\ [2\pi]\) : l'argument est défini à \(2k\pi\) près.</p><p>\(0\) n'a pas d'argument.</p></div>
+<figure class="graphfig"><div class="graph" data-fig="forme" data-alt="Module et argument d'un complexe dans le plan"></div><figcaption><span class="tag">À toi</span> Déplace le point \(M\). Le module est la longueur \(OM\), l'argument est l'angle en rouge, mesuré depuis l'axe des réels, dans le sens inverse des aiguilles d'une montre.</figcaption></figure>
+
+<h3>Trouver un argument</h3>
+<p>Si \(z=a+ib\) et \(r=|z|\), un argument \(\theta\) vérifie</p>
+\[\cos\theta=\frac{a}{r}\qquad\text{et}\qquad\sin\theta=\frac{b}{r}\]
+<p>Il faut <strong>les deux</strong> égalités : le cosinus seul donne deux angles possibles, le sinus détermine le bon.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>\(\theta\)</th><th class="c">\(0\)</th><th class="c">\(\frac\pi6\)</th><th class="c">\(\frac\pi4\)</th><th class="c">\(\frac\pi3\)</th><th class="c">\(\frac\pi2\)</th></tr></thead>
+<tbody>
+<tr><td>\(\cos\theta\)</td><td class="c">\(1\)</td><td class="c">\(\frac{\sqrt3}{2}\)</td><td class="c">\(\frac{\sqrt2}{2}\)</td><td class="c">\(\frac12\)</td><td class="c">\(0\)</td></tr>
+<tr><td>\(\sin\theta\)</td><td class="c">\(0\)</td><td class="c">\(\frac12\)</td><td class="c">\(\frac{\sqrt2}{2}\)</td><td class="c">\(\frac{\sqrt3}{2}\)</td><td class="c">\(1\)</td></tr>
+</tbody></table></div>
+<ol class="methode">
+<li>Calcule \(r=|z|\), puis \(\dfrac{|a|}{r}\) et \(\dfrac{|b|}{r}\) : le tableau donne un angle \(\theta_0\) entre \(0\) et \(\frac\pi2\).</li>
+<li>Place le point avec les signes de \(a\) et \(b\) : \(a&gt;0,\ b&gt;0\) donne \(\theta=\theta_0\) ; \(a&lt;0,\ b&gt;0\) donne \(\theta=\pi-\theta_0\) ; \(a&lt;0,\ b&lt;0\) donne \(\theta=-\pi+\theta_0\) ; \(a&gt;0,\ b&lt;0\) donne \(\theta=-\theta_0\).</li>
+<li>Contrôle avec la figure : l'angle trouvé doit pointer vers \(M\).</li>
+</ol>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Argument de \(z=-1+i\sqrt3\). \(|z|=\sqrt{1+3}=2\).</p>
+<p>\(\cos\theta=-\dfrac12\) et \(\sin\theta=\dfrac{\sqrt3}{2}\). Donc \(\theta=\pi-\dfrac\pi3=\dfrac{2\pi}{3}\).</p>
+<p><u>\(\arg z=\dfrac{2\pi}{3}\ [2\pi]\).</u></p></div>
+<div class="retenir"><p class="lab">À voir sans calcul</p><p>Pour \(k&gt;0\) : \(\arg k=0\), \(\arg(-k)=\pi\), \(\arg(ik)=\dfrac\pi2\), \(\arg(-ik)=-\dfrac\pi2\).</p></div>
+
+<h3>Les règles de calcul</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Pour \(z\), \(z'\) non nuls et \(n\) entier naturel, à \(2\pi\) près :</p>
+\[\arg(zz')=\arg z+\arg z'\qquad\arg\frac{z}{z'}=\arg z-\arg z'\qquad\arg(z^n)=n\arg z\]
+\[\arg\bar z=-\arg z\qquad\arg\frac1z=-\arg z\qquad\arg(-z)=\arg z+\pi\]
+</div>
+<p>Le module transforme un produit en produit ; l'argument le transforme en <strong>somme</strong>.</p>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Module et argument de \(Z=\dfrac{(1+i)^5}{\sqrt3-i}\).</p>
+<p>\(|1+i|=\sqrt2\), \(\arg(1+i)=\dfrac\pi4\). \(|\sqrt3-i|=2\) ; \(\cos\theta=\dfrac{\sqrt3}{2}\), \(\sin\theta=-\dfrac12\), donc \(\arg(\sqrt3-i)=-\dfrac\pi6\).</p>
+<p>\(|Z|\)<wbr>\({}=\dfrac{(\sqrt2)^5}{2}\)<wbr>\({}=\dfrac{4\sqrt2}{2}\)<wbr>\({}=2\sqrt2\).</p>
+<p>\(\arg Z\)<wbr>\({}=5\times\dfrac\pi4-\left(-\dfrac\pi6\right)\)<wbr>\({}=\dfrac{15\pi}{12}+\dfrac{2\pi}{12}\)<wbr>\({}=\dfrac{17\pi}{12}\)<wbr>\({}=-\dfrac{7\pi}{12}\ [2\pi]\).</p>
+<p><u>\(|Z|=2\sqrt2\) et \(\arg Z=-\dfrac{7\pi}{12}\ [2\pi]\).</u></p></div>
+
+<h3>L'argument comme angle de deux vecteurs</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Si \(A\), \(B\), \(C\) sont distincts :</p>
+\[\arg(z_B-z_A)=(\vec u,\vect{AB})\qquad\left|\frac{z_C-z_A}{z_B-z_A}\right|=\frac{AC}{AB}\qquad\arg\frac{z_C-z_A}{z_B-z_A}=(\vect{AB},\vect{AC})\ [2\pi]\]
+</div>
+<p>C'est la clé de la question « en déduire la nature du triangle » : un seul quotient donne à la fois un rapport de longueurs et un angle.</p>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>\(A\), \(B\), \(C\) ont pour affixes \(1+i\), \(4+2i\) et \(4i\).</p>
+<p>\(\dfrac{z_C-z_A}{z_B-z_A}\)<wbr>\({}=\dfrac{-1+3i}{3+i}\)<wbr>\({}=\dfrac{(-1+3i)(3-i)}{10}\)<wbr>\({}=\dfrac{-3+i+9i+3}{10}\)<wbr>\({}=i\).</p>
+<p>\(|i|=1\) donc \(\dfrac{AC}{AB}=1\), soit \(AB=AC\). \(\arg i=\dfrac\pi2\) donc \((\vect{AB},\vect{AC})=\dfrac\pi2\ [2\pi]\).</p>
+<p><u>Le triangle \(ABC\) est rectangle et isocèle en \(A\).</u></p></div>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Chercher l'argument avec \(\tan\theta=\dfrac ba\) seulement : on trouve un angle à \(\pi\) près, souvent dans le mauvais quart du plan.</li>
+<li>Oublier « \([2\pi]\) » : le correcteur l'attend.</li>
+<li>Écrire \(\arg(z+z')=\arg z+\arg z'\) : c'est faux. La règle vaut pour le <strong>produit</strong>, pas pour la somme.</li>
+<li>Donner un argument à \(0\).</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Donne le module et un argument de : <strong>a.</strong> \(-3\) &nbsp; <strong>b.</strong> \(2i\) &nbsp; <strong>c.</strong> \(1-i\) &nbsp; <strong>d.</strong> \(-\sqrt3-i\) &nbsp; <strong>e.</strong> \(-2+2i\sqrt3\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(|-3|=3\), \(\arg(-3)=\pi\). &nbsp; b. \(|2i|=2\), \(\arg(2i)=\dfrac\pi2\).</p>
+<p>c. \(|1-i|=\sqrt2\) ; \(\cos\theta=\dfrac{\sqrt2}{2}\), \(\sin\theta=-\dfrac{\sqrt2}{2}\) : \(\arg(1-i)=-\dfrac\pi4\).</p>
+<p>d. \(|-\sqrt3-i|=2\) ; \(\cos\theta=-\dfrac{\sqrt3}{2}\), \(\sin\theta=-\dfrac12\) : \(\theta=-\pi+\dfrac\pi6=-\dfrac{5\pi}{6}\).</p>
+<p>e. \(|-2+2i\sqrt3|\)<wbr>\({}=\sqrt{4+12}\)<wbr>\({}=4\) ; \(\cos\theta=-\dfrac12\), \(\sin\theta=\dfrac{\sqrt3}{2}\) : \(\theta=\dfrac{2\pi}{3}\).</p>
+<p>Tous les arguments sont donnés à \(2\pi\) près.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Soit \(a=1+i\) et \(b=1-i\sqrt3\). Donne le module et un argument de \(a\) et de \(b\), puis, <strong>sans les calculer sous forme algébrique</strong>, de \(ab\), \(\dfrac ab\), \(a^4\) et \(\bar b\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(|a|=\sqrt2\), \(\arg a=\dfrac\pi4\). \(|b|=2\) ; \(\cos\theta=\dfrac12\), \(\sin\theta=-\dfrac{\sqrt3}{2}\), donc \(\arg b=-\dfrac\pi3\).</p>
+<p>\(|ab|=2\sqrt2\) et \(\arg(ab)\)<wbr>\({}=\dfrac\pi4-\dfrac\pi3\)<wbr>\({}=-\dfrac{\pi}{12}\).</p>
+<p>\(\left|\dfrac ab\right|=\dfrac{\sqrt2}{2}\) et \(\arg\dfrac ab\)<wbr>\({}=\dfrac\pi4+\dfrac\pi3\)<wbr>\({}=\dfrac{7\pi}{12}\).</p>
+<p>\(|a^4|=(\sqrt2)^4=4\) et \(\arg(a^4)=4\times\dfrac\pi4=\pi\) : donc \(a^4=-4\).</p>
+<p>\(|\bar b|=2\) et \(\arg\bar b=\dfrac\pi3\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p><strong>Bac 2007.</strong> \(A\), \(B\), \(C\) ont pour affixes \(1\), \(i\) et \(2+i\). Calcule le module et un argument de \(\dfrac{z_B-z_A}{z_C-z_A}\), puis déduis-en la nature du triangle \(ABC\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\dfrac{z_B-z_A}{z_C-z_A}\)<wbr>\({}=\dfrac{-1+i}{1+i}\)<wbr>\({}=\dfrac{(-1+i)(1-i)}{2}\)<wbr>\({}=\dfrac{-1+i+i+1}{2}\)<wbr>\({}=i\).</p>
+<p>Module \(1\), argument \(\dfrac\pi2\). Donc \(\dfrac{AB}{AC}=1\) et \((\vect{AC},\vect{AB})=\dfrac\pi2\ [2\pi]\).</p>
+<p>Le triangle \(ABC\) est rectangle et isocèle en \(A\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>C'est l'exercice de l'étape 1 : tu sais maintenant faire sa partie géométrique.</p></div></details></article>
+</div></section>
+<section class="lesson" id="formes" data-part="Partie 3 · Module, argument et formes" data-title="Formes trigonométrique et exponentielle" hidden><header class="lhead"><p class="eyebrow">Partie 3 · Module, argument et formes · Étape 12<span class="meta">18 min</span></p><h2>Formes trigonométrique et exponentielle</h2></header><div class="lbody">
+<p class="objectif">Passer d'une écriture à l'autre, calculer avec la forme exponentielle et éviter les fausses formes trigonométriques.</p>
+
+<div class="qcm"><p class="lab">Avant de commencer · 2 minutes</p>
+<div class="qcm-q" data-ok="b"><p>1. Un argument de \(-1-i\) est :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(\dfrac{3\pi}{4}\)</button><button type="button" class="qcm-o" data-v="b">\(-\dfrac{3\pi}{4}\)</button><button type="button" class="qcm-o" data-v="c">\(-\dfrac{\pi}{4}\)</button></div><p class="qcm-why" hidden>\(\cos\theta=-\dfrac{\sqrt2}{2}\) et \(\sin\theta=-\dfrac{\sqrt2}{2}\) : le point est en bas à gauche, \(\theta=-\pi+\dfrac\pi4=-\dfrac{3\pi}{4}\).</p></div>
+<div class="qcm-q" data-ok="b"><p>2. \(\cos(\pi+x)\) est égal à :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(\cos x\)</button><button type="button" class="qcm-o" data-v="b">\(-\cos x\)</button><button type="button" class="qcm-o" data-v="c">\(-\sin x\)</button></div><p class="qcm-why" hidden>Ajouter \(\pi\) envoie le point du cercle trigonométrique sur son symétrique par rapport à \(O\) : \(\cos(\pi+x)=-\cos x\) et \(\sin(\pi+x)=-\sin x\).</p></div>
+<div class="qcm-q" data-ok="b"><p>3. Si \(|z|=2\) et \(\arg z=\dfrac\pi2\), alors \(z\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(2\)</button><button type="button" class="qcm-o" data-v="b">\(2i\)</button><button type="button" class="qcm-o" data-v="c">\(-2i\)</button></div><p class="qcm-why" hidden>Le point est sur l'axe des imaginaires purs, du côté positif, à distance 2 de \(O\).</p></div>
+<p class="qcm-res" hidden></p></div>
+
+<h3>La forme trigonométrique</h3>
+<p>Si \(|z|=r\) et \(\arg z=\theta\), alors \(a=r\cos\theta\) et \(b=r\sin\theta\). Donc :</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Tout complexe non nul s'écrit \(z=r(\cos\theta+i\sin\theta)\), avec \(r=|z|&gt;0\) et \(\theta=\arg z\). C'est sa forme trigonométrique.</p></div>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Forme trigonométrique de \(z=-1+i\). \(|z|=\sqrt2\) ; \(\cos\theta=-\dfrac{\sqrt2}{2}\), \(\sin\theta=\dfrac{\sqrt2}{2}\), donc \(\theta=\dfrac{3\pi}{4}\).</p>
+<p><u>\(z=\sqrt2\left(\cos\dfrac{3\pi}{4}+i\sin\dfrac{3\pi}{4}\right)\).</u></p></div>
+
+<h3>La notation exponentielle</h3>
+<p>On note \(e^{i\theta}=\cos\theta+i\sin\theta\). Cette notation n'est pas un simple raccourci : elle obéit aux mêmes règles que les puissances.</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p>
+\[z=re^{i\theta}\qquad e^{i\theta}\times e^{i\theta'}=e^{i(\theta+\theta')}\qquad\frac{e^{i\theta}}{e^{i\theta'}}=e^{i(\theta-\theta')}\qquad\overline{e^{i\theta}}=e^{-i\theta}\]
+<p>Valeurs à reconnaître : \(e^{i0}=1\), \(e^{i\frac\pi2}=i\), \(e^{i\pi}=-1\), \(e^{-i\frac\pi2}=-i\).</p>
+<p>Égalité : \(re^{i\theta}=r'e^{i\theta'}\iff r=r'\) et \(\theta=\theta'\ [2\pi]\) (avec \(r\), \(r'\) strictement positifs).</p></div>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Retour à la forme algébrique : \(2e^{-i\frac\pi3}\)<wbr>\({}=2\left(\cos\dfrac\pi3-i\sin\dfrac\pi3\right)\)<wbr>\({}=2\left(\dfrac12-i\dfrac{\sqrt3}{2}\right)\)<wbr>\({}=1-i\sqrt3\).</p>
+<p>Produit : \((-1+i)(1+i\sqrt3)\)<wbr>\({}=\sqrt2e^{i\frac{3\pi}{4}}\times2e^{i\frac\pi3}\)<wbr>\({}=2\sqrt2\,e^{i\frac{13\pi}{12}}\)<wbr>\({}=2\sqrt2\,e^{-i\frac{11\pi}{12}}\).</p></div>
+<p>Pour additionner, on passe par la forme algébrique. Pour multiplier, diviser ou élever à une puissance, la forme exponentielle est bien plus rapide.</p>
+
+<h3>Les fausses formes trigonométriques</h3>
+<p>Une écriture n'est une forme trigonométrique que si elle est exactement \(r(\cos\theta+i\sin\theta)\) avec \(r&gt;0\). Voici les trois pièges classiques et comment les corriger :</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Écriture piège</th><th>Ce qui ne va pas</th><th>Forme exponentielle</th></tr></thead>
+<tbody>
+<tr><td>\(-3\left(\cos\frac\pi5+i\sin\frac\pi5\right)\)</td><td>\(r=-3\) est négatif. On écrit \(-1=e^{i\pi}\).</td><td>\(3e^{i\frac{6\pi}{5}}=3e^{-i\frac{4\pi}{5}}\)</td></tr>
+<tr><td>\(r(\cos\theta-i\sin\theta)\)</td><td>Le signe \(-\) : c'est \(\cos(-\theta)+i\sin(-\theta)\).</td><td>\(re^{-i\theta}\)</td></tr>
+<tr><td>\(r(\sin\theta+i\cos\theta)\)</td><td>Cosinus et sinus échangés : \(\sin\theta=\cos\left(\frac\pi2-\theta\right)\).</td><td>\(re^{i\left(\frac\pi2-\theta\right)}\)</td></tr>
+</tbody></table></div>
+
+<h3>L'angle moitié : \(1+e^{i\theta}\)</h3>
+<p>Une astuce revient souvent : on met \(e^{i\frac\theta2}\) en facteur, puis on reconnaît une formule d'Euler (étape suivante) : \(e^{-i\frac\theta2}+e^{i\frac\theta2}=2\cos\dfrac\theta2\).</p>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Soit \(\theta\in\,]-\pi\,;\pi[\). \(1+e^{i\theta}\)<wbr>\({}=e^{i\frac\theta2}\left(e^{-i\frac\theta2}+e^{i\frac\theta2}\right)\)<wbr>\({}=2\cos\dfrac\theta2\,e^{i\frac\theta2}\).</p>
+<p>Comme \(\dfrac\theta2\in\left]-\dfrac\pi2\,;\dfrac\pi2\right[\), on a \(\cos\dfrac\theta2&gt;0\).</p>
+<p><u>\(|1+e^{i\theta}|=2\cos\dfrac\theta2\) et \(\arg(1+e^{i\theta})=\dfrac\theta2\ [2\pi]\).</u></p></div>
+<div class="prof"><p class="lab">Le réflexe</p><p>Avant de lire le module, vérifie le <strong>signe</strong> du facteur réel. S'il est négatif, il faut ajouter \(\pi\) à l'argument, comme dans le premier piège du tableau.</p></div>
+
+<h3>Une équation avec un paramètre</h3>
+<p>Au bac, l'équation du second degré contient parfois un angle. La méthode ne change pas.</p>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Soit \(\theta\in\,]0\,;\pi[\). Résolution de \(z^2-2z\cos\theta+1=0\).</p>
+<p>\(\Delta\)<wbr>\({}=4\cos^2\theta-4\)<wbr>\({}=-4(1-\cos^2\theta)\)<wbr>\({}=-4\sin^2\theta\)<wbr>\({}=(2i\sin\theta)^2\).</p>
+<p>\(z\)<wbr>\({}=\dfrac{2\cos\theta\pm2i\sin\theta}{2}\)<wbr>\({}=\cos\theta\pm i\sin\theta\).</p>
+<p><u>\(S=\{e^{i\theta}\,;e^{-i\theta}\}\) : les deux solutions ont pour module \(1\) et pour arguments \(\theta\) et \(-\theta\).</u></p></div>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Laisser un module négatif dans une forme trigonométrique.</li>
+<li>Additionner en forme exponentielle : \(e^{i\theta}+e^{i\theta'}\) n'est pas \(e^{i(\theta+\theta')}\).</li>
+<li>Oublier de justifier le signe de \(\cos\frac\theta2\) avant de lire le module.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Écris sous forme trigonométrique, puis exponentielle : <strong>a.</strong> \(1+i\sqrt3\) &nbsp; <strong>b.</strong> \(-5\) &nbsp; <strong>c.</strong> \(-4i\) &nbsp; <strong>d.</strong> \(\sqrt6-i\sqrt2\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(|z|=2\), \(\arg z=\dfrac\pi3\) : \(2\left(\cos\dfrac\pi3+i\sin\dfrac\pi3\right)=2e^{i\frac\pi3}\).</p>
+<p>b. \(5(\cos\pi+i\sin\pi)=5e^{i\pi}\). &nbsp; c. \(4\left(\cos\left(-\dfrac\pi2\right)+i\sin\left(-\dfrac\pi2\right)\right)=4e^{-i\frac\pi2}\).</p>
+<p>d. \(|z|\)<wbr>\({}=\sqrt{6+2}\)<wbr>\({}=2\sqrt2\) ; \(\cos\theta\)<wbr>\({}=\dfrac{\sqrt6}{2\sqrt2}\)<wbr>\({}=\dfrac{\sqrt3}{2}\), \(\sin\theta\)<wbr>\({}=-\dfrac{\sqrt2}{2\sqrt2}\)<wbr>\({}=-\dfrac12\) : \(\theta=-\dfrac\pi6\).</p>
+<p>\(z=2\sqrt2\left(\cos\left(-\dfrac\pi6\right)+i\sin\left(-\dfrac\pi6\right)\right)=2\sqrt2\,e^{-i\frac\pi6}\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Écris sous forme algébrique : <strong>a.</strong> \(4e^{i\frac{2\pi}{3}}\) &nbsp; <strong>b.</strong> \(\sqrt2\,e^{-i\frac{3\pi}{4}}\) &nbsp; <strong>c.</strong> \(6e^{i\frac\pi4}\times e^{i\frac{\pi}{12}}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(4\left(-\dfrac12+i\dfrac{\sqrt3}{2}\right)=-2+2i\sqrt3\).</p>
+<p>b. \(\sqrt2\left(-\dfrac{\sqrt2}{2}-i\dfrac{\sqrt2}{2}\right)=-1-i\).</p>
+<p>c. \(\dfrac\pi4+\dfrac\pi{12}\)<wbr>\({}=\dfrac{3\pi}{12}+\dfrac{\pi}{12}\)<wbr>\({}=\dfrac\pi3\), donc \(6e^{i\frac\pi3}\)<wbr>\({}=6\left(\dfrac12+i\dfrac{\sqrt3}{2}\right)\)<wbr>\({}=3+3i\sqrt3\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Ces écritures ne sont pas des formes trigonométriques. Écris chaque nombre sous forme exponentielle :</p><p><strong>a.</strong> \(-2\left(\cos\dfrac\pi7+i\sin\dfrac\pi7\right)\) &nbsp; <strong>b.</strong> \(3\left(\cos\dfrac\pi5-i\sin\dfrac\pi5\right)\) &nbsp; <strong>c.</strong> \(\sin\dfrac\pi8+i\cos\dfrac\pi8\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(-2e^{i\frac\pi7}\)<wbr>\({}=2e^{i\pi}e^{i\frac\pi7}\)<wbr>\({}=2e^{i\frac{8\pi}{7}}\)<wbr>\({}=2e^{-i\frac{6\pi}{7}}\).</p>
+<p>b. \(3\left(\cos\left(-\dfrac\pi5\right)+i\sin\left(-\dfrac\pi5\right)\right)=3e^{-i\frac\pi5}\).</p>
+<p>c. \(\sin\dfrac\pi8=\cos\left(\dfrac\pi2-\dfrac\pi8\right)=\cos\dfrac{3\pi}{8}\) et \(\cos\dfrac\pi8=\sin\dfrac{3\pi}{8}\). Donc le nombre vaut \(e^{i\frac{3\pi}{8}}\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 4</p><div class="exo-q"><p>Soit \(\theta\in\,]0\,;\pi[\).</p><p><strong>a.</strong> Montre que \(1-e^{i\theta}=2\sin\dfrac\theta2\,e^{i\frac{\theta-\pi}{2}}\). <strong>b.</strong> En utilisant le résultat de la leçon sur \(1+e^{i\theta}\), montre que \(\dfrac{1+e^{i\theta}}{1-e^{i\theta}}\) est un imaginaire pur et donne son module.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(1-e^{i\theta}\)<wbr>\({}=e^{i\frac\theta2}\left(e^{-i\frac\theta2}-e^{i\frac\theta2}\right)\)<wbr>\({}=e^{i\frac\theta2}\times(-2i)\sin\dfrac\theta2\).</p>
+<p>Or \(-i=e^{-i\frac\pi2}\), donc \(1-e^{i\theta}\)<wbr>\({}=2\sin\dfrac\theta2\,e^{i\left(\frac\theta2-\frac\pi2\right)}\)<wbr>\({}=2\sin\dfrac\theta2\,e^{i\frac{\theta-\pi}{2}}\). Comme \(\dfrac\theta2\in\left]0\,;\dfrac\pi2\right[\), \(\sin\dfrac\theta2&gt;0\).</p>
+<p>b. \(\dfrac{1+e^{i\theta}}{1-e^{i\theta}}\)<wbr>\({}=\dfrac{2\cos\frac\theta2\,e^{i\frac\theta2}}{2\sin\frac\theta2\,e^{i\left(\frac\theta2-\frac\pi2\right)}}\)<wbr>\({}=\dfrac{\cos\frac\theta2}{\sin\frac\theta2}\,e^{i\frac\pi2}\)<wbr>\({}=\dfrac{i}{\tan\frac\theta2}\).</p>
+<p>C'est un imaginaire pur, de module \(\dfrac{1}{\tan\frac\theta2}\) (positif car \(\dfrac\theta2\in\left]0\,;\dfrac\pi2\right[\)).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 5</p><div class="exo-q"><p>Soit \(a\in\left]0\,;\dfrac\pi2\right[\). Résous dans \(\C\) l'équation \(z^2-2z\sin^2a+\sin^2a=0\), puis donne le module et un argument de chaque solution.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\Delta\)<wbr>\({}=4\sin^4a-4\sin^2a\)<wbr>\({}=-4\sin^2a(1-\sin^2a)\)<wbr>\({}=-4\sin^2a\cos^2a\)<wbr>\({}=(2i\sin a\cos a)^2\).</p>
+<p>\(z\)<wbr>\({}=\dfrac{2\sin^2a\pm2i\sin a\cos a}{2}\)<wbr>\({}=\sin a\,(\sin a\pm i\cos a)\).</p>
+<p>Or \(\sin a+i\cos a=e^{i\left(\frac\pi2-a\right)}\) (troisième piège du tableau), et \(\sin a-i\cos a\) est son conjugué.</p>
+<p>Les solutions sont \(\sin a\,e^{i\left(\frac\pi2-a\right)}\) et \(\sin a\,e^{-i\left(\frac\pi2-a\right)}\). Comme \(\sin a&gt;0\), elles ont pour module \(\sin a\) et pour arguments \(\dfrac\pi2-a\) et \(a-\dfrac\pi2\).</p></div></details></article>
+</div></section>
+<section class="lesson" id="moivre" data-part="Partie 3 · Module, argument et formes" data-title="Moivre et Euler" hidden><header class="lhead"><p class="eyebrow">Partie 3 · Module, argument et formes · Étape 13<span class="meta">16 min</span></p><h2>Moivre et Euler</h2></header><div class="lbody">
+<p class="objectif">Calculer de grandes puissances, trouver quand \(z^n\) est réel ou imaginaire pur, exprimer \(\cos nx\) avec \(\cos x\), et linéariser.</p>
+
+<div class="qcm"><p class="lab">Avant de commencer · 2 minutes</p>
+<div class="qcm-q" data-ok="b"><p>1. \((a+b)^3\) est égal à :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(a^3+b^3\)</button><button type="button" class="qcm-o" data-v="b">\(a^3+3a^2b+3ab^2+b^3\)</button><button type="button" class="qcm-o" data-v="c">\(a^3+2ab+b^3\)</button></div><p class="qcm-why" hidden>Les coefficients de la ligne 3 du triangle de Pascal sont \(1,\,3,\,3,\,1\). On en a besoin pour \(\cos3x\).</p></div>
+<div class="qcm-q" data-ok="a"><p>2. Si \(\arg z=\dfrac\pi4\), alors \(\arg(z^3)\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(\dfrac{3\pi}{4}\)</button><button type="button" class="qcm-o" data-v="b">\(\dfrac{\pi}{4}\)</button><button type="button" class="qcm-o" data-v="c">\(\dfrac{\pi^3}{64}\)</button></div><p class="qcm-why" hidden>\(\arg(z^n)=n\arg z\) : on multiplie l'argument par l'exposant.</p></div>
+<div class="qcm-q" data-ok="b"><p>3. \(i^{2026}\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(1\)</button><button type="button" class="qcm-o" data-v="b">\(-1\)</button><button type="button" class="qcm-o" data-v="c">\(i\)</button></div><p class="qcm-why" hidden>\(2026=4\times506+2\), donc \(i^{2026}=i^2=-1\). C'est la même idée qu'à l'étape 2, avec des angles quelconques.</p></div>
+<p class="qcm-res" hidden></p></div>
+
+<h3>La formule de Moivre</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Pour tout réel \(\theta\) et tout entier \(n\) :</p>
+\[(\cos\theta+i\sin\theta)^n=\cos(n\theta)+i\sin(n\theta)\qquad\text{soit}\qquad\left(e^{i\theta}\right)^n=e^{in\theta}\]
+<p>Et donc \(\left(re^{i\theta}\right)^n=r^ne^{in\theta}\).</p></div>
+<figure class="graphfig"><div class="graph" data-fig="moivre" data-alt="Les puissances successives d'un complexe"></div><figcaption><span class="tag">À toi</span> Augmente \(n\) : chaque nouvelle puissance tourne de \(\theta\). Si le module est égal à 1, les points restent sur le cercle ; plus grand que 1, ils s'éloignent en spirale ; plus petit, ils se rapprochent de \(O\).</figcaption></figure>
+
+<h3>Calculer une grande puissance</h3>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>\(1+i\sqrt3=2e^{i\frac\pi3}\), donc \((1+i\sqrt3)^n=2^ne^{i\frac{n\pi}{3}}\).</p>
+<p>\((1+i\sqrt3)^{2026}=2^{2026}e^{i\frac{2026\pi}{3}}\). Or \(2026=6\times337+4\), donc \(\dfrac{2026\pi}{3}=337\times2\pi+\dfrac{4\pi}{3}\).</p>
+<p>\((1+i\sqrt3)^{2026}\)<wbr>\({}=2^{2026}e^{i\frac{4\pi}{3}}\)<wbr>\({}=2^{2026}\left(-\dfrac12-i\dfrac{\sqrt3}{2}\right)\)<wbr>\({}=-2^{2025}(1+i\sqrt3)\).</p></div>
+
+<h3>Quand \(z^n\) est-il réel ? imaginaire pur ?</h3>
+<div class="retenir"><p class="lab">À retenir</p><p>Pour \(Z\neq0\) : \(Z\) est réel \(\iff\arg Z=0\ [\pi]\) ; \(Z\) est imaginaire pur \(\iff\arg Z=\dfrac\pi2\ [\pi]\).</p></div>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>\(\arg\big((1+i\sqrt3)^n\big)=\dfrac{n\pi}{3}\).</p>
+<p>Réel : \(\dfrac{n\pi}{3}=k\pi\iff n=3k\). <u>\((1+i\sqrt3)^n\) est réel si et seulement si \(n\) est un multiple de \(3\).</u></p>
+<p>Imaginaire pur : \(\dfrac{n\pi}{3}=\dfrac\pi2+k\pi\iff2n=3+6k\). Le membre de gauche est pair, celui de droite impair : <u>\((1+i\sqrt3)^n\) n'est jamais imaginaire pur.</u></p></div>
+
+<h3>Exprimer \(\cos3x\) avec \(\cos x\)</h3>
+<p>On développe \((\cos x+i\sin x)^3\) de deux façons : avec Moivre, et avec le binôme.</p>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Moivre : \((\cos x+i\sin x)^3=\cos3x+i\sin3x\).</p>
+<p>Binôme, en notant \(c=\cos x\) et \(s=\sin x\) : \((c+is)^3\)<wbr>\({}=c^3+3ic^2s-3cs^2-is^3\).</p>
+<p>On identifie les parties réelles : \(\cos3x=c^3-3cs^2=c^3-3c(1-c^2)\), et les parties imaginaires : \(\sin3x=3c^2s-s^3\).</p>
+<p><u>\(\cos3x=4\cos^3x-3\cos x\) et \(\sin3x=3\sin x-4\sin^3x\).</u></p></div>
+
+<h3>Les formules d'Euler et la linéarisation</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p>
+\[\cos\theta=\frac{e^{i\theta}+e^{-i\theta}}{2}\qquad\qquad\sin\theta=\frac{e^{i\theta}-e^{-i\theta}}{2i}\]
+</div>
+<p><strong>Linéariser</strong>, c'est transformer une puissance comme \(\cos^3x\) en somme de \(\cos(kx)\) et de \(\sin(kx)\). C'est indispensable pour trouver une primitive.</p>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>\(\cos^3x\)<wbr>\({}=\left(\dfrac{e^{ix}+e^{-ix}}{2}\right)^3\)<wbr>\({}=\dfrac18\left(e^{3ix}+3e^{ix}+3e^{-ix}+e^{-3ix}\right)\).</p>
+<p>On regroupe les termes conjugués : \(e^{3ix}+e^{-3ix}=2\cos3x\) et \(e^{ix}+e^{-ix}=2\cos x\).</p>
+<p><u>\(\cos^3x\)<wbr>\({}=\dfrac18(2\cos3x+6\cos x)\)<wbr>\({}=\dfrac14\cos3x+\dfrac34\cos x\).</u></p></div>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Oublier \(r^n\) : \(\left(2e^{i\frac\pi3}\right)^n=2^ne^{i\frac{n\pi}{3}}\), pas \(2e^{i\frac{n\pi}{3}}\).</li>
+<li>Développer \((1+i\sqrt3)^{12}\) avec le binôme : c'est long et risqué. Passe par la forme exponentielle.</li>
+<li>Oublier de diviser par \(2^n\) (ou \((2i)^n\)) en linéarisant.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Écris sous forme algébrique : <strong>a.</strong> \((1-i)^8\) &nbsp; <strong>b.</strong> \((\sqrt3+i)^6\) &nbsp; <strong>c.</strong> \(\left(\dfrac{1+i}{1-i}\right)^{2027}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(1-i=\sqrt2e^{-i\frac\pi4}\), donc \((1-i)^8\)<wbr>\({}=(\sqrt2)^8e^{-2i\pi}\)<wbr>\({}=16\).</p>
+<p>b. \(\sqrt3+i=2e^{i\frac\pi6}\), donc \((\sqrt3+i)^6\)<wbr>\({}=64e^{i\pi}\)<wbr>\({}=-64\).</p>
+<p>c. \(\dfrac{1+i}{1-i}\)<wbr>\({}=\dfrac{(1+i)^2}{2}\)<wbr>\({}=\dfrac{2i}{2}\)<wbr>\({}=i\). Et \(2027=4\times506+3\), donc \(i^{2027}=i^3=-i\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Soit \(z=\sqrt3-i\). Détermine les entiers naturels \(n\) tels que \(z^n\) soit <strong>a.</strong> un réel ; <strong>b.</strong> un imaginaire pur.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(z=2e^{-i\frac\pi6}\), donc \(\arg(z^n)=-\dfrac{n\pi}{6}\).</p>
+<p>a. \(-\dfrac{n\pi}{6}=k\pi\iff n=-6k\) : \(z^n\) est réel si et seulement si \(n\) est un multiple de \(6\).</p>
+<p>b. \(-\dfrac{n\pi}{6}=\dfrac\pi2+k\pi\iff n=-3-6k\) : \(z^n\) est imaginaire pur si et seulement si \(n=3+6k'\) (\(n=3,\,9,\,15,\dots\)).</p>
+<p>Contrôle : \(z^3=8e^{-i\frac\pi2}=-8i\). ✔</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Avec la formule de Moivre, exprime \(\cos4x\) en fonction de \(\cos x\), et \(\sin4x\) en fonction de \(\cos x\) et \(\sin x\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\((c+is)^4\)<wbr>\({}=c^4+4ic^3s-6c^2s^2-4ics^3+s^4\).</p>
+<p>Partie réelle : \(\cos4x\)<wbr>\({}=c^4-6c^2s^2+s^4\). Avec \(s^2=1-c^2\) : \(\cos4x\)<wbr>\({}=c^4-6c^2+6c^4+1-2c^2+c^4\)<wbr>\({}=8\cos^4x-8\cos^2x+1\).</p>
+<p>Partie imaginaire : \(\sin4x=4\cos^3x\sin x-4\cos x\sin^3x\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 4</p><div class="exo-q"><p>Linéarise : <strong>a.</strong> \(\sin^3x\) &nbsp; <strong>b.</strong> \(\cos^4x\) &nbsp; <strong>c.</strong> \(\sin^2x\cos^2x\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(\sin^3x\)<wbr>\({}=\dfrac{(e^{ix}-e^{-ix})^3}{(2i)^3}\)<wbr>\({}=\dfrac{e^{3ix}-3e^{ix}+3e^{-ix}-e^{-3ix}}{-8i}\)<wbr>\({}=\dfrac{2i\sin3x-6i\sin x}{-8i}\)<wbr>\({}=\dfrac{3\sin x-\sin3x}{4}\).</p>
+<p>b. \(\cos^4x\)<wbr>\({}=\dfrac{(e^{ix}+e^{-ix})^4}{16}\)<wbr>\({}=\dfrac{e^{4ix}+4e^{2ix}+6+4e^{-2ix}+e^{-4ix}}{16}\)<wbr>\({}=\dfrac{\cos4x+4\cos2x+3}{8}\).</p>
+<p>c. \(\sin x\cos x=\dfrac12\sin2x\), donc \(\sin^2x\cos^2x\)<wbr>\({}=\dfrac14\sin^22x\)<wbr>\({}=\dfrac14\times\dfrac{1-\cos4x}{2}\)<wbr>\({}=\dfrac{1-\cos4x}{8}\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>En c., une formule de Première suffit. Utilise Euler quand aucune formule connue ne marche directement.</p></div></details></article>
+</div></section>
+<section class="lesson" id="valeurs-exactes" data-part="Partie 3 · Module, argument et formes" data-title="Valeurs exactes de cosinus et sinus" hidden><header class="lhead"><p class="eyebrow">Partie 3 · Module, argument et formes · Étape 14<span class="meta">14 min</span></p><h2>Valeurs exactes de cosinus et sinus</h2></header><div class="lbody">
+<p class="objectif">Trouver la valeur exacte de \(\cos\frac{\pi}{12}\), \(\sin\frac{5\pi}{12}\) ou d'un angle de ce type, comme on te le demande au bac.</p>
+
+<div class="qcm"><p class="lab">Avant de commencer · 2 minutes</p>
+<div class="qcm-q" data-ok="a"><p>1. \(\dfrac\pi3-\dfrac\pi4\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(\dfrac{\pi}{12}\)</button><button type="button" class="qcm-o" data-v="b">\(\dfrac{\pi}{7}\)</button><button type="button" class="qcm-o" data-v="c">\(\dfrac{\pi}{6}\)</button></div><p class="qcm-why" hidden>\(\dfrac{4\pi}{12}-\dfrac{3\pi}{12}=\dfrac{\pi}{12}\). C'est pour cela que \(\frac\pi{12}\) vient d'un quotient d'arguments \(\frac\pi3\) et \(\frac\pi4\).</p></div>
+<div class="qcm-q" data-ok="b"><p>2. Pour écrire \(\dfrac{1+i\sqrt3}{1+i}\) sous forme algébrique, on multiplie le numérateur et le dénominateur par :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(1+i\)</button><button type="button" class="qcm-o" data-v="b">\(1-i\)</button><button type="button" class="qcm-o" data-v="c">\(1-i\sqrt3\)</button></div><p class="qcm-why" hidden>Le conjugué du dénominateur, pour obtenir un dénominateur réel (étape 3).</p></div>
+<div class="qcm-q" data-ok="b"><p>3. \(\sqrt2\times\sqrt6\) vaut :</p><div class="qcm-os"><button type="button" class="qcm-o" data-v="a">\(\sqrt8\)</button><button type="button" class="qcm-o" data-v="b">\(2\sqrt3\)</button><button type="button" class="qcm-o" data-v="c">\(12\)</button></div><p class="qcm-why" hidden>\(\sqrt2\times\sqrt6=\sqrt{12}=2\sqrt3\). Ce calcul sert à mettre les résultats sous la forme \(\frac{\sqrt6\pm\sqrt2}{4}\).</p></div>
+<p class="qcm-res" hidden></p></div>
+
+<h3>L'idée : deux écritures du même nombre</h3>
+<p>On calcule un même nombre \(Z\) de deux façons : sous forme algébrique (par le calcul), et sous forme trigonométrique (avec les modules et les arguments). Deux complexes égaux ont la même partie réelle et la même partie imaginaire : on en tire le cosinus et le sinus cherchés.</p>
+<ol class="methode">
+<li>Écrire \(Z\) sous forme algébrique : \(Z=X+iY\).</li>
+<li>Écrire \(Z\) sous forme trigonométrique : \(Z=r(\cos\theta+i\sin\theta)\).</li>
+<li>Identifier : \(r\cos\theta=X\) et \(r\sin\theta=Y\), donc \(\cos\theta=\dfrac Xr\) et \(\sin\theta=\dfrac Yr\).</li>
+</ol>
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Soit \(Z=\dfrac{1+i\sqrt3}{1+i}\).</p>
+<p>Forme trigonométrique : \(1+i\sqrt3=2e^{i\frac\pi3}\) et \(1+i=\sqrt2e^{i\frac\pi4}\), donc \(Z\)<wbr>\({}=\dfrac{2}{\sqrt2}e^{i\left(\frac\pi3-\frac\pi4\right)}\)<wbr>\({}=\sqrt2\left(\cos\dfrac\pi{12}+i\sin\dfrac\pi{12}\right)\).</p>
+<p>Forme algébrique : \(Z\)<wbr>\({}=\dfrac{(1+i\sqrt3)(1-i)}{2}\)<wbr>\({}=\dfrac{1-i+i\sqrt3+\sqrt3}{2}\)<wbr>\({}=\dfrac{1+\sqrt3}{2}+i\,\dfrac{\sqrt3-1}{2}\).</p>
+<p>Par identification : \(\sqrt2\cos\dfrac\pi{12}=\dfrac{1+\sqrt3}{2}\), donc \(\cos\dfrac\pi{12}\)<wbr>\({}=\dfrac{1+\sqrt3}{2\sqrt2}\)<wbr>\({}=\dfrac{\sqrt2+\sqrt6}{4}\). De même, \(\sqrt2\sin\dfrac\pi{12}=\dfrac{\sqrt3-1}{2}\).</p>
+<p><u>\(\cos\dfrac\pi{12}=\dfrac{\sqrt6+\sqrt2}{4}\) et \(\sin\dfrac\pi{12}=\dfrac{\sqrt6-\sqrt2}{4}\).</u></p></div>
+<div class="prof"><p class="lab">Le geste de la fin</p><p>Pour passer de \(\dfrac{1+\sqrt3}{2\sqrt2}\) à \(\dfrac{\sqrt2+\sqrt6}{4}\), multiplie en haut et en bas par \(\sqrt2\). Les deux écritures sont justes ; la seconde est celle des corrigés.</p></div>
+
+<h3>Une autre méthode : par un carré</h3>
+<p>Certains sujets passent par une racine carrée : si \(z^2=e^{i\frac\pi6}\), alors \(z=\pm e^{i\frac\pi{12}}\). On résout \(z^2=\dfrac{\sqrt3}{2}+\dfrac12i\) avec le système de l'étape 6 : \(x^2+y^2=1\) et \(x^2-y^2=\dfrac{\sqrt3}{2}\), donc \(x^2=\dfrac{2+\sqrt3}{4}\). La solution de partie réelle positive est \(e^{i\frac\pi{12}}\), d'où \(\cos\dfrac\pi{12}=\dfrac{\sqrt{2+\sqrt3}}{2}\).</p>
+<p>C'est la même valeur : \(\left(\dfrac{\sqrt6+\sqrt2}{4}\right)^2=\dfrac{8+2\sqrt{12}}{16}=\dfrac{2+\sqrt3}{4}\).</p>
+
+<div class="retenir"><p class="lab">À retenir</p>
+<div class="table-wrap"><table>
+<thead><tr><th>\(\theta\)</th><th class="c">\(\frac\pi{12}\)</th><th class="c">\(\frac{5\pi}{12}\)</th><th class="c">\(\frac{7\pi}{12}\)</th></tr></thead>
+<tbody>
+<tr><td>\(\cos\theta\)</td><td class="c">\(\frac{\sqrt6+\sqrt2}{4}\)</td><td class="c">\(\frac{\sqrt6-\sqrt2}{4}\)</td><td class="c">\(\frac{\sqrt2-\sqrt6}{4}\)</td></tr>
+<tr><td>\(\sin\theta\)</td><td class="c">\(\frac{\sqrt6-\sqrt2}{4}\)</td><td class="c">\(\frac{\sqrt6+\sqrt2}{4}\)</td><td class="c">\(\frac{\sqrt6+\sqrt2}{4}\)</td></tr>
+</tbody></table></div>
+<p>Ce tableau sert à <strong>contrôler</strong> ton résultat : au bac, il faut le démontrer avec la méthode.</p></div>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Oublier de diviser par le module : \(\cos\theta=\dfrac{X}{r}\), pas \(X\).</li>
+<li>Donner directement la valeur apprise par cœur sans la déduire des deux écritures : la question dit « en déduire ».</li>
+<li>Avec la méthode du carré, garder les deux racines : seule celle dont l'argument est \(\frac{\pi}{12}\) donne le cosinus.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Soit \(a=-1+i\) et \(b=\sqrt3+i\), et \(Z=\dfrac ab\).</p><p><strong>a.</strong> Écris \(a\), \(b\), puis \(Z\) sous forme exponentielle. <strong>b.</strong> Écris \(Z\) sous forme algébrique. <strong>c.</strong> Déduis-en \(\cos\dfrac{7\pi}{12}\) et \(\sin\dfrac{7\pi}{12}\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(a=\sqrt2e^{i\frac{3\pi}{4}}\), \(b=2e^{i\frac\pi6}\), donc \(Z\)<wbr>\({}=\dfrac{\sqrt2}{2}e^{i\left(\frac{3\pi}{4}-\frac\pi6\right)}\)<wbr>\({}=\dfrac{\sqrt2}{2}e^{i\frac{7\pi}{12}}\).</p>
+<p>b. \(Z\)<wbr>\({}=\dfrac{(-1+i)(\sqrt3-i)}{4}\)<wbr>\({}=\dfrac{-\sqrt3+i+i\sqrt3+1}{4}\)<wbr>\({}=\dfrac{1-\sqrt3}{4}+i\,\dfrac{1+\sqrt3}{4}\).</p>
+<p>c. \(\dfrac{\sqrt2}{2}\cos\dfrac{7\pi}{12}=\dfrac{1-\sqrt3}{4}\), donc \(\cos\dfrac{7\pi}{12}\)<wbr>\({}=\dfrac{1-\sqrt3}{2\sqrt2}\)<wbr>\({}=\dfrac{\sqrt2-\sqrt6}{4}\).</p>
+<p>De même, \(\sin\dfrac{7\pi}{12}\)<wbr>\({}=\dfrac{1+\sqrt3}{2\sqrt2}\)<wbr>\({}=\dfrac{\sqrt2+\sqrt6}{4}\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p><strong>Bac 2000.</strong> \(z_1=1\), \(z_2=1+\sqrt2+i\sqrt2\), \(z_3=\dfrac{5+i\sqrt3}{4}\).</p><p><strong>a.</strong> Écris \(z_2-z_1\) et \(z_3-z_1\) sous forme trigonométrique. <strong>b.</strong> Écris \(\dfrac{z_3-z_1}{z_2-z_1}\) sous forme algébrique et sous forme trigonométrique, et déduis-en \(\cos\dfrac\pi{12}\) et \(\sin\dfrac\pi{12}\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(z_2-z_1=\sqrt2+i\sqrt2\) : module \(2\), argument \(\dfrac\pi4\). \(z_3-z_1=\dfrac{1+i\sqrt3}{4}\) : module \(\dfrac12\), argument \(\dfrac\pi3\).</p>
+<p>b. Trigonométrique : \(\dfrac{z_3-z_1}{z_2-z_1}=\dfrac14\left(\cos\dfrac\pi{12}+i\sin\dfrac\pi{12}\right)\).</p>
+<p>Algébrique : \(\dfrac{1+i\sqrt3}{4\sqrt2(1+i)}\)<wbr>\({}=\dfrac{(1+i\sqrt3)(1-i)}{8\sqrt2}\)<wbr>\({}=\dfrac{1+\sqrt3}{8\sqrt2}+i\,\dfrac{\sqrt3-1}{8\sqrt2}\).</p>
+<p>Donc \(\dfrac14\cos\dfrac\pi{12}=\dfrac{1+\sqrt3}{8\sqrt2}\) : \(\cos\dfrac\pi{12}\)<wbr>\({}=\dfrac{1+\sqrt3}{2\sqrt2}\)<wbr>\({}=\dfrac{\sqrt6+\sqrt2}{4}\), et \(\sin\dfrac\pi{12}=\dfrac{\sqrt6-\sqrt2}{4}\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit \(z=(\sqrt6-\sqrt2)+i(\sqrt6+\sqrt2)\).</p><p><strong>a.</strong> Calcule \(z^2\) sous forme algébrique, puis donne son module et un argument. <strong>b.</strong> Déduis-en le module et un argument de \(z\) (attention aux signes), puis \(\cos\dfrac{5\pi}{12}\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(z^2\)<wbr>\({}=(\sqrt6-\sqrt2)^2-(\sqrt6+\sqrt2)^2+2i(\sqrt6-\sqrt2)(\sqrt6+\sqrt2)\)<wbr>\({}=(8-4\sqrt3)-(8+4\sqrt3)+2i(6-2)\)<wbr>\({}=-8\sqrt3+8i\).</p>
+<p>\(|z^2|\)<wbr>\({}=\sqrt{192+64}\)<wbr>\({}=16\) ; \(\cos\theta=-\dfrac{\sqrt3}{2}\), \(\sin\theta=\dfrac12\), donc \(\arg(z^2)=\dfrac{5\pi}{6}\).</p>
+<p>b. \(|z|^2=16\), donc \(|z|=4\). \(2\arg z=\dfrac{5\pi}{6}+2k\pi\), donc \(\arg z=\dfrac{5\pi}{12}\) ou \(\arg z=\dfrac{5\pi}{12}+\pi\).</p>
+<p>Les parties réelle et imaginaire de \(z\) sont positives : \(M(z)\) est dans le premier quart, donc \(\arg z=\dfrac{5\pi}{12}\).</p>
+<p>\(4\cos\dfrac{5\pi}{12}=\sqrt6-\sqrt2\), donc \(\cos\dfrac{5\pi}{12}=\dfrac{\sqrt6-\sqrt2}{4}\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 4</p><div class="exo-q"><p>En résolvant \(z^2=\dfrac{\sqrt2}{2}+i\dfrac{\sqrt2}{2}\) de deux façons, trouve les valeurs exactes de \(\cos\dfrac\pi8\) et \(\sin\dfrac\pi8\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>Forme exponentielle : \(z^2=e^{i\frac\pi4}\), donc \(z=e^{i\frac\pi8}\) ou \(z=-e^{i\frac\pi8}\).</p>
+<p>Système : \(x^2+y^2=1\), \(x^2-y^2=\dfrac{\sqrt2}{2}\), \(2xy=\dfrac{\sqrt2}{2}&gt;0\). Donc \(x^2=\dfrac{2+\sqrt2}{4}\), \(y^2=\dfrac{2-\sqrt2}{4}\), \(x\) et \(y\) de même signe.</p>
+<p>\(e^{i\frac\pi8}\) a ses deux parties positives : c'est la solution \(x=\dfrac{\sqrt{2+\sqrt2}}{2}\), \(y=\dfrac{\sqrt{2-\sqrt2}}{2}\).</p>
+<p>\(\cos\dfrac\pi8=\dfrac{\sqrt{2+\sqrt2}}{2}\) et \(\sin\dfrac\pi8=\dfrac{\sqrt{2-\sqrt2}}{2}\).</p></div></details></article>
+</div></section>
+<section class="lesson" id="eval-p3" data-part="Partie 3 · Module, argument et formes" data-title="Évaluation de la partie 3" hidden><header class="lhead"><p class="eyebrow">Partie 3 · Module, argument et formes · Étape 15<span class="meta">60 min</span></p><h2>Évaluation de la partie 3</h2></header><div class="lbody">
+<p class="objectif">Vérifier que toute la partie 3 est acquise : questions de cours, module et argument, formes trigonométrique et exponentielle, puissances, valeurs exactes, angle moitié et linéarisation.</p>
+
+<div class="eval" data-min="60" data-id="p3"><div class="ev-intro"><p class="ev-meta"><span>Durée : <strong>60 minutes</strong></span><span>Noté sur <strong>20</strong></span></p><ul><li>Prépare une feuille, un stylo et un brouillon. Pas de calculatrice.</li><li>Le sujet s'affiche quand tu lances le chronomètre. Rédige comme le jour du devoir.</li><li>À la fin du temps, ou quand tu cliques sur « J'ai terminé », le corrigé et le barème apparaissent. Tu te notes toi-même, honnêtement.</li></ul><div class="ev-actions"><button type="button" class="btn ev-go">Commencer l'évaluation</button></div><p class="ev-best" hidden></p></div><div class="ev-bar" hidden><p class="ev-t" aria-live="off">60:00</p><div class="ev-btns"><button type="button" class="btn ghost ev-pause">Pause</button><button type="button" class="btn ev-end">J'ai terminé</button></div></div>
+<div class="ev-sujet tex2jax_ignore" hidden>
+<h4 class="ev-ex">Exercice 1 · Questions de cours <span>(3 points)</span></h4>
+<p><strong>a.</strong> Soit \(z\) un complexe non nul de module \(r\) et d'argument \(\theta\). Écris \(z\) sous forme algébrique (en fonction de \(r\) et \(\theta\)), trigonométrique et exponentielle.</p>
+<p><strong>b.</strong> Complète, pour \(z\) et \(z'\) non nuls : \(|zz'|=\dots\) et \(\arg\dfrac{z}{z'}=\dots\)</p>
+<p><strong>c.</strong> Énonce la formule de Moivre.</p>
+<p><strong>d.</strong> \(A\) et \(B\) ont pour affixes \(z_A\) et \(z_B\). Que représente \(|z_B-z_A|\) ?</p>
+
+<h4 class="ev-ex">Exercice 2 <span>(5 points)</span></h4>
+<p>On donne \(z_1=-\sqrt3+i\) et \(z_2=2-2i\), et on pose \(Z=\dfrac{z_1^{\,2}}{z_2}\).</p>
+<p><strong>a.</strong> Détermine le module et un argument de \(z_1\), puis de \(z_2\).</p>
+<p><strong>b.</strong> Déduis-en le module et un argument de \(Z\), puis écris \(Z\) sous forme exponentielle.</p>
+<p><strong>c.</strong> Calcule \(Z^{12}\).</p>
+
+<h4 class="ev-ex">Exercice 3 <span>(6 points)</span></h4>
+<p>On donne \(a=\sqrt3+i\) et \(b=1-i\), et on pose \(Z=\dfrac ab\).</p>
+<p><strong>a.</strong> Écris \(a\) et \(b\) sous forme exponentielle, puis montre que \(Z=\sqrt2\,e^{i\frac{5\pi}{12}}\).</p>
+<p><strong>b.</strong> Écris \(Z\) sous forme algébrique.</p>
+<p><strong>c.</strong> Déduis-en les valeurs exactes de \(\cos\dfrac{5\pi}{12}\) et \(\sin\dfrac{5\pi}{12}\).</p>
+<p><strong>d.</strong> Détermine les entiers naturels non nuls \(n\) tels que \(Z^n\) soit un réel.</p>
+
+<h4 class="ev-ex">Exercice 4 <span>(6 points)</span></h4>
+<p>Soit \(\theta\in\,]0\,;\pi[\).</p>
+<p><strong>a.</strong> Montre que \(1+e^{i\theta}=2\cos\dfrac\theta2\,e^{i\frac\theta2}\).</p>
+<p><strong>b.</strong> Déduis-en le module et un argument de \(1+e^{i\theta}\).</p>
+<p><strong>c.</strong> Vérifie ce résultat pour \(\theta=\dfrac\pi2\) en calculant directement \(1+e^{i\frac\pi2}\).</p>
+<p><strong>d.</strong> À l'aide des formules d'Euler, linéarise \(\sin^2x\cos x\).</p>
+</div>
+
+<div class="ev-cor tex2jax_ignore" hidden><h3>Corrigé et barème</h3><p class="ev-help">Compare ta copie ligne à ligne. Coche une case seulement si ta réponse est juste <strong>et justifiée</strong>.</p>
+<h4 class="ev-ex">Exercice 1 <span>(3 points)</span></h4>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>a. \(z=r\cos\theta+ir\sin\theta\) ; \(z=r(\cos\theta+i\sin\theta)\) ; \(z=re^{i\theta}\), avec \(r&gt;0\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="0.5"><span>0,5 pt</span></label><div class="bar-body"><p>b. \(|zz'|=|z|\,|z'|\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="0.5"><span>0,5 pt</span></label><div class="bar-body"><p>\(\arg\dfrac{z}{z'}=\arg z-\arg z'\ [2\pi]\). Le \([2\pi]\) fait partie de la réponse.</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="0.5"><span>0,5 pt</span></label><div class="bar-body"><p>c. Pour tout réel \(\theta\) et tout entier \(n\) : \((\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="0.5"><span>0,5 pt</span></label><div class="bar-body"><p>d. \(|z_B-z_A|\) est la distance \(AB\).</p></div></div>
+
+<h4 class="ev-ex">Exercice 2 <span>(5 points)</span></h4>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>a. \(|z_1|=\sqrt{3+1}=2\) ; \(\cos\theta=-\dfrac{\sqrt3}{2}\), \(\sin\theta=\dfrac12\), donc \(\arg z_1=\dfrac{5\pi}{6}\ [2\pi]\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>\(|z_2|=\sqrt{4+4}=2\sqrt2\) ; \(\cos\theta=\dfrac{\sqrt2}{2}\), \(\sin\theta=-\dfrac{\sqrt2}{2}\), donc \(\arg z_2=-\dfrac\pi4\ [2\pi]\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>b. \(|Z|\)<wbr>\({}=\dfrac{|z_1|^2}{|z_2|}\)<wbr>\({}=\dfrac{4}{2\sqrt2}\)<wbr>\({}=\sqrt2\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>\(\arg Z\)<wbr>\({}=2\times\dfrac{5\pi}{6}-\left(-\dfrac\pi4\right)\)<wbr>\({}=\dfrac{20\pi}{12}+\dfrac{3\pi}{12}\)<wbr>\({}=\dfrac{23\pi}{12}\)<wbr>\({}=-\dfrac{\pi}{12}\ [2\pi]\). Donc \(Z=\sqrt2\,e^{-i\frac{\pi}{12}}\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>c. \(Z^{12}\)<wbr>\({}=(\sqrt2)^{12}e^{-i\pi}\)<wbr>\({}=64\times(-1)\)<wbr>\({}=-64\).</p></div></div>
+
+<h4 class="ev-ex">Exercice 3 <span>(6 points)</span></h4>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>a. \(a=2e^{i\frac\pi6}\) et \(b=\sqrt2\,e^{-i\frac\pi4}\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>\(Z\)<wbr>\({}=\dfrac{2}{\sqrt2}e^{i\left(\frac\pi6+\frac\pi4\right)}\)<wbr>\({}=\sqrt2\,e^{i\frac{5\pi}{12}}\), car \(\dfrac\pi6+\dfrac\pi4=\dfrac{2\pi}{12}+\dfrac{3\pi}{12}=\dfrac{5\pi}{12}\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1.5"><span>1,5 pt</span></label><div class="bar-body"><p>b. \(Z\)<wbr>\({}=\dfrac{(\sqrt3+i)(1+i)}{2}\)<wbr>\({}=\dfrac{\sqrt3+i\sqrt3+i-1}{2}\)<wbr>\({}=\dfrac{\sqrt3-1}{2}+i\,\dfrac{\sqrt3+1}{2}\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1.5"><span>1,5 pt</span></label><div class="bar-body"><p>c. Par identification : \(\sqrt2\cos\dfrac{5\pi}{12}=\dfrac{\sqrt3-1}{2}\), donc \(\cos\dfrac{5\pi}{12}\)<wbr>\({}=\dfrac{\sqrt3-1}{2\sqrt2}\)<wbr>\({}=\dfrac{\sqrt6-\sqrt2}{4}\), et \(\sin\dfrac{5\pi}{12}\)<wbr>\({}=\dfrac{\sqrt3+1}{2\sqrt2}\)<wbr>\({}=\dfrac{\sqrt6+\sqrt2}{4}\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>d. \(\arg(Z^n)=\dfrac{5n\pi}{12}\). \(Z^n\) réel \(\iff\dfrac{5n\pi}{12}=k\pi\iff5n=12k\). Comme \(5\) et \(12\) n'ont pas de diviseur commun autre que 1, \(12\) divise \(n\) : \(Z^n\) est réel si et seulement si \(n\) est un multiple de \(12\).</p></div></div>
+
+<h4 class="ev-ex">Exercice 4 <span>(6 points)</span></h4>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1.5"><span>1,5 pt</span></label><div class="bar-body"><p>a. \(1+e^{i\theta}\)<wbr>\({}=e^{i\frac\theta2}\left(e^{-i\frac\theta2}+e^{i\frac\theta2}\right)\)<wbr>\({}=e^{i\frac\theta2}\times2\cos\dfrac\theta2\), d'après la formule d'Euler.</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="0.5"><span>0,5 pt</span></label><div class="bar-body"><p>b. \(\theta\in\,]0\,;\pi[\) donc \(\dfrac\theta2\in\left]0\,;\dfrac\pi2\right[\) et \(\cos\dfrac\theta2&gt;0\) : c'est cette justification qui permet de lire le module.</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="0.5"><span>0,5 pt</span></label><div class="bar-body"><p>\(|1+e^{i\theta}|=2\cos\dfrac\theta2\) et \(\arg(1+e^{i\theta})=\dfrac\theta2\ [2\pi]\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>c. \(1+e^{i\frac\pi2}=1+i\), de module \(\sqrt2\) et d'argument \(\dfrac\pi4\). Le résultat de b. donne \(2\cos\dfrac\pi4=\sqrt2\) et \(\dfrac\pi4\). ✔</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>d. \(\sin^2x\cos x\)<wbr>\({}=\left(\dfrac{e^{ix}-e^{-ix}}{2i}\right)^2\times\dfrac{e^{ix}+e^{-ix}}{2}\)<wbr>\({}=-\dfrac{e^{2ix}-2+e^{-2ix}}{4}\times\dfrac{e^{ix}+e^{-ix}}{2}\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="1"><span>1 pt</span></label><div class="bar-body"><p>\({}=-\dfrac18\left(e^{3ix}+e^{ix}-2e^{ix}-2e^{-ix}+e^{-ix}+e^{-3ix}\right)\)<wbr>\({}=-\dfrac18\left(e^{3ix}+e^{-3ix}-e^{ix}-e^{-ix}\right)\).</p></div></div>
+<div class="bar"><label class="bar-chk"><input type="checkbox" data-p="0.5"><span>0,5 pt</span></label><div class="bar-body"><p>\({}=-\dfrac18(2\cos3x-2\cos x)\). Donc \(\sin^2x\cos x=\dfrac{\cos x-\cos3x}{4}\).</p></div></div>
+<div class="ev-score"><p class="ev-note">Ta note : <strong>0</strong> / 20</p><p class="ev-avis"></p><button type="button" class="btn ghost ev-again">Recommencer l'évaluation</button></div></div>
+</div>
+</div></section>
     <div class="pager">
       <a class="btn ghost" id="prev" href="#accueil">← Étape précédente</a>
       <div class="right">
@@ -893,8 +1340,68 @@ window.MathJax = {
         if (D === 0) return s + 'Δ = 0 : une solution double z = 1.';
         return s + 'Δ < 0 : deux solutions conjuguées z₁ = ' + cx(1, R.r[1][1]) + ' et z₂ = ' + cx(1, R.r[0][1]) + ', symétriques par rapport à l’axe des réels.';
       }
+    },
+    forme: {
+      win: [-4.5, 4.5, -3.5, 3.5],
+      sliders: [
+        { k: 'a', label: 'Partie réelle a', min: -4, max: 4, step: 0.5, init: -2 },
+        { k: 'b', label: 'Partie imaginaire b', min: -3, max: 3, step: 0.5, init: 2 }
+      ],
+      draw: function(g, v){
+        var a = v.a, b = v.b;
+        if (a === 0 && b === 0){ g.point(0, 0, 'rouge'); return; }
+        var t = Math.atan2(b, a);
+        g.seg(a, 0, a, b, 'muted', true); g.seg(0, b, a, b, 'muted', true);
+        g.arc(0, 0, 26, 0, t, 'rouge');
+        g.arrow(0, 0, a, b, 'pen');
+        g.point(a, b, 'pen'); g.label('M(z)', a, b, 'pen');
+      },
+      read: function(v){
+        var a = v.a, b = v.b;
+        if (a === 0 && b === 0) return 'z = 0 : le module vaut 0 et 0 n’a pas d’argument.';
+        var s = a * a + b * b, r = Math.sqrt(s), t = Math.atan2(b, a);
+        var R = Math.abs(r - Math.round(r)) < 1e-9 ? fr(r) : '√' + fr(s) + ' ≈ ' + fr(r);
+        var m = t / (Math.PI / 12), T = Math.abs(m - Math.round(m)) < 1e-9 ? piFrac(Math.round(m), 12) : '≈ ' + fr(t) + ' rad';
+        return 'z = ' + cx(a, b) + '   ;   |z| = OM = ' + R
+          + '\narg z = ' + T + ' (≈ ' + fr(t * 180 / Math.PI, 0) + '°), à 2π près'
+          + '\ncos θ = a/|z| ≈ ' + fr(a / r) + '   ;   sin θ = b/|z| ≈ ' + fr(b / r);
+      }
+    },
+    moivre: {
+      win: [-3.2, 3.2, -3, 3],
+      sliders: [
+        { k: 'k', label: 'Argument θ = kπ/12, k', min: 1, max: 12, step: 1, init: 4 },
+        { k: 'r', label: 'Module r', min: 0.9, max: 1.1, step: 0.05, init: 1 },
+        { k: 'n', label: 'Exposant n', min: 0, max: 12, step: 1, init: 3 }
+      ],
+      draw: function(g, v){
+        var t = v.k * Math.PI / 12, x0 = 1, y0 = 0;
+        g.circle(0, 0, 1, 'line', true);
+        for (var j = 1; j <= v.n; j++){
+          var p = Math.pow(v.r, j), x1 = p * Math.cos(j * t), y1 = p * Math.sin(j * t);
+          g.seg(x0, y0, x1, y1, 'line'); g.point(x0, y0, 'muted', true); x0 = x1; y0 = y1;
+        }
+        g.arrow(0, 0, x0, y0, 'pen'); g.point(x0, y0, 'rouge'); g.label('zⁿ', x0, y0, 'rouge');
+      },
+      read: function(v){
+        var m = v.k * v.n, rn = Math.pow(v.r, v.n), q = ((m % 24) + 24) % 24, txt;
+        if (q % 12 === 0) txt = 'zⁿ est un réel (argument multiple de π).';
+        else if (q % 12 === 6) txt = 'zⁿ est un imaginaire pur (argument = π/2 à π près).';
+        else txt = 'zⁿ n’est ni réel ni imaginaire pur.';
+        return 'z = ' + fr(v.r) + ' e^(i' + piFrac(v.k, 12) + ')   ;   zⁿ = rⁿ e^(i nθ) avec rⁿ ≈ ' + fr(rn) + ' et nθ = ' + piFrac(m, 12)
+          + (m > 12 ? ' = ' + piFrac(q > 12 ? q - 24 : q, 12) + ' à 2π près' : '')
+          + '\n' + txt;
+      }
     }
   };
+  function gcd(a, b){ a = Math.abs(a); b = Math.abs(b); while (b){ var t = a % b; a = b; b = t; } return a || 1; }
+  // écrit m·π/d sous forme de fraction simplifiée : 2π/3, −π/4, π, 0
+  function piFrac(m, d){
+    if (m === 0) return '0';
+    var g = gcd(m, d), p = m / g, q = d / g, s = p < 0 ? '−' : '';
+    p = Math.abs(p);
+    return s + (p === 1 ? '' : p) + 'π' + (q === 1 ? '' : '/' + q);
+  }
   function toSup(n){ return '⁰¹²³'.charAt(n); }
 
   function niceStep(span){
@@ -956,6 +1463,9 @@ window.MathJax = {
         c.save(); c.beginPath(); c.arc(X(x), Y(y), 5, 0, 6.2832);
         c.fillStyle = open ? col.surface : col[kk]; c.fill(); c.lineWidth = 2; c.strokeStyle = col[kk]; c.stroke(); c.restore();
       },
+      circle: function(xc, yc, rad, kk, dash){ c.save(); c.strokeStyle = col[kk]; c.lineWidth = 1.3; if (dash) c.setLineDash([5, 4]); c.beginPath(); c.arc(X(xc), Y(yc), rad * k, 0, 6.2832); c.stroke(); c.restore(); },
+      // arc de cercle de centre (xc ; yc), du angle t0 à l'angle t1 (radians, sens direct)
+      arc: function(xc, yc, rad, t0, t1, kk){ if (Math.abs(t1 - t0) < 1e-9) return; c.save(); c.strokeStyle = col[kk]; c.lineWidth = 2; c.beginPath(); c.arc(X(xc), Y(yc), rad, -t0, -t1, t1 > t0); c.stroke(); c.restore(); },
       // étiquette placée à l'extérieur, du côté opposé à l'origine
       label: function(s, x, y, kk, fdx, fdy){
         var px = X(x), py = Y(y), dx = fdx || (x >= 0 ? 1 : -1), dy = fdy || (y >= 0 ? -1 : 1);
@@ -1153,6 +1663,26 @@ window.MathJax = {
       if (!d.open || !d.classList.contains('tex2jax_ignore')) return;
       d.classList.remove('tex2jax_ignore');
       if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([d]).catch(function(){});
+    });
+  });
+
+  // ----- tests d'entrée (QCM) -----
+  document.querySelectorAll('.qcm').forEach(function(box){
+    var qs = Array.prototype.slice.call(box.querySelectorAll('.qcm-q')), res = box.querySelector('.qcm-res'), good = 0, seen = 0;
+    qs.forEach(function(q){
+      var os = Array.prototype.slice.call(q.querySelectorAll('.qcm-o')), why = q.querySelector('.qcm-why');
+      os.forEach(function(o){
+        o.addEventListener('click', function(){
+          var ok = o.dataset.v === q.dataset.ok;
+          os.forEach(function(x){ x.disabled = true; if (x.dataset.v === q.dataset.ok) x.classList.add('is-ok'); });
+          if (!ok) o.classList.add('is-ko');
+          why.hidden = false; seen++; if (ok) good++;
+          if (seen === qs.length){
+            res.hidden = false;
+            res.textContent = good + ' / ' + qs.length + ' : ' + (good === qs.length ? 'tu as les outils, lance-toi.' : 'relis les explications ci-dessus avant de commencer l’étape.');
+          }
+        });
+      });
     });
   });
 
