@@ -1,0 +1,50 @@
+<p class="objectif">Connaître le conjugué et ses propriétés, mettre un quotient sous forme algébrique, et reconnaître un réel ou un imaginaire pur.</p>
+
+<h3>Le conjugué</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li>Le <strong>conjugué</strong> de \(z=a+ib\) est \(\bar z=a-ib\). On change seulement le signe de la partie imaginaire.</li>
+<li>\(z\,\bar z=a^2+b^2\) : c'est un <strong>réel positif</strong>.</li>
+<li>\(z+\bar z=2\Re(z)\) et \(z-\bar z=2i\Im(z)\).</li>
+<li>\(\overline{z+z'}\)<wbr>\({}=\bar z+\bar z'\), \(\overline{z\,z'}\)<wbr>\({}=\bar z\,\bar z'\), \(\overline{\left(\dfrac{z}{z'}\right)}\)<wbr>\({}=\dfrac{\bar z}{\bar z'}\), \(\overline{z^n}\)<wbr>\({}=(\bar z)^n\), \(\bar{\bar z}=z\).</li>
+</ul></div>
+<p>Dans le plan, le point d'affixe \(\bar z\) est le symétrique du point d'affixe \(z\) par rapport à l'axe des réels.</p>
+<figure class="graphfig"><div class="graph" data-fig="plan" data-alt="Point M d'affixe z, son conjugué M' et son opposé N"></div><figcaption><span class="tag">À toi</span> Change \(a\) et \(b\). Le point rouge \(M'(\bar z)\) reste le reflet de \(M(z)\) dans l'axe horizontal ; le point vert \(N(-z)\) est son symétrique par rapport à \(O\).</figcaption></figure>
+
+<h3>Mettre un quotient sous forme algébrique</h3>
+<div class="retenir"><p class="lab">La méthode</p><p>On multiplie le numérateur <strong>et</strong> le dénominateur par le <strong>conjugué du dénominateur</strong>. Le dénominateur devient le réel \(a^2+b^2\), et il ne reste qu'à développer le numérateur.</p></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(\dfrac{i-3}{-1-2i}\)<wbr>\({}=\dfrac{(i-3)(-1+2i)}{(-1-2i)(-1+2i)}\)<wbr>\({}=\dfrac{-i+2i^2+3-6i}{(-1)^2+2^2}\)<wbr>\({}=\dfrac{1-7i}{5}\)<wbr>\({}=\dfrac15-\dfrac75i\).</p></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(\dfrac{1}{2-i\sqrt3}\)<wbr>\({}=\dfrac{2+i\sqrt3}{(2-i\sqrt3)(2+i\sqrt3)}\)<wbr>\({}=\dfrac{2+i\sqrt3}{4+3}\)<wbr>\({}=\dfrac27+\dfrac{\sqrt3}{7}\,i\).</p></div>
+<p>Deux quotients à connaître : \(\dfrac1i\)<wbr>\({}=\dfrac{-i}{i\times(-i)}\)<wbr>\({}=-i\), et \(\dfrac{1+i}{1-i}\)<wbr>\({}=\dfrac{(1+i)^2}{1^2+1^2}\)<wbr>\({}=\dfrac{2i}{2}\)<wbr>\({}=i\).</p>
+
+<h3>Reconnaître un réel ou un imaginaire pur</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li>\(Z\) est réel \(\iff\Im(Z)\)<wbr>\({}=0\)<wbr>\({}\iff\bar Z\)<wbr>\({}=Z\).</li>
+<li>\(Z\) est imaginaire pur \(\iff\Re(Z)\)<wbr>\({}=0\)<wbr>\({}\iff\bar Z\)<wbr>\({}=-Z\).</li>
+</ul></div>
+<p>Au bac, on pose souvent \(z=x+iy\) et on demande la partie réelle et la partie imaginaire d'un quotient \(Z\) en fonction de \(x\) et \(y\). On applique exactement la méthode du conjugué.</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>Soit \(z=x+iy\) (\(x\), \(y\) réels, \(z\neq2\)) et \(Z\)<wbr>\({}=\dfrac{z+1-i}{z-2}\)<wbr>\({}=\dfrac{(x+1)+i(y-1)}{(x-2)+iy}\).</p>
+<p>On multiplie par le conjugué \((x-2)-iy\) du dénominateur. Le dénominateur devient \((x-2)^2+y^2\). Le numérateur vaut :</p>
+\[\big[(x+1)+i(y-1)\big]\big[(x-2)-iy\big]=(x+1)(x-2)+y(y-1)+i\big[(y-1)(x-2)-y(x+1)\big]\]
+<p>Donc \(\Re(Z)\)<wbr>\({}=\dfrac{x^2+y^2-x-y-2}{(x-2)^2+y^2}\) et \(\Im(Z)\)<wbr>\({}=\dfrac{-x-3y+2}{(x-2)^2+y^2}\).</p></div>
+<p>Avec ce calcul, « \(Z\) est réel » devient \(-x-3y+2=0\) : une droite. « \(Z\) est imaginaire pur » devient \(x^2+y^2-x-y-2=0\) : un cercle. Tu apprendras à reconnaître ces ensembles de points dans la partie 5.</p>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Multiplier seulement le dénominateur par le conjugué. On multiplie <strong>en haut et en bas</strong>, sinon le quotient change.</li>
+<li>Dans le développement \((a+ib)(c-id)\), le produit \(ib\times(-id)\)<wbr>\({}=-i^2bd\)<wbr>\({}=+bd\) : c'est là que se glissent les erreurs de signe. Fais-le lentement.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Écris sous forme algébrique : <strong>a.</strong> \(\dfrac{1+2i}{3-i}\) &nbsp; <strong>b.</strong> \(\dfrac{2+i}{1-i}\) &nbsp; <strong>c.</strong> \(\dfrac{5}{1+2i}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(\dfrac{(1+2i)(3+i)}{(3-i)(3+i)}\)<wbr>\({}=\dfrac{3+i+6i+2i^2}{9+1}\)<wbr>\({}=\dfrac{1+7i}{10}\)<wbr>\({}=\dfrac1{10}+\dfrac7{10}i\).</p>
+<p>b. \(\dfrac{(2+i)(1+i)}{(1-i)(1+i)}\)<wbr>\({}=\dfrac{2+2i+i+i^2}{2}\)<wbr>\({}=\dfrac{1+3i}{2}\)<wbr>\({}=\dfrac12+\dfrac32i\).</p>
+<p>c. \(\dfrac{5(1-2i)}{(1+2i)(1-2i)}\)<wbr>\({}=\dfrac{5(1-2i)}{5}\)<wbr>\({}=1-2i\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Soit \(z\) un nombre complexe. Montre que \(Z=z^2+\bar z^2\) est un réel, et que \(W=z^2-\bar z^2\) est un imaginaire pur.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\bar Z\)<wbr>\({}=\overline{z^2}+\overline{\bar z^2}\)<wbr>\({}=\bar z^2+z^2\)<wbr>\({}=Z\). Donc \(Z\) est réel.</p>
+<p>\(\bar W\)<wbr>\({}=\overline{z^2}-\overline{\bar z^2}\)<wbr>\({}=\bar z^2-z^2\)<wbr>\({}=-W\). Donc \(W\) est imaginaire pur.</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Avec le conjugué, pas besoin de poser \(z=x+iy\) : la preuve tient en une ligne.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit \(z=x+iy\) (\(x\), \(y\) réels, \(z\neq-i\)) et \(Z=\dfrac{z-i}{z+i}\). Exprime \(\Re(Z)\) et \(\Im(Z)\) en fonction de \(x\) et \(y\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(Z\)<wbr>\({}=\dfrac{x+i(y-1)}{x+i(y+1)}\). On multiplie par le conjugué \(x-i(y+1)\). Le dénominateur devient \(x^2+(y+1)^2\).</p>
+<p>Numérateur :</p>
+\[\begin{aligned}\big[x+i(y-1)\big]\big[x-i(y+1)\big]&=x^2+(y-1)(y+1)+i\big[x(y-1)-x(y+1)\big]\\&=x^2+y^2-1-2ix\end{aligned}\]
+<p>Donc \(\Re(Z)\)<wbr>\({}=\dfrac{x^2+y^2-1}{x^2+(y+1)^2}\) et \(\Im(Z)\)<wbr>\({}=\dfrac{-2x}{x^2+(y+1)^2}\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Ce quotient est tombé au bac en 1992 et en 1995. \(Z\) est réel quand \(x=0\) (l'axe des imaginaires purs, privé du point \(-i\)), et imaginaire pur quand \(x^2+y^2=1\) (le cercle de centre \(O\) et de rayon 1, privé de \(-i\)).</p></div></details></article>

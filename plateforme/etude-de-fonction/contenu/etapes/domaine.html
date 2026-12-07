@@ -1,0 +1,56 @@
+<p class="objectif">Savoir déterminer \(D_f\) pour chaque type de fonction, et comprendre à quoi il sert pour la suite.</p>
+
+<h3>Ce que c'est</h3>
+<p>Le domaine de définition \(D_f\) est l'ensemble des réels \(x\) pour lesquels on peut calculer \(f(x)\). C'est toujours la <strong>première question</strong>, parce que tout le reste en dépend : les limites se calculent aux bornes de \(D_f\).</p>
+
+<div class="retenir"><p class="lab">À connaître par cœur</p>
+<div class="table-wrap"><table>
+<thead><tr><th>La fonction</th><th>\(f(x)\) existe si et seulement si…</th></tr></thead>
+<tbody>
+<tr><td>Polynôme</td><td>toujours : \(D_f=\R\)</td></tr>
+<tr><td>Rationnelle \(\dfrac{P(x)}{Q(x)}\)</td><td>\(Q(x)\neq0\)</td></tr>
+<tr><td>\(\sqrt{u(x)}\)</td><td>\(u(x)\geq0\)</td></tr>
+<tr><td>\(\dfrac{1}{\sqrt{u(x)}}\)</td><td>\(u(x)&gt;0\)</td></tr>
+<tr><td>\(\sin x\), \(\cos x\)</td><td>toujours</td></tr>
+<tr><td>\(\tan x\)</td><td>\(\cos x\neq0\), c'est-à-dire \(x\neq\dfrac{\pi}{2}+k\pi\) (\(k\) entier)</td></tr>
+<tr><td>Fonction définie par morceaux</td><td>chaque formule existe <strong>sur son intervalle</strong></td></tr>
+</tbody>
+</table></div>
+</div>
+<p>Quand plusieurs conditions apparaissent, il faut qu'elles soient vraies <strong>en même temps</strong>.</p>
+
+<h3>Exemple rédigé</h3>
+<p>Avec \(f(x)=\dfrac{\sqrt{x^2-4}}{x-3}\).</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(f(x)\) existe si et seulement si \(x^2-4\geq0\) et \(x-3\neq0\).</p>
+<p>\(x^2-4=(x-2)(x+2)\) est positif à l'extérieur des racines : \(x^2-4\geq0\iff x\leq-2\) ou \(x\geq2\).</p>
+<p>\(x-3\neq0\iff x\neq3\).</p>
+<p><u>Donc \(D_f=\,]-\infty\,;-2]\cup[2\,;3[\,\cup\,]3\,;+\infty[\).</u></p></div>
+<figure class="graphfig"><div class="graph" data-fig="domaine" data-alt="Courbe de f avec les zones où f existe et où elle n'existe pas"></div><figcaption><span class="tag">À toi</span> Déplace \(x\). En bleu, les zones où \(f(x)\) existe ; en rouge, celle où la racine n'existe pas. La droite en pointillés est la valeur interdite \(x=3\).</figcaption></figure>
+
+<h3>Ce que le domaine annonce</h3>
+<p>Lis les bornes de \(D_f=\,]-\infty\,;-2]\cup[2\,;3[\,\cup\,]3\,;+\infty[\) : elles te donnent le travail de la question suivante.</p>
+<ul>
+<li><strong>Borne ouverte</strong> (\(-\infty\), \(3\), \(+\infty\)) : on calcule une <strong>limite</strong>. En \(3\), il en faut deux : à gauche et à droite.</li>
+<li><strong>Borne fermée</strong> (\(-2\) et \(2\)) : la fonction y est définie, on calcule simplement l'<strong>image</strong> : \(f(-2)=0\) et \(f(2)=0\).</li>
+</ul>
+<div class="prof"><p class="lab">Pièges</p><ul>
+<li>\(\sqrt{\dfrac{u}{v}}\) et \(\dfrac{\sqrt u}{\sqrt v}\) n'ont pas le même domaine : dans le premier cas, \(u\) et \(v\) peuvent être négatifs tous les deux.</li>
+<li>Pour un trinôme sous une racine, on fait un tableau de signes. On ne « résout » pas \(x^2\geq4\) en écrivant \(x\geq2\).</li>
+<li>On écrit le domaine avec des intervalles, pas seulement « \(x\neq3\) ».</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Détermine le domaine de définition de chaque fonction.</p><p>\(f(x)=\dfrac{2x+1}{x^2-x-2}\) &nbsp;&nbsp; \(g(x)=\sqrt{3-x}\) &nbsp;&nbsp; \(h(x)=\dfrac{x}{\sqrt{x^2-1}}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(f(x)\) existe ssi \(x^2-x-2\neq0\). Or \(\Delta=9\), les racines sont \(-1\) et \(2\).</p><p>Donc \(D_f=\,]-\infty\,;-1[\,\cup\,]-1\,;2[\,\cup\,]2\,;+\infty[\).</p>
+<p>\(g(x)\) existe ssi \(3-x\geq0\iff x\leq3\). Donc \(D_g=\,]-\infty\,;3]\).</p>
+<p>\(h(x)\) existe ssi \(x^2-1&gt;0\iff x&lt;-1\) ou \(x&gt;1\). Donc \(D_h=\,]-\infty\,;-1[\,\cup\,]1\,;+\infty[\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Pour \(h\), l'inégalité est stricte : la racine est au dénominateur, elle ne doit pas être nulle.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Compare les domaines de \(f(x)=\sqrt{\dfrac{x+1}{x-2}}\) et de \(k(x)=\dfrac{\sqrt{x+1}}{\sqrt{x-2}}\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(f(x)\) existe ssi \(x\neq2\) et \(\dfrac{x+1}{x-2}\geq0\). Tableau de signes : le quotient est positif pour \(x\leq-1\) ou \(x&gt;2\).</p><p>Donc \(D_f=\,]-\infty\,;-1]\,\cup\,]2\,;+\infty[\).</p>
+<p>\(k(x)\) existe ssi \(x+1\geq0\) et \(x-2&gt;0\), c'est-à-dire \(x&gt;2\). Donc \(D_k=\,]2\,;+\infty[\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Par exemple \(f(-3)=\sqrt{\frac25}\) existe, mais \(k(-3)\) n'existe pas.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Détermine le domaine de définition de la fonction \(g\) définie par morceaux :</p>\[g(x)=\begin{cases}\dfrac{1}{x+2}&amp;\text{si }x&lt;0\\[6pt]\sqrt{x-1}&amp;\text{si }x\geq0\end{cases}\]</div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>Pour \(x&lt;0\) : \(\dfrac{1}{x+2}\) existe ssi \(x\neq-2\).</p>
+<p>Pour \(x\geq0\) : \(\sqrt{x-1}\) existe ssi \(x\geq1\). Sur \([0\,;1[\), \(g\) n'est donc pas définie.</p>
+<p>Donc \(D_g=\,]-\infty\,;-2[\,\cup\,]-2\,;0[\,\cup\,[1\,;+\infty[\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>On teste chaque formule seulement sur l'intervalle où elle s'applique.</p></div></details></article>

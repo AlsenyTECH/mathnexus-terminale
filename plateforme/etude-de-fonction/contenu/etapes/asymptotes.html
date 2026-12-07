@@ -1,0 +1,57 @@
+<p class="objectif">Savoir interpréter chaque limite par une asymptote, trouver une asymptote oblique et étudier la position de la courbe.</p>
+
+<h3>Une asymptote, c'est une droite dont la courbe se rapproche</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Si je trouve…</th><th>alors j'écris…</th></tr></thead>
+<tbody>
+<tr><td>\(\dlim_{x\to a}f(x)=\pm\infty\) (même d'un seul côté)</td><td>La droite d'équation \(x=a\) est <strong>asymptote verticale</strong> à \(\Cf\).</td></tr>
+<tr><td>\(\dlim_{x\to+\infty}f(x)=b\) (ou en \(-\infty\))</td><td>La droite d'équation \(y=b\) est <strong>asymptote horizontale</strong> à \(\Cf\) en \(+\infty\).</td></tr>
+<tr><td>\(\dlim_{x\to+\infty}\big[f(x)-(ax+b)\big]=0\) (ou en \(-\infty\))</td><td>La droite d'équation \(y=ax+b\) est <strong>asymptote oblique</strong> à \(\Cf\) en \(+\infty\).</td></tr>
+</tbody>
+</table></div>
+</div>
+
+<h3>Exemple : \(f(x)=\dfrac{x^2+3}{x-1}\)</h3>
+<p>À l'étape précédente : \(\dlim_{x\to1^-}f(x)=-\infty\) et \(\dlim_{x\to1^+}f(x)=+\infty\). Donc la droite d'équation \(x=1\) est asymptote verticale à \(\Cf\).</p>
+<p>En \(\pm\infty\), \(f(x)\to\pm\infty\) : pas d'asymptote horizontale. On cherche une asymptote oblique. Pour une fonction rationnelle, on écrit \(f(x)\) sous la forme \(ax+b+\dfrac{c}{x-1}\).</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(x^2+3=(x-1)(x+1)+4\), donc pour \(x\neq1\) : \(f(x)=x+1+\dfrac{4}{x-1}\).</p>
+<p>\(f(x)-(x+1)=\dfrac{4}{x-1}\) et \(\dlim_{x\to\pm\infty}\dfrac{4}{x-1}=0\).</p>
+<p><u>Donc la droite \((\Delta)\) d'équation \(y=x+1\) est asymptote oblique à \(\Cf\) en \(-\infty\) et en \(+\infty\).</u></p></div>
+
+<h3>La position de la courbe par rapport à l'asymptote</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>On étudie le <strong>signe de \(f(x)-(ax+b)\)</strong>. S'il est positif, \(\Cf\) est <strong>au-dessus</strong> de la droite ; s'il est négatif, \(\Cf\) est <strong>au-dessous</strong>.</p></div>
+<p>Ici \(f(x)-(x+1)=\dfrac{4}{x-1}\), du signe de \(x-1\). Sur \(]1\,;+\infty[\), \(\Cf\) est au-dessus de \((\Delta)\) ; sur \(]-\infty\,;1[\), elle est au-dessous.</p>
+<figure class="graphfig"><div class="graph" data-fig="asymptote" data-alt="Courbe de (x²+3)/(x-1) avec ses asymptotes x=1 et y=x+1"></div><figcaption><span class="tag">À toi</span> Déplace \(x\) vers la droite, puis vers la gauche. Le trait rouge est l'écart entre la courbe et la droite \(y=x+1\) : il se réduit quand \(x\) s'éloigne.</figcaption></figure>
+
+<h3>Comment trouver \(a\), \(b\) et \(c\)</h3>
+<p>Deux moyens : la division euclidienne de \(x^2+3\) par \(x-1\), ou l'identification. Par identification, on réduit au même dénominateur :</p>
+\[ax+b+\frac{c}{x-1}=\frac{ax^2+(b-a)x+(c-b)}{x-1}\]
+<p>et on compare avec \(x^2+0x+3\) : \(a=1\), \(b-a=0\) donc \(b=1\), \(c-b=3\) donc \(c=4\).</p>
+
+<h3>Avec une racine carrée</h3>
+<p>Pour \(\varphi(x)=x+\sqrt{x^2-1}\), on a trouvé \(\dlim_{x\to-\infty}\varphi(x)=0\) : la droite d'équation \(y=0\) (l'axe des abscisses) est asymptote horizontale à la courbe en \(-\infty\).</p>
+<p>En \(+\infty\), on vérifie que la droite \(y=2x\) est asymptote avec la quantité conjuguée :</p>
+\[\varphi(x)-2x=\sqrt{x^2-1}-x=\frac{-1}{\sqrt{x^2-1}+x}\xrightarrow[x\to+\infty]{}0\]
+<p>Cette différence est négative : la courbe est au-dessous de la droite \(y=2x\). L'étape suivante explique comment on devine le \(2x\).</p>
+<div class="prof"><p class="lab">Ce qui rapporte les points</p><ul>
+<li>Une limite sans phrase d'interprétation ne rapporte que la moitié des points. On écrit l'<strong>équation</strong> de la droite et le mot « asymptote ».</li>
+<li>On précise <strong>où</strong> : « en \(+\infty\) », « en \(-\infty\) ». Une courbe peut avoir deux asymptotes différentes.</li>
+<li>La position se justifie par un signe, pas par un dessin.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Soit \(f(x)=\dfrac{3x-1}{x+2}\). Calcule les limites aux bornes de \(D_f\) et donne les asymptotes de \(\Cf\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(D_f=\,]-\infty\,;-2[\,\cup\,]-2\,;+\infty[\).</p>
+<p>\(\dlim_{x\to\pm\infty}f(x)=\dlim_{x\to\pm\infty}\dfrac{3x}{x}=3\). Donc la droite d'équation \(y=3\) est asymptote horizontale à \(\Cf\) en \(-\infty\) et en \(+\infty\).</p>
+<p>En \(-2\) : \(3x-1\to-7\). \(\dlim_{x\to-2^-}f(x)=\dfrac{-7}{0^-}=+\infty\) et \(\dlim_{x\to-2^+}f(x)=\dfrac{-7}{0^+}=-\infty\).</p>
+<p>Donc la droite d'équation \(x=-2\) est asymptote verticale à \(\Cf\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Soit \(f(x)=\dfrac{2x^2-x-6}{x-1}\). <strong>a.</strong> Vérifie que \(f(x)=2x+1-\dfrac{5}{x-1}\). <strong>b.</strong> Déduis-en que \(\Cf\) admet une asymptote oblique \((\Delta)\). <strong>c.</strong> Étudie la position de \(\Cf\) par rapport à \((\Delta)\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(2x+1-\dfrac{5}{x-1}=\dfrac{(2x+1)(x-1)-5}{x-1}=\dfrac{2x^2-x-1-5}{x-1}=\dfrac{2x^2-x-6}{x-1}=f(x)\).</p>
+<p>b. \(f(x)-(2x+1)=\dfrac{-5}{x-1}\) et \(\dlim_{x\to\pm\infty}\dfrac{-5}{x-1}=0\). Donc la droite \((\Delta)\) d'équation \(y=2x+1\) est asymptote oblique à \(\Cf\) en \(-\infty\) et en \(+\infty\).</p>
+<p>c. \(\dfrac{-5}{x-1}\) est du signe contraire de \(x-1\). Sur \(]-\infty\,;1[\), \(\Cf\) est au-dessus de \((\Delta)\) ; sur \(]1\,;+\infty[\), elle est au-dessous.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit \(k(x)=\sqrt{x^2+2x}\). Montre que la droite d'équation \(y=x+1\) est asymptote à la courbe de \(k\) en \(+\infty\), et précise la position de la courbe.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>Pour \(x&gt;0\), avec la quantité conjuguée :</p>
+\[k(x)-(x+1)=\frac{(x^2+2x)-(x+1)^2}{\sqrt{x^2+2x}+x+1}=\frac{-1}{\sqrt{x^2+2x}+x+1}\]
+<p>Le dénominateur tend vers \(+\infty\), donc \(\dlim_{x\to+\infty}\big[k(x)-(x+1)\big]=0\) : la droite d'équation \(y=x+1\) est asymptote oblique à la courbe en \(+\infty\).</p>
+<p>De plus \(k(x)-(x+1)&lt;0\) : la courbe est au-dessous de son asymptote.</p></div></details></article>

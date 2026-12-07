@@ -1,0 +1,54 @@
+<p class="objectif">Savoir répondre en entier à la question « calculer les limites de \(f\) aux bornes de \(D_f\) », sans en oublier une.</p>
+
+<h3>La méthode</h3>
+<ol class="methode">
+<li>J'écris \(D_f\) comme une réunion d'intervalles.</li>
+<li>Je fais la liste des bornes. Une borne <strong>ouverte</strong> demande une limite (à gauche et à droite si c'est une valeur interdite). Une borne <strong>fermée</strong> demande seulement l'image.</li>
+<li>Je calcule chaque limite avec les outils des étapes précédentes.</li>
+<li>Je garde les résultats sous les yeux : ils donneront les asymptotes, puis le tableau de variation.</li>
+</ol>
+
+<h3>Exemple 1 : une fonction rationnelle</h3>
+<p>Avec \(f(x)=\dfrac{x^2+3}{x-1}\). Nous retrouverons cette fonction dans plusieurs étapes.</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(D_f=\,]-\infty\,;1[\,\cup\,]1\,;+\infty[\). Il y a quatre limites à calculer.</p>
+<p>• En \(-\infty\) et en \(+\infty\) : \(\dlim_{x\to-\infty}f(x)=\dlim_{x\to-\infty}\dfrac{x^2}{x}=\dlim_{x\to-\infty}x=-\infty\), et de même \(\dlim_{x\to+\infty}f(x)=+\infty\).</p>
+<p>• En \(1\) : \(\dlim_{x\to1}(x^2+3)=4\) et \(\dlim_{x\to1}(x-1)=0\).</p>
+<p>Si \(x&lt;1\), \(x-1&lt;0\) : \(\dlim_{x\to1^-}f(x)=\dfrac{4}{0^-}=-\infty\). Si \(x&gt;1\), \(x-1&gt;0\) : \(\dlim_{x\to1^+}f(x)=\dfrac{4}{0^+}=+\infty\).</p></div>
+
+<h3>Exemple 2 : une fonction irrationnelle</h3>
+<p>Avec \(\varphi(x)=x+\sqrt{x^2-1}\).</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(\varphi(x)\) existe ssi \(x^2-1\geq0\), donc \(D_\varphi=\,]-\infty\,;-1]\cup[1\,;+\infty[\).</p>
+<p>• Bornes fermées : \(\varphi(-1)=-1\) et \(\varphi(1)=1\).</p>
+<p>• En \(+\infty\) : \(x\to+\infty\) et \(\sqrt{x^2-1}\to+\infty\), donc \(\dlim_{x\to+\infty}\varphi(x)=+\infty\).</p>
+<p>• En \(-\infty\) : forme \(-\infty+\infty\). Avec la quantité conjuguée :</p>
+\[\varphi(x)=\frac{x^2-(x^2-1)}{x-\sqrt{x^2-1}}=\frac{1}{x-\sqrt{x^2-1}}\]
+<p>Le dénominateur tend vers \(-\infty\), donc \(\dlim_{x\to-\infty}\varphi(x)=0\).</p></div>
+
+<h3>Le cas d'une fonction définie par morceaux</h3>
+<p>Au point où la formule change, on calcule la limite à gauche avec la formule de gauche, et la limite à droite avec la formule de droite. Ces deux limites serviront à étudier la continuité.</p>
+
+<div class="prof"><p class="lab">Ce qui rapporte les points</p><ul>
+<li>Autant de limites que de bornes ouvertes. En une valeur interdite : toujours deux limites.</li>
+<li>Devant \(\frac{a}{0}\), on justifie le signe du dénominateur. Écrire directement \(\pm\infty\) ne suffit pas.</li>
+<li>On nomme la forme indéterminée avant de la lever.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Soit \(h(x)=\dfrac{2x+1}{x^2-1}\). Détermine \(D_h\), puis calcule les limites de \(h\) aux bornes de \(D_h\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(D_h=\,]-\infty\,;-1[\,\cup\,]-1\,;1[\,\cup\,]1\,;+\infty[\). Il y a six limites.</p>
+<p>• En \(\pm\infty\) : \(\dlim_{x\to\pm\infty}h(x)=\dlim_{x\to\pm\infty}\dfrac{2x}{x^2}=\dlim_{x\to\pm\infty}\dfrac2x=0\).</p>
+<p>• Signe de \(x^2-1\) : positif à l'extérieur de \([-1\,;1]\), négatif à l'intérieur.</p>
+<p>• En \(-1\) : \(2x+1\to-1\). \(\dlim_{x\to-1^-}h(x)=\dfrac{-1}{0^+}=-\infty\) et \(\dlim_{x\to-1^+}h(x)=\dfrac{-1}{0^-}=+\infty\).</p>
+<p>• En \(1\) : \(2x+1\to3\). \(\dlim_{x\to1^-}h(x)=\dfrac{3}{0^-}=-\infty\) et \(\dlim_{x\to1^+}h(x)=\dfrac{3}{0^+}=+\infty\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Soit \(k(x)=\sqrt{x^2+x}-x\). Détermine \(D_k\), puis étudie \(k\) aux bornes de \(D_k\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(k(x)\) existe ssi \(x^2+x\geq0\iff x(x+1)\geq0\iff x\leq-1\) ou \(x\geq0\). Donc \(D_k=\,]-\infty\,;-1]\cup[0\,;+\infty[\).</p>
+<p>• Bornes fermées : \(k(-1)=0-(-1)=1\) et \(k(0)=0\).</p>
+<p>• En \(-\infty\) : \(\sqrt{x^2+x}\to+\infty\) et \(-x\to+\infty\), donc \(\dlim_{x\to-\infty}k(x)=+\infty\). Il n'y a pas d'indétermination.</p>
+<p>• En \(+\infty\) : forme \(+\infty-\infty\). \(k(x)=\dfrac{x}{\sqrt{x^2+x}+x}=\dfrac{1}{\sqrt{1+\frac1x}+1}\), donc \(\dlim_{x\to+\infty}k(x)=\dfrac12\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>La même écriture donne une forme indéterminée en \(+\infty\) mais pas en \(-\infty\). On regarde toujours avant de sortir la conjuguée.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit \(f\) définie par \(f(x)=\dfrac{x+1}{x-1}\) si \(x\leq0\) et \(f(x)=\sqrt{x^2+1}-x\) si \(x&gt;0\).</p><p>Détermine \(D_f\), puis calcule les limites de \(f\) en \(-\infty\), en \(+\infty\), et en \(0\) à gauche et à droite.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>Pour \(x\leq0\), \(x-1\neq0\). Pour \(x&gt;0\), \(x^2+1&gt;0\). Donc \(D_f=\R\).</p>
+<p>• En \(-\infty\) : \(\dlim_{x\to-\infty}\dfrac{x+1}{x-1}=\dlim_{x\to-\infty}\dfrac xx=1\).</p>
+<p>• En \(+\infty\) : \(\sqrt{x^2+1}-x=\dfrac{1}{\sqrt{x^2+1}+x}\), donc \(\dlim_{x\to+\infty}f(x)=0\).</p>
+<p>• En \(0\) : \(\dlim_{x\to0^-}f(x)=\dfrac{0+1}{0-1}=-1\) et \(\dlim_{x\to0^+}f(x)=\sqrt1-0=1\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Les limites à gauche et à droite de \(0\) sont différentes. Tu verras dans la partie 2 ce que cela veut dire : \(f\) n'est pas continue en \(0\).</p></div></details></article>

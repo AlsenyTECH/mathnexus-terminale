@@ -1,0 +1,49 @@
+<p class="objectif">Savoir trouver les deux complexes dont le carré est un nombre donné \(a+ib\) : c'est l'outil qui débloque les équations du second degré.</p>
+
+<h3>Le cas facile : un réel</h3>
+<p>Dans \(\C\), tout nombre a deux racines carrées, opposées l'une de l'autre. Pour un réel, on les trouve à vue :</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Soit \(k\) un réel strictement positif.</p><ul>
+<li>Les racines carrées de \(k\) sont \(\sqrt k\) et \(-\sqrt k\).</li>
+<li>Les racines carrées de \(-k\) sont \(i\sqrt k\) et \(-i\sqrt k\), car \((i\sqrt k)^2=i^2k=-k\).</li>
+</ul></div>
+<p>Par exemple, les racines carrées de \(-12\) sont \(\pm i\sqrt{12}\)<wbr>\({}=\pm2i\sqrt3\).</p>
+
+<h3>Le cas général : la méthode du système</h3>
+<p>On cherche \(\delta=x+iy\) (\(x\), \(y\) réels) tel que \(\delta^2=a+ib\). Trois informations sont disponibles :</p>
+<ul>
+<li>\(\delta^2=x^2-y^2+2ixy\) : en identifiant, \(x^2-y^2=a\) et \(2xy=b\).</li>
+<li>Les modules sont égaux : \(|\delta|^2=|\delta^2|\), donc \(x^2+y^2=\sqrt{a^2+b^2}\).</li>
+</ul>
+<div class="retenir"><p class="lab">La méthode</p>
+\[\delta^2=a+ib\iff\begin{cases}x^2+y^2=\sqrt{a^2+b^2}\\x^2-y^2=a\\2xy=b\end{cases}\]
+<p>Les deux premières lignes donnent \(x^2\) et \(y^2\) (on les additionne, puis on les soustrait). La troisième donne le <strong>signe</strong> : si \(b&gt;0\), \(x\) et \(y\) ont le même signe ; si \(b&lt;0\), ils sont de signes contraires.</p>
+</div>
+
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>Racines carrées de \(-5+12i\). On cherche \(\delta=x+iy\) tel que \(\delta^2=-5+12i\). \(\sqrt{(-5)^2+12^2}\)<wbr>\({}=\sqrt{169}\)<wbr>\({}=13\).</p>
+\[\begin{cases}x^2+y^2=13\\x^2-y^2=-5\\2xy=12\end{cases}\]
+<p>En additionnant les deux premières lignes : \(2x^2=8\), donc \(x^2=4\). En les soustrayant : \(2y^2=18\), donc \(y^2=9\).</p>
+<p>\(x=\pm2\), \(y=\pm3\), et \(2xy=12&gt;0\) : \(x\) et \(y\) ont le même signe.</p>
+<p><u>Les racines carrées de \(-5+12i\) sont \(2+3i\) et \(-2-3i\).</u></p>
+</div>
+<p>Vérification, à faire au brouillon : \((2+3i)^2\)<wbr>\({}=4+12i+9i^2\)<wbr>\({}=-5+12i\). Elle prend dix secondes et évite de fausser toute la suite.</p>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Oublier la ligne \(x^2+y^2=\sqrt{a^2+b^2}\). Sans elle, on tombe sur une équation de degré 4.</li>
+<li>Oublier d'utiliser le signe de \(b\) : on obtient alors quatre « solutions » dont deux sont fausses.</li>
+<li>Écrire \(\sqrt{-5+12i}\). Le symbole \(\sqrt{\ }\) est réservé aux réels positifs : on dit « une racine carrée de \(-5+12i\) ».</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Détermine les racines carrées de : <strong>a.</strong> \(-16\) &nbsp; <strong>b.</strong> \(3-4i\) &nbsp; <strong>c.</strong> \(8+6i\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(-16=16\,i^2=(4i)^2\) : les racines carrées sont \(4i\) et \(-4i\).</p>
+<p>b. \(\sqrt{3^2+(-4)^2}=5\). Système : \(x^2+y^2=5\), \(x^2-y^2=3\), \(2xy=-4\). Donc \(x^2=4\), \(y^2=1\), et \(x\), \(y\) de signes contraires. Les racines carrées sont \(2-i\) et \(-2+i\).</p>
+<p>c. \(\sqrt{8^2+6^2}=10\). Système : \(x^2+y^2=10\), \(x^2-y^2=8\), \(2xy=6\). Donc \(x^2=9\), \(y^2=1\), même signe. Les racines carrées sont \(3+i\) et \(-3-i\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Résous dans \(\C\) l'équation \(z^2=-3-4i\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>On cherche \(z=x+iy\). \(\sqrt{(-3)^2+(-4)^2}=5\).</p>
+<p>Système : \(x^2+y^2=5\), \(x^2-y^2=-3\), \(2xy=-4\). Donc \(2x^2=2\), \(x^2=1\) ; \(2y^2=8\), \(y^2=4\) ; et \(xy&lt;0\).</p>
+<p>Les solutions sont \(1-2i\) et \(-1+2i\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Détermine les racines carrées de \(-18i\), puis de \(2i\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(-18i\) : \(a=0\), \(b=-18\), \(\sqrt{0+18^2}=18\). Système : \(x^2+y^2=18\), \(x^2-y^2=0\), \(2xy=-18\). Donc \(x^2=y^2=9\) et \(xy&lt;0\) : les racines carrées sont \(3-3i\) et \(-3+3i\).</p>
+<p>\(2i\) : \(x^2+y^2=2\), \(x^2-y^2=0\), \(2xy=2\). Donc \(x^2=y^2=1\) et \(xy&gt;0\) : les racines carrées sont \(1+i\) et \(-1-i\). On retrouve \((1+i)^2=2i\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Quand \(a=0\), on a \(x^2=y^2\) : les deux parties ont la même valeur absolue. C'est un cas fréquent au bac.</p></div></details></article>

@@ -1,0 +1,17 @@
+# Parcours migré depuis la plateforme par « moteur importer » (lot 4) : le texte des étapes est dans
+# contenu/etapes/, tel qu'il était ; les clés ne doivent plus changer (cles.lock).
+[parcours]
+titre = "Nombres complexes"
+titre_long = "Nombres complexes"
+description = ""
+auteur = "MathNexus"
+slug = "nombres-complexes"
+matiere = "Mathématiques"
+cycle = "lycee"
+theme = "Nombres complexes et géométrie"
+niveau = "Terminale"
+couverture_symbole = "z = a + ib"
+couverture_couleur = "#0f6e78"
+
+[site]
+url = "https://alsenytech.github.io/mathnexus-terminale/"

@@ -1,0 +1,50 @@
+<p class="objectif">Savoir étudier une branche infinie quand \(f(x)\) tend vers l'infini à l'infini : asymptote oblique ou branche parabolique.</p>
+
+<h3>La question</h3>
+<p>Quand \(\dlim_{x\to+\infty}f(x)=\pm\infty\), la courbe part à l'infini. Mais dans quelle <strong>direction</strong> ? On le sait en regardant \(\dfrac{f(x)}{x}\) : c'est la pente de la droite \((OM)\) qui joint l'origine au point \(M\) de la courbe.</p>
+<figure class="graphfig"><div class="graph" data-fig="branche" data-alt="Courbe, point M et droite (OM) dont la pente est f(x)/x"></div><figcaption><span class="tag">À toi</span> Choisis une fonction, puis fais grandir \(x\). Regarde vers quoi tend la pente de \((OM)\), c'est-à-dire \(\dfrac{f(x)}{x}\).</figcaption></figure>
+
+<div class="retenir"><p class="lab">À connaître par cœur</p>
+<p>On suppose \(\dlim_{x\to+\infty}f(x)=\pm\infty\) (même tableau en \(-\infty\)).</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Résultat des limites</th><th>Interprétation</th></tr></thead>
+<tbody>
+<tr><td>\(\dlim\dfrac{f(x)}{x}=0\)</td><td>Branche parabolique de direction <strong>l'axe des abscisses</strong></td></tr>
+<tr><td>\(\dlim\dfrac{f(x)}{x}=\pm\infty\)</td><td>Branche parabolique de direction <strong>l'axe des ordonnées</strong></td></tr>
+<tr><td>\(\dlim\dfrac{f(x)}{x}=a\neq0\) et \(\dlim\big[f(x)-ax\big]=\pm\infty\)</td><td>Branche parabolique de direction <strong>la droite \(y=ax\)</strong></td></tr>
+<tr><td>\(\dlim\dfrac{f(x)}{x}=a\neq0\) et \(\dlim\big[f(x)-ax\big]=b\)</td><td><strong>Asymptote oblique</strong> d'équation \(y=ax+b\)</td></tr>
+</tbody>
+</table></div>
+</div>
+
+<h3>La méthode en deux temps</h3>
+<ol class="methode">
+<li>Je calcule \(\dlim\dfrac{f(x)}{x}\). Si je trouve \(0\) ou \(\pm\infty\), c'est fini : branche parabolique de direction \((Ox)\) ou \((Oy)\).</li>
+<li>Si je trouve un réel \(a\neq0\), je calcule \(\dlim\big[f(x)-ax\big]\). Un réel \(b\) donne l'asymptote \(y=ax+b\). L'infini donne une branche parabolique de direction \(y=ax\).</li>
+</ol>
+
+<h3>Deux exemples rédigés</h3>
+<div class="copie"><p class="lab">Sur la copie</p><p>Pour \(u(x)=x-2\sqrt{x}\) en \(+\infty\) : \(u(x)=x\left(1-\dfrac{2}{\sqrt x}\right)\to+\infty\).</p>
+<p>\(\dfrac{u(x)}{x}=1-\dfrac{2}{\sqrt x}\to1\), puis \(u(x)-x=-2\sqrt x\to-\infty\).</p>
+<p><u>Donc la courbe admet en \(+\infty\) une branche parabolique de direction la droite \(y=x\).</u></p></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>Pour \(\varphi(x)=x+\sqrt{x^2-1}\) en \(+\infty\) : \(\varphi(x)\to+\infty\).</p>
+<p>Pour \(x&gt;0\) : \(\dfrac{\varphi(x)}{x}=1+\sqrt{1-\dfrac{1}{x^2}}\to2\), puis \(\varphi(x)-2x=\sqrt{x^2-1}-x=\dfrac{-1}{\sqrt{x^2-1}+x}\to0\).</p>
+<p><u>Donc la droite d'équation \(y=2x\) est asymptote oblique à la courbe en \(+\infty\).</u></p></div>
+<div class="prof"><p class="lab">Bien comprendre la différence</p><p>Avec une <strong>asymptote</strong>, la courbe se rapproche de la droite. Avec une <strong>branche parabolique de direction \(y=ax\)</strong>, la courbe prend la même direction que la droite mais s'en éloigne de plus en plus.</p>
+<p>Quand l'énoncé donne déjà la droite (« montrer que \(y=ax+b\) est asymptote »), on calcule directement \(\lim[f(x)-(ax+b)]\). La méthode en deux temps sert quand on ne connaît pas la droite.</p></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Étudie les branches infinies de la courbe de \(f(x)=x^3-3x\) (en \(-\infty\) et en \(+\infty\)), puis de \(g(x)=\sqrt{x+2}\) (en \(+\infty\)).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(f\) : \(\dlim_{x\to+\infty}f(x)=+\infty\) et \(\dlim_{x\to-\infty}f(x)=-\infty\). \(\dfrac{f(x)}{x}=x^2-3\to+\infty\) en \(-\infty\) et en \(+\infty\).</p>
+<p>Donc la courbe de \(f\) admet, en \(-\infty\) et en \(+\infty\), une branche parabolique de direction l'axe des ordonnées.</p>
+<p>\(g\) : \(\dlim_{x\to+\infty}g(x)=+\infty\). Pour \(x&gt;0\) : \(\dfrac{g(x)}{x}=\sqrt{\dfrac{x+2}{x^2}}=\sqrt{\dfrac1x+\dfrac{2}{x^2}}\to0\).</p>
+<p>Donc la courbe de \(g\) admet en \(+\infty\) une branche parabolique de direction l'axe des abscisses.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Étudie la branche infinie en \(+\infty\) de la courbe de \(h(x)=2x+\sqrt{x}\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\dlim_{x\to+\infty}h(x)=+\infty\).</p>
+<p>\(\dfrac{h(x)}{x}=2+\dfrac{1}{\sqrt x}\to2\), puis \(h(x)-2x=\sqrt x\to+\infty\).</p>
+<p>Donc la courbe admet en \(+\infty\) une branche parabolique de direction la droite d'équation \(y=2x\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Étudie la branche infinie en \(+\infty\) de la courbe de \(k(x)=\sqrt{4x^2+x}\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\dlim_{x\to+\infty}k(x)=+\infty\). Pour \(x&gt;0\) : \(\dfrac{k(x)}{x}=\sqrt{4+\dfrac1x}\to2\).</p>
+<p>Puis, avec la quantité conjuguée : \(k(x)-2x=\dfrac{(4x^2+x)-4x^2}{\sqrt{4x^2+x}+2x}=\dfrac{x}{x\left(\sqrt{4+\frac1x}+2\right)}=\dfrac{1}{\sqrt{4+\frac1x}+2}\to\dfrac14\).</p>
+<p>Donc la droite d'équation \(y=2x+\dfrac14\) est asymptote oblique à la courbe en \(+\infty\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Tu peux retrouver ces deux derniers exercices dans le graphique du haut : choisis \(2x+\sqrt x\) puis \(\sqrt{4x^2+x}\), et compare \(f(x)-2x\).</p></div></details></article>
