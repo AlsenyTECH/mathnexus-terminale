@@ -1,0 +1,68 @@
+<p class="objectif">Savoir résoudre une équation de degré 3 quand l'énoncé annonce une racine réelle ou imaginaire pure : trouver cette racine, factoriser, terminer.</p>
+
+<h3>La démarche en trois temps</h3>
+<ol class="methode">
+<li><strong>Trouver la racine annoncée.</strong> Si on te la donne (« montrer que \(2+i\) est solution »), tu calcules \(P(2+i)\) et tu trouves \(0\). Sinon, tu la cherches sous la forme \(z_0=iy\) (imaginaire pure) ou \(z_0=x\) (réelle).</li>
+<li><strong>Factoriser</strong> : \(P(z)=(z-z_0)(az^2+bz+c)\). On trouve \(a\), \(b\), \(c\) en développant et en identifiant les coefficients.</li>
+<li><strong>Résoudre</strong> \(az^2+bz+c=0\) avec l'étape précédente, puis donner les trois solutions.</li>
+</ol>
+
+<h3>Chercher une racine imaginaire pure</h3>
+<p>On pose \(z_0=iy\) avec \(y\) <strong>réel</strong>. On remplace dans \(P\), en utilisant \((iy)^2=-y^2\) et \((iy)^3=-iy^3\). L'équation \(P(iy)=0\) donne deux équations réelles : partie réelle nulle et partie imaginaire nulle. On cherche le \(y\) qui vérifie <strong>les deux</strong>.</p>
+<div class="copie"><p class="lab">Sur la copie : bac 2012</p><p>\((E)\) : \(z^3-2(1+i)z^2+2(1+2i)z-4i\)<wbr>\({}=0\) admet une racine imaginaire pure.</p>
+<p>Posons \(z_0=iy\), \(y\in\R\). \(P(iy)\)<wbr>\({}=-iy^3+2(1+i)y^2+2(1+2i)iy-4i\)<wbr>\({}=(2y^2-4y)+i(-y^3+2y^2+2y-4)\).</p>
+<p>\(P(iy)\)<wbr>\({}=0\)<wbr>\({}\iff\begin{cases}2y^2-4y=0\\-y^3+2y^2+2y-4=0\end{cases}\)</p>
+<p>La première équation donne \(y=0\) ou \(y=2\). Pour \(y=0\), la seconde vaut \(-4\neq0\). Pour \(y=2\) : \(-8+8+4-4=0\).</p>
+<p><u>La racine imaginaire pure est \(z_0=2i\).</u></p></div>
+
+<h3>Factoriser par identification</h3>
+<div class="copie"><p class="lab">Sur la copie (suite)</p><p>On cherche \(a\), \(b\) tels que \(P(z)=(z-2i)(z^2+az+b)\). En développant :</p>
+\[(z-2i)(z^2+az+b)=z^3+(a-2i)z^2+(b-2ia)z-2ib\]
+<p>Par identification avec \(z^3-(2+2i)z^2+(2+4i)z-4i\) :</p>
+<p>\(a-2i=-2-2i\), donc \(a=-2\) ; \(-2ib=-4i\), donc \(b=2\). Contrôle : \(b-2ia=2+4i\). ✔</p>
+<p>Donc \(P(z)=(z-2i)(z^2-2z+2)\).</p>
+<p>\(z^2-2z+2=0\) : \(\Delta=4-8=-4=(2i)^2\), \(z\)<wbr>\({}=\dfrac{2\pm2i}{2}\)<wbr>\({}=1\pm i\).</p>
+<p><u>\(S\)<wbr>\({}=\{2i\,;\,1+i\,;\,1-i\}\).</u></p></div>
+<div class="retenir"><p class="lab">À retenir</p><ul>
+<li>Le coefficient de \(z^3\) et le terme constant donnent souvent \(a\) et \(b\) directement. Le coefficient restant sert de <strong>contrôle</strong> : s'il ne colle pas, il y a une erreur.</li>
+<li>On peut aussi factoriser avec le <strong>tableau de Horner</strong>. Les deux méthodes sont acceptées, choisis celle que tu maîtrises.</li>
+<li>Une racine <strong>réelle</strong> se cherche de la même façon, avec \(z_0=x\) réel : partie réelle et partie imaginaire de \(P(x)\) doivent être nulles.</li>
+</ul></div>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Ne résoudre qu'une des deux équations réelles. Il faut que le \(y\) trouvé vérifie <strong>les deux</strong>, sinon ce n'est pas une racine.</li>
+<li>Oublier \(z_0\) dans l'ensemble des solutions final.</li>
+<li>Se tromper de signe dans \((iy)^3=i^3y^3=-iy^3\).</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p><strong>Bac 2015.</strong> Soit \(P(z)=z^3+3z^2-3z-5-20i\).</p><p><strong>a.</strong> Montre que \(2+i\) est une racine de \(P\). <strong>b.</strong> Détermine \(a\) et \(b\) tels que \(P(z)=(z-2-i)(z^2+az+b)\). <strong>c.</strong> Résous \(P(z)=0\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \((2+i)^2=3+4i\) et \((2+i)^3\)<wbr>\({}=(3+4i)(2+i)\)<wbr>\({}=2+11i\).</p>
+<p>\(P(2+i)\)<wbr>\({}=(2+11i)+3(3+4i)-3(2+i)-5-20i\).</p>
+<p>Partie réelle : \(2+9-6-5=0\). Partie imaginaire : \(11+12-3-20=0\). Donc \(P(2+i)=0\).</p>
+<p>b. En développant :</p>
+\[(z-2-i)(z^2+az+b)=z^3+(a-2-i)z^2+\big(b-(2+i)a\big)z-(2+i)b\]
+<p>\(a-2-i=3\), donc \(a=5+i\). \(-(2+i)b=-5-20i\), donc \(b\)<wbr>\({}=\dfrac{5+20i}{2+i}\)<wbr>\({}=\dfrac{(5+20i)(2-i)}{5}\)<wbr>\({}=\dfrac{30+35i}{5}\)<wbr>\({}=6+7i\).</p>
+<p>Contrôle : \(b-(2+i)a=6+7i-(9+7i)=-3\). ✔</p>
+<p>c. \(z^2+(5+i)z+6+7i=0\) : \(\Delta\)<wbr>\({}=(5+i)^2-4(6+7i)\)<wbr>\({}=24+10i-24-28i\)<wbr>\({}=-18i\). À l'étape 5, on a trouvé \(\delta=3-3i\).</p>
+<p>\(z\)<wbr>\({}=\dfrac{-5-i-(3-3i)}{2}\)<wbr>\({}=-4+i\) ou \(z\)<wbr>\({}=\dfrac{-5-i+(3-3i)}{2}\)<wbr>\({}=-1-2i\).</p>
+<p>\(S\)<wbr>\({}=\{2+i\,;-1-2i\,;-4+i\}\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p><strong>Bac 2007.</strong> \((E)\) : \(z^3-(3+2i)z^2+(1+4i)z+1-2i\)<wbr>\({}=0\).</p><p><strong>a.</strong> Détermine la solution réelle de \((E)\). <strong>b.</strong> Montre que \(i\) est solution. <strong>c.</strong> Détermine la troisième solution.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. Soit \(x\) réel. En regroupant :</p>
+\[P(x)=(x^3-3x^2+x+1)+i(-2x^2+4x-2)\]
+<p>Partie imaginaire : \(-2(x^2-2x+1)\)<wbr>\({}=-2(x-1)^2\)<wbr>\({}=0\)<wbr>\({}\iff x\)<wbr>\({}=1\). Partie réelle en \(1\) : \(1-3+1+1=0\). ✔ La solution réelle est \(1\).</p>
+<p>b. \(i^3=-i\) et \(i^2=-1\) : \(P(i)\)<wbr>\({}=-i+(3+2i)+(1+4i)i+1-2i\)<wbr>\({}=-i+3+2i+i-4+1-2i\)<wbr>\({}=0\).</p>
+<p>c. On a \(P(z)=(z-1)(z-i)(z-c)\). En développant, le coefficient de \(z^2\) est \(-(1+i+c)\). Par identification, \(1+i+c=3+2i\), donc \(c=2+i\).</p>
+<p>\(S=\{1\,;\,i\,;\,2+i\}\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Quand on connaît deux racines d'un polynôme unitaire de degré 3, la troisième s'obtient sans discriminant, avec le coefficient de \(z^2\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit</p>\[P(z)=z^3-2(1+i)z^2-2(1-4i)z+4(2+i)\]<p><strong>a.</strong> Montre que \(P\) admet une racine imaginaire pure \(z_0\). <strong>b.</strong> Factorise \(P(z)\) et résous \(P(z)=0\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. Posons \(z_0=iy\), \(y\) réel :</p>
+\[P(iy)=-iy^3+2(1+i)y^2-2(1-4i)iy+8+4i\]
+<p>Or \(-2(1-4i)iy\)<wbr>\({}=-2iy+8i^2y\)<wbr>\({}=-8y-2iy\). Donc :</p>
+\[P(iy)=(2y^2-8y+8)+i(-y^3+2y^2-2y+4)\]
+<p>Partie réelle : \(2(y-2)^2=0\iff y=2\). Partie imaginaire en \(2\) : \(-8+8-4+4=0\). ✔ Donc \(z_0=2i\).</p>
+<p>b. \((z-2i)(z^2+az+b)\)<wbr>\({}=z^3+(a-2i)z^2+(b-2ia)z-2ib\).</p>
+<p>\(a-2i=-2-2i\), donc \(a=-2\). \(-2ib=8+4i\), donc \(b\)<wbr>\({}=\dfrac{8+4i}{-2i}\)<wbr>\({}=\dfrac{(8+4i)\,i}{2}\)<wbr>\({}=-2+4i\). Contrôle : \(b-2ia=-2+8i=-2(1-4i)\). ✔</p>
+<p>\(z^2-2z-2+4i=0\) : \(\Delta\)<wbr>\({}=4-4(-2+4i)\)<wbr>\({}=12-16i\). \(\delta^2=12-16i\) : \(x^2+y^2=20\), \(x^2-y^2=12\), \(xy&lt;0\), donc \(\delta=4-2i\).</p>
+<p>\(z\)<wbr>\({}=\dfrac{2-(4-2i)}{2}\)<wbr>\({}=-1+i\) ou \(z\)<wbr>\({}=\dfrac{2+(4-2i)}{2}\)<wbr>\({}=3-i\).</p>
+<p>\(S=\{2i\,;-1+i\,;\,3-i\}\).</p></div></details></article>

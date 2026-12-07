@@ -1,0 +1,44 @@
+<p class="objectif">Connaître les limites usuelles avec sinus et cosinus, savoir changer de variable, et savoir conclure par encadrement.</p>
+
+<h3>Les limites usuelles en 0</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p>\[\lim_{x\to0}\frac{\sin x}{x}=1\qquad\lim_{x\to0}\frac{\tan x}{x}=1\qquad\lim_{x\to0}\frac{1-\cos x}{x^2}=\frac12\]</div>
+<figure class="graphfig"><div class="graph" data-fig="sinus" data-alt="Courbe de sin(x)/x qui se rapproche de 1 quand x tend vers 0"></div><figcaption><span class="tag">À toi</span> Rapproche \(x\) de \(0\). Le quotient \(\dfrac{\sin x}{x}\) n'existe pas en \(0\), mais il se rapproche de \(1\).</figcaption></figure>
+
+<h3>Faire apparaître la bonne forme</h3>
+<p>Dans \(\dfrac{\sin(ax)}{ax}\), il faut <strong>la même chose</strong> dans le sinus et au dénominateur. On multiplie et on divise par ce qui manque :</p>
+\[\frac{\sin3x}{x}=3\times\frac{\sin3x}{3x}\xrightarrow[x\to0]{}3\times1=3\]
+<p>(en posant \(X=3x\) : quand \(x\to0\), \(X\to0\) et \(\dfrac{\sin X}{X}\to1\)).</p>
+
+<h3>Ailleurs qu'en 0 : le changement de variable</h3>
+<p>Pour une limite en \(x_0\neq0\), on pose \(X=x-x_0\). Alors \(X\to0\), et on utilise les formules des angles associés.</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>Calcul de \(\dlim_{x\to\frac\pi2}\dfrac{\cos x}{x-\frac\pi2}\) (forme \(\frac00\)). On pose \(X=x-\frac\pi2\), donc \(x=X+\frac\pi2\).</p>
+<p>Quand \(x\to\frac\pi2\), \(X\to0\). Et \(\cos\left(X+\frac\pi2\right)=-\sin X\).</p>
+<p>Donc \(\dfrac{\cos x}{x-\frac\pi2}=\dfrac{-\sin X}{X}\), de limite \(-1\).</p></div>
+
+<h3>Conclure par comparaison</h3>
+<p>\(\sin x\) et \(\cos x\) n'ont <strong>pas de limite</strong> à l'infini : ils oscillent entre \(-1\) et \(1\). Mais ils sont <strong>bornés</strong>, et cela suffit souvent pour conclure.</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li><strong>Théorème des gendarmes.</strong> Si \(u(x)\leq f(x)\leq v(x)\) et si \(u\) et \(v\) ont la même limite \(\ell\), alors \(f\) a pour limite \(\ell\).</li>
+<li>Si \(f(x)\geq u(x)\) et \(u(x)\to+\infty\), alors \(f(x)\to+\infty\).</li>
+<li>Si \(f(x)\leq v(x)\) et \(v(x)\to-\infty\), alors \(f(x)\to-\infty\).</li>
+<li>Si \(|f(x)-\ell|\leq u(x)\) et \(u(x)\to0\), alors \(f(x)\to\ell\).</li>
+</ul></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>Calcul de \(\dlim_{x\to+\infty}\dfrac{\sin x}{x}\). Pour \(x&gt;0\) : \(-1\leq\sin x\leq1\), donc \(-\dfrac1x\leq\dfrac{\sin x}{x}\leq\dfrac1x\).</p>
+<p>Or \(\dlim_{x\to+\infty}\left(-\dfrac1x\right)=\dlim_{x\to+\infty}\dfrac1x=0\). D'après le théorème des gendarmes, \(\dlim_{x\to+\infty}\dfrac{\sin x}{x}=0\).</p></div>
+<div class="prof"><p class="lab">Piège</p><p>Ne confonds pas : \(\dfrac{\sin x}{x}\) tend vers \(1\) <strong>en \(0\)</strong> et vers \(0\) <strong>en \(+\infty\)</strong>. Et on n'écrit jamais « \(\lim\sin x\) » à l'infini : cette limite n'existe pas, on encadre.</p></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Calcule en \(0\) : <strong>a.</strong> \(\dfrac{\sin5x}{2x}\) &nbsp; <strong>b.</strong> \(\dfrac{\sin3x}{\sin2x}\) &nbsp; <strong>c.</strong> \(\dfrac{1-\cos2x}{x^2}\) &nbsp; <strong>d.</strong> \(\dfrac{\tan2x}{3x}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(\dfrac{\sin5x}{2x}=\dfrac52\times\dfrac{\sin5x}{5x}\), de limite \(\dfrac52\).</p>
+<p>b. \(\dfrac{\sin3x}{\sin2x}=\dfrac{\sin3x}{3x}\times\dfrac{2x}{\sin2x}\times\dfrac32\), de limite \(1\times1\times\dfrac32=\dfrac32\).</p>
+<p>c. \(\dfrac{1-\cos2x}{x^2}=4\times\dfrac{1-\cos2x}{(2x)^2}\), de limite \(4\times\dfrac12=2\).</p>
+<p>d. \(\dfrac{\tan2x}{3x}=\dfrac23\times\dfrac{\tan2x}{2x}\), de limite \(\dfrac23\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Calcule : <strong>a.</strong> \(\dlim_{x\to\pi}\dfrac{\sin x}{x-\pi}\) &nbsp; <strong>b.</strong> \(\dlim_{x\to\pi}\dfrac{1+\cos x}{(x-\pi)^2}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>On pose \(X=x-\pi\) : quand \(x\to\pi\), \(X\to0\). On a \(\sin(X+\pi)=-\sin X\) et \(\cos(X+\pi)=-\cos X\).</p>
+<p>a. \(\dfrac{\sin x}{x-\pi}=\dfrac{-\sin X}{X}\), de limite \(-1\).</p>
+<p>b. \(\dfrac{1+\cos x}{(x-\pi)^2}=\dfrac{1-\cos X}{X^2}\), de limite \(\dfrac12\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Calcule : <strong>a.</strong> \(\dlim_{x\to+\infty}\left(x^2+x\sin x\right)\) &nbsp; <strong>b.</strong> \(\dlim_{x\to+\infty}\dfrac{2x+\cos x}{x+1}\) &nbsp; <strong>c.</strong> \(\dlim_{x\to0}x\cos\dfrac1x\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. Pour \(x&gt;0\) : \(\sin x\geq-1\), donc \(x^2+x\sin x\geq x^2-x=x(x-1)\). Or \(x(x-1)\to+\infty\), donc la limite est \(+\infty\).</p>
+<p>b. Pour \(x&gt;0\) : \(\dfrac{2x-1}{x+1}\leq\dfrac{2x+\cos x}{x+1}\leq\dfrac{2x+1}{x+1}\). Les deux côtés tendent vers \(2\). D'après le théorème des gendarmes, la limite est \(2\).</p>
+<p>c. Pour \(x\neq0\) : \(\left|x\cos\dfrac1x\right|\leq|x|\) et \(|x|\to0\). Donc la limite est \(0\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Dans les trois cas, on n'a jamais calculé la limite du sinus ou du cosinus : on a seulement utilisé qu'ils sont entre \(-1\) et \(1\).</p></div></details></article>

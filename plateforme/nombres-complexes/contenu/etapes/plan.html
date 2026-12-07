@@ -1,0 +1,42 @@
+<p class="objectif">Passer d'un point ou d'un vecteur à son affixe, calculer un milieu, un barycentre, et prouver un alignement ou un parallélogramme avec les complexes.</p>
+
+<h3>Affixe d'un point, affixe d'un vecteur</h3>
+<p>Le plan est muni d'un repère orthonormé direct \((O\,;\vec u,\vec v)\). Au point \(M(a\,;b)\) on associe le complexe \(z_M=a+ib\) : c'est l'<strong>affixe</strong> de \(M\). L'axe des abscisses devient l'axe des réels, l'axe des ordonnées l'axe des imaginaires purs.</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li>Le vecteur \(\vect{AB}\) a pour affixe \(z_{\vect{AB}}=z_B-z_A\) (« arrivée moins départ »).</li>
+<li>Le milieu \(I\) de \([AB]\) a pour affixe \(z_I=\dfrac{z_A+z_B}{2}\).</li>
+<li>Le barycentre \(G\) de \((A,\alpha)\), \((B,\beta)\), \((C,\gamma)\), avec \(\alpha+\beta+\gamma\neq0\), a pour affixe \(z_G\)<wbr>\({}=\dfrac{\alpha z_A+\beta z_B+\gamma z_C}{\alpha+\beta+\gamma}\).</li>
+<li>\(\vect{AB}=\vect{DC}\) (\(ABCD\) parallélogramme) \(\iff z_B-z_A=z_C-z_D\).</li>
+</ul></div>
+<figure class="graphfig"><div class="graph" data-fig="vecteur" data-alt="Points A et B, vecteur AB et milieu I"></div><figcaption><span class="tag">À toi</span> Déplace le point \(B\). La flèche pointillée verte part de \(O\) : c'est le représentant de \(\vect{AB}\) d'origine \(O\), son extrémité a pour coordonnées les parties réelle et imaginaire de \(z_B-z_A\).</figcaption></figure>
+
+<div class="copie"><p class="lab">Sur la copie</p>
+<p>\(A\), \(B\), \(C\) ont pour coordonnées \((1\,;-3)\), \((4\,;5)\), \((-3\,;2)\). Donc \(z_A=1-3i\), \(z_B=4+5i\), \(z_C=-3+2i\).</p>
+<p>\(z_{\vect{AB}}\)<wbr>\({}=z_B-z_A\)<wbr>\({}=(4+5i)-(1-3i)\)<wbr>\({}=3+8i\).</p>
+<p>Milieu \(I\) de \([AB]\) : \(z_I\)<wbr>\({}=\dfrac{(1-3i)+(4+5i)}{2}\)<wbr>\({}=\dfrac52+i\).</p>
+<p>Barycentre \(G\) de \((A,1)\), \((B,2)\), \((C,3)\) : \(z_G\)<wbr>\({}=\dfrac{(1-3i)+2(4+5i)+3(-3+2i)}{6}\)<wbr>\({}=\dfrac{13i}{6}\).</p>
+</div>
+
+<h3>Prouver un alignement</h3>
+<p>\(A\), \(B\), \(C\) sont alignés quand \(\vect{AC}\) et \(\vect{AB}\) sont colinéaires, c'est-à-dire \(\vect{AC}=k\,\vect{AB}\) avec \(k\) <strong>réel</strong>. En affixes :</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Si \(A\neq B\) : \(A\), \(B\), \(C\) sont alignés \(\iff\dfrac{z_C-z_A}{z_B-z_A}\) est un <strong>réel</strong>.</p></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>Avec \(z_A=1+i\), \(z_B=3+2i\), \(z_C=7+4i\) : \(\dfrac{z_C-z_A}{z_B-z_A}\)<wbr>\({}=\dfrac{6+3i}{2+i}\)<wbr>\({}=\dfrac{3(2+i)}{2+i}\)<wbr>\({}=3\).</p>
+<p>Ce quotient est réel, donc \(A\), \(B\), \(C\) sont alignés. De plus \(\vect{AC}=3\,\vect{AB}\).</p></div>
+<p>Le même quotient \(\dfrac{z_C-z_A}{z_B-z_A}\) servira dans la partie 5 : quand il vaut \(i\), le triangle est rectangle isocèle ; quand il est imaginaire pur, il est rectangle. Ce quotient est l'outil principal de la géométrie avec les complexes.</p>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Écrire \(z_A-z_B\) pour l'affixe de \(\vect{AB}\). C'est toujours l'extrémité moins l'origine.</li>
+<li>Pour un parallélogramme \(ABCD\), l'ordre des lettres compte : c'est \(\vect{AB}=\vect{DC}\), pas \(\vect{AB}=\vect{CD}\).</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Soit \(A(2-i)\), \(B(1+3i)\), \(C(-2+i)\). <strong>a.</strong> Calcule l'affixe de \(\vect{AB}\) et du milieu \(K\) de \([BC]\). <strong>b.</strong> Détermine l'affixe du point \(D\) tel que \(ABCD\) soit un parallélogramme.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(z_{\vect{AB}}\)<wbr>\({}=z_B-z_A\)<wbr>\({}=(1+3i)-(2-i)\)<wbr>\({}=-1+4i\). \(z_K\)<wbr>\({}=\dfrac{(1+3i)+(-2+i)}{2}\)<wbr>\({}=-\dfrac12+2i\).</p>
+<p>b. \(ABCD\) est un parallélogramme \(\iff\vect{AB}\)<wbr>\({}=\vect{DC}\)<wbr>\({}\iff z_B-z_A\)<wbr>\({}=z_C-z_D\), donc \(z_D\)<wbr>\({}=z_C-z_B+z_A\)<wbr>\({}=(-2+i)-(1+3i)+(2-i)\)<wbr>\({}=-1-3i\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Les points \(A(1-i)\), \(B(2+i)\), \(C(4+5i)\) sont-ils alignés ? Et \(A\), \(B\), \(D(3+4i)\) ?</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\dfrac{z_C-z_A}{z_B-z_A}\)<wbr>\({}=\dfrac{3+6i}{1+2i}\)<wbr>\({}=\dfrac{3(1+2i)}{1+2i}\)<wbr>\({}=3\) est réel : \(A\), \(B\), \(C\) sont alignés.</p>
+<p>\(\dfrac{z_D-z_A}{z_B-z_A}\)<wbr>\({}=\dfrac{2+5i}{1+2i}\)<wbr>\({}=\dfrac{(2+5i)(1-2i)}{1+4}\)<wbr>\({}=\dfrac{2-4i+5i+10}{5}\)<wbr>\({}=\dfrac{12+i}{5}\) n'est pas réel : \(A\), \(B\), \(D\) ne sont pas alignés.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit \(A(1-3i)\), \(B(4+5i)\), \(C(-3+2i)\). On définit \(D\) et \(E\) par \(\vect{AD}\)<wbr>\({}=2\vect{AB}+\vect{AC}\) et \(3\vect{BE}=\vect{BC}\). Détermine \(z_D\) et \(z_E\), puis montre que \(A\), \(D\), \(E\) sont alignés.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(z_D-z_A\)<wbr>\({}=2(z_B-z_A)+(z_C-z_A)\)<wbr>\({}=2(3+8i)+(-4+5i)\)<wbr>\({}=2+21i\), donc \(z_D\)<wbr>\({}=(1-3i)+(2+21i)\)<wbr>\({}=3+18i\).</p>
+<p>\(3(z_E-z_B)\)<wbr>\({}=z_C-z_B\)<wbr>\({}=-7-3i\), donc \(z_E\)<wbr>\({}=z_B+\dfrac{-7-3i}{3}\)<wbr>\({}=\dfrac{5}{3}+4i\).</p>
+<p>\(z_D-z_A=2+21i\) et \(z_E-z_A\)<wbr>\({}=\dfrac23+7i\)<wbr>\({}=\dfrac13(2+21i)\). Donc \(\dfrac{z_D-z_A}{z_E-z_A}\)<wbr>\({}=3\) est réel : \(A\), \(D\), \(E\) sont alignés.</p></div></details></article>

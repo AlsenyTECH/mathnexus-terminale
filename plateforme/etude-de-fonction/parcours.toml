@@ -1,0 +1,17 @@
+# Parcours migré depuis la plateforme par « moteur importer » (lot 4) : le texte des étapes est dans
+# contenu/etapes/, tel qu'il était ; les clés ne doivent plus changer (cles.lock).
+[parcours]
+titre = "Étude de fonction"
+titre_long = "Étude de fonction"
+description = ""
+auteur = "MathNexus"
+slug = "etude-de-fonction"
+matiere = "Mathématiques"
+cycle = "lycee"
+theme = "Analyse"
+niveau = "Terminale"
+couverture_symbole = "f′(x)"
+couverture_couleur = "#12408f"
+
+[site]
+url = "https://alsenytech.github.io/mathnexus-terminale/"

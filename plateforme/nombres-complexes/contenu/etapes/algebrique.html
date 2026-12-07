@@ -1,0 +1,68 @@
+<p class="objectif">Savoir écrire un nombre complexe sous la forme \(a+ib\), identifier sa partie réelle et sa partie imaginaire, et calculer sans erreur.</p>
+
+<h3>Le nombre \(i\)</h3>
+<p>Aucun réel n'a un carré négatif. On crée donc un nouveau nombre, noté \(i\), dont le carré vaut \(-1\). Avec lui, on fabrique les <strong>nombres complexes</strong>.</p>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li>\(i^2=-1\).</li>
+<li>Tout nombre complexe \(z\) s'écrit de façon unique \(z=a+ib\), avec \(a\) et \(b\) <strong>réels</strong>. C'est la <strong>forme algébrique</strong> de \(z\).</li>
+<li>\(a\) est la <strong>partie réelle</strong> : \(\Re(z)=a\). \(b\) est la <strong>partie imaginaire</strong> : \(\Im(z)=b\). Attention, \(\Im(z)\) est le réel \(b\), pas \(ib\).</li>
+<li>Si \(b=0\), \(z\) est un <strong>réel</strong>. Si \(a=0\), \(z=ib\) est un <strong>imaginaire pur</strong>.</li>
+<li><strong>Égalité :</strong> \(a+ib=a'+ib'\) si et seulement si \(a=a'\) et \(b=b'\).</li>
+</ul></div>
+<p>Les règles de calcul sont celles des réels : on développe, on regroupe, et on remplace \(i^2\) par \(-1\) dès qu'il apparaît.</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>\((2+3i)(1-i)\)<wbr>\({}=2-2i+3i-3i^2\)<wbr>\({}=2+i-3\times(-1)\)<wbr>\({}=5+i\).</p>
+<p>Donc \(\Re\big((2+3i)(1-i)\big)\)<wbr>\({}=5\) et \(\Im\big((2+3i)(1-i)\big)\)<wbr>\({}=1\).</p></div>
+
+<h3>Les puissances de \(i\)</h3>
+<p>\(i^0=1\), \(i^1=i\), \(i^2=-1\), \(i^3=i^2\times i=-i\), \(i^4=(i^2)^2=1\). Puis tout recommence : les puissances de \(i\) reviennent tous les 4.</p>
+<figure class="graphfig"><div class="graph" data-fig="puissances" data-alt="Les points 1, i, −1, −i et la puissance i^n choisie"></div><figcaption><span class="tag">À toi</span> Augmente \(n\) d'un cran à la fois. Le point fait le tour des quatre valeurs \(1\), \(i\), \(-1\), \(-i\), toujours dans le même ordre.</figcaption></figure>
+<div class="retenir"><p class="lab">La méthode</p><p>Pour calculer \(i^n\), on fait la division euclidienne de \(n\) par 4 : \(n=4q+r\) avec \(r\in\{0,1,2,3\}\). Alors \(i^n\)<wbr>\({}=(i^4)^q\times i^r\)<wbr>\({}=i^r\).</p></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(2026=4\times506+2\), donc \(i^{2026}=i^2=-1\).</p></div>
+
+<h3>Les identités remarquables</h3>
+<p>Elles restent vraies. Deux résultats reviennent sans cesse, apprends-les :</p>
+\[(1+i)^2=1+2i+i^2=2i\]
+\[(a+ib)(a-ib)=a^2-(ib)^2=a^2+b^2\]
+<p>Le second dit qu'un complexe multiplié par « le même avec le signe opposé devant \(i\) » donne un <strong>réel positif</strong>. C'est la clé de l'étape suivante.</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>\((1+i)^4\)<wbr>\({}=\big((1+i)^2\big)^2\)<wbr>\({}=(2i)^2\)<wbr>\({}=4i^2\)<wbr>\({}=-4\), puis \((1+i)^8=(-4)^2=16\).</p></div>
+
+<h3>Avec une inconnue : poser \(z=x+iy\)</h3>
+<p>Beaucoup de questions de bac commencent par « on pose \(z=x+iy\), avec \(x\) et \(y\) réels ». On remplace alors \(z\) par \(x+iy\), on développe, et on range le résultat en deux paquets : ce qui ne contient pas \(i\) (la partie réelle) et ce qui est multiplié par \(i\) (la partie imaginaire).</p>
+<div class="retenir"><p class="lab">La méthode</p><ol class="methode">
+<li>J'écris chaque facteur sous la forme (réel) \(+\,i\,\)(réel).</li>
+<li>Je développe avec la double distributivité, et je remplace \(i^2\) par \(-1\).</li>
+<li>Je regroupe : partie réelle d'un côté, partie imaginaire de l'autre.</li>
+</ol></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>Premier exemple : \(z^2\)<wbr>\({}=(x+iy)^2\)<wbr>\({}=x^2+2ixy+i^2y^2\)<wbr>\({}=(x^2-y^2)+i\,(2xy)\).</p>
+<p>Donc \(\Re(z^2)=x^2-y^2\) et \(\Im(z^2)=2xy\).</p></div>
+<div class="copie"><p class="lab">Sur la copie</p><p>Deuxième exemple : soit \(Z=(z-1)(z+i)\).</p>
+<p>1. \(z-1=(x-1)+iy\) et \(z+i=x+i(y+1)\).</p>
+<p>2. \(Z\)<wbr>\({}=(x-1)x+i(x-1)(y+1)+ixy+i^2y(y+1)\).</p>
+<p>3. Sans \(i\) : \((x-1)x-y(y+1)\)<wbr>\({}=x^2-x-y^2-y\). Devant \(i\) : \((x-1)(y+1)+xy=2xy+x-y-1\).</p>
+<p><u>\(\Re(Z)=x^2-x-y^2-y\) et \(\Im(Z)=2xy+x-y-1\).</u></p></div>
+<p>Contrôle rapide : pour \(z=0\) (\(x=y=0\)), \(Z=(-1)\times i=-i\). Les formules donnent \(\Re(Z)=0\) et \(\Im(Z)=-1\). ✔ Tester une valeur simple permet de repérer une erreur de signe.</p>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Oublier de remplacer \(i^2\) par \(-1\). Une réponse qui contient encore \(i^2\) n'est pas sous forme algébrique.</li>
+<li>Écrire \(\Im(z)=3i\) au lieu de \(\Im(z)=3\).</li>
+<li>Utiliser l'égalité \(a+ib\)<wbr>\({}=a'+ib'\Rightarrow a\)<wbr>\({}=a'\) sans vérifier que \(a\), \(b\), \(a'\), \(b'\) sont réels.</li>
+<li>Comparer deux complexes avec \(&lt;\) ou \(&gt;\) : un complexe non réel n'a pas de signe, et on ne range pas les complexes.</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Écris sous forme algébrique : <strong>a.</strong> \((3-2i)(4+i)\) &nbsp; <strong>b.</strong> \((2-i)^2\) &nbsp; <strong>c.</strong> \((1+i)^3\) &nbsp; <strong>d.</strong> \(i^{2027}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \((3-2i)(4+i)\)<wbr>\({}=12+3i-8i-2i^2\)<wbr>\({}=12-5i+2\)<wbr>\({}=14-5i\).</p>
+<p>b. \((2-i)^2\)<wbr>\({}=4-4i+i^2\)<wbr>\({}=4-4i-1\)<wbr>\({}=3-4i\).</p>
+<p>c. \((1+i)^3\)<wbr>\({}=(1+i)^2(1+i)\)<wbr>\({}=2i(1+i)\)<wbr>\({}=2i+2i^2\)<wbr>\({}=-2+2i\).</p>
+<p>d. \(2027=4\times506+3\), donc \(i^{2027}=i^3=-i\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Détermine les réels \(x\) et \(y\) tels que \((x+2y)+i(x-y)=5+2i\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(x\) et \(y\) sont réels, donc \(x+2y\) et \(x-y\) sont réels. Par identification des parties réelles et imaginaires :</p>
+\[\begin{cases}x+2y=5\\x-y=2\end{cases}\]
+<p>En soustrayant : \(3y=3\), donc \(y=1\), puis \(x=2+y=3\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Écris toujours la phrase « \(x\) et \(y\) sont réels » avant d'identifier : c'est elle qui justifie le système.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit \(z=x+iy\) avec \(x\) et \(y\) réels. Donne la partie réelle et la partie imaginaire de \(Z=(z+2)(2z-i)\) en fonction de \(x\) et \(y\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(z+2=(x+2)+iy\) et \(2z-i=2x+i(2y-1)\). On développe :</p>
+\[Z=(x+2)\,2x+i(x+2)(2y-1)+2ixy+i^2\,y(2y-1)\]
+<p>On regroupe ce qui ne contient pas \(i\), puis ce qui est en facteur de \(i\) :</p>
+<p>\(\Re(Z)\)<wbr>\({}=2x(x+2)-y(2y-1)\)<wbr>\({}=2x^2+4x-2y^2+y\).</p>
+<p>\(\Im(Z)\)<wbr>\({}=(x+2)(2y-1)+2xy\)<wbr>\({}=4xy-x+4y-2\).</p></div></details></article>

@@ -1,0 +1,45 @@
+<p class="objectif">Connaître les limites de référence et savoir conclure tout de suite quand il n'y a pas d'indétermination.</p>
+
+<h3>Les limites de référence</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li>\(\dlim_{x\to+\infty}x^n=+\infty\). En \(-\infty\) : \(+\infty\) si \(n\) est pair, \(-\infty\) si \(n\) est impair.</li>
+<li>\(\dlim_{x\to\pm\infty}\dfrac{1}{x^n}=0\) &nbsp;et&nbsp; \(\dlim_{x\to+\infty}\sqrt{x}=+\infty\).</li>
+<li>\(\dlim_{x\to0^+}\dfrac1x=+\infty\) &nbsp;et&nbsp; \(\dlim_{x\to0^-}\dfrac1x=-\infty\).</li>
+</ul></div>
+
+<h3>Polynômes et fonctions rationnelles, à l'infini</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><ul>
+<li>À l'infini, un <strong>polynôme</strong> a la même limite que son terme de plus haut degré.</li>
+<li>À l'infini, une <strong>fonction rationnelle</strong> a la même limite que le quotient des termes de plus haut degré.</li>
+</ul></div>
+\[\lim_{x\to-\infty}(-3x^3+2x+1)=\lim_{x\to-\infty}(-3x^3)=+\infty\qquad\lim_{x\to+\infty}\frac{2x^2-x}{x^2+1}=\lim_{x\to+\infty}\frac{2x^2}{x^2}=2\]
+<div class="prof"><p class="lab">Piège</p><p>Cette règle ne marche qu'<strong>en \(+\infty\) et en \(-\infty\)</strong>. En un réel, on remplace d'abord \(x\) par sa valeur.</p></div>
+
+<h3>La forme « un nombre non nul sur zéro »</h3>
+<p>Quand le numérateur tend vers un réel \(a\neq0\) et le dénominateur vers \(0\), la limite est <strong>infinie</strong>. Pour savoir si c'est \(+\infty\) ou \(-\infty\), il faut le <strong>signe du dénominateur</strong>, et on sépare la gauche et la droite.</p>
+<p>Avec \(f(x)=\dfrac{2x-1}{x-3}\) en \(3\) :</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>\(\dlim_{x\to3}(2x-1)=5\) et \(\dlim_{x\to3}(x-3)=0\).</p>
+<p>Si \(x&lt;3\), alors \(x-3&lt;0\) : \(\dlim_{x\to3^-}f(x)=\dfrac{5}{0^-}=-\infty\).</p>
+<p>Si \(x&gt;3\), alors \(x-3&gt;0\) : \(\dlim_{x\to3^+}f(x)=\dfrac{5}{0^+}=+\infty\).</p></div>
+<figure class="graphfig"><div class="graph" data-fig="limite-infinie" data-alt="Courbe de (2x-1)/(x-3) près de la valeur interdite 3"></div><figcaption><span class="tag">À toi</span> Rapproche \(x\) de \(3\), d'un côté puis de l'autre. À gauche \(f(x)\) plonge vers \(-\infty\), à droite elle monte vers \(+\infty\).</figcaption></figure>
+
+<h3>Les quatre formes indéterminées</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>On ne peut pas conclure directement devant :</p>
+\[+\infty-\infty\qquad 0\times\infty\qquad\frac{\infty}{\infty}\qquad\frac00\]
+<p>Il faut alors <strong>transformer l'écriture</strong> : factoriser, simplifier, utiliser la quantité conjuguée. Ce sont les étapes suivantes.</p></div>
+<p>Tout le reste se calcule avec les règles habituelles : par exemple \(+\infty+\infty=+\infty\), \(\dfrac{a}{\infty}=0\), et pour une racine, si \(u(x)\to\ell\geq0\) alors \(\sqrt{u(x)}\to\sqrt{\ell}\), et si \(u(x)\to+\infty\) alors \(\sqrt{u(x)}\to+\infty\).</p>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Calcule :</p><p><strong>a.</strong> les limites de \(-2x^3+5x^2-1\) en \(+\infty\) et en \(-\infty\) ; &nbsp; <strong>b.</strong> \(\dlim_{x\to+\infty}\dfrac{3x^2-1}{x^2+x+1}\) ; &nbsp; <strong>c.</strong> \(\dlim_{x\to-\infty}\dfrac{x^3+1}{x^2-4}\) ; &nbsp; <strong>d.</strong> \(\dlim_{x\to+\infty}\dfrac{2x+1}{x^2+3}\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(\dlim_{x\to+\infty}(-2x^3)=-\infty\) et \(\dlim_{x\to-\infty}(-2x^3)=+\infty\).</p>
+<p>b. \(\dlim_{x\to+\infty}\dfrac{3x^2}{x^2}=3\).</p>
+<p>c. \(\dlim_{x\to-\infty}\dfrac{x^3}{x^2}=\dlim_{x\to-\infty}x=-\infty\).</p>
+<p>d. \(\dlim_{x\to+\infty}\dfrac{2x}{x^2}=\dlim_{x\to+\infty}\dfrac2x=0\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Étudie la limite de \(f(x)=\dfrac{x-5}{(x+1)^2}\) en \(-1\), puis celle de \(g(x)=\dfrac{x+2}{x^2-1}\) en \(1\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(f\) : le numérateur tend vers \(-6\). Le dénominateur \((x+1)^2\) tend vers \(0\) en restant positif, des deux côtés. Donc \(\dlim_{x\to-1}f(x)=\dfrac{-6}{0^+}=-\infty\).</p>
+<p>\(g\) : le numérateur tend vers \(3\). \(x^2-1=(x-1)(x+1)\) est négatif entre \(-1\) et \(1\), positif après \(1\).</p>
+<p>\(\dlim_{x\to1^-}g(x)=\dfrac{3}{0^-}=-\infty\) et \(\dlim_{x\to1^+}g(x)=\dfrac{3}{0^+}=+\infty\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Un carré au dénominateur donne la même limite des deux côtés.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Soit \(f(x)=\sqrt{\dfrac{4x+1}{x-1}}\). Calcule la limite de \(f\) en \(+\infty\), puis en \(1\) à droite.</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>En \(+\infty\) : \(\dlim_{x\to+\infty}\dfrac{4x+1}{x-1}=\dlim_{x\to+\infty}\dfrac{4x}{x}=4\), donc \(\dlim_{x\to+\infty}f(x)=\sqrt4=2\).</p>
+<p>En \(1^+\) : \(4x+1\to5\) et \(x-1\to0^+\), donc \(\dfrac{4x+1}{x-1}\to+\infty\) et \(\dlim_{x\to1^+}f(x)=+\infty\).</p></div></details></article>

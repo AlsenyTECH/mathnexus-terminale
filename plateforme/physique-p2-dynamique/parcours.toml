@@ -1,0 +1,17 @@
+# Parcours migré depuis la plateforme par « moteur importer » (lot 4) : le texte des étapes est dans
+# contenu/etapes/, tel qu'il était ; les clés ne doivent plus changer (cles.lock).
+[parcours]
+titre = "Physique P2 — Dynamique"
+titre_long = "Physique P2 — Dynamique"
+description = ""
+auteur = "MathNexus"
+slug = "physique-p2-dynamique"
+matiere = "Sciences physiques"
+cycle = "lycee"
+theme = "Mécanique"
+niveau = "Terminale"
+couverture_symbole = "ΣF = ma"
+couverture_couleur = "#9c4609"
+
+[site]
+url = "https://alsenytech.github.io/mathnexus-terminale/"

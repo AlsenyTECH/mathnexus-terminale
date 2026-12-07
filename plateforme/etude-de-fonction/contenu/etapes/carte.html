@@ -1,0 +1,47 @@
+<p class="objectif">Savoir comment un problème d'étude de fonction est construit, pour reconnaître chaque question dès la lecture du sujet.</p>
+
+<h3>Un problème a presque toujours trois parties</h3>
+<p>Les questions arrivent toujours dans le même ordre. Quand tu connais cet ordre, tu sais à l'avance ce qu'on va te demander et quel outil sortir.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Partie</th><th>Ce qu'on te demande</th><th>Ce qu'il faut savoir faire</th></tr></thead>
+<tbody>
+<tr><td><strong>A. La fonction auxiliaire \(g\)</strong></td><td>Étudier une fonction simple \(g\) (souvent un polynôme), montrer que \(g(x)=0\) a une unique solution \(\alpha\), donner le signe de \(g(x)\).</td><td>Limites, dérivée, tableau de variation, théorème de la bijection, encadrement de \(\alpha\).</td></tr>
+<tr><td><strong>B. La fonction \(f\)</strong></td><td>
+1. Domaine de définition \(D_f\).<br>
+2. Limites aux bornes de \(D_f\).<br>
+3. Asymptotes et branches infinies.<br>
+4. Continuité et dérivabilité en un point, avec l'interprétation graphique.<br>
+5. Calcul de \(f'(x)\), souvent en fonction de \(g(x)\).<br>
+6. Signe de \(f'(x)\) et tableau de variation.<br>
+7. Tangentes, points particuliers, tracé de la courbe.</td><td>Tout le parcours, dans cet ordre.</td></tr>
+<tr><td><strong>C. La réciproque</strong></td><td>Une restriction \(h\) de \(f\) à un intervalle : montrer que \(h\) est une bijection, étudier \(h^{-1}\), calculer \((h^{-1})'\) en un point, tracer la courbe de \(h^{-1}\).</td><td>Théorème de la bijection, dérivée de la réciproque, symétrie par rapport à la droite \(y=x\).</td></tr>
+</tbody>
+</table></div>
+
+<h3>Pourquoi la partie A existe</h3>
+<p>La dérivée de \(f\) est souvent compliquée : son signe dépend d'une expression qu'on ne sait pas étudier directement. Le sujet te fait donc étudier cette expression <strong>avant</strong>, sous le nom de \(g\). Plus loin, tu trouveras par exemple \(f'(x)=\dfrac{x\,g(x)}{(x^2+1)^2}\), et le signe de \(g\) trouvé en partie A te donnera le signe de \(f'\).</p>
+
+<div class="retenir"><p class="lab">À retenir</p><ul>
+<li>Chaque question utilise les précédentes. L'expression « <strong>en déduire</strong> » veut dire : utilise le résultat que tu viens de trouver.</li>
+<li>Après chaque limite et chaque calcul de dérivabilité, on attend une <strong>phrase d'interprétation</strong> : asymptote, branche parabolique, tangente, demi-tangente.</li>
+<li>Si tu n'arrives pas à démontrer un résultat donné par l'énoncé, <strong>admets-le</strong> et continue : tu peux l'utiliser dans les questions suivantes.</li>
+</ul></div>
+
+<h3>Les limites aux bornes, puis leur interprétation</h3>
+<p>Dans la partie 1 du parcours, tu apprends les trois premières questions de la partie B : le domaine, les limites aux bornes, puis ce que chaque limite veut dire pour la courbe.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Ce que tu trouves</th><th>Ce que tu écris</th></tr></thead>
+<tbody>
+<tr><td>\(\dlim_{x\to a}f(x)=\pm\infty\)</td><td>La droite d'équation \(x=a\) est asymptote verticale à \(\Cf\).</td></tr>
+<tr><td>\(\dlim_{x\to\pm\infty}f(x)=b\)</td><td>La droite d'équation \(y=b\) est asymptote horizontale à \(\Cf\).</td></tr>
+<tr><td>\(\dlim_{x\to\pm\infty}\big[f(x)-(ax+b)\big]=0\)</td><td>La droite d'équation \(y=ax+b\) est asymptote oblique à \(\Cf\).</td></tr>
+<tr><td>\(\dlim_{x\to\pm\infty}f(x)=\pm\infty\), sans asymptote</td><td>\(\Cf\) admet une branche parabolique : on étudie \(\dfrac{f(x)}{x}\).</td></tr>
+</tbody>
+</table></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Un sujet commence par : « Soit \(g(x)=x^3+3x+2\). Étudier les variations de \(g\). Montrer que l'équation \(g(x)=0\) admet une unique solution \(\alpha\). En déduire le signe de \(g(x)\). » Plus loin on lit : « Montrer que \(f'(x)=\dfrac{x\,g(x)}{(x^2+1)^2}\). »</p><p>À quoi sert la première partie ?</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(g\) est la fonction auxiliaire. Le signe de \(f'(x)\) dépend du signe de \(x\) et du signe de \(g(x)\), car \((x^2+1)^2>0\).</p><p>La partie A donne le signe de \(g(x)\) : on s'en sert pour dresser le tableau de variation de \(f\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Range ces questions dans l'ordre où elles apparaissent dans un problème :</p><p><strong>a.</strong> Dresser le tableau de variation de \(f\). <strong>b.</strong> Déterminer \(D_f\). <strong>c.</strong> Calculer \((h^{-1})'(2)\). <strong>d.</strong> Étudier les branches infinies de \(\Cf\). <strong>e.</strong> Calculer les limites aux bornes de \(D_f\). <strong>f.</strong> Étudier la dérivabilité de \(f\) en \(0\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>b, e, d, f, a, c.</p><p>Le domaine, puis les limites, puis leur interprétation. Ensuite la dérivabilité, les variations, et enfin la réciproque.</p></div></details></article>

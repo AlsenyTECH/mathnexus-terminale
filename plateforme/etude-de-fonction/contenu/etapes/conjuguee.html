@@ -1,0 +1,45 @@
+<p class="objectif">Savoir lever une indétermination quand il y a une racine carrée, en un point et à l'infini.</p>
+
+<h3>L'idée</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p>\[\left(\sqrt{A}-B\right)\left(\sqrt{A}+B\right)=A-B^2\]
+<p>\(\sqrt A+B\) est la <strong>quantité conjuguée</strong> de \(\sqrt A-B\). On multiplie en haut et en bas par elle : la racine disparaît là où elle gênait.</p></div>
+
+<h3>En un point : forme \(\frac00\) avec une racine</h3>
+<p>Calculons \(\dlim_{x\to-1}\dfrac{\sqrt{x+5}-2}{x+1}\). En \(-1\) : \(\sqrt4-2=0\) et \(-1+1=0\).</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>Pour \(x\neq-1\) :</p>
+\[\frac{\sqrt{x+5}-2}{x+1}=\frac{(x+5)-4}{(x+1)\left(\sqrt{x+5}+2\right)}=\frac{x+1}{(x+1)\left(\sqrt{x+5}+2\right)}=\frac{1}{\sqrt{x+5}+2}\]
+<p>Donc la limite vaut \(\dfrac{1}{2+2}=\dfrac14\).</p></div>
+
+<h3>À l'infini : forme \(+\infty-\infty\)</h3>
+<p>Calculons \(\dlim_{x\to+\infty}\left(\sqrt{x^2+x}-x\right)\).</p>
+<div class="copie"><p class="lab">Sur la copie</p>\[\sqrt{x^2+x}-x=\frac{(x^2+x)-x^2}{\sqrt{x^2+x}+x}=\frac{x}{\sqrt{x^2+x}+x}\]
+<p>Pour \(x&gt;0\) : \(\sqrt{x^2+x}=\sqrt{x^2\left(1+\frac1x\right)}=x\sqrt{1+\frac1x}\). Donc</p>
+\[\sqrt{x^2+x}-x=\frac{x}{x\left(\sqrt{1+\frac1x}+1\right)}=\frac{1}{\sqrt{1+\frac1x}+1}\]
+<p>Donc la limite vaut \(\dfrac{1}{1+1}=\dfrac12\).</p></div>
+<figure class="graphfig"><div class="graph" data-fig="conjuguee" data-alt="Courbe de racine de x²+x moins x qui se rapproche de 1/2"></div><figcaption><span class="tag">À toi</span> Fais grandir \(x\) jusqu'à \(1000\). La différence \(\sqrt{x^2+x}-x\) ne part pas vers l'infini : elle se rapproche de \(\frac12\).</figcaption></figure>
+
+<h3>Le piège de \(\sqrt{x^2}\)</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>\(\sqrt{x^2}=|x|\). Donc \(\sqrt{x^2}=x\) si \(x&gt;0\), mais <strong>\(\sqrt{x^2}=-x\) si \(x&lt;0\)</strong>.</p></div>
+<p>En \(-\infty\), on sort donc \(-x\) de la racine. Calculons \(\dlim_{x\to-\infty}\left(\sqrt{x^2+x}+x\right)\) (forme \(+\infty-\infty\)) :</p>
+<div class="copie"><p class="lab">Sur la copie</p>\[\sqrt{x^2+x}+x=\frac{(x^2+x)-x^2}{\sqrt{x^2+x}-x}=\frac{x}{\sqrt{x^2+x}-x}\]
+<p>Pour \(x&lt;0\) : \(\sqrt{x^2+x}=-x\sqrt{1+\frac1x}\). Donc</p>
+\[\sqrt{x^2+x}+x=\frac{x}{-x\left(\sqrt{1+\frac1x}+1\right)}=\frac{-1}{\sqrt{1+\frac1x}+1}\]
+<p>Donc la limite vaut \(-\dfrac12\).</p></div>
+<div class="prof"><p class="lab">Quand ne pas utiliser la conjuguée</p><p>La conjuguée sert quand les deux termes dominants <strong>se compensent</strong>, comme \(\sqrt{x^2+x}\) et \(x\). Pour \(\sqrt{x^2+1}-2x\) en \(+\infty\), ils ne se compensent pas : on factorise simplement par \(x\).</p>
+<p>\(\sqrt{x^2+1}-2x=x\left(\sqrt{1+\frac1{x^2}}-2\right)\), qui tend vers \(+\infty\times(-1)=-\infty\).</p></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Calcule : <strong>a.</strong> \(\dlim_{x\to2}\dfrac{\sqrt{x+7}-3}{x-2}\) &nbsp; <strong>b.</strong> \(\dlim_{x\to4}\dfrac{\sqrt{2x+1}-3}{x-4}\) &nbsp; <strong>c.</strong> \(\dlim_{x\to1}\dfrac{x-1}{\sqrt{x+3}-2}\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(\dfrac{\sqrt{x+7}-3}{x-2}=\dfrac{x+7-9}{(x-2)(\sqrt{x+7}+3)}=\dfrac{1}{\sqrt{x+7}+3}\), de limite \(\dfrac16\).</p>
+<p>b. \(\dfrac{\sqrt{2x+1}-3}{x-4}=\dfrac{2x+1-9}{(x-4)(\sqrt{2x+1}+3)}=\dfrac{2(x-4)}{(x-4)(\sqrt{2x+1}+3)}=\dfrac{2}{\sqrt{2x+1}+3}\), de limite \(\dfrac26=\dfrac13\).</p>
+<p>c. \(\dfrac{x-1}{\sqrt{x+3}-2}=\dfrac{(x-1)(\sqrt{x+3}+2)}{x+3-4}=\sqrt{x+3}+2\), de limite \(4\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Dans le c., la racine est en bas : on multiplie quand même par la conjuguée du terme qui contient la racine.</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Calcule en \(+\infty\) : <strong>a.</strong> \(\sqrt{x^2+2x}-x\) &nbsp; <strong>b.</strong> \(\sqrt{x^2+1}-2x\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(\sqrt{x^2+2x}-x=\dfrac{2x}{\sqrt{x^2+2x}+x}=\dfrac{2x}{x\left(\sqrt{1+\frac2x}+1\right)}=\dfrac{2}{\sqrt{1+\frac2x}+1}\), de limite \(\dfrac22=1\).</p>
+<p>b. Les termes dominants ne se compensent pas. \(\sqrt{x^2+1}-2x=x\left(\sqrt{1+\frac{1}{x^2}}-2\right)\).</p>
+<p>La parenthèse tend vers \(1-2=-1\), donc la limite est \(-\infty\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Calcule \(\dlim_{x\to-\infty}\left(\sqrt{x^2+3x}+x\right)\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>Forme \(+\infty-\infty\). \(\sqrt{x^2+3x}+x=\dfrac{(x^2+3x)-x^2}{\sqrt{x^2+3x}-x}=\dfrac{3x}{\sqrt{x^2+3x}-x}\).</p>
+<p>Pour \(x&lt;0\) : \(\sqrt{x^2+3x}=-x\sqrt{1+\frac3x}\), donc le quotient vaut \(\dfrac{3x}{-x\left(\sqrt{1+\frac3x}+1\right)}=\dfrac{-3}{\sqrt{1+\frac3x}+1}\).</p>
+<p>Donc la limite est \(-\dfrac32\).</p></div>
+<div class="prof"><p class="lab">Remarque</p><p>Si tu trouves \(+\frac32\), tu as oublié que \(\sqrt{x^2}=-x\) quand \(x\) est négatif.</p></div></details></article>

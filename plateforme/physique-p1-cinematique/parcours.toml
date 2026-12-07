@@ -1,0 +1,17 @@
+# Parcours migré depuis la plateforme par « moteur importer » (lot 4) : le texte des étapes est dans
+# contenu/etapes/, tel qu'il était ; les clés ne doivent plus changer (cles.lock).
+[parcours]
+titre = "Physique P1 — Cinématique"
+titre_long = "Physique P1 — Cinématique"
+description = ""
+auteur = "MathNexus"
+slug = "physique-p1-cinematique"
+matiere = "Sciences physiques"
+cycle = "lycee"
+theme = "Mécanique"
+niveau = "Terminale"
+couverture_symbole = "v = dx/dt"
+couverture_couleur = "#b4530c"
+
+[site]
+url = "https://alsenytech.github.io/mathnexus-terminale/"

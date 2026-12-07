@@ -1,0 +1,48 @@
+<p class="objectif">Résoudre dans \(\C\) toute équation \(az^2+bz+c=0\), que ses coefficients soient réels ou complexes.</p>
+
+<h3>La formule</h3>
+<div class="retenir"><p class="lab">À connaître par cœur</p><p>Soit \(az^2+bz+c=0\) avec \(a\neq0\), et \(\Delta=b^2-4ac\).</p><ul>
+<li>Si \(\Delta=0\) : une solution double \(z_0=-\dfrac{b}{2a}\).</li>
+<li>Si \(\Delta\neq0\) : on cherche \(\delta\), une racine carrée de \(\Delta\) (\(\delta^2=\Delta\)). Les deux solutions sont</li>
+</ul>
+\[z_1=\frac{-b-\delta}{2a}\qquad z_2=\frac{-b+\delta}{2a}\]
+</div>
+<p>C'est la même formule qu'en Première. La seule différence : on ne cherche plus \(\sqrt\Delta\), on cherche <strong>une racine carrée</strong> \(\delta\) de \(\Delta\), avec l'étape précédente.</p>
+
+<h3>Coefficients réels et \(\Delta&lt;0\)</h3>
+<p>Si \(\Delta=-k\) avec \(k&gt;0\), on prend \(\delta=i\sqrt k\). Les solutions sont alors <strong>conjuguées</strong>.</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>Résolution de \(z^2-2z+4=0\). \(\Delta\)<wbr>\({}=(-2)^2-4\times1\times4\)<wbr>\({}=-12\)<wbr>\({}=(2i\sqrt3)^2\).</p>
+<p>\(z_1\)<wbr>\({}=\dfrac{2-2i\sqrt3}{2}\)<wbr>\({}=1-i\sqrt3\) et \(z_2\)<wbr>\({}=\dfrac{2+2i\sqrt3}{2}\)<wbr>\({}=1+i\sqrt3\).</p>
+<p><u>\(S\)<wbr>\({}=\{1-i\sqrt3\,;\,1+i\sqrt3\}\).</u></p></div>
+<figure class="graphfig"><div class="graph" data-fig="second-degre" data-alt="Solutions de z² − 2z + c = 0 dans le plan complexe"></div><figcaption><span class="tag">À toi</span> Fais varier \(c\). Tant que \(\Delta&gt;0\), les deux solutions sont sur l'axe des réels. Quand \(\Delta\) devient négatif, elles quittent l'axe et restent symétriques par rapport à lui : elles sont conjuguées.</figcaption></figure>
+<div class="retenir"><p class="lab">À retenir</p><p>Si les coefficients \(a\), \(b\), \(c\) sont <strong>réels</strong> et \(\Delta&lt;0\), les deux solutions sont conjuguées : \(z_2=\bar z_1\). Cela permet de vérifier son résultat d'un coup d'œil.</p></div>
+
+<h3>Coefficients complexes</h3>
+<p>\(\Delta\) est alors un complexe quelconque : on cherche \(\delta\) avec le système.</p>
+<div class="copie"><p class="lab">Sur la copie</p><p>Résolution de \(z^2-(3+4i)z-1+5i=0\).</p>
+<p>\(\Delta\)<wbr>\({}=(3+4i)^2-4(-1+5i)\)<wbr>\({}=9+24i-16+4-20i\)<wbr>\({}=-3+4i\).</p>
+<p>On cherche \(\delta=x+iy\) tel que \(\delta^2=-3+4i\) : \(x^2+y^2=5\), \(x^2-y^2=-3\), \(2xy=4\). Donc \(x^2=1\), \(y^2=4\), même signe : \(\delta=1+2i\).</p>
+<p>\(z_1\)<wbr>\({}=\dfrac{3+4i-(1+2i)}{2}\)<wbr>\({}=\dfrac{2+2i}{2}\)<wbr>\({}=1+i\) et \(z_2\)<wbr>\({}=\dfrac{3+4i+(1+2i)}{2}\)<wbr>\({}=\dfrac{4+6i}{2}\)<wbr>\({}=2+3i\).</p>
+<p><u>\(S=\{1+i\,;\,2+3i\}\).</u></p></div>
+<div class="prof"><p class="lab">Le réflexe qui sauve</p><p>Vérifie avec la somme et le produit : pour \(z^2+bz+c=0\), on a \(z_1+z_2=-b\) et \(z_1z_2=c\). Ici \((1+i)+(2+3i)=3+4i\) et \((1+i)(2+3i)\)<wbr>\({}=2+3i+2i-3\)<wbr>\({}=-1+5i\). Les deux égalités sont vraies : les solutions sont justes.</p></div>
+
+<div class="prof"><p class="lab">Ce qui coûte des points</p><ul>
+<li>Écrire « \(\Delta&lt;0\) » quand \(\Delta\) n'est pas réel. Un complexe non réel n'a pas de signe.</li>
+<li>Dire « pas de solution » quand \(\Delta&lt;0\) : dans \(\C\), il y a toujours des solutions.</li>
+<li>Oublier de diviser <strong>toute</strong> l'expression \(-b\pm\delta\) par \(2a\).</li>
+</ul></div>
+
+<h3 class="exos-h">Vérifie que tu as compris</h3>
+<article class="exo"><p class="exo-n">Exercice 1</p><div class="exo-q"><p>Résous dans \(\C\) : <strong>a.</strong> \(z^2+2z+2=0\) &nbsp; <strong>b.</strong> \(z^2+z+1=0\) &nbsp; <strong>c.</strong> \(2z^2-2z+5=0\)</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>a. \(\Delta=4-8=-4=(2i)^2\). \(z=\dfrac{-2\pm2i}{2}\) : \(S=\{-1-i\,;-1+i\}\).</p>
+<p>b. \(\Delta\)<wbr>\({}=1-4\)<wbr>\({}=-3\)<wbr>\({}=(i\sqrt3)^2\). \(S\)<wbr>\({}=\left\{-\dfrac12-\dfrac{\sqrt3}{2}i\,;-\dfrac12+\dfrac{\sqrt3}{2}i\right\}\).</p>
+<p>c. \(\Delta=4-40=-36=(6i)^2\). \(z=\dfrac{2\pm6i}{4}\) : \(S\)<wbr>\({}=\left\{\dfrac12-\dfrac32i\,;\dfrac12+\dfrac32i\right\}\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 2</p><div class="exo-q"><p>Résous dans \(\C\) l'équation \(z^2-(5+i)z+8+i=0\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\Delta\)<wbr>\({}=(5+i)^2-4(8+i)\)<wbr>\({}=25+10i-1-32-4i\)<wbr>\({}=-8+6i\).</p>
+<p>\(\delta=x+iy\) avec \(\delta^2=-8+6i\) : \(x^2+y^2=\sqrt{64+36}=10\), \(x^2-y^2=-8\), \(2xy=6\). Donc \(x^2=1\), \(y^2=9\), même signe : \(\delta=1+3i\).</p>
+<p>\(z_1\)<wbr>\({}=\dfrac{5+i-(1+3i)}{2}\)<wbr>\({}=2-i\) et \(z_2\)<wbr>\({}=\dfrac{5+i+(1+3i)}{2}\)<wbr>\({}=3+2i\).</p>
+<p>Vérification : \((2-i)+(3+2i)=5+i\) et \((2-i)(3+2i)\)<wbr>\({}=6+4i-3i+2\)<wbr>\({}=8+i\).</p></div></details></article>
+<article class="exo"><p class="exo-n">Exercice 3</p><div class="exo-q"><p>Résous dans \(\C\) l'équation \(z^2-(1+3i)z-4+3i=0\).</p></div>
+<details class="tex2jax_ignore"><summary>Voir la correction</summary><div class="copie"><p class="lab">Correction</p><p>\(\Delta\)<wbr>\({}=(1+3i)^2-4(-4+3i)\)<wbr>\({}=1+6i-9+16-12i\)<wbr>\({}=8-6i\).</p>
+<p>\(\delta^2=8-6i\) : \(x^2+y^2=10\), \(x^2-y^2=8\), \(2xy=-6\). Donc \(x^2=9\), \(y^2=1\), signes contraires : \(\delta=3-i\).</p>
+<p>\(z_1\)<wbr>\({}=\dfrac{1+3i-(3-i)}{2}\)<wbr>\({}=\dfrac{-2+4i}{2}\)<wbr>\({}=-1+2i\) et \(z_2\)<wbr>\({}=\dfrac{1+3i+(3-i)}{2}\)<wbr>\({}=\dfrac{4+2i}{2}\)<wbr>\({}=2+i\).</p></div></details></article>
