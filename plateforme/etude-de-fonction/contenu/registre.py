@@ -7,7 +7,7 @@ from moteur.registre import Etape as E, Partie
 PARTIES = [
     Partie(1, 'Bienvenue', "Le plan du parcours et la façon de le travailler.", [
         E('accueil', 'Le problème du bac, tu vas le maîtriser', 5, "Découvrir le sujet fil rouge et la façon d'avancer.",
-          statut="brouillon", acces='public'),
+          statut="publie", acces='public'),
     ], cle='introduction'),
 
     Partie(2, 'Domaine et limites', "Domaine de définition, limites aux bornes, asymptotes et branches infinies.", [
@@ -32,7 +32,7 @@ PARTIES = [
         E('branches', 'Les branches infinies', 20,
           "Distinguer asymptote oblique et branche parabolique.", ['asymptotes'], statut="publie", acces='inscrit'),
         E('carte', "La carte d'un problème", 10, "Reconnaître les parties A à D d'un sujet et situer chaque question.",
-          ['branches'], statut="brouillon", acces='inscrit'),
+          ['branches'], statut="publie", acces='inscrit'),
         E('p1-evaluation', 'Évaluation : domaine et limites', 30, "Toute la partie, en temps limité.",
           ['carte'], acces='inscrit'),
     ], cle='partie-1'),
