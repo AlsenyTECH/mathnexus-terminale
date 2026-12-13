@@ -1,9 +1,11 @@
-# Parcours migré depuis la plateforme par « moteur importer » (lot 4) : le texte des étapes est dans
-# contenu/etapes/, tel qu'il était ; les clés ne doivent plus changer (cles.lock).
+# Parcours migré depuis la plateforme par « moteur importer » (lot 4). Les étapes retravaillées au format du
+# moteur sont dans contenu/partieN.py ; celles qui restent à reprendre sont dans contenu/etapes/<clé>.html.
+# Le slug et les clés ne changent jamais (cles.lock).
 [parcours]
-titre = "Étude de fonction"
-titre_long = "Étude de fonction"
-description = ""
+titre = "Fonctions algébriques"
+titre_long = "Fonctions algébriques"
+sous_titre = "Polynômes, fonctions rationnelles, irrationnelles et trigonométriques"
+description = "Domaine, limites, continuité, dérivabilité, variations, courbe et réciproque : l'étude complète d'une fonction, dans l'ordre des questions du bac (sans ln ni exp)."
 auteur = "MathNexus"
 slug = "etude-de-fonction"
 matiere = "Mathématiques"
@@ -15,3 +17,16 @@ couverture_couleur = "#12408f"
 
 [site]
 url = "https://alsenytech.github.io/mathnexus-terminale/"
+
+[gabarit]                        # les quatre temps de chaque étape
+temps = [
+  { nom = "Comprendre", consigne = "Lis l'explication et les exemples." },
+  { nom = "Démontrer", consigne = "Refais chaque raisonnement sur une feuille avant d'ouvrir la correction." },
+  { nom = "Calculer", consigne = "Applique la méthode sur l'exemple type, ligne à ligne." },
+  { nom = "S'exercer", consigne = "Exercices gradués, puis le test de sortie qui valide l'étape." },
+]
+
+[mathjax.macros]                 # développées dans le paquet : la plateforme (KaTeX) ne les connaît pas
+dlim = '\displaystyle\lim'
+Cf = '\mathcal{C}_f'
+R = '\mathbb{R}'
