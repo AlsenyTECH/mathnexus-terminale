@@ -1,54 +1,40 @@
 """Partie 1 · Bienvenue : l'accueil du parcours (page simple, sans les quatre temps)."""
-from moteur.blocs import prof, retenir
+from moteur.blocs import a_toi, examen
 
 CORPS = {}
 
 CORPS["accueil"] = (
-    r"""<p class="lead">Ce parcours t'apprend à faire <strong>l'étude complète d'une fonction</strong>, du domaine
-de définition jusqu'à la courbe de la réciproque. Les questions y sont traitées dans l'ordre où elles arrivent
-dans un devoir ou au bac.</p>
+    r"""<p class="lead"><strong>10 à 11 points sur 20.</strong> C'est ce que vaut le problème au bac. Et presque
+chaque année, c'est une étude de fonction. Le maîtriser, c'est la moitié de ta note.</p>
 
-<h3>Les fonctions étudiées</h3>
-<ul>
-<li>les polynômes, comme \(x^3-3x+1\) ;</li>
-<li>les fonctions rationnelles, comme \(\dfrac{x^2+3}{x-1}\) ;</li>
-<li>les fonctions irrationnelles (avec une racine carrée), comme \(x+\sqrt{x^2-1}\) ;</li>
-<li>les fonctions définies par morceaux, et quelques fonctions trigonométriques.</li>
-</ul>
-<p>Les fonctions logarithme et exponentielle ont leur propre parcours. Tout ce que tu apprends ici te
-servira encore là-bas.</p>
-
-<h3>Le plan</h3>
-<ol>
-<li><strong>Domaine et limites</strong> : domaine de définition, limites aux bornes, formes indéterminées,
-asymptotes, branches infinies.</li>
-<li><strong>Continuité</strong> : continuité en un point, prolongement, théorème des valeurs intermédiaires,
-théorème de la bijection.</li>
-<li><strong>Dérivabilité et variations</strong> : nombre dérivé, demi-tangentes, calcul de dérivées, tableau de
-variation, fonction auxiliaire, accroissements finis.</li>
-<li><strong>La courbe</strong> : symétries, positions relatives, point d'inflexion, tracé.</li>
-<li><strong>La réciproque</strong> : restriction, bijection, dérivée et courbe de la réciproque.</li>
-<li><strong>Pour finir</strong> : ce que le correcteur attend, deux évaluations, un problème type bac.</li>
-</ol>
-<p>Chaque partie se termine par une <strong>évaluation</strong> : un QCM, puis un exercice rédigé comme en
-devoir.</p>
-
-<h3>Comment travailler une étape</h3>
-<ol>
-<li><strong>Test d'entrée.</strong> Quelques questions rapides. Si tu réponds juste à toutes, tu peux passer
-directement à l'étape suivante.</li>
-<li><strong>Comprendre.</strong> L'explication, avec des exemples.</li>
-<li><strong>Démontrer.</strong> Les propriétés à connaître, et pourquoi elles sont vraies.</li>
-<li><strong>Calculer.</strong> La méthode, appliquée ligne à ligne sur un exemple type.</li>
-<li><strong>S'exercer.</strong> Des exercices de difficulté croissante. Fais-les sur une feuille, puis ouvre
-la correction et compare ligne à ligne.</li>
-<li><strong>Test de sortie.</strong> Il valide l'étape : une seule erreur est permise.</li>
-</ol>
+<h3>Voici ton défi</h3>
+<p>À la fin de ce parcours, tu traiteras seul ce sujet, en entier :</p>
+\[f(x)=\begin{cases} x-2+\sqrt{x^2+4|x|} & \text{si } x\le 0\\ \dfrac{x^3+2}{x^2-1} & \text{si } x>0\end{cases}\]
+<p>Aujourd'hui, il te paraît long. Bientôt, chaque question aura un nom, une méthode et une réponse.</p>
 """
-    + retenir("Les encadrés « À connaître par cœur »",
-              r"<p>Ce sont les résultats que tu dois savoir sans regarder. Recopie-les dans un cahier de "
-              r"formules : tu le reliras avant chaque devoir.</p>")
-    + prof(r"<p>Ne passe pas à l'étape suivante tant que tu ne réussis pas les exercices <em>sans regarder la "
-           r"correction</em>. Dans une étude de fonction, chaque question sert à la suivante : une erreur sur le "
-           r"domaine ou sur une limite se paie jusqu'à la courbe.</p>", label="Le mot du prof")
+    + a_toi(r"<p><strong>Premier essai, tout de suite :</strong> combien vaut \(f(0)\) ? Laquelle des deux "
+            r"formules faut-il prendre ?</p>",
+            r"<p>La première, car \(0\le 0\). \(f(0)=-2\). Tu viens de répondre à ta première question de "
+            r"bac.</p>")
+    + r"""
+<h3>Un sujet, quatre actes</h3>
+<ul>
+<li><strong>A · La fonction auxiliaire.</strong> \(g\) prépare le terrain : son signe donnera celui de \(f'\).</li>
+<li><strong>B · L'étude de \(f\).</strong> Domaine, limites, raccordement en 0, asymptotes, dérivée, variations,
+courbe.</li>
+<li><strong>C · La réciproque.</strong> Montrer que \(f\) est une bijection, et étudier sa fonction
+réciproque.</li>
+<li><strong>D · La suite.</strong> Approcher un nombre qu'on ne sait pas calculer, grâce aux accroissements
+finis.</li>
+</ul>
+
+<h3>Comment tu vas avancer</h3>
+<p>Chaque étape dure 10 à 20 minutes et suit le même chemin : un test d'entrée, comprendre, démontrer, calculer,
+s'exercer, un test de sortie. Tu sais toujours où tu en es.</p>
+"""
+    + examen(r"<p>Au bac, on peut admettre un résultat et continuer. Ce parcours t'apprend aussi ça : ne jamais "
+             r"rester bloqué.</p>", label="Une règle d'or")
+    + r"""
+<p><strong>Première étape : le domaine de définition.</strong> 15 minutes. On y va.</p>
+"""
 )

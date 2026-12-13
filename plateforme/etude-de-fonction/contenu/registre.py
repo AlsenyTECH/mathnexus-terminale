@@ -6,7 +6,7 @@ from moteur.registre import Etape as E, Partie
 
 PARTIES = [
     Partie(1, 'Bienvenue', "Le plan du parcours et la façon de le travailler.", [
-        E('accueil', 'Comment utiliser ce parcours', 5, "Connaître le plan et la méthode de travail.",
+        E('accueil', 'Le problème du bac, tu vas le maîtriser', 5, "Découvrir le sujet fil rouge et la façon d'avancer.",
           statut="brouillon", acces='public'),
     ], cle='introduction'),
 
