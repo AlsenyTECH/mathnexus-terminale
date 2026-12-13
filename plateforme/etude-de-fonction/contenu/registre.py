@@ -11,10 +11,8 @@ PARTIES = [
     ], cle='introduction'),
 
     Partie(2, 'Domaine et limites', "Domaine de définition, limites aux bornes, asymptotes et branches infinies.", [
-        E('carte', "La carte d'un problème", 10, "Reconnaître les parties A, B et C d'un sujet.",
-          statut="publie", acces='inscrit'),
         E('domaine', 'Le domaine de définition', 15, "Déterminer D_f et lire ce qu'il annonce.",
-          ['carte'], statut="publie", acces='inscrit'),
+          statut="publie", acces='inscrit'),
         E('regles', 'Limites : les règles de base', 15,
           "Limites de référence, forme a/0, formes indéterminées, limite d'une composée.",
           ['domaine'], statut="publie", acces='inscrit'),
@@ -33,8 +31,10 @@ PARTIES = [
           ['bornes'], statut="publie", acces='inscrit'),
         E('branches', 'Les branches infinies', 20,
           "Distinguer asymptote oblique et branche parabolique.", ['asymptotes'], statut="publie", acces='inscrit'),
+        E('carte', "La carte d'un problème", 10, "Reconnaître les parties A à D d'un sujet et situer chaque question.",
+          ['branches'], statut="brouillon", acces='inscrit'),
         E('p1-evaluation', 'Évaluation : domaine et limites', 30, "Toute la partie, en temps limité.",
-          ['branches'], acces='inscrit'),
+          ['carte'], acces='inscrit'),
     ], cle='partie-1'),
 
     Partie(3, 'Continuité', "Continuité en un point, prolongement, valeurs intermédiaires, bijection.", [
@@ -111,7 +111,7 @@ PARTIES = [
           ['correcteur'], acces='inscrit'),
         E('evaluation-2', 'Évaluation 2 (contrôle)', 60, "Traiter un problème complet en temps limité.",
           ['evaluation-1'], acces='inscrit'),
-        E('probleme-bac', 'Problème type bac', 90, "Traiter les parties A, B et C d'un sujet de bac.",
+        E('probleme-bac', 'Problème type bac', 90, "Traiter les parties A à D d'un sujet de bac.",
           ['evaluation-2'], acces='inscrit'),
     ], cle='pour-finir'),
 ]
