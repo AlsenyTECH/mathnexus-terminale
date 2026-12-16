@@ -2,9 +2,9 @@
 
 L'accueil montre d'abord à quoi ressemble le problème du bac (trois sessions réelles), puis donne le sujet fil rouge
 du parcours en entier, au format du bac et sans ln ni exp, puis le plan : chaque partie du parcours répond à des
-questions précises de ce sujet. Tous les résultats du sujet sont contrôlés par outils/verif_fonctions_accueil.py.
+questions précises de ce sujet. La vidéo (videos/fa-accueil.mp4, à la racine du dépôt) suit videos/accueil-script.md. Tous les résultats du sujet sont contrôlés par outils/verif_fonctions_accueil.py.
 """
-from moteur.blocs import a_toi, examen, video_attente
+from moteur.blocs import a_toi, examen, video
 
 CORPS = {}
 
@@ -12,7 +12,8 @@ CORPS["accueil"] = (
     r"""<p class="lead"><strong>Environ 10 points sur 20.</strong> C'est ce que vaut le problème au bac S2. Et chaque
 année, c'est une étude de fonction. Le maîtriser, c'est la moitié de ta note.</p>
 """
-    + video_attente("À quoi ressemble le problème du bac, et comment ce parcours t'y prépare")
+    + video("fa-accueil.mp4", "Le problème du bac : les fonctions changent, les questions ne changent pas. "
+            "Narration : voix de synthèse d'Alseny Diallo.", "1 min 50")
     + r"""
 <h3>À quoi ressemble le problème du bac</h3>
 <p>Voici les fonctions de trois sessions récentes (séries S2-S2A-S4-S5, épreuve du 1<sup>er</sup> groupe).</p>

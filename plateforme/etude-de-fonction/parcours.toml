@@ -17,6 +17,7 @@ couverture_couleur = "#12408f"
 
 [site]
 url = "https://alsenytech.github.io/mathnexus-terminale/"
+videos = "../../videos"        # les vidéos sont à la racine du dépôt : le site public les sert depuis /videos/
 
 [gabarit]                        # les quatre temps de chaque étape
 temps = [
