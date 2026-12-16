@@ -39,9 +39,11 @@ année, c'est une étude de fonction. Le maîtriser, c'est la moitié de ta note
 <li>tracer la courbe ;</li>
 <li>terminer par une réciproque, une suite ou une aire.</li>
 </ol>
-<p>Dans ce parcours, tu apprends à répondre à toutes ces questions sur des fonctions <strong>sans \(\ln\) ni
-exponentielle</strong> : polynômes, fonctions rationnelles, racines carrées, fonctions trigonométriques. Les mêmes
-questions reviendront, à l'identique, dans le parcours suivant avec \(\ln\) et \(e^x\).</p>
+<p>Au bac, la fonction contient presque toujours un <strong>logarithme</strong> ou une
+<strong>exponentielle</strong>, associés à d'autres fonctions : un polynôme, une fraction, une racine carrée.</p>
+<p>Dans ce parcours, tu apprends à répondre à toutes ces questions sur ces autres fonctions, <strong>sans \(\ln\)
+ni exponentielle</strong> : polynômes, fonctions rationnelles, racines carrées, fonctions trigonométriques.
+\(\ln\) et \(e^x\) auront leur propre module, juste après, avec exactement les mêmes questions.</p>
 
 <h3>Ton défi : ce sujet, en entier</h3>
 <p>À la fin du parcours, tu traiteras seul ce problème. Lis-le une fois, sans chercher à répondre.</p>
