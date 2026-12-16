@@ -1,6 +1,6 @@
 # Vidéo d'accueil « Fonctions algébriques » — script (voix : « ma voix 1 », ElevenLabs)
 
-Durée visée : 1 min 45 à 2 min. À l'écran : les énoncés défilent pendant la narration ; les questions communes
+Durée visée : environ 2 min. À l'écran : les énoncés défilent pendant la narration ; les questions communes
 s'allument une à une ; puis le sujet fil rouge et le plan.
 
 | # | À l'écran | Narration |
@@ -10,7 +10,7 @@ s'allument une à une ; puis le sujet fil rouge et le plan.
 | 3 | Bac 2024 : nouvelles formules, mêmes questions cochées | Maintenant, deux mille vingt-quatre. La fonction a changé. Mais regarde les questions : le domaine, les limites, les asymptotes, la continuité et la dérivabilité, les variations, la courbe, une réciproque, une aire. |
 | 4 | Bac 2019 : nouvelle formule, mêmes questions | Et en deux mille dix-neuf ? Encore une autre fonction. Et encore les mêmes questions. |
 | 5 | « Les fonctions changent. Les questions ne changent pas. » | Voilà le secret du problème : les fonctions changent, les questions ne changent pas. Si tu sais répondre à ces questions, tu sais traiter le problème, quelle que soit la fonction. |
-| 6 | Polynôme, fraction, racine : trois petites courbes | Dans ce parcours, tu vas apprendre à répondre à chacune d'elles, une par une, sur des fonctions sans logarithme ni exponentielle : des polynômes, des fractions, des racines carrées. |
+| 6 | « Au bac : ln et exp, associés à un polynôme, une fraction, une racine » ; puis trois petites courbes ; puis « ln et exp : module suivant » | Au bac, la fonction contient presque toujours un logarithme ou une exponentielle, associés à d'autres fonctions : un polynôme, une fraction, une racine carrée. Dans ce parcours, tu apprends à répondre à chacune de ces questions sur ces autres fonctions, sans logarithme ni exponentielle. Le logarithme et l'exponentielle auront leur propre module, juste après, avec exactement les mêmes questions. |
 | 7 | Le sujet fil rouge : f, puis les parties A, B, C, D | Voici ton défi. Une fonction f, deux formules. Quatre parties, comme au bac. Partie A, la fonction auxiliaire. Partie B, l'étude complète de f. Partie C, la réciproque. Partie D, une suite, pour approcher un nombre qu'on ne sait pas calculer. |
 | 8 | Le plan : 5 parties qui s'empilent, puis la courbe de f qui se trace | Pour y arriver, cinq parties. D'abord, le domaine et les limites. Ensuite, la continuité. Puis la dérivabilité et les variations. Puis la courbe. Et enfin la réciproque. À la fin, tu traiteras ce sujet en entier, seul, comme le jour du bac. |
 | 9 | « Première étape : le domaine de définition » | Aujourd'hui, il te paraît long. Bientôt, chaque question aura un nom, une méthode et une réponse. On commence par le domaine de définition. |
