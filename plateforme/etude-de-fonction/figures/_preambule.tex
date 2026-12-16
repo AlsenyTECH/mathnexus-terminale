@@ -1,0 +1,30 @@
+% Le style commun des figures du parcours « Fonctions algébriques ».
+% Chaque figure (figures/<nom>.tex) ne contient qu'un environnement tikzpicture ; outils/figures.py la compile.
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tkz-tab}
+\usetikzlibrary{arrows.meta}
+
+% Les couleurs de MathNexus
+\definecolor{mnbleu}{HTML}{12408F}
+\definecolor{mnrouge}{HTML}{C0392B}
+\definecolor{mnvert}{HTML}{1E8449}
+\definecolor{mngris}{HTML}{6B7280}
+
+% Un repère « de manuel » : axes fléchés au centre, quadrillage léger, graduations petites
+\pgfplotsset{mnrepere/.style={
+  axis lines=middle, axis line style={-{Stealth[length=5pt]}},
+  xlabel=$x$, ylabel=$y$,
+  every axis x label/.style={at={(ticklabel* cs:1)},anchor=north east},
+  every axis y label/.style={at={(ticklabel* cs:1)},anchor=north west},
+  grid=major, grid style={mngris!18},
+  tick label style={font=\small}, width=11cm, height=7.5cm,
+  clip mode=individual}}
+\pgfplotsset{mncourbe/.style={mnbleu, very thick, samples=120, smooth}}
+\tikzset{mnasymptote/.style={mnrouge, dashed, thick}}
+
+% Les tableaux de signes et de variation (tkz-tab) : un peu plus aérés que par défaut
+\tikzset{t style/.style={style=densely dotted, mngris}}
