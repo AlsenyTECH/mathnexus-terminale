@@ -1,0 +1,15 @@
+% Exemple rédigé de l'étape « domaine » : f(x) = sqrt(x^2 - 4)/(x - 3), D_f = ]-oo;-2] U [2;3[ U ]3;+oo[
+\begin{tikzpicture}
+\begin{axis}[mnrepere, xmin=-7, xmax=9, ymin=-6, ymax=8,
+             xtick={-6,-4,-2,2,4,6,8}, ytick={-4,-2,2,4,6}]
+  \fill[mnrouge, opacity=0.12] (axis cs:-2,-6) rectangle (axis cs:2,8);
+  \node[mnrouge, font=\small, align=center, fill=white, inner sep=2pt] at (axis cs:-4.4,5.3)
+       {sur $]-2\,;2[$,\\ $f(x)$ n'existe pas};
+  \draw[mnasymptote] (axis cs:3,-6) -- (axis cs:3,8) node[pos=0.05, right, font=\small] {$x=3$};
+  \addplot[mncourbe, domain=-7:-2] {sqrt(x^2-4)/(x-3)};
+  \addplot[mncourbe, domain=2:2.97] {sqrt(x^2-4)/(x-3)};
+  \addplot[mncourbe, domain=3.03:9, restrict y to domain=-7:9] {sqrt(x^2-4)/(x-3)};
+  \addplot[only marks, mark=*, mark size=2.2pt, mnbleu] coordinates {(-2,0) (2,0)};
+  \node[mnbleu, font=\small] at (axis cs:6.3,3.1) {$\mathcal{C}_f$};
+\end{axis}
+\end{tikzpicture}

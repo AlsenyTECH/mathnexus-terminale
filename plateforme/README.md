@@ -12,6 +12,27 @@ Les pages du site (GitHub Pages) restent la source de travail pour l'instant ; p
 modifier le fichier de l'étape ici, puis pousser : la tâche « Plateforme » construit le paquet (contrôlé par la
 plateforme) et, si le secret `MATHNEXUS_CLE_DEPLOIEMENT` existe, l'envoie en brouillon.
 
+## Les figures (TikZ fixes)
+
+Les étapes réécrites n'ont plus de graphique à curseur : leurs figures sont écrites en **TikZ** (courbes, asymptotes,
+tableaux de signes et de variation avec `tkz-tab`), comme dans un manuel.
+
+- `<slug>/figures/_preambule.tex` : le style commun (couleurs MathNexus, repère, tableaux) ;
+- `<slug>/figures/<nom>.tex` : une figure = un environnement `tikzpicture` ;
+- `<slug>/figures/<nom>.svg` : l'image compilée, **committée** (la tâche « Plateforme » n'a pas besoin de LaTeX) ;
+- dans le cours : `figure("<nom>", alt="…", legende="…")` de `contenu/_figures.py`, qui met l'image dans l'étape
+  (URL `data:image/svg+xml`, acceptée par le contrôle de la plateforme) : rien à téléverser, lisible hors ligne.
+
+Après avoir modifié une figure (il faut `pdflatex`, et `pdftocairo` ou `dvisvgm`) :
+
+```bat
+python outils\figures.py plateforme\etude-de-fonction            :: compile les figures modifiées
+python outils\figures.py plateforme\etude-de-fonction --verifier :: dit si une image est en retard sur sa source
+```
+
+Pour l'instant, le PDF du moteur écrit « Figure en ligne » à la place de l'image (à faire dans le moteur : reprendre
+la source TikZ).
+
 En local :
 
 ```bat
