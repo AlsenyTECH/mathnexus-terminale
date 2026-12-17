@@ -154,20 +154,20 @@ est positif ou nul pour \(x\leq-1\) ou \(x\gt 2\).</p>
              r"<p>Un domaine peut avoir un « trou » au milieu : ici \([0\,;1[\).</p>")
     + exercice(4, "★★★",
              r"<p><strong>Le sujet fil rouge.</strong> On considère la fonction du défi :</p>"
-             r"\[f(x)=\begin{cases} x-2+\sqrt{x^2+4|x|} & \text{si } x\leq 0\\[4pt] \dfrac{x^3+2}{x^2-1} & "
+             r"\[f(x)=\begin{cases} \sqrt{x^2-2x}-x & \text{si } x\leq 0\\[4pt] \dfrac{x^3+x^2}{x^2-4} & "
              r"\text{si } x\gt 0\end{cases}\]"
              r"<p>a) Montre que \(f(x)\) existe pour tout \(x\leq0\).</p>"
-             r"<p>b) Détermine \(D_f\), puis la liste des limites à calculer et des images à donner aux bornes.</p>",
-             r"<p>Pour \(x\leq0\), \(|x|=-x\) : écris \(x^2+4|x|\) sous forme d'un produit. Pour \(x\gt 0\), "
-             r"une seule des deux racines de \(x^2-1\) est concernée.</p>",
-             r"""<p>a) Pour \(x\leq0\), \(|x|=-x\), donc \(x^2+4|x|=x^2-4x=x(x-4)\).</p>
-<p>Si \(x\leq0\), alors \(x\leq0\) et \(x-4\lt 0\) : le produit \(x(x-4)\) est positif ou nul.</p>
+             r"<p>b) Détermine \(D_f\), puis la liste des limites à calculer aux bornes.</p>",
+             r"<p>Pour \(x\leq0\), écris \(x^2-2x\) sous forme d'un produit et cherche le signe de chaque facteur. "
+             r"Pour \(x\gt 0\), une seule des deux racines de \(x^2-4\) est concernée.</p>",
+             r"""<p>a) \(x^2-2x=x(x-2)\). Si \(x\leq0\), alors \(x\leq0\) et \(x-2\lt 0\) : le produit \(x(x-2)\) est
+positif ou nul.</p>
 <p>La racine existe : \(f(x)\) existe pour tout \(x\leq0\).</p>
-<p>b) Pour \(x\gt 0\) : \(f(x)\) existe ssi \(x^2-1\neq0\), c'est-à-dire \(x\neq1\) et \(x\neq-1\) ;
-seul \(x=1\) est dans \(]0\,;+\infty[\).</p>
-<p><u>Donc \(D_f=\,]-\infty\,;1[\,\cup\,]1\,;+\infty[\).</u></p>
-<p>Limites à calculer : en \(-\infty\), en \(1\) à gauche et à droite, en \(+\infty\).</p>""",
-             r"<p>En \(0\), les deux formules se rejoignent : \(f(0)=-2\) (première formule). Ce point de "
+<p>b) Pour \(x\gt 0\) : \(f(x)\) existe ssi \(x^2-4\neq0\), c'est-à-dire \(x\neq2\) et \(x\neq-2\) ;
+seul \(x=2\) est dans \(]0\,;+\infty[\).</p>
+<p><u>Donc \(D_f=\,]-\infty\,;2[\,\cup\,]2\,;+\infty[\).</u></p>
+<p>Limites à calculer : en \(-\infty\), en \(2\) à gauche et à droite, en \(+\infty\).</p>""",
+             r"<p>En \(0\), les deux formules se rejoignent : \(f(0)=0\) (première formule). Ce point de "
              r"raccordement reviendra avec la continuité et la dérivabilité.</p>"),
 
     # Test de sortie
