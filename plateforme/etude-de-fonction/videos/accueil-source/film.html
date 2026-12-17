@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Cav;font-weight:700;src:url(/home/claude/mathnexus-terminale/assets/fonts/caveat-latin-700-normal.woff2)}
+@font-face{font-family:SS;font-weight:600;src:url(/home/claude/mathnexus-terminale/assets/fonts/source-sans-3-latin-600-normal.woff2)}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#262c3a}
+#cam{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+.feuille{position:absolute;top:0;width:595.2px;background:#fff;box-shadow:0 3px 16px rgba(0,0,0,.55)}
+.feuille img{display:block;width:595.2px}
+.hl{position:absolute;background:#ffe45c;mix-blend-mode:multiply;border-radius:2px;width:0}
+.note{position:absolute;font:700 15px Cav;white-space:nowrap;overflow:hidden;width:0;line-height:1.15}
+.note.b{color:#12408f}.note.r{color:#c0392b}.note.craie{color:#ffe9a8}.note.pt{font-size:26px}
+svg{position:absolute;left:0;top:0;overflow:visible}
+.ell{fill:none;stroke-width:1.3;stroke-linecap:round}.ell.r{stroke:#c0392b}.ell.b{stroke:#12408f}
+.cadre{position:absolute;border:1.6px solid #c0392b;border-radius:4px;opacity:0}
+.carte{position:absolute;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 3px 14px rgba(0,0,0,.5)}
+.carte img{display:block;width:100%}
+#bande{position:absolute;left:0;top:0;right:0;height:44px;background:#12408f;color:#fff;font:600 20px SS;display:flex;align-items:center;padding:0 22px;z-index:5}
+#bande span{opacity:.75;margin-left:12px;font-weight:400}
+</style></head><body>
+<div id="bande">Mathnexus<span>Terminale S2 · Le problème du bac</span></div>
+<div id="cam"></div>
+<script src="scene.js"></script>
+<script>
+var C=document.getElementById('cam'),els=[];
+['S22','S21','S19','SN'].forEach(function(n){var d=document.createElement('div');d.className='feuille';d.style.left=S.ox[n]+'px';d.innerHTML='<img src="'+n+'c.jpg">';C.appendChild(d)});
+var svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('width',10);svg.setAttribute('height',10);C.appendChild(svg);
+S.el.forEach(function(e){var n;
+ if(e.k=='hl'){n=document.createElement('div');n.className='hl';n.style.cssText='left:'+e.x+'px;top:'+e.y+'px;height:'+e.h+'px'}
+ else if(e.k=='note'){n=document.createElement('div');n.className='note '+e.cls;n.textContent=e.txt;n.style.left=e.x+'px';n.style.top=e.y+'px';if(e.size)n.style.fontSize=e.size+'px'}
+ else if(e.k=='ell'){n=document.createElementNS('http://www.w3.org/2000/svg','ellipse');n.setAttribute('class','ell '+e.cls);n.setAttribute('cx',e.x);n.setAttribute('cy',e.y);n.setAttribute('rx',e.rx);n.setAttribute('ry',e.ry);n.setAttribute('pathLength',1);n.style.strokeDasharray='1';n.style.strokeDashoffset=1;svg.appendChild(n)}
+ else if(e.k=='cadre'){n=document.createElement('div');n.className='cadre';n.style.cssText='left:'+e.x+'px;top:'+e.y+'px;width:'+e.w+'px;height:'+e.h+'px'}
+ else if(e.k=='img'){n=document.createElement('div');n.className='carte';n.style.cssText='left:'+e.x+'px;top:'+e.y+'px;width:'+e.w+'px';n.innerHTML='<img src="courbe.svg">'}
+ if(e.k!='ell')C.appendChild(n);els.push([e,n])});
+var LARG=[];
+function ease(u){return u<0?0:u>1?1:u*u*(3-2*u)}
+function setT(t){
+  var k=S.cam,cx=k[0][1],cy=k[0][2],ls=Math.log(k[0][3]);
+  for(var i=1;i<k.length;i++){if(t<k[i][0])break;var u=ease((t-k[i][0])/Math.max(k[i][4],.01));cx+=(k[i][1]-cx)*u;cy+=(k[i][2]-cy)*u;ls+=(Math.log(k[i][3])-ls)*u}
+  var s=Math.exp(ls);
+  C.style.transform='translate('+(640-cx*s)+'px,'+(382-cy*s)+'px) scale('+s+')';
+  els.forEach(function(p,i){var e=p[0],n=p[1],u=ease((t-e.t)/e.d);
+   if(e.k=='hl')n.style.width=(e.w*u)+'px';
+   else if(e.k=='note'){if(LARG[i]==null){n.style.width='auto';LARG[i]=n.scrollWidth+2}n.style.width=(LARG[i]*u)+'px'}
+   else if(e.k=='ell')n.style.strokeDashoffset=1-u;
+   else if(e.k=='cadre')n.style.opacity=u;
+   else if(e.k=='img'){n.style.clipPath='inset(0 '+(100-100*u)+'% 0 0)'}});
+}
+setT(0);
+</script></body></html>

@@ -4,7 +4,7 @@ L'accueil montre d'abord à quoi ressemble le problème du bac (sessions 2022, 2
 du parcours en entier, au format du bac et sans ln ni exp, puis le plan : chaque partie du parcours répond à des
 questions précises de ce sujet. Le script de la vidéo d'accueil est dans videos/accueil-script.md. Tous les résultats du sujet sont contrôlés par outils/verif_fonctions_accueil.py.
 """
-from moteur.blocs import a_toi, examen, video_attente
+from moteur.blocs import a_toi, examen, video
 
 CORPS = {}
 
@@ -12,7 +12,8 @@ CORPS["accueil"] = (
     r"""<p class="lead"><strong>Environ 10 points sur 20.</strong> C'est ce que vaut le problème au bac S2. Et chaque
 année, c'est une étude de fonction. Le maîtriser, c'est la moitié de ta note.</p>
 """
-    + video_attente("À quoi ressemble le problème du bac, et comment ce parcours t'y prépare")
+    + video("fa-accueil.mp4", "Le problème du bac : les fonctions changent, le squelette reste le même. "
+            "Narration : voix de synthèse d'Alseny Diallo.", "2 min 43")
     + r"""
 <h3>À quoi ressemble le problème du bac</h3>
 <p>Voici les fonctions de trois sessions récentes (séries S2-S2A-S4-S5, épreuve du 1<sup>er</sup> groupe).</p>
@@ -21,7 +22,7 @@ année, c'est une étude de fonction. Le maîtriser, c'est la moitié de ta note
 <tbody>
 <tr><td><strong>2022</strong></td><td>(pas de fonction auxiliaire)</td>
 <td>\(f(x)=1+x-x\ln x\) si \(0\lt x\lt 1\) ; \(f(x)=1+\dfrac{1}{\sqrt{x}}\) si \(x\geq1\)</td>
-<td>Aire, puis une suite</td></tr>
+<td>Aire, valeurs intermédiaires, accroissements finis</td></tr>
 <tr><td><strong>2021</strong></td><td>\(g(x)=\dfrac{1}{1+x}-1-\ln(1+x)\)</td>
 <td>\(f(x)=e^{-x}\,[1+\ln(1+x)]\) si \(x\geq0\) ; \(f(x)=x+\dfrac{2e^{x}}{e^{x}+1}\) si \(x\lt 0\)</td>
 <td>Aire</td></tr>
@@ -31,13 +32,13 @@ année, c'est une étude de fonction. Le maîtriser, c'est la moitié de ta note
 </tbody></table></div>
 <p>Les fonctions changent. <strong>Les questions, elles, ne changent pas</strong> :</p>
 <ol>
-<li>étudier une fonction auxiliaire \(g\) et trouver son signe ;</li>
+<li>étudier une fonction auxiliaire \(g\), montrer qu'une équation a une unique solution (théorème des valeurs intermédiaires) et trouver le signe de \(g\) ;</li>
 <li>déterminer le domaine de définition de \(f\) ;</li>
 <li>calculer les limites aux bornes, puis donner les asymptotes et les branches infinies ;</li>
 <li>étudier la continuité et la dérivabilité au point où la formule change, et interpréter ;</li>
 <li>calculer \(f'(x)\), trouver son signe grâce à \(g\), dresser le tableau de variation ;</li>
 <li>tracer la courbe ;</li>
-<li>terminer par une aire, une suite ou une réciproque.</li>
+<li>terminer par une réciproque, une majoration (inégalité des accroissements finis) ou une aire.</li>
 </ol>
 <p>Au bac, la fonction contient presque toujours un <strong>logarithme</strong> ou une
 <strong>exponentielle</strong>, associés à d'autres fonctions : un polynôme, une fraction, une racine carrée.</p>
@@ -84,11 +85,9 @@ droite \((D)\) d'équation \(y=x+1\) est asymptote à \((\mathcal{C}_f)\) en \(+
 <p><strong>Partie D.</strong> Soit \(\varphi\) la fonction définie sur \(K=[3\,;4]\) par
 \(\varphi(x)=\sqrt{12+\dfrac8x}\).</p>
 <p>1. Montrer que \(\alpha\) est solution de l'équation \(\varphi(x)=x\).</p>
-<p>2. Montrer que, pour tout \(x\) de \(K\), \(\varphi(x)\in K\) et \(|\varphi'(x)|\leq\dfrac18\).</p>
-<p>3. On pose \(u_0=3\) et, pour tout entier naturel \(n\), \(u_{n+1}=\varphi(u_n)\).</p>
-<p>&nbsp;&nbsp;&nbsp;a) Montrer que, pour tout \(n\), \(u_n\in K\).</p>
-<p>&nbsp;&nbsp;&nbsp;b) Montrer que, pour tout \(n\), \(|u_{n+1}-\alpha|\leq\dfrac18\,|u_n-\alpha|\).</p>
-<p>&nbsp;&nbsp;&nbsp;c) En déduire que \(|u_n-\alpha|\leq\left(\dfrac18\right)^n\), puis la limite de la suite \((u_n)\).</p>
+<p>2. Montrer que, pour tout \(x\) de \(K\), \(|\varphi'(x)|\leq\dfrac18\).</p>
+<p>3. En déduire que, pour tout \(x\) de \(K\), \(|\varphi(x)-\alpha|\leq\dfrac18\,|x-\alpha|\).</p>
+<p>4. En déduire que \(\varphi(3{,}75)\) est une valeur approchée de \(\alpha\) à \(2\times10^{-3}\) près.</p>
 </div>
 
 <p>Aujourd'hui, ce sujet te paraît long. Bientôt, chaque question aura un nom, une méthode et une réponse.</p>

@@ -39,10 +39,6 @@ ok(all(abs(N(fg.subs(x, hinv.subs(y, v))) - v) < 1e-12 for v in (0, R(1, 2), 2, 
 # Partie D
 phi = sqrt(12 + 8/x)
 ok(abs(N(phi.subs(x, alpha)) - alpha) < 1e-12, "D.1 : φ(α) = α")
-ok(3 <= N(phi.subs(x, 4)) <= N(phi.subs(x, 3)) <= 4, "D.2 : φ(K) ⊂ K (φ décroissante, φ(3) = √(44/3), φ(4) = √14)")
-ok(all(N(Abs(diff(phi, x)).subs(x, 3 + R(k, 100))) <= R(1, 8) for k in range(101)), "D.2 : |φ'| ≤ 1/8 sur K")
-u = 3.0
-for n in range(8):
-    assert abs(u - alpha) <= 0.125**n
-    u = (12 + 8/u)**0.5
-ok(abs(u - alpha) < 1e-6, "D.3 : |u_n − α| ≤ (1/8)^n et u_n → α ≈ %.4f" % alpha)
+ok(all(N(Abs(diff(phi, x)).subs(x, 3 + R(k, 100))) <= R(1, 8) for k in range(101)), "D.2 : |φ'| ≤ 1/8 sur K = [3;4]")
+ok(all(abs(N(phi.subs(x, 3 + R(k, 50))) - alpha) <= abs(3 + k/50 - alpha)/8 + 1e-12 for k in range(51)), "D.3 : |φ(x) − α| ≤ (1/8)|x − α| sur K")
+ok(abs(N(phi.subs(x, R(375, 100))) - alpha) <= 2e-3, "D.4 : |φ(3,75) − α| = %.5f ≤ 2×10⁻³" % abs(N(phi.subs(x, R(375, 100))) - alpha))
