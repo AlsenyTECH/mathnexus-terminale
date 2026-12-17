@@ -1,13 +1,14 @@
-% Le sujet fil rouge : f(x) = x - 2 + sqrt(x^2 - 4x) si x <= 0 ; (x^3 + 2)/(x^2 - 1) si x > 0
+% Le sujet fil rouge : f(x) = sqrt(x^2 - 2x) - x si x <= 0 ; (x^3 + x^2)/(x^2 - 4) si x > 0
 \begin{tikzpicture}
-\begin{axis}[mnrepere, xmin=-7, xmax=7, ymin=-7, ymax=9,
-             xtick={-6,-4,-2,2,4,6}, ytick={-6,-4,-2,2,4,6,8}]
-  \draw[mnasymptote] (axis cs:1,-7) -- (axis cs:1,9) node[pos=0.04, right, font=\small] {$x=1$};
-  \addplot[mnasymptote, domain=-7:7, samples=2] {x} node[pos=0.78, below right, font=\small] {$y=x$};
-  \addplot[mncourbe, domain=-7:0] {x-2+sqrt(x^2-4*x)};
-  \addplot[mncourbe, domain=0:0.82] {(x^3+2)/(x^2-1)};
-  \addplot[mncourbe, domain=1.28:7] {(x^3+2)/(x^2-1)};
-  \addplot[only marks, mark=*, mark size=2.2pt, mnbleu] coordinates {(0,-2)};
-  \node[mnbleu, font=\small] at (axis cs:3.4,6.2) {$\mathcal{C}_f$};
+\begin{axis}[mnrepere, xmin=-6, xmax=10, ymin=-8, ymax=14,
+             xtick={-4,-2,2,4,6,8}, ytick={-6,-4,-2,2,4,6,8,10,12}]
+  \draw[mnasymptote] (axis cs:2,-8) -- (axis cs:2,14) node[pos=0.04, right, font=\small] {$x=2$};
+  \addplot[mnasymptote, domain=0:10, samples=2] {x+1} node[pos=0.55, below right, font=\small] {$y=x+1$};
+  \addplot[mnasymptote, domain=-6:0, samples=2] {-2*x+1} node[pos=0.45, above right, font=\small] {$y=-2x+1$};
+  \addplot[mncourbe, domain=-6:0, samples=200] {sqrt(x^2-2*x)-x};
+  \addplot[mncourbe, domain=0:1.78] {(x^3+x^2)/(x^2-4)};
+  \addplot[mncourbe, domain=2.3:10] {(x^3+x^2)/(x^2-4)};
+  \addplot[only marks, mark=*, mark size=2.2pt, mnbleu] coordinates {(0,0)};
+  \node[mnbleu, font=\small] at (axis cs:6.6,9.6) {$\mathcal{C}_f$};
 \end{axis}
 \end{tikzpicture}

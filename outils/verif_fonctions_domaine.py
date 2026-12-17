@@ -39,12 +39,11 @@ ok(sqrt(Rational(-2, -5)) == sqrt(Rational(2, 5)), "exo 2 : f(−3) = √(2/5)")
 g1 = D(1 / (x + 2)).intersect(O(-oo, 0)); g2 = D(sqrt(x - 1)).intersect(R_(0, oo))
 ok(Union(g1, g2) == Union(O(-oo, -2), O(-2, 0), R_(1, oo)), "exo 3 : D_g = ]−∞;−2[ ∪ ]−2;0[ ∪ [1;+∞[")
 # Exercice 4 : la fonction du défi
-ok(simplify((x**2 + 4*Abs(x)).subs(Abs(x), -x) - x*(x - 4)) == 0, "exo 4 : x²+4|x| = x(x−4) pour x ≤ 0")
-ok(solve_univariate_inequality(x*(x - 4) >= 0, x, relational=False).contains(0) and
-   L(-oo, 0).is_subset(solve_univariate_inequality(x*(x - 4) >= 0, x, relational=False)), "exo 4 : x(x−4) ≥ 0 sur ]−∞;0]")
-f4a = D(x - 2 + sqrt(x**2 + 4*Abs(x))).intersect(L(-oo, 0)); f4b = D((x**3 + 2) / (x**2 - 1)).intersect(O(0, oo))
-ok(Union(f4a, f4b) == Union(O(-oo, 1), O(1, oo)), "exo 4 : D_f = ]−∞;1[ ∪ ]1;+∞[")
-ok((x - 2 + sqrt(x**2 + 4*Abs(x))).subs(x, 0) == -2, "exo 4 : f(0) = −2")
+ok(simplify(x**2 - 2*x - x*(x - 2)) == 0, "exo 4 : x²−2x = x(x−2)")
+ok(L(-oo, 0).is_subset(solve_univariate_inequality(x*(x - 2) >= 0, x, relational=False)), "exo 4 : x(x−2) ≥ 0 sur ]−∞;0]")
+f4a = D(sqrt(x**2 - 2*x) - x).intersect(L(-oo, 0)); f4b = D((x**3 + x**2) / (x**2 - 4)).intersect(O(0, oo))
+ok(Union(f4a, f4b) == Union(O(-oo, 2), O(2, oo)), "exo 4 : D_f = ]−∞;2[ ∪ ]2;+∞[")
+ok((sqrt(x**2 - 2*x) - x).subs(x, 0) == 0, "exo 4 : f(0) = 0")
 
 # Test de sortie
 ok(D(sqrt(5 - x)) == L(-oo, 5), "sortie 1 : ]−∞;5]")
