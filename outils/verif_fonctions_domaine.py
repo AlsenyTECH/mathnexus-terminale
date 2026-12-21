@@ -30,7 +30,7 @@ ok(D((x + 1) / sqrt(9 - x**2)) == O(-3, 3), "à toi : D_h = ]−3;3[")
 # Comprendre : les familles, une par une
 ok(D(2*x**3 - 5*x + 1) == S.Reals and D((x**2 - 3)/4) == S.Reals, "polynômes : ℝ")
 ok(D((2*x + 1)/(x**2 - x - 2)) == Union(O(-oo, -1), O(-1, 2), O(2, oo)) and D(x/(x**2 + 1)) == S.Reals, "rationnelles : ℝ∖{−1;2} et ℝ")
-ok(D((x - 1)/(x**2 - 9)) == Union(O(-oo, -3), O(-3, 3), O(3, oo)), "à toi : ℝ∖{−3;3}")
+ok(solveset(x**2 - 9, x, S.Reals) == FiniteSet(-3, 3) and simplify((x - 3)/(x**2 - 9) - 1/(x + 3)) == 0, "à toi : (x−3)/(x²−9), ℝ∖{−3;3} ; égale à 1/(x+3) hors de 3")
 ok(D(sqrt(3 - x)) == L(-oo, 3) and D(1/sqrt(x - 1)) == O(1, oo) and D(sqrt(x**2 + 1)) == S.Reals, "irrationnelles : ]−∞;3], ]1;+∞[, ℝ")
 ok(D(sqrt(x**2 - 4)) == Union(L(-oo, -2), R_(2, oo)), "√(x²−4) : ]−∞;−2] ∪ [2;+∞[")
 ok(D(sqrt((x + 1)/(x - 2))) == Union(L(-oo, -1), O(2, oo)) and D(sqrt(x + 1)/sqrt(x - 2)) == O(2, oo), "√((x+1)/(x−2)) et √(x+1)/√(x−2)")
@@ -42,13 +42,16 @@ from sympy import sin, N
 ok(all(sin(k*pi) == 0 for k in range(-3, 4)) and all(cos(pi/4 + k*pi/2 + pi/4 + k*pi/2) == 0 for k in range(-3, 4)), "trigonométrie : sin(kπ) = 0 ; cos(2x) = 0 en x = π/4 + kπ/2")
 ok(all(N(1 + cos(v)) >= 0 for v in (0, 1, 2, 3, pi, 4, 5, 6)), "à toi : 1 + cos x ≥ 0")
 ok(D(sqrt(x + 1) + 1/(x - 2)) == Union(R_(-1, 2), O(2, oo)), "somme : [−1;2[ ∪ ]2;+∞[")
+ok(D(sqrt(x - 1) + sqrt(5 - x)) == F(1, 5), "somme : [1;5]")
+ok(L(-oo, 1).intersect(R_(3, oo)) == S.EmptySet, "à toi : x ≥ 3 et x ≤ 1, domaine vide")
 ok(Union(D(1/(x - 3)).intersect(O(-oo, 1)), D(sqrt(x)).intersect(R_(1, oo))) == S.Reals, "par morceaux : ℝ")
 # Exercice 1
 ok(D(x**4 - 3*x**2 + 2) == S.Reals and D((3*x - 1)/(2*x + 6)) == Union(O(-oo, -3), O(-3, oo)), "exo 1 : f et g")
 ok(D((x + 5)/(x**2 - 5*x + 6)) == Union(O(-oo, 2), O(2, 3), O(3, oo)) and Poly(x**2 - 5*x + 6).discriminant() == 1, "exo 1 : h, Δ = 1")
-ok(D((x**2 - 1)/(x**2 + x + 1)) == S.Reals and Poly(x**2 + x + 1).discriminant() == -3, "exo 1 : k, Δ = −3")
+ok(D(x/(x**2 - 4*x + 4)) == Union(O(-oo, 2), O(2, oo)) and Poly(x**2 - 4*x + 4).discriminant() == 0, "exo 1 : k, Δ = 0, ℝ∖{2}")
+ok(D((x**2 - 1)/(x**2 + x + 1)) == S.Reals and Poly(x**2 + x + 1).discriminant() == -3, "exo 1 : m, Δ = −3")
 # Exercice 2
-ok(D(sqrt(4 - 2*x)) == L(-oo, 2) and D(sqrt(x**2 - 5*x + 6)) == Union(L(-oo, 2), R_(3, oo)), "exo 2 : f et g")
+ok(D(sqrt(4 - 2*x)) == L(-oo, 2) and D(sqrt(-x**2 + x + 2)) == F(-1, 2) and Poly(-x**2 + x + 2).discriminant() == 9, "exo 2 : f et g = [−1;2]")
 ok(D(x/sqrt(x**2 - 1)) == Union(O(-oo, -1), O(1, oo)) and D(sqrt((2 - x)/(x + 3))) == L(-3, 2), "exo 2 : h et k = ]−3;2]")
 ok(all((((2 - q)/(q + 3)) >= 0) == (-3 < q <= 2) for q in (-5, -3.5, -2, 0, 2, 2.5, 7)), "figure : signe de (2−x)/(x+3)")
 # Exercice 3

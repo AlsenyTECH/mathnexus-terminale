@@ -75,8 +75,10 @@ par une.</p>
                       r"\(\Delta=9\) : les racines sont \(-1\) et \(2\).</p>"
                       r"<p><u>\(D_f=\R\setminus\{-1\,;2\}=\,]-\infty\,;-1[\,\cup\,]-1\,;2[\,\cup\,]2\,;+\infty[\).</u></p>"
                       r"<p>\(g(x)=\dfrac{x}{x^2+1}\). \(x^2+1\geq1\) ne s'annule jamais. <u>\(D_g=\R\).</u></p>"))
-    + a_toi(r"<p>Détermine le domaine de \(g(x)=\dfrac{x-1}{x^2-9}\).</p>",
-            r"<p>\(x^2-9=0\iff x=3\) ou \(x=-3\). \(D_g=\R\setminus\{-3\,;3\}\).</p>")
+    + a_toi(r"<p>Détermine le domaine de \(g(x)=\dfrac{x-3}{x^2-9}\). Attention au piège.</p>",
+            r"<p>\(x^2-9=0\iff x=3\) ou \(x=-3\). \(D_g=\R\setminus\{-3\,;3\}\). Le piège : "
+            r"\(\dfrac{x-3}{x^2-9}=\dfrac{1}{x+3}\) pour \(x\neq3\), mais \(g(3)\) n'existe pas. On cherche "
+            r"toujours le domaine sur l'expression <strong>de départ</strong>, avant de simplifier.</p>")
     + famille(3, "Les fonctions irrationnelles",
               r"Une fonction dont l'expression contient une racine carrée portant sur \(x\) : "
               r"\(\sqrt{u(x)}\).",
@@ -138,7 +140,12 @@ double barre sous la valeur interdite. Pour \(m(x)=\sqrt{\dfrac{x+1}{x-2}}\) :</
               r"<strong>en même temps</strong>.",
               exemple(r"<p>\(f(x)=\sqrt{x+1}+\dfrac{1}{x-2}\) existe ssi \(x+1\geq0\) et \(x-2\neq0\), "
                       r"c'est-à-dire \(x\geq-1\) et \(x\neq2\).</p>"
-                      r"<p><u>\(D_f=[-1\,;2[\,\cup\,]2\,;+\infty[\).</u></p>"))
+                      r"<p><u>\(D_f=[-1\,;2[\,\cup\,]2\,;+\infty[\).</u></p>"
+                      r"<p>\(g(x)=\sqrt{x-1}+\sqrt{5-x}\) existe ssi \(x-1\geq0\) et \(5-x\geq0\), "
+                      r"c'est-à-dire \(1\leq x\leq5\). <u>\(D_g=[1\,;5]\).</u></p>"))
+    + a_toi(r"<p>Détermine le domaine de \(p(x)=\sqrt{x-3}+\sqrt{1-x}\).</p>",
+            r"<p>Il faut \(x\geq3\) et \(x\leq1\) en même temps : aucun réel ne convient. \(D_p=\varnothing\) : "
+            r"cette fonction n'existe nulle part. Écrire les deux conditions évite de l'étudier pour rien.</p>")
     + famille(7, "Les fonctions définies par morceaux",
               r"Une fonction qui change de formule selon l'intervalle où se trouve \(x\). C'est la forme la plus "
               r"fréquente au bac.",
@@ -237,24 +244,28 @@ irrationnel : deux conditions.</p>
     exercice(1, "★",
              r"<p><strong>Polynômes et fonctions rationnelles.</strong> Détermine le domaine de chaque fonction.</p>"
              r"<p>\(f(x)=x^4-3x^2+2\) &nbsp;&nbsp; \(g(x)=\dfrac{3x-1}{2x+6}\) &nbsp;&nbsp; "
-             r"\(h(x)=\dfrac{x+5}{x^2-5x+6}\) &nbsp;&nbsp; \(k(x)=\dfrac{x^2-1}{x^2+x+1}\)</p>",
-             r"<p>Pour une fonction rationnelle, seules comptent les racines du dénominateur. Un trinôme peut ne "
-             r"pas en avoir.</p>",
+             r"\(h(x)=\dfrac{x+5}{x^2-5x+6}\)</p>"
+             r"<p>\(k(x)=\dfrac{x}{x^2-4x+4}\) &nbsp;&nbsp; \(m(x)=\dfrac{x^2-1}{x^2+x+1}\)</p>",
+             r"<p>Pour une fonction rationnelle, seules comptent les racines du dénominateur. Calcule le "
+             r"discriminant : un trinôme peut avoir deux racines, une seule, ou aucune.</p>",
              r"""<p>\(f\) est un polynôme : <u>\(D_f=\R\).</u></p>
 <p>\(g(x)\) existe ssi \(2x+6\neq0\iff x\neq-3\). <u>\(D_g=\R\setminus\{-3\}\).</u></p>
-<p>\(h(x)\) existe ssi \(x^2-5x+6\neq0\). \(\Delta=1\), les racines sont \(2\) et \(3\). <u>\(D_h=\R\setminus\{2\,;3\}\).</u></p>
-<p>\(k(x)\) existe ssi \(x^2+x+1\neq0\). \(\Delta=-3\lt 0\) : aucune racine. <u>\(D_k=\R\).</u></p>""",
-             r"<p>Une fonction rationnelle peut être définie sur \(\R\) tout entier : il suffit que son "
-             r"dénominateur n'ait pas de racine.</p>")
+<p>\(h(x)\) existe ssi \(x^2-5x+6\neq0\). \(\Delta=1\gt 0\) : deux racines, \(2\) et \(3\). <u>\(D_h=\R\setminus\{2\,;3\}\).</u></p>
+<p>\(k(x)\) existe ssi \(x^2-4x+4\neq0\). \(\Delta=0\) : une seule racine, \(2\) (car \(x^2-4x+4=(x-2)^2\)).
+<u>\(D_k=\R\setminus\{2\}\).</u></p>
+<p>\(m(x)\) existe ssi \(x^2+x+1\neq0\). \(\Delta=-3\lt 0\) : aucune racine. <u>\(D_m=\R\).</u></p>""",
+             r"<p>Les trois cas du discriminant donnent trois domaines différents : deux valeurs interdites, une "
+             r"seule, ou aucune.</p>")
     + exercice(2, "★★",
              r"<p><strong>Fonctions irrationnelles.</strong> Détermine le domaine de chaque fonction.</p>"
-             r"<p>\(f(x)=\sqrt{4-2x}\) &nbsp;&nbsp; \(g(x)=\sqrt{x^2-5x+6}\) &nbsp;&nbsp; "
+             r"<p>\(f(x)=\sqrt{4-2x}\) &nbsp;&nbsp; \(g(x)=\sqrt{-x^2+x+2}\) &nbsp;&nbsp; "
              r"\(h(x)=\dfrac{x}{\sqrt{x^2-1}}\) &nbsp;&nbsp; \(k(x)=\sqrt{\dfrac{2-x}{x+3}}\)</p>",
-             r"<p>Pour \(g\) : signe du trinôme. Pour \(h\) : la racine est au dénominateur. Pour \(k\) : tableau de "
+             r"<p>Pour \(g\) : signe du trinôme, en regardant le signe de \(a\). Pour \(h\) : la racine est au dénominateur. Pour \(k\) : tableau de "
              r"signes du quotient, avec une double barre.</p>",
              r"""<p>\(f(x)\) existe ssi \(4-2x\geq0\iff x\leq2\). <u>\(D_f=\,]-\infty\,;2]\).</u></p>
-<p>\(g(x)\) existe ssi \(x^2-5x+6\geq0\). Les racines sont \(2\) et \(3\), et le trinôme est positif à l'extérieur
-des racines. <u>\(D_g=\,]-\infty\,;2]\,\cup\,[3\,;+\infty[\).</u></p>
+<p>\(g(x)\) existe ssi \(-x^2+x+2\geq0\). \(\Delta=9\), les racines sont \(-1\) et \(2\). Ici \(a=-1\lt 0\) : le
+trinôme est négatif à l'extérieur des racines, donc positif <strong>entre</strong> elles.
+<u>\(D_g=[-1\,;2]\).</u></p>
 <p>\(h(x)\) existe ssi \(x^2-1\gt 0\iff x\lt -1\) ou \(x\gt 1\). <u>\(D_h=\,]-\infty\,;-1[\,\cup\,]1\,;+\infty[\).</u></p>
 <p>\(k(x)\) existe ssi \(x\neq-3\) et \(\dfrac{2-x}{x+3}\geq0\).</p>"""
              + figure("domaine-signe-quotient2",
