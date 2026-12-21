@@ -1,0 +1,13 @@
+% Le cercle trigonométrique : cos x = 0 aux deux points du haut et du bas (tan x n'existe pas), sin x = 0 à gauche et à droite
+\begin{tikzpicture}[scale=2.1]
+  \draw[mngris!40] (-1.35,0) -- (1.35,0) (0,-1.35) -- (0,1.35);
+  \draw[-{Stealth[length=5pt]}] (-1.35,0) -- (1.4,0) node[below right, font=\small] {$\cos x$};
+  \draw[-{Stealth[length=5pt]}] (0,-1.35) -- (0,1.4) node[above left, font=\small] {$\sin x$};
+  \draw[mnbleu, very thick] (0,0) circle (1);
+  \fill[mnrouge] (0,1) circle (1.4pt) (0,-1) circle (1.4pt);
+  \fill[mnvert] (1,0) circle (1.4pt) (-1,0) circle (1.4pt);
+  \node[mnrouge, font=\small, anchor=west] at (0.08,1.16) {$x=\dfrac{\pi}{2}$ : $\cos x=0$};
+  \node[mnrouge, font=\small, anchor=west] at (0.08,-1.16) {$x=-\dfrac{\pi}{2}$ : $\cos x=0$};
+  \node[mnvert, font=\small, anchor=south west] at (1.03,0.03) {$x=0$ : $\sin x=0$};
+  \node[mnvert, font=\small, anchor=south east] at (-1.03,0.03) {$x=\pi$ : $\sin x=0$};
+\end{tikzpicture}
