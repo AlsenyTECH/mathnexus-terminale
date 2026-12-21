@@ -11,7 +11,7 @@ PARTIES = [
     ], cle='introduction'),
 
     Partie(2, 'Domaine et limites', "Domaine de définition, limites aux bornes, asymptotes et branches infinies.", [
-        E('domaine', 'Le domaine de définition', 15, "Déterminer le domaine de définition et lire ce qu'il annonce.",
+        E('domaine', 'Le domaine de définition', 30, "Reconnaître chaque famille de fonctions et déterminer son domaine de définition.",
           statut="publie", acces='inscrit'),
         E('regles', 'Limites : les règles de base', 15,
           "Limites de référence, forme a/0, formes indéterminées, limite d'une composée.",
