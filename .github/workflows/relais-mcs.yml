@@ -1,0 +1,80 @@
+# Relais : envoie à app.mathnexus.net, en BROUILLON, les parcours du dépôt public AlsenyTECH/fondements-maths-mcs,
+# avec le secret MATHNEXUS_CLE_DEPLOIEMENT déjà rangé ici. Rien n'est publié : l'admin relit puis publie.
+# La tâche « Plateforme » de ce dépôt (Fonctions algébriques, complexes, physique) n'est pas concernée.
+#
+# Deux temps séparés : « construire » exécute le code de l'autre dépôt SANS la clé ; « envoyer » a la clé, mais
+# n'exécute que le moteur (épinglé) sur des paquets déjà construits.
+#
+# À supprimer le jour où fondements-maths-mcs a son propre secret : sa tâche « Plateforme » fera le même travail.
+name: Relais MCS
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branche, étiquette ou commit de fondements-maths-mcs
+        required: false
+        default: main
+      niveaux:
+        description: Niveaux à envoyer, séparés par des espaces (0 à 5)
+        required: false
+        default: "0 1 2 3 4 5"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: relais-mcs
+
+env:
+  MOTEUR: 5e08ad637a9466495824e2bdd330dfb0bfd82d1e
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: AlsenyTECH/fondements-maths-mcs
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "mathnexus-moteur @ git+https://github.com/AlsenyTECH/mathnexus-moteur@${MOTEUR}"
+      - name: Construire et contrôler les paquets
+        env:
+          NIVEAUX: ${{ inputs.niveaux }}
+        run: |
+          set -eu
+          mkdir -p _paquets
+          for n in $NIVEAUX; do
+            case "$n" in [0-5]) ;; *) echo "Niveau inconnu : $n"; exit 1 ;; esac
+            moteur paquet --dossier "plateforme/mcs-fondements-niveau-$n" --sortie "_paquets/mcs-fondements-niveau-$n.zip"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paquets-mcs
+          path: _paquets/
+          if-no-files-found: error
+
+  envoyer:
+    needs: construire
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "mathnexus-moteur @ git+https://github.com/AlsenyTECH/mathnexus-moteur@${MOTEUR}"
+      - uses: actions/download-artifact@v4
+        with:
+          name: paquets-mcs
+          path: _paquets
+      - name: Envoyer en brouillon
+        env:
+          MATHNEXUS_CLE_DEPLOIEMENT: ${{ secrets.MATHNEXUS_CLE_DEPLOIEMENT }}
+        run: |
+          set -eu
+          for p in _paquets/mcs-fondements-niveau-[0-5].zip; do
+            moteur envoyer "$p" --api https://app.mathnexus.net
+          done
