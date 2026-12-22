@@ -20,3 +20,8 @@ Télécharger le dépôt (ou le zip), puis ouvrir `index.html` dans un navigateu
 
 - MathJax 3.2.2 : licence Apache 2.0 (`assets/mathjax/LICENSE`)
 - Polices Caveat, Kalam et Source Sans 3 : SIL Open Font License 1.1 (`assets/fonts/LICENSE-*.txt`)
+
+## Relais vers l'app pour les maths du master
+
+La tâche `Relais MCS` (onglet Actions) envoie en brouillon, dans app.mathnexus, les parcours de
+`AlsenyTECH/fondements-maths-mcs`, qui n'a pas sa propre clé. Elle se lance à la main et ne touche pas aux parcours de ce dépôt.
