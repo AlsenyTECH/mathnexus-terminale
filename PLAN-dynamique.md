@@ -1,0 +1,60 @@
+# Parcours Dynamique (TS2) : plan, règles et état
+
+Dossier : `plateforme/physique-dynamique` (slug `physique-dynamique`). Il réunit P2 et P3. `physique-p2-dynamique` n'est pas
+modifié : on y reprend seulement les bons exercices.
+
+## Plan (clé : contenu)
+
+1. **outils** : principe d'inertie, TCI, actions réciproques, TEC, énergie mécanique, quantité de mouvement ; méthode (système,
+   référentiel, bilan des forces, loi, projection) ; quel outil choisir selon la question.
+2. **chocs** : choc mou, choc élastique, recul d'une arme.
+3. **rectilignes** : plan horizontal (traction, freinage), plan incliné (descente, montée, avec et sans frottement), chute libre
+   et lancer vertical.
+4. **circulaires-1** : Frenet, arc en creux, quart de cercle descendant, arc montant, arc avec frottement, pendule simple.
+   **circulaires-2** : arc en bosse et décollage, looping, cercle horizontal (pendule conique, virage).
+5. **projectile** : tir oblique depuis le sol ou une hauteur, tir horizontal, portée, flèche, obstacle, cible, rencontre de deux
+   mobiles, tir au-dessus d'un plan incliné.
+6. **particule-e** : E parallèle à v0 (accélération), E perpendiculaire à v0 (déviation, condition de sortie, écran), entrée
+   oblique, sphère soumise à g et E.
+7. **solides-relies** : fil et poulie, remorque, fil coupé, pendule dans un véhicule qui accélère.
+8. **chute-fluide** : Archimède, frottement fluide, équation différentielle, vitesse limite, temps caractéristique.
+9. **problemes-bac** : enchaînements (plan incliné, piste, projectile ; pendule, choc, projectile ; accélération, déviation,
+   écran). Puis **evaluation-1** et **evaluation-2** (2 h chacune).
+
+## Règles
+
+- Cours court. Une fiche par cas : schéma des forces, ce que je cherche, outil, résultat, piège, un exemple corrigé.
+  Démonstrations dans un volet à déplier.
+- Par étape : un exercice guidé avec indices, puis des exercices seul, dont un type bac.
+- Un schéma TikZ pour chaque cas. Tous les calculs contrôlés par un script dans `outils/`.
+- Programme S2 seulement : pas de dynamique de rotation (S1). Prendre g = 10 m/s², sauf sujet de bac.
+- Sources : documents du projet et Drive (Terminale S2 / SCIENCES PHYSIQUES). S'en inspirer sans recopier.
+- Les clés des étapes ne changent jamais.
+- Une vidéo par étape ; son script est dans `videos/<clé>-script.md` du parcours.
+- Montrer le contenu à Alseny avant de pousser. Puis branche, pull request, étape en « publie » pour qu'il la relise en brouillon
+  dans l'app, et mise à jour de ce fichier.
+
+## État
+
+| Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
+|---|---|---|---|---|---|---|
+| outils | Les outils de la dynamique | écrit, à relire | `outils/verif_dynamique_outils.py` | écrit | à faire | brouillon |
+| chocs | Chocs et recul | à faire | — | à faire | à faire | brouillon |
+| rectilignes | Mouvements rectilignes | à faire | — | à faire | à faire | brouillon |
+| circulaires-1 | Mouvements circulaires (1) | à faire | — | à faire | à faire | brouillon |
+| circulaires-2 | Mouvements circulaires (2) | à faire | — | à faire | à faire | brouillon |
+| projectile | Le projectile | à faire | — | à faire | à faire | brouillon |
+| particule-e | Particule dans un champ électrique | à faire | — | à faire | à faire | brouillon |
+| solides-relies | Solides reliés | à faire | — | à faire | à faire | brouillon |
+| chute-fluide | Chute dans un fluide | à faire | — | à faire | à faire | brouillon |
+| problemes-bac | Problèmes type bac | à faire | — | à faire | à faire | brouillon |
+| evaluation-1 | Évaluation 1 (entraînement) | à faire | — | sans vidéo | — | brouillon |
+| evaluation-2 | Évaluation 2 (contrôle) | à faire | — | sans vidéo | — | brouillon |
+
+## Technique
+
+- Moteur : celui de `.github/workflows/plateforme.yml` (v0.5.0, format 3). Les exercices suivis et graphiques du format 4
+  demandent la v0.7.0 : ne pas les utiliser tant que le dépôt n'y est pas passé.
+- Le moteur refuse un paquet sans aucune étape en « publie » : ne pas fusionner le parcours avec tout en brouillon.
+- `contenu/_fiches.py` : `fiche`, `volet`, `guide`, `copie`, à réutiliser dans chaque étape. `figures/_preambule.tex` : une
+  couleur par force.

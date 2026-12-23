@@ -1,0 +1,24 @@
+% La balle lancée vers le haut (8 m/s, g = 10) : Ec et Ep en bas, à mi-hauteur, au sommet ; la somme ne change pas
+\begin{tikzpicture}
+  \draw[sol] (-.75,0) -- (1.2,0);
+  \draw[axe] (-.8,0) -- (-.8,4) node[left] {$z$};
+  \node[left, font=\small] at (-.8,0) {$0$};
+  \draw[dashed, mngris] (-.8,3.2) -- (7.9,3.2);
+  \node[left, font=\small] at (-.8,3.2) {$3{,}2$ m};
+  \foreach \y in {.17,1.6,3.2} {\draw[solide] (0,\y) circle (.17);}
+  \draw[vitesse] (0,.34) -- ++(0,.52) node[right] {$\vec v_0$};
+  \draw[vitesse] (0,1.77) -- ++(0,.37);
+  \node[right, mnviolet, font=\small] at (.2,3.45) {$\vec v=\vec 0$};
+  \draw[poids] (0,1.6) -- ++(0,-.68) node[left] {$\vec P$};
+  \foreach \x/\c/\t in {3/2.4/{d\'epart}, 5/1.2/{mi-hauteur}, 7/0/{sommet}} {
+    \fill[mnbleu!55] (\x-.4,0) rectangle (\x+.4,\c);
+    \fill[mnrouge!45] (\x-.4,\c) rectangle (\x+.4,2.4);
+    \draw (\x-.4,0) rectangle (\x+.4,2.4);
+    \node[below, font=\small] at (\x,-.05) {\t};
+  }
+  \node[white, font=\small] at (3,1.2) {$E_c$};
+  \node[font=\small] at (7,1.2) {$E_p$};
+  \node[font=\small] at (5,.6) {$E_c$};
+  \node[font=\small] at (5,1.8) {$E_p$};
+  \node[font=\small] at (5,2.75) {$E_m=E_c+E_p$ : m\^eme hauteur partout};
+\end{tikzpicture}

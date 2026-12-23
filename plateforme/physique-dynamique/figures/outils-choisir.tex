@@ -1,0 +1,18 @@
+% Quel outil choisir ? Une ligne par type de question
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{tikzpicture}[
+  q/.style={draw=mngris, rounded corners=3pt, text width=5.3cm, minimum height=1.15cm, align=left, inner sep=5pt},
+  o/.style={draw=#1, fill=#1!10, line width=1pt, rounded corners=3pt, text width=4.3cm, minimum height=1.15cm, align=center, inner sep=5pt}]
+  \node[font=\bfseries] at (0,1.05) {La question parle de\dots};
+  \node[font=\bfseries] at (7.1,1.05) {Je prends};
+  \foreach \i/\c/\q/\n/\f in {
+    0/mngris/{un repos ou une \textbf{vitesse constante} en ligne droite}/{Principe de l'inertie}/{$\sum\vec F=\vec 0$},
+    1/mnviolet/{une \textbf{acc\'el\'eration}, une \textbf{force}, une \textbf{dur\'ee}}/{TCI}/{$\sum\vec F=m\,\vec a_G$},
+    2/mnbleu/{une \textbf{vitesse} ou une \textbf{distance}, sans dur\'ee}/{TEC}/{$\Delta E_c=\sum W(\vec F)$},
+    3/mnvert/{une vitesse ou une \textbf{hauteur}, \textbf{sans frottement}}/{\'Energie m\'ecanique}/{$E_m(A)=E_m(B)$},
+    4/mnrouge/{un \textbf{choc}, un \textbf{recul}, une s\'eparation}/{Quantit\'e de mouvement}/{$\vec p_{\text{avant}}=\vec p_{\text{apr\`es}}$}} {
+    \node[q] (Q\i) at (0,-1.45*\i) {\q};
+    \node[o=\c] (O\i) at (7.1,-1.45*\i) {\textbf{\n}\\[1pt]\f};
+    \draw[-{Stealth[length=6pt]}, \c, line width=1.1pt] (Q\i) -- (O\i);
+  }
+\end{tikzpicture}

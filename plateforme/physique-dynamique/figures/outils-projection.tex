@@ -1,0 +1,21 @@
+% Projeter le poids sur les axes du plan incliné
+\begin{tikzpicture}[scale=1.25]
+  \begin{scope}[rotate=-30]
+    \draw[axe] (-1.2,0) -- (3,0) node[right] {$x$};
+    \draw[axe] (0,-3) -- (0,1.2) node[above] {$y$};
+    \coordinate (G) at (0,0);
+    \coordinate (X) at (1.35,0);
+    \coordinate (Y) at (0,-2.338);
+    \coordinate (Pb) at (1.35,-2.338);
+    \draw[dashed, mngris] (X) -- (Pb) -- (Y);
+    \draw[force, mnrouge!55] (G) -- (X);
+    \draw[force, mnrouge!55] (G) -- (Y);
+    \draw[poids] (G) -- (Pb);
+    \draw (0,-.95) arc (-90:-60:.95);
+    \node at (.32,-1.22) {$\alpha$};
+  \end{scope}
+  \node[mnrouge, right] at (Pb) {$\vec P$};
+  \node[mnrouge, above right] at (X) {$P_x=mg\sin\alpha$};
+  \node[mnrouge, left] at (Y) {$P_y=-mg\cos\alpha$};
+  \pointG{G} node[above left] {$G$};
+\end{tikzpicture}

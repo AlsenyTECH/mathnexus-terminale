@@ -1,0 +1,37 @@
+"""Les briques propres à ce parcours, communes à toutes les étapes : la fiche d'un cas, le volet, l'exercice guidé.
+
+Elles ne produisent que du HTML simple, accepté par le contrôle de la plateforme.
+Le nom commence par « _ » : le moteur ne le lit pas comme du cours (c'est une aide partagée).
+"""
+
+
+def copie(corps, label="Sur la copie"):
+    """La rédaction attendue, comme sur une copie."""
+    return '<div class="copie"><p class="lab">%s</p>%s</div>' % (label, corps)
+
+
+def volet(titre, corps):
+    """Une démonstration (ou un complément) à déplier."""
+    return "<details><summary>%s</summary>%s</details>" % (titre, corps)
+
+
+def fiche(numero, titre, schema, cherche, outil, resultat, piege, exemple, demonstration=""):
+    """Une fiche par cas : schéma, ce que je cherche, outil, résultat, piège, exemple corrigé, démonstration."""
+    return ("<h4>Fiche %s. %s</h4>%s"
+            "<p><strong>Ce que je cherche.</strong> %s</p>"
+            "<p><strong>L'outil.</strong> %s</p>"
+            '<div class="retenir"><p class="lab">Le résultat</p>%s</div>'
+            "<p><strong>Le piège.</strong> %s</p>%s%s"
+            % (numero, titre, schema, cherche, outil, resultat, piege, copie(exemple, "Exemple corrigé"),
+               demonstration))
+
+
+def guide(enonce, questions):
+    """L'exercice guidé : chaque question a son indice, puis sa réponse, dans deux volets séparés."""
+    corps = "".join(
+        '<p><strong>%d.</strong> %s</p>'
+        '<details class="indice"><summary>Un indice</summary><div class="prof">%s</div></details>'
+        "<details><summary>Voir la réponse</summary>%s</details>" % (i, q, indice, copie(reponse, "Réponse"))
+        for i, (q, indice, reponse) in enumerate(questions, 1))
+    return ('<article class="exo"><p class="exo-n">Exercice guidé</p><div class="exo-q">%s</div>%s</article>'
+            % (enonce, corps))

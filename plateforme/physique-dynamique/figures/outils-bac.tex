@@ -1,0 +1,17 @@
+% L'exercice type bac : plan incliné AB lisse, BC rugueux, solide immobile en C
+\begin{tikzpicture}
+  \fill[matiere] (150:5) -- (0,0) -- (-4.33,0) -- cycle;
+  \fill[matiere] (-4.33,-.3) rectangle (5.4,0);
+  \fill[mnorange!45] (0,-.3) rectangle (3,0);
+  \draw[sol] (150:5) -- (0,0) -- (5.4,0);
+  \draw (-1.1,0) arc (180:150:1.1) node[midway, left] {$\alpha$};
+  \begin{scope}[rotate=-30, shift={(-4.6,0)}]
+    \draw[solide] (-.3,0) rectangle (.3,.5);
+  \end{scope}
+  \node at (-3.55,3.05) {$(S)$};
+  \draw[solide, fill=mnvert!12] (3,0) rectangle (3.6,.5) node[above right] {$(S')$};
+  \node[left] at (150:4.9) {$A$};
+  \node[below] at (0,-.32) {$B$};
+  \node[below] at (3,-.32) {$C$};
+  \node[mnorange, font=\small] at (1.5,.3) {frottements $\vec f$};
+\end{tikzpicture}
