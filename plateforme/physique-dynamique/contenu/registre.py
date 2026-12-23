@@ -6,7 +6,8 @@ from moteur.registre import Etape as E, Partie
 PARTIES = [
     Partie(1, 'Les outils', "Cinq outils, une méthode, et comment choisir.", [
         E('outils', 'Les outils de la dynamique', 40,
-          "Connaître les cinq outils, la méthode en cinq temps, et choisir le bon outil selon la question."),
+          "Connaître les cinq outils, la méthode en cinq temps, et choisir le bon outil selon la question.",
+          statut="publie"),
     ], cle='les-outils'),
 
     Partie(2, 'Chocs et mouvements rectilignes', "Choc mou, choc élastique, recul ; plans et chute libre.", [

@@ -38,7 +38,7 @@ modifié : on y reprend seulement les bons exercices.
 
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
-| outils | Les outils de la dynamique | écrit, à relire | `outils/verif_dynamique_outils.py` | écrit | à faire | brouillon |
+| outils | Les outils de la dynamique | écrit, tableau de choix validé le 23/12/2026 | `outils/verif_dynamique_outils.py` | écrit | à faire | publie (à relire en brouillon dans l'app) |
 | chocs | Chocs et recul | à faire | — | à faire | à faire | brouillon |
 | rectilignes | Mouvements rectilignes | à faire | — | à faire | à faire | brouillon |
 | circulaires-1 | Mouvements circulaires (1) | à faire | — | à faire | à faire | brouillon |
