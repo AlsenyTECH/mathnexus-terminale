@@ -1,0 +1,19 @@
+% Question 1 : le chariot sur la pente lisse, le poids et sa projection (mg sin alpha le long de la pente)
+\begin{tikzpicture}[scale=1.15]
+  \fill[matiere] (150:6.2) -- (0,0) -- (-5.369,0) -- cycle;
+  \draw[sol] (150:6.2) -- (0,0) -- (-5.369,0);
+  \draw (-1.1,0) arc (180:150:1.1) node[midway, left] {$\alpha$};
+  \begin{scope}[rotate=-30, shift={(-4,0)}]
+    \draw[solide] (-.7,.24) rectangle (.7,.95);
+    \fill (-.4,.13) circle (.13) (.4,.13) circle (.13);
+    \coordinate (G) at (0,.6);
+    \draw[dashed, mngris] (1.1,.6) -- ++(0,-1.905) -- ++(-1.1,0) -- (G);
+    \draw[reaction] (G) -- ++(0,1.905) node[right] {$\vec R_N$};
+    \draw[force, mnrouge!55] (G) -- ++(1.1,0) node[right=2pt, mnrouge] {$mg\sin\alpha$};
+    \draw[poids] (G) -- ++(1.1,-1.905) node[right=3pt] {$\vec P$};
+    \draw (0,-.25) arc (-90:-60:.85);
+    \node at (.27,-.47) {$\alpha$};
+    \draw[axe] (1.6,1.7) -- ++(1.1,0) node[right] {$x$ (sens du mouvement)};
+  \end{scope}
+  \pointG{G} node[above left] {$G$};
+\end{tikzpicture}

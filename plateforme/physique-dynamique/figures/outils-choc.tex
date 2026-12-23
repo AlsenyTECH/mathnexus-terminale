@@ -1,18 +1,23 @@
-% Deux wagons qui s'accrochent : avant et après (flèches de vitesse à l'échelle, 3 et 2 m/s)
+% Question 4 : le choc, avant, pendant, après (vitesses à l'échelle : 0,4 cm par m/s)
 \begin{tikzpicture}
-  \foreach \y/\t in {2.4/{Avant}, 0/{Apr\`es}} {
-    \draw[sol] (-1,\y) -- (8,\y);
-    \node[left] at (-1.1,\y+.5) {\textbf{\t}};
-  }
-  \newcommand{\wagon}[5]{\draw[solide, fill=#5!12] (#1,#2+.2) rectangle (#1+#3,#2+1);
-    \fill (#1+.35,#2+.13) circle (.13) (#1+#3-.35,#2+.13) circle (.13);
-    \node[font=\small] at (#1+#3/2,#2+.6) {#4};}
-  \wagon{0}{2.4}{2}{2 t}{mnbleu}
-  \wagon{5}{2.4}{1.4}{1 t}{mnvert}
-  \draw[vitesse] (2,3) -- ++(1.8,0) node[above] {$\vec v_1$ (3 m/s)};
-  \node[mnviolet, font=\small] at (7.2,3) {immobile};
-  \wagon{2.4}{0}{2}{2 t}{mnbleu}
-  \wagon{4.5}{0}{1.4}{1 t}{mnvert}
-  \draw[line width=2pt] (4.4,.35) -- (4.5,.35);
-  \draw[vitesse] (5.9,.6) -- ++(1.2,0) node[above] {$\vec v\,'$ ?};
+  \newcommand{\chariot}[4]{% x, largeur, texte, couleur
+    \draw[solide, fill=#4!12] (#1,.24) rectangle (#1+#2,.95);
+    \fill (#1+.3,.13) circle (.13) (#1+#2-.3,.13) circle (.13);
+    \node[font=\small] at (#1+#2/2,.42) {#3};}
+  \foreach \y/\t in {4.2/Avant, 2.1/Pendant, 0/{Apr\`es}} {
+    \draw[sol] (-.6,\y) -- (9,\y);
+    \node[left] at (-.7,\y+.5) {\textbf{\t}};}
+  \begin{scope}[shift={(0,4.2)}]
+    \chariot{0}{1.6}{2 kg}{mnbleu} \chariot{4.6}{1.8}{3 kg}{mnvert}
+    \draw[vitesse] (1.7,.6) -- ++(2,0) node[midway, above] {5 m/s};
+    \node[font=\small, mnviolet] at (7.4,.6) {immobile};
+  \end{scope}
+  \begin{scope}[shift={(0,2.1)}]
+    \chariot{3}{1.6}{2 kg}{mnbleu} \chariot{4.6}{1.8}{3 kg}{mnvert}
+    \draw[force, mnbleu] (3.8,.72) -- (1.7,.72) node[left] {$\vec F_{2/1}$};
+    \draw[force, mnvert] (5.5,.72) -- (7.6,.72) node[right] {$\vec F_{1/2}$};
+    \pointG{3.8,.72}; \pointG{5.5,.72};
+  \end{scope}
+  \chariot{4}{1.6}{2 kg}{mnbleu} \chariot{5.6}{1.8}{3 kg}{mnvert}
+  \draw[vitesse] (7.5,.6) -- ++(.8,0) node[above] {$\vec v\,'$ ?};
 \end{tikzpicture}

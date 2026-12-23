@@ -20,8 +20,6 @@
   \foreach \x/\n in {0/B, 2.6/C, 5.6/D, 8.6/E} {\draw (\x,.07) -- (\x,-.07); \node[below] at (\x,-.32) {$\n$};}
   \node[font=\small] at (-1.45,1.5) {$2{,}5$ m};
   \node[font=\small, mnorange] at (7.1,.3) {$f=5$ N};
-  \node[font=\small, mnviolet, align=center] at (-1.8,-1.25) {\textbf{1.} TCI, TEC\\ou $E_m$};
-  \node[font=\small, mngris, align=center] at (1.2,-1.25) {\textbf{2.} inertie};
-  \node[font=\small, mnrouge, align=center] at (3.6,-1.25) {\textbf{3.} choc :\\quantit\'e de mvt};
-  \node[font=\small, mnbleu, align=center] at (7.1,-1.25) {\textbf{4.} arr\^et : TEC};
+  \foreach \x/\n/\t in {-1.7/1/descente, 1.3/2/sol lisse, 3.7/3/choc, 7.1/4/sol rugueux}
+    {\node[font=\small] at (\x,-1.1) {\textbf{\n.} \t};}
 \end{tikzpicture}

@@ -26,6 +26,13 @@ def fiche(numero, titre, schema, cherche, outil, resultat, piege, exemple, demon
                demonstration))
 
 
+def memo(titre, quand, formule, piege, demonstration=""):
+    """L'aide-mémoire d'un outil (étape « outils ») : quand le prendre, la formule, le piège. À consulter."""
+    return ("<h4>%s</h4><p><strong>Quand ?</strong> %s</p>"
+            '<div class="retenir"><p class="lab">La formule</p>%s</div>'
+            "<p><strong>Le piège.</strong> %s</p>%s" % (titre, quand, formule, piege, demonstration))
+
+
 def guide(enonce, questions):
     """L'exercice guidé : chaque question a son indice, puis sa réponse, dans deux volets séparés."""
     corps = "".join(

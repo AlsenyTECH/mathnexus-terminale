@@ -25,6 +25,10 @@ modifié : on y reprend seulement les bons exercices.
 
 - Cours court. Une fiche par cas : schéma des forces, ce que je cherche, outil, résultat, piège, un exemple corrigé.
   Démonstrations dans un volet à déplier.
+- **Chaque étape commence par le réflexe de l'étape 1** : « Que me demande-t-on, et quel outil je prends ? », avec le tableau de
+  choix (figure `outils-choisir`). On part d'une question concrète ; l'outil arrive quand la question l'exige, jamais avant.
+- Exception pour l'étape `outils` : le cours est le trajet d'un chariot, en cinq questions (un outil nouveau par question), et les
+  fiches sont un simple aide-mémoire, sans exemple.
 - Par étape : un exercice guidé avec indices, puis des exercices seul, dont un type bac.
 - Un schéma TikZ pour chaque cas. Tous les calculs contrôlés par un script dans `outils/`.
 - Programme S2 seulement : pas de dynamique de rotation (S1). Prendre g = 10 m/s², sauf sujet de bac.
@@ -38,7 +42,7 @@ modifié : on y reprend seulement les bons exercices.
 
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
-| outils | Les outils de la dynamique | écrit, tableau de choix validé le 23/12/2026 | `outils/verif_dynamique_outils.py` | écrit | à faire | publie (à relire en brouillon dans l'app) |
+| outils | Les outils de la dynamique | réécrit autour du chariot, à relire (tableau de choix validé le 23/12/2026) | `outils/verif_dynamique_outils.py` | écrit | à faire | publie (à relire en brouillon dans l'app) |
 | chocs | Chocs et recul | à faire | — | à faire | à faire | brouillon |
 | rectilignes | Mouvements rectilignes | à faire | — | à faire | à faire | brouillon |
 | circulaires-1 | Mouvements circulaires (1) | à faire | — | à faire | à faire | brouillon |
@@ -56,5 +60,5 @@ modifié : on y reprend seulement les bons exercices.
 - Moteur : celui de `.github/workflows/plateforme.yml` (v0.5.0, format 3). Les exercices suivis et graphiques du format 4
   demandent la v0.7.0 : ne pas les utiliser tant que le dépôt n'y est pas passé.
 - Le moteur refuse un paquet sans aucune étape en « publie » : ne pas fusionner le parcours avec tout en brouillon.
-- `contenu/_fiches.py` : `fiche`, `volet`, `guide`, `copie`, à réutiliser dans chaque étape. `figures/_preambule.tex` : une
+- `contenu/_fiches.py` : `fiche`, `memo`, `volet`, `guide`, `copie`, à réutiliser dans chaque étape. `figures/_preambule.tex` : une
   couleur par force.
