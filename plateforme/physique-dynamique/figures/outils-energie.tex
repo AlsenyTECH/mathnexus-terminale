@@ -1,0 +1,21 @@
+% Question 2 : l'énergie du chariot en A, à mi-pente et en B (0,1 cm par joule) ; la somme reste 25 J
+\begin{tikzpicture}
+  \fill[matiere] (0,2.2) -- (3.81,0) -- (0,0) -- cycle;
+  \draw[sol] (0,2.2) -- (3.81,0) -- (0,0);
+  \foreach \t/\n in {.08/A, .5/{}, .93/B} {
+    \begin{scope}[shift={($(0,2.2)!\t!(3.81,0)$)}, rotate=-30]
+      \draw[solide] (-.27,.12) rectangle (.27,.4);
+      \fill (-.15,.07) circle (.07) (.15,.07) circle (.07);
+    \end{scope}}
+  \node[left] at (0,2.2) {$A$}; \node[below] at (3.81,0) {$B$};
+  \draw[cote] (-.55,0) -- (-.55,2.2) node[midway, left, font=\small] {$1{,}25$ m};
+  \foreach \x/\c/\t in {5.4/0/{en $A$}, 7.4/1.25/{\`a mi-pente}, 9.4/2.5/{en $B$}} {
+    \fill[mnbleu!55] (\x-.45,0) rectangle (\x+.45,\c);
+    \fill[mnrouge!45] (\x-.45,\c) rectangle (\x+.45,2.5);
+    \draw (\x-.45,0) rectangle (\x+.45,2.5);
+    \node[below, font=\small] at (\x,-.05) {\t};
+  }
+  \node at (5.4,1.25) {$E_p$}; \node at (7.4,1.87) {$E_p$};
+  \node at (7.4,.62) {$E_c$}; \node[white] at (9.4,1.25) {$E_c$};
+  \node[font=\small] at (7.4,2.85) {$E_m=25$ J partout};
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+% L'ascenseur qui monte : trois phases, tension comparée au poids (5000 N pour 1,75 cm)
+\begin{tikzpicture}
+  \foreach \x/\T/\t/\a in {0/2.1/{d\'emarrage}/1, 4.2/1.75/{vitesse constante}/0, 8.4/1.4/{freinage}/-1} {
+    \begin{scope}[shift={(\x,0)}]
+      \draw[mngris, thin] (0,.9) -- (0,3.1);
+      \draw[solide] (-.8,-.9) rectangle (.8,.9);
+      \draw[traction] (0,.9) -- ++(0,\T) node[right] {$\vec T$};
+      \draw[poids] (0,0) -- ++(0,-1.75) node[right] {$\vec P$};
+      \pointG{0,0};
+      \draw[vitesse] (-1.35,-.5) -- ++(0,1.1) node[above] {$\vec v$};
+      \ifnum\a=1 \draw[vitesse, dashed] (1.3,-.4) -- ++(0,.8) node[above] {$\vec a$};\fi
+      \ifnum\a=-1 \draw[vitesse, dashed] (1.3,.4) -- ++(0,-.8) node[below] {$\vec a$};\fi
+      \ifnum\a=0 \node[mnviolet] at (1.45,0) {$\vec a=\vec 0$};\fi
+      \node at (0,-2.45) {\t};
+    \end{scope}
+  }
+\end{tikzpicture}

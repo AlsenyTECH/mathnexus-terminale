@@ -1,0 +1,16 @@
+% Question 3 : le chariot sur le sol lisse, à deux instants ; forces compensées, même vitesse
+\begin{tikzpicture}
+  \newcommand{\chariot}[4]{% x, largeur, texte, couleur
+    \draw[solide, fill=#4!12] (#1,.24) rectangle (#1+#2,.95);
+    \fill (#1+.3,.13) circle (.13) (#1+#2-.3,.13) circle (.13);
+    \node[font=\small] at (#1+#2/2,.42) {#3};}
+  \fill[matiere] (-1.2,-.25) rectangle (8.6,0);
+  \draw[sol] (-1.2,0) -- (8.6,0);
+  \foreach \x in {0,5} {
+    \chariot{\x}{1.6}{}{mnbleu}
+    \draw[reaction] (\x+.8,.6) -- ++(0,1.4) node[right] {$\vec R_N$};
+    \draw[poids] (\x+.8,.6) -- ++(0,-1.4) node[right] {$\vec P$};
+    \draw[vitesse] (\x+1.75,.6) -- ++(1.25,0) node[above] {$\vec v$};
+    \pointG{\x+.8,.6};
+  }
+\end{tikzpicture}

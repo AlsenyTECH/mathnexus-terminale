@@ -1,0 +1,413 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.551
+Bonjour ! Dernière vidéo de notre boîte à outils.
+
+2
+00:00:04.551 --> 00:00:10.518
+Tu as le T C I, le T E C, l'énergie mécanique et le principe de l'inertie.
+
+3
+00:00:11.418 --> 00:00:14.333
+Il en manque un, pour une situation très spéciale :
+
+4
+00:00:14.333 --> 00:00:16.048
+quand deux objets se heurtent.
+
+5
+00:00:16.948 --> 00:00:19.916
+Ensuite, on réunira tout dans un tableau.
+
+6
+00:00:19.916 --> 00:00:23.826
+Et tu sauras, devant une question, quel outil prendre.
+
+7
+00:00:25.326 --> 00:00:27.701
+Notre chariot a descendu la pente.
+
+8
+00:00:27.701 --> 00:00:32.381
+Il roule à cinq mètres par seconde vers un autre chariot, immobile.
+
+9
+00:00:33.281 --> 00:00:36.761
+Quatrième question : à quelle vitesse roulent-ils après le choc ?
+
+10
+00:00:37.661 --> 00:00:41.133
+Quand deux objets se heurtent, on dit qu'il y a un choc.
+
+11
+00:00:41.133 --> 00:00:44.604
+Et pour les chocs, on a besoin d'une nouvelle grandeur :
+
+12
+00:00:44.604 --> 00:00:46.154
+la quantité de mouvement.
+
+13
+00:00:47.054 --> 00:00:53.412
+C'est quoi ? C'est simplement la masse multipliée par la vitesse. On la note p.
+
+14
+00:00:53.412 --> 00:00:55.827
+Elle mesure l'élan d'un objet.
+
+15
+00:00:55.827 --> 00:01:00.093
+Plus il est lourd, plus il va vite, plus il a d'élan.
+
+16
+00:01:00.993 --> 00:01:06.149
+Calculons. Le premier chariot : deux fois cinq, dix.
+
+17
+00:01:06.149 --> 00:01:08.529
+Le second est immobile :
+
+18
+00:01:08.529 --> 00:01:10.710
+trois fois zéro, zéro.
+
+19
+00:01:10.710 --> 00:01:13.586
+Au total, avant le choc, dix.
+
+20
+00:01:15.086 --> 00:01:18.308
+Il existe deux types de chocs. Le choc mou :
+
+21
+00:01:18.308 --> 00:01:20.798
+les deux objets restent accrochés.
+
+22
+00:01:20.798 --> 00:01:22.409
+Et le choc élastique :
+
+23
+00:01:22.409 --> 00:01:26.145
+ils rebondissent, et repartent chacun de leur côté.
+
+24
+00:01:27.045 --> 00:01:30.674
+Dans les deux cas, une grandeur se conserve toujours :
+
+25
+00:01:30.674 --> 00:01:32.825
+la quantité de mouvement totale.
+
+26
+00:01:32.825 --> 00:01:34.371
+La même avant et après.
+
+27
+00:01:35.271 --> 00:01:38.799
+L'énergie cinétique, elle, fait la différence.
+
+28
+00:01:38.799 --> 00:01:41.943
+Dans un choc élastique, elle se conserve.
+
+29
+00:01:42.843 --> 00:01:45.333
+Dans un choc mou, elle ne se conserve pas :
+
+30
+00:01:45.333 --> 00:01:48.286
+une partie est perdue en chaleur et en déformation.
+
+31
+00:01:49.186 --> 00:01:56.129
+Pas d'inquiétude : on étudiera ces deux chocs en détail dans la prochaine étape, chocs et recul.
+
+32
+00:01:56.129 --> 00:01:59.166
+Pour l'instant, retiens l'outil. Un choc ?
+
+33
+00:02:00.066 --> 00:02:01.709
+Je prends la quantité de mouvement.
+
+34
+00:02:03.209 --> 00:02:05.189
+Revenons à nos chariots.
+
+35
+00:02:05.189 --> 00:02:08.242
+Après le choc, ils restent accrochés.
+
+36
+00:02:08.242 --> 00:02:10.139
+C'est donc un choc mou.
+
+37
+00:02:11.040 --> 00:02:13.757
+Pourquoi le total se conserve-t-il ?
+
+38
+00:02:13.757 --> 00:02:15.870
+Le premier pousse le second.
+
+39
+00:02:15.870 --> 00:02:20.549
+Et le second pousse le premier, aussi fort, dans l'autre sens.
+
+40
+00:02:21.449 --> 00:02:23.877
+Ce sont les actions réciproques.
+
+41
+00:02:23.877 --> 00:02:26.837
+L'élan que l'un perd, l'autre le gagne.
+
+42
+00:02:27.737 --> 00:02:32.428
+On écrit donc : quantité de mouvement avant, égale quantité de mouvement après.
+
+43
+00:02:33.328 --> 00:02:34.974
+Avant, on a trouvé dix.
+
+44
+00:02:34.974 --> 00:02:38.336
+Après, les deux chariots n'en font plus qu'un :
+
+45
+00:02:38.336 --> 00:02:41.913
+deux plus trois, cinq kilos, à la vitesse v prime.
+
+46
+00:02:42.813 --> 00:02:44.500
+Dix égale cinq v prime.
+
+47
+00:02:44.500 --> 00:02:47.435
+Ils repartent à deux mètres par seconde.
+
+48
+00:02:48.335 --> 00:02:50.461
+Regarde le choc, au ralenti.
+
+49
+00:02:52.861 --> 00:02:55.437
+Vérifions l'énergie cinétique.
+
+50
+00:02:55.437 --> 00:02:59.216
+Avant, vingt-cinq joules. Après, dix joules.
+
+51
+00:02:59.216 --> 00:03:01.706
+Elle ne s'est pas conservée :
+
+52
+00:03:01.706 --> 00:03:03.682
+c'est bien un choc mou.
+
+53
+00:03:05.182 --> 00:03:08.113
+Cinquième question : sur quelle distance s'arrêtent-ils ?
+
+54
+00:03:09.013 --> 00:03:11.958
+Sur le sol rugueux, une nouvelle force apparaît :
+
+55
+00:03:11.958 --> 00:03:14.061
+le frottement, opposé au mouvement.
+
+56
+00:03:14.962 --> 00:03:17.882
+On demande une distance, sans durée.
+
+57
+00:03:17.882 --> 00:03:19.910
+Tu connais déjà l'outil :
+
+58
+00:03:19.910 --> 00:03:22.262
+le T E C, comme sur la pente.
+
+59
+00:03:22.262 --> 00:03:25.101
+Mais cette fois, avec trois forces.
+
+60
+00:03:26.001 --> 00:03:30.835
+Terme par terme. En E, ils sont arrêtés : E c est nulle.
+
+61
+00:03:30.835 --> 00:03:35.669
+En D, un demi fois cinq fois deux au carré : dix joules.
+
+62
+00:03:36.569 --> 00:03:42.203
+Le poids et la réaction sont perpendiculaires au déplacement : leur travail est nul.
+
+63
+00:03:42.203 --> 00:03:45.288
+Le frottement, lui, est opposé au déplacement.
+
+64
+00:03:46.188 --> 00:03:48.891
+Son travail est négatif : moins f fois D E.
+
+65
+00:03:49.791 --> 00:03:54.229
+On remplace. Zéro moins dix égale moins cinq fois D E.
+
+66
+00:03:54.229 --> 00:03:56.777
+La distance est de deux mètres.
+
+67
+00:03:57.677 --> 00:04:00.999
+Là aussi, il y a une autre façon : le T C I.
+
+68
+00:04:00.999 --> 00:04:04.320
+L'accélération vaut moins f sur m, moins un.
+
+69
+00:04:04.320 --> 00:04:08.170
+Puis la relation sans le temps redonne deux mètres.
+
+70
+00:04:09.070 --> 00:04:10.871
+On vérifie sur la piste.
+
+71
+00:04:10.871 --> 00:04:14.024
+Il freine, et il s'arrête pile au point E.
+
+72
+00:04:15.824 --> 00:04:18.219
+Tu as maintenant les cinq outils.
+
+73
+00:04:18.219 --> 00:04:20.614
+C'était toujours le même chariot.
+
+74
+00:04:20.614 --> 00:04:23.155
+Ce qui a changé, c'est la question.
+
+75
+00:04:24.055 --> 00:04:26.972
+Alors, devant un exercice, pose-toi celle-ci :
+
+76
+00:04:26.972 --> 00:04:29.889
+que me demande-t-on, et quel outil je prends ?
+
+77
+00:04:30.789 --> 00:04:33.552
+Vitesse constante en ligne droite, ou repos :
+
+78
+00:04:33.552 --> 00:04:34.903
+principe de l'inertie.
+
+79
+00:04:35.803 --> 00:04:38.686
+Une accélération, une force, une durée :
+
+80
+00:04:38.686 --> 00:04:40.776
+théorème du centre d'inertie.
+
+81
+00:04:41.676 --> 00:04:44.317
+Une vitesse ou une distance, sans durée :
+
+82
+00:04:44.317 --> 00:04:46.378
+théorème de l'énergie cinétique.
+
+83
+00:04:47.278 --> 00:04:51.244
+Une vitesse ou une hauteur, sans frottement : énergie mécanique.
+
+84
+00:04:52.144 --> 00:04:54.748
+Un choc, un recul, une séparation :
+
+85
+00:04:54.748 --> 00:04:56.385
+quantité de mouvement.
+
+86
+00:04:57.285 --> 00:05:02.299
+À toi, maintenant. Je pose une question, et tu choisis l'outil.
+
+87
+00:05:03.199 --> 00:05:06.933
+Un parachutiste descend tout droit, à vitesse constante.
+
+88
+00:05:06.933 --> 00:05:08.933
+Quelle est la force de l'air ?
+
+89
+00:05:15.033 --> 00:05:17.982
+Vitesse constante : principe de l'inertie.
+
+90
+00:05:17.982 --> 00:05:20.580
+La force de l'air est égale au poids.
+
+91
+00:05:21.480 --> 00:05:26.243
+Une voiture démarre. En combien de temps atteint-elle vingt mètres par seconde ?
+
+92
+00:05:32.343 --> 00:05:34.162
+Une durée : c'est le T C I.
+
+93
+00:05:35.062 --> 00:05:39.034
+Une voiture freine. Sur quelle distance s'arrête-t-elle ?
+
+94
+00:05:45.134 --> 00:05:49.263
+Une distance, sans durée, avec du frottement : c'est le T E C.
+
+95
+00:05:50.763 --> 00:05:51.694
+Récapitulons.
+
+96
+00:05:52.594 --> 00:05:56.921
+Un : dans tous les chocs, la quantité de mouvement se conserve.
+
+97
+00:05:56.921 --> 00:05:59.050
+C'est la masse fois la vitesse.
+
+98
+00:05:59.950 --> 00:06:05.184
+Deux : l'énergie cinétique se conserve dans un choc élastique, mais pas dans un choc mou.
+
+99
+00:06:06.084 --> 00:06:08.881
+Trois : le travail du frottement est négatif.
+
+100
+00:06:09.781 --> 00:06:13.719
+Quatre : je choisis l'outil d'après la question, pas d'après l'objet.
+
+101
+00:06:14.619 --> 00:06:16.813
+Ta boîte à outils est prête.
+
+102
+00:06:16.813 --> 00:06:19.399
+Fais maintenant l'exercice guidé.
+
+103
+00:06:19.399 --> 00:06:26.216
+Ensuite, on l'utilisera chapitre par chapitre, en commençant par les chocs. À bientôt !
