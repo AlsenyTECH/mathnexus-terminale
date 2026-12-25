@@ -27,8 +27,15 @@ modifié : on y reprend seulement les bons exercices.
   Démonstrations dans un volet à déplier.
 - **Chaque étape commence par le réflexe de l'étape 1** : « Que me demande-t-on, et quel outil je prends ? », avec le tableau de
   choix (figure `outils-choisir`). On part d'une question concrète ; l'outil arrive quand la question l'exige, jamais avant.
-- Exception pour l'étape `outils` : le cours est le trajet d'un chariot, en cinq questions (un outil nouveau par question), et les
-  fiches sont un simple aide-mémoire, sans exemple.
+- Exception pour l'étape `outils` : le cours est le trajet d'un chariot, en cinq questions, et les fiches sont un simple
+  aide-mémoire, sans exemple.
+- **L'objectif d'abord, dans le cours et au début de chaque vidéo** (Alseny, 25/12/2026) : où l'on va, pourquoi, comment, et à quel
+  chapitre sert l'outil. L'élève doit savoir ce qu'on fait et pourquoi.
+- **Rien sans justification** : projeter sur (Ox) et (Oy) ; dire pourquoi un terme est nul (v_A = 0, réaction perpendiculaire,
+  hauteur nulle) ; montrer d'où vient h (sin α = h/AB).
+- **Montrer les deux façons** quand il y en a deux : durée par a = Δv/Δt ou par l'équation horaire ; vitesse par le TEC (méthode
+  habituelle en TS2, en premier) ou par l'énergie mécanique.
+- Toute grandeur nouvelle est expliquée avec des mots avant sa formule (quantité de mouvement : masse × vitesse, l'élan).
 - Par étape : un exercice guidé avec indices, puis des exercices seul, dont un type bac.
 - Un schéma TikZ pour chaque cas. Tous les calculs contrôlés par un script dans `outils/`.
 - Programme S2 seulement : pas de dynamique de rotation (S1). Prendre g = 10 m/s², sauf sujet de bac.
@@ -45,7 +52,7 @@ modifié : on y reprend seulement les bons exercices.
 
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
-| outils | Les outils de la dynamique | réécrit autour du chariot, à relire (tableau de choix validé le 23/12/2026) | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` et `-2.py` | 2 tutos, à valider | publie (à relire en brouillon dans l'app) |
+| outils | Les outils de la dynamique | corrigé après la relecture d'Alseny du 25/12/2026, à relire | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` à `-3.py` | 3 tutos corrigés, à valider | publie (à relire en brouillon dans l'app) |
 | chocs | Chocs et recul | à faire | — | à faire | à faire | brouillon |
 | rectilignes | Mouvements rectilignes | à faire | — | à faire | à faire | brouillon |
 | circulaires-1 | Mouvements circulaires (1) | à faire | — | à faire | à faire | brouillon |

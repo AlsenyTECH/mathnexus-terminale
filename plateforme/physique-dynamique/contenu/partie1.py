@@ -1,7 +1,7 @@
 """Partie 1 · Les outils : inertie, TCI et actions réciproques, TEC, énergie mécanique, quantité de mouvement.
 
 Toutes les valeurs numériques sont contrôlées par outils/verif_dynamique_outils.py. Script de la vidéo :
-outils/video/tutos/dyn-outils-1.py et dyn-outils-2.py. Espaces insécables devant ? : ; dans le texte. Sources d'inspiration : cours et TD de Wahab Diop, fascicules TS2, bac S2 2024 (exercice 3),
+outils/video/tutos/dyn-outils-1.py à dyn-outils-3.py. Espaces insécables devant ? : ; dans le texte. Sources d'inspiration : cours et TD de Wahab Diop, fascicules TS2, bac S2 2024 (exercice 3),
 étapes de physique-p2-dynamique ; énoncés réécrits.
 """
 from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
@@ -26,16 +26,27 @@ CORPS["outils"] = etape(
          r"Le poids tire dans le sens de la descente : son travail est positif."),
     ]),
 
-    # 1. Comprendre : le trajet du chariot. Un seul outil nouveau par question, donné quand la question l'exige.
-    r"""<p>Un chariot descend une pente, roule sur un sol lisse, accroche un autre chariot, puis s'arrête sur un sol
-rugueux. Nous allons lui poser <strong>cinq questions</strong>. À chaque question, un outil. À la fin, tu auras tous les
-outils de la dynamique.</p>
+    # 1. Comprendre : le trajet du chariot. L'objectif d'abord ; puis chaque outil arrive quand une question l'exige.
+    r"""<h4>L'objectif : où va-t-on, pourquoi, comment ?</h4>
+<p><strong>Où va-t-on ?</strong> La dynamique explique les mouvements par les <strong>forces</strong>. Dans ce chapitre, tu
+étudieras les chocs, les plans inclinés, les pendules et les pistes circulaires, les projectiles, les particules dans un champ
+électrique et la chute dans un fluide.</p>
+<p><strong>Pourquoi cette étape ?</strong> Tous ces exercices ont l'air différents, mais on les résout avec les
+<strong>mêmes cinq outils</strong>. Ici, on n'étudie pas encore les chapitres : on prépare la boîte à outils.</p>
+<p><strong>Comment ?</strong> Avec une seule histoire. Un chariot descend une pente, roule sur un sol lisse, accroche un autre
+chariot, puis s'arrête sur un sol rugueux. On lui pose cinq questions, et chaque outil arrive quand on en a besoin.</p>
+<p>À la fin, tu sauras :</p>
+<ul>
+<li>quels sont les outils ;</li>
+<li>quand on les utilise ;</li>
+<li>devant une question, <strong>lequel choisir</strong>.</li>
+</ul>
 """
     + figure("outils-fil-rouge",
              alt="Un chariot de 2 kg descend une pente de 30 degrés de A à B (2,5 m), roule jusqu'en C où il accroche un "
                  "chariot de 3 kg, puis l'ensemble s'arrête en E sur un sol rugueux qui commence en D, où f = 5 N.",
              legende=r"Le chariot part de \(A\) sans vitesse. Pas de frottement avant \(D\). On prend \(g=10\mss\).")
-    + video("dyn-outils-1.mp4", "Le chariot (1) : la pente et le sol lisse (questions 1 à 3)", "4 min 35")
+    + video("dyn-outils-1.mp4", "La boîte à outils (1) : l'objectif, puis les forces et le TCI (question 1)", "5 min 40")
     + r"""
 <h4>Question 1. En combien de temps descend-il la pente ?</h4>
 <p>Il part de zéro et va de plus en plus vite. Pour trouver la durée, il faut savoir <strong>à quel rythme</strong> sa
@@ -45,8 +56,9 @@ chariot ? La pente, c'est la réaction \(\vec R_N\).</p>
 """
     + figure("outils-descente",
              alt="Le chariot sur la pente : le poids P vertical vers le bas, la réaction R_N perpendiculaire à la pente. "
-                 "La partie du poids qui tire le long de la pente vaut mg sin alpha.",
-             legende=r"\(\vec R_N\) ne tire pas le long de la pente. Seule une partie du poids fait avancer le chariot.")
+                 "Le poids se projette en mg sin alpha le long de la pente (axe x) et en mg cos alpha perpendiculairement (axe y).",
+             legende=r"L'angle \(\alpha\) de la pente se retrouve entre \(\vec P\) et la perpendiculaire à la pente : sinus le long "
+                     r"de la pente, cosinus perpendiculairement.")
     + retenir(corps=r"<p>Dans un référentiel galiléen, la somme des forces extérieures est égale à la masse multipliée par "
               r"l'accélération du centre d'inertie \(G\) :</p>\[\sum\vec F_{\text{ext}}=m\,\vec a_G\]",
               label="Outil 1. Le théorème du centre d'inertie (TCI)")
@@ -54,31 +66,60 @@ chariot ? La pente, c'est la réaction \(\vec R_N\).</p>
 <p><strong>Référentiel</strong> : terrestre, supposé galiléen.</p>
 <p><strong>Forces</strong> : \(\vec P\) et \(\vec R_N\).</p>
 <p><strong>Loi</strong> : d'après le TCI, \(\vec P+\vec R_N=m_1\vec a\).</p>
-<p><strong>Projection</strong> le long de la pente : \(m_1g\sin\alpha=m_1a\), donc \(a=g\sin\alpha=10\times0{,}5\),
-<u>\(a=5\mss\)</u>.</p>
-<p>Durée : \(AB=\frac12at^2\), donc \(2{,}5=2{,}5\,t^2\), <u>\(t=1\ \mathrm s\)</u>.</p>""")
+<p><strong>Projection</strong>, avec \((Ox)\) le long de la pente dans le sens du mouvement et \((Oy)\) perpendiculaire à la
+pente :</p>
+<p>sur \((Ox)\) : \(m_1g\sin\alpha+0=m_1a\), donc \(a=g\sin\alpha=10\times0{,}5\), <u>\(a=5\mss\)</u> ;</p>
+<p>sur \((Oy)\) : \(R_N-m_1g\cos\alpha=0\) (pas de mouvement sur cet axe), donc <u>\(R_N\approx17{,}3\ \mathrm N\)</u>.</p>""")
     + r"""
-<p>Regarde les mots en gras : <strong>système, référentiel, forces, loi, projection</strong>. C'est la méthode en cinq
+<p>On connaît l'accélération. Pour la <strong>durée</strong>, il y a plusieurs façons. En voici deux.</p>
+"""
+    + copie(r"""<p><strong>Façon 1, avec la variation de vitesse.</strong> \(a=\dfrac{\Delta v}{\Delta t}\), donc
+\(\Delta t=\dfrac{\Delta v}{a}\).</p>
+<p>Il faut \(v_B\) : \(v_B^2-v_A^2=2a\,AB\), avec \(v_A=0\) (il part sans vitesse). Donc
+\(v_B^2=2\times5\times2{,}5=25\) et \(v_B=5\ms\).</p>
+<p>\(\Delta t=\dfrac{5-0}{5}\), <u>\(\Delta t=1\ \mathrm s\)</u>.</p>
+<p><strong>Façon 2, avec l'équation horaire.</strong> \(x=\frac12at^2+v_0t+x_0\), avec \(v_0=0\) et \(x_0=0\) (origine en
+\(A\)).</p>
+<p>En \(B\) : \(2{,}5=\frac12\times5\times t^2\), <u>\(t=1\ \mathrm s\)</u>.</p>""")
+    + r"""
+<p>Dans la première copie, regarde les mots en gras : <strong>système, référentiel, forces, loi, projection</strong>. C'est la méthode en cinq
 temps. Tu l'écriras dans tous les exercices.</p>
 
+"""
+    + video("dyn-outils-2.mp4", "La boîte à outils (2) : l'énergie et l'inertie (questions 2 et 3)", "4 min 51")
+    + r"""
 <h4>Question 2. À quelle vitesse arrive-t-il en bas ?</h4>
-<p>On pourrait continuer avec l'accélération. Mais la question ne parle pas de durée, et il n'y a pas de frottement. Il y a
-plus court : comparer <strong>le départ et l'arrivée</strong>, sans regarder ce qui se passe entre les deux.</p>
-<p>En haut, le chariot a de l'énergie parce qu'il est haut : \(E_p=mgz\). En bas, il a de l'énergie parce qu'il va vite :
-\(E_c=\frac12mv^2\). La première se transforme en la seconde.</p>
+<p>On demande une vitesse, <strong>sans parler de durée</strong>. On peut donc comparer le départ et l'arrivée, sans regarder ce
+qui se passe entre les deux. Il y a deux façons de le faire.</p>
+<p><strong>Façon 1 : le théorème de l'énergie cinétique.</strong> C'est la plus utilisée en Terminale S2.</p>
+"""
+    + retenir(corps=r"<p>Entre \(A\) et \(B\), la variation d'énergie cinétique d'un solide est égale à la somme des travaux des "
+              r"forces extérieures, avec \(E_c=\frac12mv^2\) :</p>\[E_c(B)-E_c(A)=\sum W_{AB}(\vec F_{\text{ext}})\]",
+              label="Outil 2. Le théorème de l'énergie cinétique (TEC)")
+    + copie(r"""<p>TEC entre \(A\) et \(B\) : \(E_c(B)-E_c(A)=W(\vec P)+W(\vec R_N)\).</p>
+<p>\(E_c(A)=0\), car il part sans vitesse.</p>
+<p>\(W(\vec R_N)=0\), car \(\vec R_N\) est perpendiculaire au déplacement.</p>
+<p>\(W(\vec P)=m_1gh\), positif car il descend de la hauteur \(h\).</p>
+<p><strong>La hauteur</strong> : dans le triangle de la pente, \(\sin\alpha=\dfrac{h}{AB}\), donc
+\(h=AB\sin\alpha=2{,}5\times0{,}5=1{,}25\ \mathrm m\).</p>
+<p>Donc \(\frac12m_1v_B^2=m_1gh\), et \(v_B=\sqrt{2gh}=\sqrt{25}\), <u>\(v_B=5\ms\)</u>.</p>""")
+    + r"""
+<p><strong>Façon 2 : l'énergie mécanique.</strong> C'est la somme de l'énergie cinétique (liée à la vitesse) et de l'énergie
+potentielle (liée à la hauteur) : \(E_m=E_c+E_p\), avec \(E_p=mgz\).</p>
 """
     + figure("outils-energie",
              alt="En A toute l'énergie est potentielle, à mi-pente elle est partagée en deux moitiés, en B toute "
                  "l'énergie est cinétique. La somme vaut 25 joules partout.",
              legende="L'énergie change de forme. La somme ne change pas.")
-    + retenir(corps=r"<p>\(E_m=E_c+E_p\). Sans frottement, elle se conserve :</p>\[E_m(A)=E_m(B)\]",
-              label="Outil 2. L'énergie mécanique")
-    + copie(r"""<p>Hauteur de départ : \(h=AB\sin\alpha=1{,}25\ \mathrm m\). On prend \(E_p=0\) en \(B\).</p>
-<p>\(E_m(A)=E_m(B)\), donc \(m_1gh=\frac12m_1v_B^2\).</p>
-<p>\(v_B=\sqrt{2gh}=\sqrt{25}\), <u>\(v_B=5\ms\)</u>.</p>""")
+    + retenir(corps=r"<p>Sans frottement, l'énergie mécanique se conserve :</p>\[E_m(A)=E_m(B)\]",
+              label="Outil 3. L'énergie mécanique")
+    + copie(r"""<p>On prend \(E_p=0\) en \(B\), en bas de la pente.</p>
+<p><strong>En \(A\)</strong>, la vitesse est nulle, donc \(E_c(A)=0\) : \(E_m(A)=E_p(A)=m_1gh\).</p>
+<p><strong>En \(B\)</strong>, la hauteur est nulle, donc \(E_p(B)=0\) : \(E_m(B)=E_c(B)=\frac12m_1v_B^2\).</p>
+<p>Pas de frottement, donc \(E_m(A)=E_m(B)\) : \(m_1gh=\frac12m_1v_B^2\). On retrouve <u>\(v_B=5\ms\)</u>.</p>""")
     + r"""
-<p>Vérification avec l'outil 1 : \(v_B=at=5\times1=5\ms\). Les deux outils sont d'accord. Mais l'énergie ne donne
-<strong>jamais la durée</strong>.</p>
+<p>Le TEC marche aussi avec du frottement ; l'égalité \(E_m(A)=E_m(B)\), seulement sans frottement. Et aucun des deux ne donne
+<strong>la durée</strong> : pour elle, c'est le TCI.</p>
 
 <h4>Question 3. Sur le sol lisse, pourquoi continue-t-il sans être poussé ?</h4>
 <p>Faisons encore le bilan des forces : \(\vec P\) vers le bas, \(\vec R_N\) vers le haut. Elles se compensent. Rien ne
@@ -91,51 +132,67 @@ pousse le chariot, mais <strong>rien ne le freine non plus</strong>.</p>
     + retenir(corps=r"<p>Dans un référentiel galiléen, si les forces extérieures se compensent, \(G\) reste au repos ou avance en "
               r"ligne droite à vitesse constante. La réciproque est vraie.</p>"
               r"\[\sum\vec F_{\text{ext}}=\vec 0\iff\vec v_G=\overrightarrow{\text{constante}}\]",
-              label="Outil 3. Le principe de l'inertie")
+              label="Outil 4. Le principe de l'inertie")
     + copie(r"""<p>\(\vec P+\vec R_N=\vec 0\) : le mouvement est rectiligne uniforme. Le chariot arrive en \(C\) avec
 <u>\(v_C=5\ms\)</u>.</p>""")
-    + video("dyn-outils-2.mp4", "Le chariot (2) : le choc, l'arrêt et le tableau de choix (questions 4 et 5)", "4 min 26")
+    + video("dyn-outils-3.mp4", "La boîte à outils (3) : le choc, l'arrêt, et bien choisir (questions 4 et 5)", "6 min 28")
     + r"""
 <h4>Question 4. À quelle vitesse roulent-ils après le choc ?</h4>
-<p>Pendant le choc, le chariot 1 pousse le chariot 2, et le chariot 2 pousse le chariot 1, <strong>aussi fort</strong>, en
-sens contraire. Ce sont les <strong>actions réciproques</strong> : \(\vec F_{1/2}=-\vec F_{2/1}\).</p>
+<p>Quand deux objets se heurtent, on dit qu'il y a un <strong>choc</strong>. Pour étudier un choc, on a besoin d'une nouvelle
+grandeur : la <strong>quantité de mouvement</strong>, notée \(\vec p\). C'est simplement <strong>la masse multipliée par la
+vitesse</strong> : \(\vec p=m\,\vec v\). Elle mesure l'élan d'un objet : plus il est lourd et plus il va vite, plus il a
+d'élan.</p>
+<p>Avant le choc, le chariot 1 a \(2\times5=10\kgms\) et le chariot 2, immobile, a \(0\). Au total : \(10\kgms\).</p>
+<p>Il existe <strong>deux types de chocs</strong> :</p>
+<div class="table-wrap"><table>
+<thead><tr><th></th><th>Choc mou</th><th>Choc élastique</th></tr></thead>
+<tbody>
+<tr><td>Après le choc, les objets</td><td>restent accrochés</td><td>se séparent</td></tr>
+<tr><td>Quantité de mouvement totale</td><td><strong>se conserve</strong></td><td><strong>se conserve</strong></td></tr>
+<tr><td>Énergie cinétique totale</td><td>ne se conserve pas</td><td><strong>se conserve</strong></td></tr>
+</tbody></table></div>
+<p>La quantité de mouvement se conserve donc <strong>dans les deux cas</strong>. C'est elle, l'outil des chocs. Tu étudieras ces
+deux chocs en détail dans l'étape suivante, « Chocs et recul » : ici, retiens seulement l'outil.</p>
 """
     + figure("outils-choc",
              alt="Avant : le chariot de 2 kg arrive à 5 mètres par seconde sur le chariot de 3 kg immobile. Pendant : "
                  "chacun pousse l'autre avec la même force, en sens contraire. Après : ils roulent ensemble.",
-             legende="Avant, pendant, après. On ne connaît pas la valeur des deux forces du choc.")
+             legende="Nos chariots restent accrochés : c'est un choc mou.")
     + r"""
-<p>On ne connaît pas ces forces : le TCI est bloqué. Mais elles sont opposées. Ce que l'une donne à un chariot, l'autre
-l'enlève à l'autre. Pour les <strong>deux chariots ensemble</strong>, le total \(m_1\vec v_1+m_2\vec v_2\) ne change pas.</p>
+<p><strong>Pourquoi se conserve-t-elle ?</strong> Pendant le choc, chaque chariot pousse l'autre aussi fort, en sens contraire :
+\(\vec F_{1/2}=-\vec F_{2/1}\). Ce sont les <strong>actions réciproques</strong>. L'élan que l'un perd, l'autre le gagne : le
+total ne change pas.</p>
 """
-    + retenir(corps=r"<p>La quantité de mouvement d'un solide est \(\vec p=m\,\vec v_G\). Pour un système isolé ou "
-              r"pseudo-isolé, le total se conserve :</p>\[\vec p_{\text{avant}}=\vec p_{\text{après}}\]",
-              label="Outil 4. La quantité de mouvement")
+    + retenir(corps=r"<p>Dans un choc, la quantité de mouvement totale du système (isolé ou pseudo-isolé) se conserve :</p>"
+              r"\[\vec p_{\text{avant}}=\vec p_{\text{après}}\]",
+              label="Outil 5. La quantité de mouvement")
     + copie(r"""<p>Système {deux chariots}, pseudo-isolé pendant le choc.</p>
-<p>Sur l'axe du mouvement : \(m_1v_C+0=(m_1+m_2)\,v'\), donc \(2\times5=5\,v'\), <u>\(v'=2\ms\)</u>.</p>""")
+<p>Avant : \(m_1v_C+0\). Après, ils roulent ensemble : \((m_1+m_2)\,v'\).</p>
+<p>Sur l'axe du mouvement : \(2\times5+0=(2+3)\,v'\), donc \(10=5\,v'\), <u>\(v'=2\ms\)</u>.</p>
+<p>Énergie cinétique : \(25\ \mathrm J\) avant, \(10\ \mathrm J\) après. Elle ne se conserve pas : c'est bien un choc mou. Le
+reste est parti en chaleur et en déformation.</p>""")
     + r"""
-<p>Et l'énergie cinétique ? \(25\ \mathrm J\) avant, \(10\ \mathrm J\) après. Le choc en a fait perdre
-\(15\ \mathrm J\) (chaleur, déformation). L'énergie ne permettait donc pas de trouver \(v'\).</p>
-
 <h4>Question 5. Sur quelle distance s'arrêtent-ils ?</h4>
-<p>Sur le sol lisse, rien ne change jusqu'en \(D\) (outil 3). Ensuite, le frottement freine. L'énergie mécanique ne se
-conserve plus, mais la question parle d'une <strong>distance</strong>, pas d'une durée : on garde l'idée de l'énergie, et on
-compte ce que le frottement enlève. C'est son <strong>travail</strong>.</p>
+<p>Sur le sol lisse, rien ne change jusqu'en \(D\) (outil 4). Ensuite, une nouvelle force apparaît : le frottement \(\vec f\). On
+demande une <strong>distance</strong>, sans durée. Tu connais déjà l'outil : <strong>le TEC</strong>, comme sur la pente, avec une
+force de plus.</p>
 """
     + figure("outils-arret",
              alt="Les deux chariots accrochés roulent sur le sol rugueux : le frottement f est opposé à la vitesse. Ils "
                  "s'arrêtent après la distance DE.",
              legende=r"\(\vec f\) est opposé au déplacement : son travail est \(-f\times DE\).")
-    + retenir(corps=r"<p>Entre deux points, la variation d'énergie cinétique d'un solide est égale à la somme des travaux des "
-              r"forces extérieures :</p>\[E_c(\text{fin})-E_c(\text{début})=\sum W(\vec F_{\text{ext}})\]",
-              label="Outil 5. Le théorème de l'énergie cinétique (TEC)")
-    + copie(r"""<p>Système {deux chariots accrochés}. \(\vec P\) et \(\vec R_N\) sont perpendiculaires au déplacement : leur
-travail est nul.</p>
-<p>TEC entre \(D\) et \(E\) : \(0-\frac12\times5\times2^2=-5\times DE\), donc \(10=5\times DE\),
-<u>\(DE=2\ \mathrm m\)</u>.</p>""")
+    + copie(r"""<p>Système {deux chariots accrochés}. TEC entre \(D\) et \(E\) :</p>
+<p>\(E_c(E)-E_c(D)=W(\vec P)+W(\vec R_N)+W(\vec f)\).</p>
+<p>\(E_c(E)=0\), car ils sont arrêtés. \(E_c(D)=\frac12\times5\times2^2=10\ \mathrm J\).</p>
+<p>\(W(\vec P)=W(\vec R_N)=0\), car ces forces sont perpendiculaires au déplacement.</p>
+<p>\(W(\vec f)=-f\times DE\), négatif car \(\vec f\) est opposé au déplacement.</p>
+<p>Donc \(0-10=-5\times DE\), <u>\(DE=2\ \mathrm m\)</u>.</p>""")
+    + volet("L'autre façon : le TCI",
+            r"<p>Sur l'axe du mouvement : \(-f=(m_1+m_2)\,a\), donc \(a=-\dfrac55=-1\mss\).</p>"
+            r"<p>\(v_E^2-v_D^2=2a\,DE\) : \(0-4=-2\,DE\), donc \(DE=2\ \mathrm m\).</p>")
     + r"""
 <h4>Le bilan : quel outil choisir ?</h4>
-<p>C'était toujours le même chariot. Ce qui a changé, c'est <strong>la question</strong>. Voilà le réflexe de tout le
+<p>Ta boîte à outils est complète. C'était toujours le même chariot. Ce qui a changé, c'est <strong>la question</strong>. Voilà le réflexe de tout le
 parcours : <strong>« Que me demande-t-on, et quel outil je prends ? »</strong></p>
 """
     + figure("outils-choisir",
@@ -167,16 +224,6 @@ te le demande. Les démonstrations sont dans les volets.</p>
            r"\[\vec F_{A/B}=-\vec F_{B/A}\]",
            r"Dire qu'elles « se compensent ». Elles agissent sur deux corps différents : elles ne sont jamais dans le même "
            r"bilan.")
-    + memo("Énergie mécanique",
-           r"On demande une vitesse ou une hauteur, sans frottement.",
-           r"\[E_m=\tfrac12mv^2+mgz\]<p>Sans frottement : \(E_m(A)=E_m(B)\).</p>"
-           r"<p>Avec frottement : \(E_m(B)-E_m(A)=W_{AB}(\vec f)\lt0\).</p>",
-           r"Écrire que \(E_m\) se conserve alors que l'énoncé donne un frottement.",
-           volet("Démonstration : du TEC à l'énergie mécanique",
-                 r"<p>Le travail du poids est \(W_{AB}(\vec P)=mg(z_A-z_B)=E_p(A)-E_p(B)\). La réaction normale ne "
-                 r"travaille pas.</p>"
-                 r"<p>Le TEC devient : \(E_c(B)-E_c(A)=E_p(A)-E_p(B)+W_{AB}(\vec f)\).</p>"
-                 r"<p>On regroupe : \(E_m(B)-E_m(A)=W_{AB}(\vec f)\). Sans frottement, la différence est nulle.</p>"))
     + memo("Théorème de l'énergie cinétique (TEC)",
            r"On demande une vitesse ou une distance, sans parler de durée.",
            r"\[\tfrac12mv_B^2-\tfrac12mv_A^2=\sum W_{AB}(\vec F_{\text{ext}})\]"
@@ -194,6 +241,16 @@ te le demande. Les démonstrations sont dans les volets.</p>
                    r"<p>On multiplie par \(\dfrac m2\) : \(\frac12mv_B^2-\frac12mv_A^2=ma\,AB=\sum F_x\,AB\).</p>"
                    r"<p>Or \(F_x\,AB\) est le travail de \(\vec F\) entre \(A\) et \(B\). C'est le TEC. On admet qu'il "
                    r"reste vrai sur un trajet courbe.</p>"))
+    + memo("Énergie mécanique",
+           r"On demande une vitesse ou une hauteur, sans frottement.",
+           r"\[E_m=\tfrac12mv^2+mgz\]<p>Sans frottement : \(E_m(A)=E_m(B)\).</p>"
+           r"<p>Avec frottement : \(E_m(B)-E_m(A)=W_{AB}(\vec f)\lt0\).</p>",
+           r"Écrire que \(E_m\) se conserve alors que l'énoncé donne un frottement.",
+           volet("Démonstration : du TEC à l'énergie mécanique",
+                 r"<p>Le travail du poids est \(W_{AB}(\vec P)=mg(z_A-z_B)=E_p(A)-E_p(B)\). La réaction normale ne "
+                 r"travaille pas.</p>"
+                 r"<p>Le TEC devient : \(E_c(B)-E_c(A)=E_p(A)-E_p(B)+W_{AB}(\vec f)\).</p>"
+                 r"<p>On regroupe : \(E_m(B)-E_m(A)=W_{AB}(\vec f)\). Sans frottement, la différence est nulle.</p>"))
     + memo("Quantité de mouvement",
            r"On demande une vitesse juste après un choc, un recul ou une séparation.",
            r"\[m_1\vec v_1+m_2\vec v_2=m_1\vec v_1\,'+m_2\vec v_2\,'\]<p>Unité : "
@@ -377,8 +434,8 @@ en chaleur par le frottement.</p>
     a_retenir([
         r"Je choisis l'outil d'après <strong>ce que la question demande</strong>, pas d'après l'objet.",
         r"Vitesse constante en ligne droite : \(\sum\vec F=\vec 0\). Accélération, force, durée : \(\sum\vec F=m\vec a_G\).",
-        r"Vitesse ou distance sans durée : TEC. Sans frottement : \(E_m\) se conserve.",
-        r"Choc, recul, séparation : la quantité de mouvement se conserve.",
+        r"Vitesse ou distance sans durée : TEC. Sans frottement, l'énergie mécanique marche aussi.",
+        r"Choc (mou ou élastique), recul : la quantité de mouvement \(\vec p=m\vec v\) se conserve.",
         r"Cinq temps : système, référentiel, bilan des forces, loi, projection.",
     ]),
 )

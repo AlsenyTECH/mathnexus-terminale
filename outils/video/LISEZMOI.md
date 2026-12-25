@@ -12,3 +12,5 @@ Un tuto est un fichier Python de `tutos/` : une réplique dite par la voix, et l
 
 Différences avec la version prépa : gestes `piste`, `roule`, `poly`, `chariot`, `jauges` ; dans une longue réplique, chaque geste
 suit la phrase où il tombe (`a` est une fraction du texte entier) ; une image fixe n'est pas recapturée.
+
+`dynamique.py` : gestes communs aux tutos de dynamique (objectif, question, pente en gros plan, résumé).
