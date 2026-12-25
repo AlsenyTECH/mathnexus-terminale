@@ -52,7 +52,7 @@ modifié : on y reprend seulement les bons exercices.
 
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
-| outils | Les outils de la dynamique | corrigé après la relecture d'Alseny du 25/12/2026, à relire | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` à `-3.py` | 3 tutos corrigés, à valider | publie (à relire en brouillon dans l'app) |
+| outils | Les outils de la dynamique | validé par Alseny le 25/12/2026 | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` à `-3.py` | 3 tutos validés | publie (à relire en brouillon dans l'app) |
 | chocs | Chocs et recul | à faire | — | à faire | à faire | brouillon |
 | rectilignes | Mouvements rectilignes | à faire | — | à faire | à faire | brouillon |
 | circulaires-1 | Mouvements circulaires (1) | à faire | — | à faire | à faire | brouillon |
