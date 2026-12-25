@@ -1,0 +1,269 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.566
+Bonjour ! On retrouve notre chariot.
+
+2
+00:00:03.566 --> 00:00:08.263
+Il a descendu la pente, puis il a roulé sur le sol lisse.
+
+3
+00:00:09.163 --> 00:00:12.476
+Il arrive au point C à cinq mètres par seconde.
+
+4
+00:00:12.476 --> 00:00:15.859
+Devant lui, un chariot de trois kilos, immobile.
+
+5
+00:00:16.759 --> 00:00:18.448
+Il reste deux questions.
+
+6
+00:00:18.448 --> 00:00:22.529
+Et à la fin, on fera le tableau pour choisir le bon outil.
+
+7
+00:00:24.029 --> 00:00:27.509
+Quatrième question : à quelle vitesse roulent-ils après le choc ?
+
+8
+00:00:28.409 --> 00:00:32.316
+Pendant le choc, le premier chariot pousse le second.
+
+9
+00:00:32.316 --> 00:00:36.888
+Et le second pousse le premier, aussi fort, dans l'autre sens.
+
+10
+00:00:36.888 --> 00:00:39.247
+Ce sont les actions réciproques.
+
+11
+00:00:40.147 --> 00:00:42.465
+On ne connaît pas ces forces.
+
+12
+00:00:42.465 --> 00:00:44.464
+Le T C I est donc bloqué.
+
+13
+00:00:44.464 --> 00:00:47.662
+Mais ce que l'un gagne, l'autre le perd.
+
+14
+00:00:48.562 --> 00:00:53.945
+Donc, pour les deux chariots ensemble, le total de masse fois vitesse ne change pas.
+
+15
+00:00:53.945 --> 00:00:55.932
+C'est la quantité de mouvement.
+
+16
+00:00:56.832 --> 00:01:03.149
+Avant : deux kilos à cinq mètres par seconde, plus un chariot immobile, zéro. Après :
+
+17
+00:01:03.149 --> 00:01:05.528
+cinq kilos à la vitesse v prime.
+
+18
+00:01:06.428 --> 00:01:08.115
+Dix égale cinq v prime.
+
+19
+00:01:08.115 --> 00:01:11.049
+Ils repartent à deux mètres par seconde.
+
+20
+00:01:11.949 --> 00:01:14.076
+Regarde le choc, au ralenti.
+
+21
+00:01:16.476 --> 00:01:18.230
+Et attention au piège :
+
+22
+00:01:18.230 --> 00:01:22.806
+l'énergie cinétique passe de vingt-cinq joules à dix joules.
+
+23
+00:01:22.806 --> 00:01:24.560
+Le choc en fait perdre.
+
+24
+00:01:24.560 --> 00:01:27.840
+Impossible, donc, d'utiliser l'énergie ici.
+
+25
+00:01:29.340 --> 00:01:32.272
+Cinquième question : sur quelle distance s'arrêtent-ils ?
+
+26
+00:01:33.172 --> 00:01:36.117
+Sur le sol rugueux, une nouvelle force apparaît :
+
+27
+00:01:36.117 --> 00:01:38.220
+le frottement, opposé au mouvement.
+
+28
+00:01:39.120 --> 00:01:41.236
+L'énergie ne se conserve plus.
+
+29
+00:01:41.236 --> 00:01:44.339
+Mais on demande une distance, pas une durée.
+
+30
+00:01:44.339 --> 00:01:49.346
+On garde l'idée de l'énergie, et on compte ce que le frottement enlève.
+
+31
+00:01:50.246 --> 00:01:53.321
+C'est le théorème de l'énergie cinétique, le T E C :
+
+32
+00:01:53.321 --> 00:01:57.223
+la variation d'énergie cinétique est égale à la somme des travaux.
+
+33
+00:01:58.123 --> 00:02:03.403
+Le poids et la réaction sont perpendiculaires au mouvement : leur travail est nul.
+
+34
+00:02:03.403 --> 00:02:06.687
+Le frottement, lui, travaille contre le mouvement :
+
+35
+00:02:06.687 --> 00:02:08.296
+moins f fois la distance.
+
+36
+00:02:09.196 --> 00:02:14.364
+À la fin, l'énergie cinétique est nulle. Au début, dix joules.
+
+37
+00:02:14.364 --> 00:02:17.781
+Zéro moins dix égale moins cinq fois D E.
+
+38
+00:02:18.681 --> 00:02:20.576
+La distance est donc de deux mètres.
+
+39
+00:02:21.476 --> 00:02:23.277
+On vérifie sur la piste.
+
+40
+00:02:23.277 --> 00:02:26.429
+Il freine, et il s'arrête pile au point E.
+
+41
+00:02:28.229 --> 00:02:30.866
+C'était toujours le même chariot.
+
+42
+00:02:30.866 --> 00:02:33.663
+Ce qui a changé, c'est la question.
+
+43
+00:02:33.663 --> 00:02:35.422
+Voici comment choisir.
+
+44
+00:02:36.322 --> 00:02:39.085
+Vitesse constante en ligne droite, ou repos :
+
+45
+00:02:39.085 --> 00:02:40.435
+principe de l'inertie.
+
+46
+00:02:41.335 --> 00:02:44.218
+Une accélération, une force, une durée :
+
+47
+00:02:44.218 --> 00:02:46.309
+théorème du centre d'inertie.
+
+48
+00:02:47.209 --> 00:02:49.849
+Une vitesse ou une distance, sans durée :
+
+49
+00:02:49.849 --> 00:02:51.910
+théorème de l'énergie cinétique.
+
+50
+00:02:52.810 --> 00:02:56.776
+Une vitesse ou une hauteur, sans frottement : énergie mécanique.
+
+51
+00:02:57.676 --> 00:03:00.280
+Un choc, un recul, une séparation :
+
+52
+00:03:00.280 --> 00:03:01.917
+quantité de mouvement.
+
+53
+00:03:02.817 --> 00:03:07.832
+À toi, maintenant. Je pose une question, et tu choisis l'outil.
+
+54
+00:03:08.732 --> 00:03:12.465
+Un parachutiste descend tout droit, à vitesse constante.
+
+55
+00:03:12.465 --> 00:03:14.465
+Quelle est la force de l'air ?
+
+56
+00:03:20.565 --> 00:03:23.515
+Vitesse constante : principe de l'inertie.
+
+57
+00:03:23.515 --> 00:03:26.113
+La force de l'air est égale au poids.
+
+58
+00:03:27.013 --> 00:03:31.776
+Une voiture démarre. En combien de temps atteint-elle vingt mètres par seconde ?
+
+59
+00:03:37.876 --> 00:03:39.695
+Une durée : c'est le T C I.
+
+60
+00:03:40.595 --> 00:03:44.567
+Une voiture freine. Sur quelle distance s'arrête-t-elle ?
+
+61
+00:03:50.667 --> 00:03:54.795
+Une distance, sans durée, avec du frottement : c'est le T E C.
+
+62
+00:03:56.295 --> 00:03:57.227
+Récapitulons.
+
+63
+00:03:58.127 --> 00:04:01.816
+Un : je choisis l'outil d'après la question, pas d'après l'objet.
+
+64
+00:04:02.716 --> 00:04:06.647
+Deux : dans un choc, c'est la quantité de mouvement qui se conserve.
+
+65
+00:04:07.547 --> 00:04:12.972
+Trois : une distance ou une vitesse, sans durée. Je prends le T E C.
+
+66
+00:04:13.872 --> 00:04:16.366
+Quatre : l'énergie ne donne jamais la durée.
+
+67
+00:04:17.266 --> 00:04:23.975
+Revois la vidéo autant de fois que tu veux, puis fais l'exercice guidé, sans regarder. À bientôt !

@@ -49,6 +49,11 @@ ok(Q(2*5, 5) == 2, "question 4 : v' = 2 m/s")
 ok((Q(1, 2)*2*25, Q(1, 2)*5*4) == (25, 10), "question 4 : 25 J avant, 10 J après, 15 J perdus")
 ok(Q(1, 2)*5*4/5 == 2 and proche(simuler(5, -5, 2)[1], 2), "question 5 : DE = 2 m (calcul et simulation)")
 
+# Vidéos (outils/video/tableau.html) : instants du trajet, avec BC = 3,195 m, CD = 2,8 m, DE = 2 m sur la piste dessinée
+ok(Q(3195, 1000)/5 + 1 == Q(1639, 1000), "vidéo : choc à 1,639 s")
+ok(Q(1639, 1000) + Q(28, 10)/2 == Q(3039, 1000) and 2/Q(5, 5) == 2, "vidéo : sol rugueux à 3,039 s, arrêt 2 s plus tard (5,039 s)")
+ok(2*2 - Q(1, 2)*1*4 == 2, "vidéo : distance dessinée D-E = 2 m")
+
 # Exercice guidé : la caisse
 ok(20*g == 200 and Q(80 - 40, 20) == 2, "guidé 1-2 : R_N = 200 N, a = 2 m/s²")
 ok((80 - 40)*4 == 160 and sqrt(Q(2*160, 20)) == 4 and 2*2*4 == 16, "guidé 3 : 160 J, v_B = 4 m/s, TCI d'accord")

@@ -1,10 +1,10 @@
 """Partie 1 · Les outils : inertie, TCI et actions réciproques, TEC, énergie mécanique, quantité de mouvement.
 
 Toutes les valeurs numériques sont contrôlées par outils/verif_dynamique_outils.py. Script de la vidéo :
-videos/outils-script.md. Espaces insécables devant ? : ; dans le texte. Sources d'inspiration : cours et TD de Wahab Diop, fascicules TS2, bac S2 2024 (exercice 3),
+outils/video/tutos/dyn-outils-1.py et dyn-outils-2.py. Espaces insécables devant ? : ; dans le texte. Sources d'inspiration : cours et TD de Wahab Diop, fascicules TS2, bac S2 2024 (exercice 3),
 étapes de physique-p2-dynamique ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video_attente
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import copie, guide, memo, volet
 from _figures import figure
@@ -35,7 +35,7 @@ outils de la dynamique.</p>
              alt="Un chariot de 2 kg descend une pente de 30 degrés de A à B (2,5 m), roule jusqu'en C où il accroche un "
                  "chariot de 3 kg, puis l'ensemble s'arrête en E sur un sol rugueux qui commence en D, où f = 5 N.",
              legende=r"Le chariot part de \(A\) sans vitesse. Pas de frottement avant \(D\). On prend \(g=10\mss\).")
-    + video_attente("les cinq outils de la dynamique, sur le trajet d'un chariot")
+    + video("dyn-outils-1.mp4", "Le chariot (1) : la pente et le sol lisse (questions 1 à 3)", "4 min 35")
     + r"""
 <h4>Question 1. En combien de temps descend-il la pente ?</h4>
 <p>Il part de zéro et va de plus en plus vite. Pour trouver la durée, il faut savoir <strong>à quel rythme</strong> sa
@@ -94,6 +94,7 @@ pousse le chariot, mais <strong>rien ne le freine non plus</strong>.</p>
               label="Outil 3. Le principe de l'inertie")
     + copie(r"""<p>\(\vec P+\vec R_N=\vec 0\) : le mouvement est rectiligne uniforme. Le chariot arrive en \(C\) avec
 <u>\(v_C=5\ms\)</u>.</p>""")
+    + video("dyn-outils-2.mp4", "Le chariot (2) : le choc, l'arrêt et le tableau de choix (questions 4 et 5)", "4 min 26")
     + r"""
 <h4>Question 4. À quelle vitesse roulent-ils après le choc ?</h4>
 <p>Pendant le choc, le chariot 1 pousse le chariot 2, et le chariot 2 pousse le chariot 1, <strong>aussi fort</strong>, en

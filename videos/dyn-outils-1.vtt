@@ -1,0 +1,281 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.018
+Bonjour ! Voici un chariot.
+
+2
+00:00:03.018 --> 00:00:05.436
+Il est en haut d'une pente.
+
+3
+00:00:05.436 --> 00:00:09.914
+Regarde ce qui va lui arriver, sans rien calculer.
+
+4
+00:00:17.414 --> 00:00:20.482
+Il descend. Il roule sur un sol lisse.
+
+5
+00:00:20.482 --> 00:00:22.823
+Il accroche un autre chariot.
+
+6
+00:00:22.823 --> 00:00:26.214
+Et les deux s'arrêtent sur un sol rugueux.
+
+7
+00:00:27.114 --> 00:00:32.991
+Avec cette seule histoire, tu vas découvrir tous les outils de la dynamique.
+
+8
+00:00:32.991 --> 00:00:34.770
+On pose cinq questions.
+
+9
+00:00:34.770 --> 00:00:36.936
+À chaque question, un outil.
+
+10
+00:00:36.936 --> 00:00:39.875
+Dans cette vidéo, les trois premières.
+
+11
+00:00:41.475 --> 00:00:44.528
+Première question : en combien de temps descend-il la pente ?
+
+12
+00:00:45.428 --> 00:00:47.470
+Il va de plus en plus vite.
+
+13
+00:00:47.470 --> 00:00:51.328
+Pour trouver la durée, il me faut son accélération.
+
+14
+00:00:51.328 --> 00:00:55.110
+Et ce qui crée l'accélération, ce sont les forces.
+
+15
+00:00:56.010 --> 00:01:02.138
+Alors, avec méthode. Le système : le chariot. Le référentiel :
+
+16
+00:01:02.138 --> 00:01:04.906
+terrestre, supposé galiléen.
+
+17
+00:01:05.806 --> 00:01:10.807
+Puis le bilan des forces. Qui agit à distance ? La Terre :
+
+18
+00:01:10.807 --> 00:01:14.083
+c'est le poids, vertical, vers le bas.
+
+19
+00:01:14.983 --> 00:01:19.132
+Qui touche le chariot ? La pente. C'est la réaction.
+
+20
+00:01:19.132 --> 00:01:24.638
+Il n'y a pas de frottement, elle est donc perpendiculaire à la pente.
+
+21
+00:01:25.538 --> 00:01:31.200
+Maintenant, la loi : la somme des forces est égale à la masse fois l'accélération.
+
+22
+00:01:31.200 --> 00:01:34.514
+C'est le théorème du centre d'inertie, le T C I.
+
+23
+00:01:35.414 --> 00:01:37.881
+On projette le long de la pente.
+
+24
+00:01:37.881 --> 00:01:41.273
+La réaction ne tire pas le long de la pente.
+
+25
+00:01:41.273 --> 00:01:43.200
+Une partie du poids, si :
+
+26
+00:01:43.200 --> 00:01:44.896
+c'est m g sinus alpha.
+
+27
+00:01:45.796 --> 00:01:47.343
+La masse se simplifie.
+
+28
+00:01:47.343 --> 00:01:50.016
+L'accélération vaut dix fois un demi :
+
+29
+00:01:50.016 --> 00:01:52.337
+cinq mètres par seconde au carré.
+
+30
+00:01:53.237 --> 00:02:00.000
+Reste la durée. Il part sans vitesse, donc la distance est égale à un demi de a t carré.
+
+31
+00:02:00.000 --> 00:02:04.150
+Deux mètres cinquante égale deux virgule cinq t carré.
+
+32
+00:02:04.150 --> 00:02:06.071
+Donc t égale une seconde.
+
+33
+00:02:06.971 --> 00:02:09.116
+On vérifie, au ralenti.
+
+34
+00:02:09.116 --> 00:02:13.594
+Regarde le chronomètre : une seconde. C'est bon.
+
+35
+00:02:15.094 --> 00:02:18.007
+Deuxième question : à quelle vitesse arrive-t-il en bas ?
+
+36
+00:02:18.907 --> 00:02:23.500
+Cette fois, pas de durée, et pas de frottement. Il y a plus court :
+
+37
+00:02:23.500 --> 00:02:25.831
+on compare le départ et l'arrivée.
+
+38
+00:02:26.731 --> 00:02:29.783
+En haut, il a de l'énergie parce qu'il est haut :
+
+39
+00:02:29.783 --> 00:02:31.589
+l'énergie potentielle, m g h.
+
+40
+00:02:32.489 --> 00:02:35.463
+En bas, il a de l'énergie parce qu'il va vite :
+
+41
+00:02:35.463 --> 00:02:38.121
+l'énergie cinétique, un demi de m v carré.
+
+42
+00:02:39.021 --> 00:02:42.312
+Regarde les jauges pendant la descente.
+
+43
+00:02:42.312 --> 00:02:45.518
+La rouge se vide, la bleue se remplit.
+
+44
+00:02:45.518 --> 00:02:48.303
+La verte, la somme, ne bouge pas.
+
+45
+00:02:49.203 --> 00:02:52.734
+Sans frottement, l'énergie mécanique se conserve.
+
+46
+00:02:52.734 --> 00:02:54.463
+C'est le deuxième outil.
+
+47
+00:02:55.363 --> 00:02:58.284
+Donc m g h égale un demi de m v carré.
+
+48
+00:02:58.284 --> 00:03:00.514
+La masse se simplifie encore.
+
+49
+00:03:00.514 --> 00:03:06.279
+La hauteur, c'est deux mètres cinquante fois un demi : un mètre vingt-cinq.
+
+50
+00:03:07.179 --> 00:03:12.241
+Racine de deux fois dix fois un virgule vingt-cinq, c'est racine de vingt-cinq.
+
+51
+00:03:12.241 --> 00:03:14.548
+Il arrive à cinq mètres par seconde.
+
+52
+00:03:16.048 --> 00:03:21.325
+Troisième question. Sur le sol lisse, rien ne pousse le chariot.
+
+53
+00:03:21.325 --> 00:03:23.881
+Alors, pourquoi continue-t-il ?
+
+54
+00:03:24.781 --> 00:03:28.808
+Refaisons le bilan. Le poids, vers le bas.
+
+55
+00:03:28.808 --> 00:03:33.314
+La réaction, vers le haut. Elles se compensent.
+
+56
+00:03:34.214 --> 00:03:36.476
+Rien ne le pousse, c'est vrai.
+
+57
+00:03:36.476 --> 00:03:38.888
+Mais rien ne le freine non plus.
+
+58
+00:03:38.888 --> 00:03:42.432
+Il garde donc la même vitesse, en ligne droite.
+
+59
+00:03:43.332 --> 00:03:46.933
+C'est le principe de l'inertie. Forces compensées :
+
+60
+00:03:46.933 --> 00:03:49.404
+vitesse constante, en ligne droite.
+
+61
+00:03:50.304 --> 00:03:55.361
+Regarde le compteur : cinq mètres par seconde, et ça ne change pas jusqu'au point C.
+
+62
+00:03:56.861 --> 00:03:57.792
+Récapitulons.
+
+63
+00:03:58.692 --> 00:04:04.457
+Un : une durée, une accélération, une force. Je prends le T C I.
+
+64
+00:04:05.357 --> 00:04:09.025
+Deux : une vitesse ou une hauteur, sans frottement.
+
+65
+00:04:09.025 --> 00:04:11.183
+Je prends l'énergie mécanique.
+
+66
+00:04:12.083 --> 00:04:16.389
+Trois : forces compensées, vitesse constante en ligne droite.
+
+67
+00:04:16.389 --> 00:04:18.577
+C'est le principe de l'inertie.
+
+68
+00:04:19.477 --> 00:04:21.771
+Et toujours la même méthode :
+
+69
+00:04:21.771 --> 00:04:25.409
+système, référentiel, forces, loi, projection.
+
+70
+00:04:26.309 --> 00:04:32.683
+Dans la deuxième vidéo, le chariot va en heurter un autre, puis s'arrêter. À tout de suite !

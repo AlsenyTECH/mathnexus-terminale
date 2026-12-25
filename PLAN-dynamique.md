@@ -34,7 +34,10 @@ modifié : on y reprend seulement les bons exercices.
 - Programme S2 seulement : pas de dynamique de rotation (S1). Prendre g = 10 m/s², sauf sujet de bac.
 - Sources : documents du projet et Drive (Terminale S2 / SCIENCES PHYSIQUES). S'en inspirer sans recopier.
 - Les clés des étapes ne changent jamais.
-- Une vidéo par étape ; son script est dans `videos/<clé>-script.md` du parcours.
+- **Vidéos : des tutos au tableau, comme ceux des probabilités de la prépa** (demande d'Alseny, 25/12/2026). Un ou plusieurs par
+  étape, 4 à 5 min chacun, placés dans le cours à l'endroit qu'ils expliquent. Rythme lent (`lent=True`), « En résumé » à la fin.
+  Fabrique : `outils/video/` (copie de celle du parcours prépa, avec piste, chariots, sols et jauges en plus). Voix gratuite
+  Henri (`--edge`) ; la voix d'Alseny se branche avec `--voix narration.mp3`.
 - Montrer le contenu à Alseny avant de pousser. Puis branche, pull request, étape en « publie » pour qu'il la relise en brouillon
   dans l'app, et mise à jour de ce fichier.
 
@@ -42,7 +45,7 @@ modifié : on y reprend seulement les bons exercices.
 
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
-| outils | Les outils de la dynamique | réécrit autour du chariot, à relire (tableau de choix validé le 23/12/2026) | `outils/verif_dynamique_outils.py` | écrit | à faire | publie (à relire en brouillon dans l'app) |
+| outils | Les outils de la dynamique | réécrit autour du chariot, à relire (tableau de choix validé le 23/12/2026) | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` et `-2.py` | 2 tutos, à valider | publie (à relire en brouillon dans l'app) |
 | chocs | Chocs et recul | à faire | — | à faire | à faire | brouillon |
 | rectilignes | Mouvements rectilignes | à faire | — | à faire | à faire | brouillon |
 | circulaires-1 | Mouvements circulaires (1) | à faire | — | à faire | à faire | brouillon |
