@@ -1,0 +1,11 @@
+% Recul d'un fusil : les deux quantités de mouvement ont la même longueur
+\begin{tikzpicture}
+  \newcommand{\fusil}[1]{\draw[solide, fill=mnbleu!12] (#1,.35) -- (#1+.9,.6) -- (#1+3,.6) -- (#1+3,.82) -- (#1+.7,.82) -- (#1,.75) -- cycle;}
+  \node[left] at (-.4,2.7) {\textbf{Avant}}; \node[left] at (-.4,.7) {\textbf{Apr\`es}};
+  \begin{scope}[shift={(0,2)}] \fusil{2} \fill[mnrouge] (4.75,.71) ellipse (.17 and .07);
+    \node[right, font=\small, mnviolet] at (5.3,.71) {tout est immobile : $\vec p=\vec 0$}; \end{scope}
+  \fusil{2} \fill[mnrouge] (6.6,.71) ellipse (.17 and .07);
+  \draw[force, mnbleu] (3.4,.2) -- (1.4,.2) node[midway, below] {$m_1\vec v_1\,'$ (fusil)};
+  \draw[force, mnrouge] (6.6,.2) -- (8.6,.2) node[midway, below] {$m_2\vec v_2\,'$ (balle)};
+  \draw[axe] (0,-.8) -- (9.6,-.8) node[right] {$x$};
+\end{tikzpicture}

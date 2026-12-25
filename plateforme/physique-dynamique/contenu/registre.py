@@ -11,7 +11,8 @@ PARTIES = [
     ], cle='les-outils'),
 
     Partie(2, 'Chocs et mouvements rectilignes', "Choc mou, choc élastique, recul ; plans et chute libre.", [
-        E('chocs', 'Chocs et recul', 40, "Choc mou, choc élastique, recul d'une arme.", ['outils']),
+        E('chocs', 'Chocs et recul', 40, "Trouver les vitesses juste après un choc mou, un choc élastique ou un tir, et enchaîner avec la suite.", ['outils'],
+          statut="publie"),
         E('rectilignes', 'Mouvements rectilignes', 45,
           "Plan horizontal, plan incliné avec et sans frottement, chute libre et lancer vertical.", ['outils']),
     ], cle='chocs-et-rectilignes'),
