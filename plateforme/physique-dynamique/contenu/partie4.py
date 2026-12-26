@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_dynamique_suite.py. Sources d'inspiration : cours et séries de Wahab Diop, fascicules TS2, bac S2
 (2012 lancer du poids, 2014 balistique) ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import fiche, guide, objectif, p, tableau, volet
 from _figures import figure
@@ -22,6 +22,7 @@ CORPS["projectile"] = etape(
     objectif(r"On étudie un objet lancé en l'air : ballon, boulet, balle. On veut savoir où il passe, jusqu'où il va, à quelle hauteur il monte.",
              r"C'est un grand classique du bac. Et la même démarche servira, presque mot pour mot, pour les particules dans un champ électrique.",
              r"Avec le TCI et une seule force, le poids. Ensuite, tout se déduit d'<strong>une chaîne de quatre étapes</strong>, toujours la même.")
+    + video("dyn-projectile.mp4", "Le projectile : de l'accélération à la trajectoire", "4 min 30")
     + r"""
 <h4>L'idée : deux mouvements en un</h4>
 <p>Le poids est vertical. Il ne peut donc rien changer à l'horizontale. Le mouvement se sépare en deux :</p>
@@ -201,6 +202,7 @@ CORPS["particule-e"] = etape(
              r"l'écran. Le bac suit souvent ces trois étapes.",
              r"Avec ce que tu sais déjà. <strong>Accélérer</strong>, c'est un mouvement rectiligne : TEC. <strong>Dévier</strong>, c'est un tir horizontal : TCI et la chaîne "
              r"\(\vec a\) → \(\vec v\) → position → trajectoire.")
+    + video("dyn-particule-e.mp4", "L'électron : accélérer, dévier, arriver sur l'écran", "4 min 09")
     + r"""<h4>Une seule nouveauté : la force électrique</h4>"""
     + retenir(corps=r"\[\vec F=q\vec E\qquad E=\frac Ud\qquad W_{AB}(\vec F)=q\,(V_A-V_B)\]"
               r"<p>\(q\gt0\) : \(\vec F\) dans le sens de \(\vec E\). \(q\lt0\) : sens opposé.</p>"

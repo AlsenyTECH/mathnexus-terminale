@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.427
+Bonjour ! Tu connais maintenant tous les morceaux de la dynamique.
+
+2
+00:00:05.427 --> 00:00:09.377
+Aujourd'hui, on apprend à les enchaîner, comme au bac.
+
+3
+00:00:10.277 --> 00:00:12.615
+La difficulté n'est pas le calcul.
+
+4
+00:00:12.615 --> 00:00:15.296
+C'est de changer d'outil au bon moment.
+
+5
+00:00:16.196 --> 00:00:18.203
+La méthode tient en trois mots :
+
+6
+00:00:18.203 --> 00:00:20.901
+je découpe, je choisis, je passe le relais.
+
+7
+00:00:22.401 --> 00:00:28.772
+Voici le problème. Une pente lisse, un plat rugueux, un arc de cercle, puis un saut.
+
+8
+00:00:35.072 --> 00:00:40.665
+Combien de morceaux ? Je coupe à chaque fois que les forces changent.
+
+9
+00:00:40.665 --> 00:00:43.016
+En B, le frottement apparaît.
+
+10
+00:00:43.016 --> 00:00:45.691
+En C, la piste devient un cercle.
+
+11
+00:00:46.591 --> 00:00:50.532
+En D, il n'y a plus de contact. Quatre morceaux.
+
+12
+00:00:52.032 --> 00:00:54.150
+Maintenant, un outil par morceau.
+
+13
+00:00:55.050 --> 00:00:57.789
+De A à B, une vitesse : T E C.
+
+14
+00:00:58.689 --> 00:01:02.205
+De B à C, avec un frottement : T E C encore.
+
+15
+00:01:03.105 --> 00:01:04.948
+De C à D, sur le cercle :
+
+16
+00:01:04.948 --> 00:01:09.150
+T E C pour la vitesse, puis T C I sur n pour la réaction.
+
+17
+00:01:10.050 --> 00:01:13.963
+Après D, un projectile : T C I, et la chaîne.
+
+18
+00:01:15.463 --> 00:01:20.451
+Allons-y. Une masse de cent grammes, qui part d'un mètre quatre-vingts de haut.
+
+19
+00:01:21.351 --> 00:01:24.409
+Morceau un : v carré égale deux g h.
+
+20
+00:01:24.409 --> 00:01:26.787
+Six mètres par seconde en B.
+
+21
+00:01:27.687 --> 00:01:32.276
+Morceau deux : je pars de six. On mesure cinq en C.
+
+22
+00:01:32.276 --> 00:01:34.885
+Le T E C donne le frottement.
+
+23
+00:01:35.785 --> 00:01:38.426
+Morceau trois : je pars de cinq.
+
+24
+00:01:38.426 --> 00:01:43.131
+Il monte de vingt-cinq centimètres. v D carré vaut vingt.
+
+25
+00:01:44.031 --> 00:01:46.745
+Morceau quatre : je pars avec v D.
+
+26
+00:01:46.745 --> 00:01:48.821
+Et dans quelle direction ?
+
+27
+00:01:48.821 --> 00:01:52.094
+La tangente à la piste : soixante degrés.
+
+28
+00:01:52.994 --> 00:01:58.840
+Et au sol ? De C jusqu'au sol, c'est la même hauteur, sans frottement.
+
+29
+00:01:58.840 --> 00:02:00.678
+Donc la même vitesse :
+
+30
+00:02:00.678 --> 00:02:04.437
+cinq mètres par seconde. Un contrôle gratuit.
+
+31
+00:02:05.937 --> 00:02:07.846
+Trois passages font perdre des points.
+
+32
+00:02:08.746 --> 00:02:11.548
+Au choc : jamais de T E C par-dessus.
+
+33
+00:02:11.548 --> 00:02:15.866
+J'arrête, j'écris la quantité de mouvement, et je repars.
+
+34
+00:02:16.766 --> 00:02:21.934
+À l'entrée d'un arc : la vitesse ne change pas, mais la réaction, si.
+
+35
+00:02:21.934 --> 00:02:26.128
+Elle passe d'un coup de m g, à m g plus m v carré sur R.
+
+36
+00:02:27.028 --> 00:02:30.082
+Pour le projectile : regarde où est l'origine.
+
+37
+00:02:30.082 --> 00:02:32.803
+Le sol n'est pas toujours à y égale zéro.
+
+38
+00:02:33.703 --> 00:02:36.097
+Et si une question te bloque ?
+
+39
+00:02:36.097 --> 00:02:41.124
+Quand le résultat est donné, écris : on admet que. Et continue.
+
+40
+00:02:41.124 --> 00:02:43.757
+Ne perds pas les points suivants.
+
+41
+00:02:44.657 --> 00:02:49.166
+À toi. Un pendule heurte une bille, qui tombe de la table.
+
+42
+00:02:49.166 --> 00:02:52.121
+Combien de morceaux, et quels outils ?
+
+43
+00:03:01.221 --> 00:03:04.722
+Trois morceaux. T E C pour la descente.
+
+44
+00:03:04.722 --> 00:03:07.864
+Quantité de mouvement pour le choc.
+
+45
+00:03:07.864 --> 00:03:10.108
+Projectile pour la chute.
+
+46
+00:03:11.608 --> 00:03:12.540
+Récapitulons.
+
+47
+00:03:13.440 --> 00:03:16.474
+Un : je lis tout, et je refais le schéma en grand.
+
+48
+00:03:17.374 --> 00:03:19.812
+Deux : je coupe dès que les forces changent.
+
+49
+00:03:20.712 --> 00:03:23.145
+Trois : un morceau, un outil.
+
+50
+00:03:23.145 --> 00:03:25.410
+La vitesse passe le relais.
+
+51
+00:03:26.310 --> 00:03:29.873
+Quatre : je contrôle avec l'énergie quand il n'y a pas de frottement.
+
+52
+00:03:30.773 --> 00:03:35.837
+Fais maintenant le problème guidé, puis les trois problèmes seul.
+
+53
+00:03:35.837 --> 00:03:39.110
+Et ensuite, les évaluations. Bon courage !

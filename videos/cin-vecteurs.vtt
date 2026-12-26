@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:07.083
+Bonjour ! Cette fois, l'objet ne va plus en ligne droite : un ballon, un drone.
+
+2
+00:00:07.083 --> 00:00:09.792
+Il faut deux coordonnées, x et y.
+
+3
+00:00:10.692 --> 00:00:13.981
+C'est la base du projectile, un grand classique du bac.
+
+4
+00:00:14.881 --> 00:00:20.174
+Rien de nouveau : on applique les outils une fois sur x, une fois sur y.
+
+5
+00:00:20.174 --> 00:00:21.791
+Ensuite, on rassemble.
+
+6
+00:00:23.291 --> 00:00:25.582
+Voici un mobile. x égale trois t.
+
+7
+00:00:25.582 --> 00:00:29.330
+y égale moins t carré plus quatre t. Suis-le des yeux.
+
+8
+00:00:34.730 --> 00:00:38.332
+La vitesse est tangente à la trajectoire.
+
+9
+00:00:38.332 --> 00:00:40.265
+Au départ, elle monte.
+
+10
+00:00:40.265 --> 00:00:42.901
+En haut, elle est horizontale.
+
+11
+00:00:42.901 --> 00:00:44.833
+Ensuite, elle descend.
+
+12
+00:00:46.333 --> 00:00:50.106
+Une chaîne, la même que sur une droite, mais écrite deux fois.
+
+13
+00:00:51.006 --> 00:00:53.932
+Je dérive x : trois. Je dérive y :
+
+14
+00:00:53.932 --> 00:00:56.083
+moins deux t plus quatre.
+
+15
+00:00:56.983 --> 00:01:00.027
+Je dérive encore : zéro, et moins deux.
+
+16
+00:01:00.027 --> 00:01:03.304
+L'accélération est constante, vers le bas.
+
+17
+00:01:04.204 --> 00:01:05.951
+La valeur de la vitesse ?
+
+18
+00:01:05.951 --> 00:01:09.585
+Les deux morceaux sont perpendiculaires : Pythagore.
+
+19
+00:01:10.485 --> 00:01:18.147
+Au départ : trois et quatre, donc cinq mètres par seconde. Pas sept ! On n'additionne pas.
+
+20
+00:01:19.047 --> 00:01:23.492
+Au point le plus haut, v y est nulle. t vaut deux secondes.
+
+21
+00:01:23.492 --> 00:01:25.602
+La vitesse est horizontale :
+
+22
+00:01:25.602 --> 00:01:27.486
+trois mètres par seconde.
+
+23
+00:01:28.986 --> 00:01:32.729
+La trajectoire, c'est la relation entre x et y, sans le temps.
+
+24
+00:01:33.629 --> 00:01:36.218
+Je tire t de l'équation la plus simple.
+
+25
+00:01:36.218 --> 00:01:38.276
+Et je le remplace dans l'autre.
+
+26
+00:01:39.176 --> 00:01:41.785
+Un terme en x carré : c'est une parabole.
+
+27
+00:01:42.685 --> 00:01:47.291
+Et s'il y a un cosinus et un sinus ? On ne cherche pas t.
+
+28
+00:01:47.291 --> 00:01:49.795
+On élève au carré et on ajoute.
+
+29
+00:01:51.295 --> 00:01:56.521
+Dans l'autre sens, on connaît l'accélération, et on cherche la position.
+
+30
+00:01:56.521 --> 00:01:59.134
+Ce sont les primitives, axe par axe.
+
+31
+00:02:00.034 --> 00:02:04.146
+Exemple : l'accélération est zéro, moins dix.
+
+32
+00:02:04.146 --> 00:02:07.160
+La vitesse au départ : six, huit.
+
+33
+00:02:07.160 --> 00:02:09.810
+On part de la hauteur quatre.
+
+34
+00:02:10.710 --> 00:02:13.857
+La vitesse : six, et moins dix t plus huit.
+
+35
+00:02:14.757 --> 00:02:20.838
+La position : six t. Et moins cinq t carré, plus huit t, plus quatre.
+
+36
+00:02:21.738 --> 00:02:25.286
+Il retombe à la hauteur zéro après deux secondes, à douze mètres.
+
+37
+00:02:26.186 --> 00:02:32.874
+Le piège : mettre la vitesse entière, dix, sur les deux axes. Chaque axe a sa part.
+
+38
+00:02:34.374 --> 00:02:38.134
+Dernière question : le mouvement est-il accéléré ou retardé ?
+
+39
+00:02:38.134 --> 00:02:43.065
+Dans le plan, on regarde le produit scalaire de la vitesse et de l'accélération.
+
+40
+00:02:43.965 --> 00:02:50.170
+Positif : l'accélération pousse dans le sens du mouvement, il est accéléré. Négatif :
+
+41
+00:02:50.170 --> 00:02:52.506
+elle le retient, il est retardé.
+
+42
+00:02:53.406 --> 00:02:58.634
+Notre exemple : trois fois zéro, plus moins deux fois moins deux t plus quatre.
+
+43
+00:02:58.634 --> 00:03:00.620
+Cela fait quatre t moins huit.
+
+44
+00:03:01.520 --> 00:03:05.761
+Avant deux secondes, retardé. Après, accéléré.
+
+45
+00:03:05.761 --> 00:03:10.094
+À deux secondes, la vitesse est la plus petite.
+
+46
+00:03:10.994 --> 00:03:16.229
+À toi. x égale deux t, et y égale t carré moins quatre t plus trois.
+
+47
+00:03:16.229 --> 00:03:19.848
+À quelle date la vitesse est-elle horizontale ?
+
+48
+00:03:26.948 --> 00:03:29.016
+v y égale deux t moins quatre.
+
+49
+00:03:29.016 --> 00:03:31.152
+Elle est nulle à deux secondes.
+
+50
+00:03:32.652 --> 00:03:33.584
+Récapitulons.
+
+51
+00:03:34.484 --> 00:03:37.693
+Un : je dérive x et y, chacun de son côté.
+
+52
+00:03:38.593 --> 00:03:41.075
+Deux : la valeur, c'est Pythagore.
+
+53
+00:03:41.975 --> 00:03:44.740
+Trois : pour la trajectoire, j'élimine t.
+
+54
+00:03:45.640 --> 00:03:48.398
+Quatre : au point le plus haut, v y est nulle.
+
+55
+00:03:49.298 --> 00:03:53.365
+Cinq : accéléré ou retardé, le signe du produit scalaire.
+
+56
+00:03:54.265 --> 00:03:58.174
+Passe aux fiches, puis au mouvement guidé. À bientôt !

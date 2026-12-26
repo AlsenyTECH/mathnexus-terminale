@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\newcommand{\moto}[1]{\begin{scope}[shift={(#1)}] \draw[line width=1.1pt] (-.32,.17) circle (.17) (.32,.17) circle (.17); \fill[mnbleu] (-.3,.25) -- (-.12,.5) -- (.15,.5) -- (.3,.25) -- cycle; \draw[line width=1.1pt] (.32,.2) -- (.2,.68) -- (.05,.7); \fill (-.08,.82) circle (.12); \draw[line width=2pt] (-.08,.75) -- (-.12,.5); \end{scope}}
+\draw[line width=7pt,mngris!30] (0,0) -- (8,0) arc (270:360:1.5) -- (9.5,3.4); \draw[dashed,white,line width=.8pt] (0,0) -- (8,0) arc (270:360:1.5) -- (9.5,3.4);
+\moto{0,.1} \foreach \x/\t in {0/A,2/B,8/C} {\fill (\x,0) circle (1.8pt); \node[below=5pt] at (\x,0) {$\t$};} \fill (9.5,1.5) circle (1.8pt) node[right=5pt] {$D$}; \fill (9.5,2.7) circle (1.8pt) node[right=5pt] {$E$};
+\fill (8,1.5) circle (1.2pt) node[left] {$O$}; \draw[dashed,mngris] (8,0) -- (8,1.5) -- (9.5,1.5); \node[font=\small,mngris] at (7.6,.75) {20 m};
+\node[font=\small,align=center,mnviolet] at (1,1.35) {d\'emarre\\5 s}; \node[font=\small,align=center,mnviolet] at (4.8,.8) {10 m/s\\pendant 10 s}; \node[font=\small,mnviolet] at (10.5,.6) {virage}; \node[font=\small,align=center,mnviolet] at (8.5,2.4) {freine\\4 s};
+\end{tikzpicture}

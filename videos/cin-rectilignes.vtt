@@ -1,0 +1,265 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.601
+Bonjour ! Aujourd'hui, tout ce qui se passe sur une ligne droite :
+
+2
+00:00:05.601 --> 00:00:09.617
+vitesse constante, accélération, freinage, demi-tour.
+
+3
+00:00:10.517 --> 00:00:14.778
+Ces équations reviennent toute l'année, à chaque fois que les forces sont constantes.
+
+4
+00:00:15.678 --> 00:00:18.624
+Le plus important, c'est de bien poser le départ :
+
+5
+00:00:18.624 --> 00:00:22.807
+où est l'origine, quel est l'axe, et quand je déclenche le chronomètre.
+
+6
+00:00:24.307 --> 00:00:26.646
+Que me demande-t-on, et quel outil je prends ?
+
+7
+00:00:27.546 --> 00:00:29.075
+Une durée ou une date :
+
+8
+00:00:29.075 --> 00:00:32.000
+v égale a t plus v zéro, ou l'équation de x.
+
+9
+00:00:32.900 --> 00:00:35.327
+Une distance ou une vitesse, sans durée :
+
+10
+00:00:35.327 --> 00:00:36.866
+la relation sans le temps.
+
+11
+00:00:37.766 --> 00:00:41.264
+Il s'arrête, ou il fait demi-tour : la vitesse est nulle.
+
+12
+00:00:42.164 --> 00:00:44.494
+Il passe par l'origine : x est nul.
+
+13
+00:00:45.994 --> 00:00:49.547
+Une voiture passe de dix à vingt mètres par seconde en cinq secondes.
+
+14
+00:00:50.447 --> 00:00:54.464
+L'accélération, c'est ce que la vitesse gagne en une seconde.
+
+15
+00:00:54.464 --> 00:00:55.912
+Dix en cinq secondes :
+
+16
+00:00:55.912 --> 00:00:58.085
+deux mètres par seconde au carré.
+
+17
+00:00:58.985 --> 00:01:01.516
+La distance. Avec le temps :
+
+18
+00:01:01.516 --> 00:01:04.771
+un demi de a t carré, plus v zéro t.
+
+19
+00:01:04.771 --> 00:01:06.850
+Soixante-quinze mètres.
+
+20
+00:01:07.750 --> 00:01:11.889
+Sans le temps : quatre cents moins cent, égale quatre d.
+
+21
+00:01:11.889 --> 00:01:13.589
+Encore soixante-quinze.
+
+22
+00:01:13.589 --> 00:01:17.063
+Choisis toujours celle qui utilise tes données.
+
+23
+00:01:18.563 --> 00:01:21.763
+Le freinage d'une voiture. Un piège classique :
+
+24
+00:01:21.763 --> 00:01:24.622
+le conducteur ne freine pas tout de suite.
+
+25
+00:01:25.522 --> 00:01:26.992
+Regarde deux voitures.
+
+26
+00:01:26.992 --> 00:01:31.467
+L'une à quatre-vingt-dix, l'autre à quarante-cinq kilomètres-heure.
+
+27
+00:01:31.467 --> 00:01:34.072
+Elles voient le danger au même instant.
+
+28
+00:01:40.372 --> 00:01:46.572
+À quatre-vingt-dix, pendant une seconde de réaction, elle avance de vingt-cinq mètres.
+
+29
+00:01:46.572 --> 00:01:50.610
+Puis elle freine sur cinquante. Total : soixante-quinze.
+
+30
+00:01:51.510 --> 00:01:54.966
+À quarante-cinq, il faut seulement vingt-cinq mètres.
+
+31
+00:01:54.966 --> 00:01:58.291
+Deux fois moins vite, trois fois moins de distance.
+
+32
+00:01:59.791 --> 00:02:01.842
+Le demi-tour, maintenant.
+
+33
+00:02:01.842 --> 00:02:04.958
+x égale t carré moins six t plus cinq.
+
+34
+00:02:05.858 --> 00:02:07.862
+Regarde-le bouger sur son axe.
+
+35
+00:02:14.062 --> 00:02:19.012
+Il part de cinq, il recule, il s'arrête, puis il repart en avant.
+
+36
+00:02:19.012 --> 00:02:20.915
+Quand fait-il demi-tour ?
+
+37
+00:02:20.915 --> 00:02:22.971
+Quand la vitesse est nulle.
+
+38
+00:02:23.871 --> 00:02:27.166
+Deux t moins six égale zéro : trois secondes.
+
+39
+00:02:27.166 --> 00:02:29.216
+Il est alors à moins quatre.
+
+40
+00:02:30.116 --> 00:02:34.009
+Quelle distance a-t-il parcourue en cinq secondes ?
+
+41
+00:02:34.009 --> 00:02:36.834
+De cinq à moins quatre : neuf mètres.
+
+42
+00:02:36.834 --> 00:02:41.032
+De moins quatre à zéro : quatre mètres. Treize en tout.
+
+43
+00:02:41.932 --> 00:02:46.813
+Et pas cinq, l'écart entre le départ et l'arrivée. C'est le piège.
+
+44
+00:02:48.313 --> 00:02:51.030
+Une sprinteuse court un cent mètres.
+
+45
+00:02:51.030 --> 00:02:53.823
+Elle accélère, puis garde sa vitesse.
+
+46
+00:02:54.723 --> 00:03:00.662
+Phase une : deux mètres et demi par seconde au carré, pendant quatre secondes. À la fin :
+
+47
+00:03:00.662 --> 00:03:03.330
+dix mètres par seconde, et vingt mètres.
+
+48
+00:03:04.230 --> 00:03:08.989
+Phase deux : l'accélération change, donc de nouvelles équations.
+
+49
+00:03:08.989 --> 00:03:12.632
+Elle commence à quatre secondes, en vingt mètres.
+
+50
+00:03:12.632 --> 00:03:14.713
+J'écris donc t moins quatre.
+
+51
+00:03:15.613 --> 00:03:17.683
+L'arrivée : x égale cent.
+
+52
+00:03:17.683 --> 00:03:19.752
+On trouve douze secondes.
+
+53
+00:03:20.652 --> 00:03:23.259
+Le piège : écrire dix t plus vingt.
+
+54
+00:03:23.259 --> 00:03:27.281
+À quatre secondes, elle serait déjà à soixante mètres.
+
+55
+00:03:28.181 --> 00:03:32.131
+À toi. x égale moins deux t carré plus douze t.
+
+56
+00:03:32.131 --> 00:03:34.400
+Quelle est l'accélération ?
+
+57
+00:03:41.500 --> 00:03:44.700
+Le nombre devant t carré, c'est un demi de a.
+
+58
+00:03:44.700 --> 00:03:46.478
+Donc a vaut moins quatre.
+
+59
+00:03:47.978 --> 00:03:48.910
+Récapitulons.
+
+60
+00:03:49.810 --> 00:03:52.845
+Un : origine, axe, origine des dates.
+
+61
+00:03:53.745 --> 00:03:57.379
+Deux : avec une durée, les équations horaires.
+
+62
+00:03:57.379 --> 00:04:00.380
+Sans durée, la relation sans le temps.
+
+63
+00:04:01.280 --> 00:04:04.814
+Trois : demi-tour, vitesse nulle, et je découpe.
+
+64
+00:04:05.714 --> 00:04:08.822
+Quatre : nouvelle accélération, nouvelle phase.
+
+65
+00:04:09.722 --> 00:04:13.160
+Cinq : arrêt d'une voiture, réaction plus freinage.
+
+66
+00:04:14.060 --> 00:04:18.067
+Passe aux fiches, puis à la course guidée. À bientôt !

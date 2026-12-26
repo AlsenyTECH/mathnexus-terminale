@@ -1,0 +1,385 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.796
+Bonjour ! Aujourd'hui, les chocs et le recul. Le but :
+
+2
+00:00:04.796 --> 00:00:10.468
+trouver la vitesse des objets juste après un choc, ou juste après un tir.
+
+3
+00:00:11.368 --> 00:00:16.498
+Pourquoi ? Parce que dans un problème, un objet en heurte souvent un autre.
+
+4
+00:00:16.498 --> 00:00:20.533
+Et sans la vitesse après le choc, on ne peut pas continuer.
+
+5
+00:00:21.433 --> 00:00:25.085
+Comment ? Avec un seul outil, que tu connais déjà :
+
+6
+00:00:25.085 --> 00:00:26.876
+la quantité de mouvement.
+
+7
+00:00:27.776 --> 00:00:29.321
+Pourquoi pas le T E C ?
+
+8
+00:00:29.321 --> 00:00:33.956
+Parce qu'il faudrait connaître le travail des forces pendant le choc.
+
+9
+00:00:33.956 --> 00:00:36.442
+Et ces forces, on ne les connaît pas.
+
+10
+00:00:37.942 --> 00:00:39.551
+Regarde ces deux chocs.
+
+11
+00:00:39.551 --> 00:00:43.960
+En haut, les deux objets restent accrochés : c'est un choc mou.
+
+12
+00:00:48.860 --> 00:00:51.641
+En bas, ils se séparent, sans rien perdre :
+
+13
+00:00:51.641 --> 00:00:53.193
+c'est un choc élastique.
+
+14
+00:00:58.893 --> 00:01:02.265
+La méthode est toujours la même. Quatre temps.
+
+15
+00:01:03.165 --> 00:01:08.232
+Un. Le système : les deux objets ensemble. Pourquoi ensemble ?
+
+16
+00:01:08.232 --> 00:01:13.381
+Parce que les forces du choc deviennent des forces intérieures.
+
+17
+00:01:13.381 --> 00:01:16.242
+Ce que l'un perd, l'autre le gagne.
+
+18
+00:01:17.142 --> 00:01:22.812
+Deux. L'axe. Je choisis un sens positif, et je le dessine.
+
+19
+00:01:22.812 --> 00:01:25.647
+Les vitesses auront un signe.
+
+20
+00:01:26.547 --> 00:01:30.620
+Trois. La loi. Le poids et la réaction se compensent :
+
+21
+00:01:30.620 --> 00:01:32.732
+le système est pseudo-isolé.
+
+22
+00:01:32.732 --> 00:01:38.313
+La quantité de mouvement avant est égale à la quantité de mouvement après.
+
+23
+00:01:39.213 --> 00:01:41.385
+Quatre. Le type de choc.
+
+24
+00:01:41.385 --> 00:01:45.275
+Il décide du nombre d'équations. Choc mou :
+
+25
+00:01:45.275 --> 00:01:49.618
+une seule vitesse à trouver, une seule équation.
+
+26
+00:01:50.519 --> 00:01:54.420
+Choc élastique : deux vitesses, donc deux équations.
+
+27
+00:01:54.420 --> 00:01:57.121
+On ajoute alors l'énergie cinétique.
+
+28
+00:01:58.621 --> 00:02:00.501
+Premier cas : le choc mou.
+
+29
+00:02:00.501 --> 00:02:04.696
+Un wagon de vingt tonnes roule à trois mètres par seconde.
+
+30
+00:02:04.696 --> 00:02:08.240
+Il s'accroche à un wagon de dix tonnes, immobile.
+
+31
+00:02:09.140 --> 00:02:11.176
+Le système : les deux wagons.
+
+32
+00:02:11.176 --> 00:02:15.881
+Après le choc, ils n'en font plus qu'un, de masse m un plus m deux.
+
+33
+00:02:16.781 --> 00:02:19.459
+Je projette sur l'axe. Avant :
+
+34
+00:02:19.459 --> 00:02:24.727
+m un v un, plus zéro, car le deuxième est immobile. Après :
+
+35
+00:02:24.727 --> 00:02:27.495
+m un plus m deux, fois v prime.
+
+36
+00:02:28.395 --> 00:02:32.137
+v prime égale vingt fois trois, divisé par trente.
+
+37
+00:02:32.137 --> 00:02:33.933
+Deux mètres par seconde.
+
+38
+00:02:34.833 --> 00:02:36.735
+Et l'énergie cinétique ?
+
+39
+00:02:36.735 --> 00:02:39.666
+Avant, quatre-vingt-dix mille joules.
+
+40
+00:02:39.666 --> 00:02:41.409
+Après, soixante mille.
+
+41
+00:02:41.409 --> 00:02:46.322
+Trente mille joules sont perdus, en chaleur et en déformation.
+
+42
+00:02:47.221 --> 00:02:53.996
+Le piège : écrire que l'énergie cinétique se conserve dans un choc mou. C'est faux, toujours.
+
+43
+00:02:55.496 --> 00:02:57.702
+Deuxième cas : le choc élastique.
+
+44
+00:02:57.702 --> 00:03:01.847
+Une boule de trois cents grammes, à quatre mètres par seconde,
+
+45
+00:03:01.847 --> 00:03:04.721
+heurte une boule de cent grammes, immobile.
+
+46
+00:03:05.621 --> 00:03:08.864
+Deux vitesses à trouver, donc deux équations.
+
+47
+00:03:08.864 --> 00:03:11.531
+La quantité de mouvement se conserve.
+
+48
+00:03:12.431 --> 00:03:14.519
+L'énergie cinétique aussi.
+
+49
+00:03:14.519 --> 00:03:16.527
+On simplifie par un demi.
+
+50
+00:03:17.427 --> 00:03:21.510
+L'astuce : on divise la deuxième équation par la première.
+
+51
+00:03:21.510 --> 00:03:24.677
+On a le droit, car la boule deux est partie :
+
+52
+00:03:24.677 --> 00:03:26.718
+v deux prime n'est pas nulle.
+
+53
+00:03:26.718 --> 00:03:29.182
+Il reste une relation toute simple.
+
+54
+00:03:30.082 --> 00:03:32.627
+On remplace dans la première équation.
+
+55
+00:03:32.627 --> 00:03:34.569
+On obtient les deux formules.
+
+56
+00:03:35.469 --> 00:03:39.008
+Ici : v un prime égale deux mètres par seconde.
+
+57
+00:03:39.008 --> 00:03:42.397
+Et v deux prime égale six mètres par seconde.
+
+58
+00:03:42.397 --> 00:03:44.656
+La plus légère part plus vite.
+
+59
+00:03:46.156 --> 00:03:47.964
+Troisième cas : le recul.
+
+60
+00:03:47.964 --> 00:03:50.207
+C'est l'inverse d'un choc mou :
+
+61
+00:03:50.207 --> 00:03:52.521
+un seul objet se sépare en deux.
+
+62
+00:03:53.421 --> 00:03:59.524
+Un fusil de quatre kilos tire une balle de dix grammes à huit cents mètres par seconde.
+
+63
+00:03:59.524 --> 00:04:03.032
+Avant le tir, tout est immobile. Le total est nul.
+
+64
+00:04:03.932 --> 00:04:06.589
+Après le tir, il doit rester nul.
+
+65
+00:04:06.589 --> 00:04:09.569
+Donc le fusil part dans l'autre sens.
+
+66
+00:04:10.469 --> 00:04:12.060
+Attention aux unités :
+
+67
+00:04:12.060 --> 00:04:15.313
+dix grammes, c'est zéro virgule zéro un kilo.
+
+68
+00:04:15.313 --> 00:04:18.206
+On trouve moins deux mètres par seconde.
+
+69
+00:04:18.206 --> 00:04:21.025
+Le signe moins dit que le fusil recule.
+
+70
+00:04:22.525 --> 00:04:25.488
+Dernier cas, le plus important pour le bac :
+
+71
+00:04:25.488 --> 00:04:27.710
+le choc au milieu d'une histoire.
+
+72
+00:04:27.710 --> 00:04:31.952
+Une balle s'enfonce dans un bloc suspendu, et l'ensemble monte.
+
+73
+00:04:32.852 --> 00:04:35.162
+La règle : on coupe l'histoire en morceaux.
+
+74
+00:04:36.062 --> 00:04:38.932
+Pendant le choc : la quantité de mouvement.
+
+75
+00:04:38.932 --> 00:04:43.270
+La balle de vingt grammes arrive à deux cents mètres par seconde.
+
+76
+00:04:43.270 --> 00:04:45.072
+L'ensemble pèse deux kilos.
+
+77
+00:04:45.972 --> 00:04:47.810
+Il part à deux mètres par seconde.
+
+78
+00:04:48.710 --> 00:04:50.581
+Après le choc : le T E C.
+
+79
+00:04:50.581 --> 00:04:55.372
+La vitesse deux mètres par seconde devient la vitesse de départ.
+
+80
+00:04:55.372 --> 00:04:58.217
+L'ensemble monte de vingt centimètres.
+
+81
+00:04:59.117 --> 00:05:04.229
+Le piège : écrire un seul T E C du début à la fin, par-dessus le choc.
+
+82
+00:05:04.229 --> 00:05:07.442
+On trouverait vingt mètres : cent fois trop.
+
+83
+00:05:07.442 --> 00:05:10.728
+L'énergie perdue dans le choc serait oubliée.
+
+84
+00:05:11.628 --> 00:05:20.085
+À toi. Un patineur de soixante kilos lance un sac de six kilos à cinq mètres par seconde. Il était immobile.
+
+85
+00:05:20.085 --> 00:05:22.434
+À quelle vitesse recule-t-il ?
+
+86
+00:05:29.534 --> 00:05:32.567
+Le total est nul avant, donc nul après.
+
+87
+00:05:32.567 --> 00:05:35.445
+Soixante v égale moins six fois cinq.
+
+88
+00:05:35.445 --> 00:05:39.177
+Il recule à zéro virgule cinq mètre par seconde.
+
+89
+00:05:40.677 --> 00:05:41.609
+Récapitulons.
+
+90
+00:05:42.509 --> 00:05:45.051
+Un : je prends les deux objets ensemble.
+
+91
+00:05:45.051 --> 00:05:48.547
+La quantité de mouvement avant est égale à celle après.
+
+92
+00:05:49.447 --> 00:05:54.095
+Deux : choc mou, une seule vitesse, et l'énergie cinétique diminue.
+
+93
+00:05:54.995 --> 00:05:59.003
+Trois : choc élastique, l'énergie cinétique se conserve aussi.
+
+94
+00:05:59.903 --> 00:06:03.224
+Quatre : recul, le total est nul avant et après.
+
+95
+00:06:04.124 --> 00:06:09.859
+Cinq : dans un problème long, T E C avant, quantité de mouvement pendant, T E C après.
+
+96
+00:06:10.759 --> 00:06:15.335
+Passe maintenant aux fiches, puis à l'exercice guidé. À bientôt !

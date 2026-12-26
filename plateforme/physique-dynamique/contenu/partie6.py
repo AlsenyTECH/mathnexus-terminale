@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_dynamique_suite.py. Sources d'inspiration : bac S2 (2008 à 2025), séries de Wahab Diop, évaluations de
 physique-p2-dynamique ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, video
 
 from _fiches import guide, objectif, p, tableau, volet
 from _figures import figure
@@ -22,6 +22,7 @@ CORPS["problemes-bac"] = etape(
              r"Tu connais déjà chaque morceau. La difficulté est de <strong>changer d'outil au bon moment</strong>, et de ne pas rester bloqué si une "
              r"question résiste.",
              r"On découpe, on choisit un outil par morceau, et on fait passer la vitesse d'un morceau au suivant.")
+    + video("dyn-problemes-bac.mp4", "Mener un problème de bac : découper, choisir, passer le relais", "3 min 41")
     + r"""<h4>La méthode : découper avant de calculer</h4>
 <ol>
 <li><strong>Je lis tout l'énoncé</strong>, et je refais le schéma en grand.</li>

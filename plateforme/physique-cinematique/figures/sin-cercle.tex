@@ -1,0 +1,4 @@
+\begin{tikzpicture}
+\draw[mngris] (0,0) circle (2); \draw[axe] (-2.6,0) -- (2.8,0) node[right] {$x$}; \foreach \a/\l in {60/{\frac\pi3},-60/{-\frac\pi3}} {\draw (0,0) -- (\a:2); \fill (\a:2) circle (2pt); \node at (\a:2.45) {$\l$};} \draw[dashed,mnrouge] (60:2) -- (-60:2); \node[mnrouge,below right] at (1,0) {$x_0$};
+\node[font=\small,align=left,right] at (2.3,1.6) {$x$ diminue\\$v_0<0$}; \node[font=\small,align=left,right] at (2.3,-1.6) {$x$ augmente\\$v_0>0$}; \draw[vitesse] (75:2.15) arc (75:105:2.15); \draw[vitesse] (-45:2.15) arc (-45:-15:2.15);
+\end{tikzpicture}

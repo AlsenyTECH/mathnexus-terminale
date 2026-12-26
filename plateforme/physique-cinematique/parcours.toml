@@ -1,0 +1,32 @@
+# Cinématique (TS2) : même format que physique-dynamique. Plan, règles et état : PLAN-cinematique.md, à la racine du dépôt.
+# Le slug et les clés ne changent jamais (cles.lock).
+[parcours]
+titre = "Cinématique"
+titre_long = "Physique · Cinématique"
+sous_titre = "Les outils, puis chaque situation, cas par cas"
+description = "Décrire un mouvement : position, vitesse, accélération. Puis chaque cas : lignes droites, rencontres, cercles, mouvement sinusoïdal."
+auteur = "MathNexus"
+slug = "physique-cinematique"
+matiere = "Sciences physiques"
+cycle = "lycee"
+theme = "Mécanique"
+niveau = "Terminale"
+couverture_symbole = "v = dx/dt"
+couverture_couleur = "#b4530c"
+
+[site]
+url = "https://alsenytech.github.io/mathnexus-terminale/"
+videos = "../../videos"        # les vidéos sont à la racine du dépôt : le site public les sert depuis /videos/
+
+[gabarit]                        # les quatre temps de chaque étape
+temps = [
+  { nom = "Comprendre", consigne = "Lis l'idée et la méthode, regarde la vidéo." },
+  { nom = "Les fiches", consigne = "Une fiche par cas. Les démonstrations sont dans les volets à déplier." },
+  { nom = "Avec un guide", consigne = "Lis l'exemple, puis fais l'exercice guidé question par question." },
+  { nom = "Seul", consigne = "Sur une feuille, sans le cours. Puis le test de sortie." },
+]
+
+[mathjax.macros]                 # développées dans le paquet : la plateforme (KaTeX) ne les connaît pas
+ms = '\ \mathrm{m\cdot s^{-1}}'
+mss = '\ \mathrm{m\cdot s^{-2}}'
+kgms = '\ \mathrm{kg\cdot m\cdot s^{-1}}'

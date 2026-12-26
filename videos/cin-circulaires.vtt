@@ -1,0 +1,205 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.142
+Bonjour ! Aujourd'hui, tout ce qui tourne :
+
+2
+00:00:04.142 --> 00:00:07.108
+une roue, un manège, un ventilateur.
+
+3
+00:00:08.008 --> 00:00:12.330
+On en aura besoin en dynamique, pour les pendules, les pistes et les virages.
+
+4
+00:00:13.230 --> 00:00:17.510
+L'idée est simple : sur un cercle, on remplace la distance par un angle.
+
+5
+00:00:19.010 --> 00:00:21.525
+Regarde ce manège. Deux enfants :
+
+6
+00:00:21.525 --> 00:00:24.879
+l'un au bord, l'autre à mi-chemin du centre.
+
+7
+00:00:31.079 --> 00:00:34.155
+Dans le même temps, ils ont tourné du même angle.
+
+8
+00:00:34.155 --> 00:00:37.418
+Mais celui du bord a fait deux fois plus de chemin :
+
+9
+00:00:37.418 --> 00:00:39.050
+il va deux fois plus vite.
+
+10
+00:00:39.950 --> 00:00:42.016
+C'est pour cela qu'on compte en angles :
+
+11
+00:00:42.016 --> 00:00:43.874
+un seul nombre décrit toute la roue.
+
+12
+00:00:45.374 --> 00:00:48.905
+Pour passer de l'angle à la distance, on multiplie par le rayon.
+
+13
+00:00:49.805 --> 00:00:52.649
+L'arc parcouru : R fois l'angle, en radians.
+
+14
+00:00:53.549 --> 00:00:55.832
+La vitesse angulaire, oméga :
+
+15
+00:00:55.832 --> 00:01:00.636
+l'angle balayé en une seconde. La vitesse du point : R oméga.
+
+16
+00:01:01.536 --> 00:01:04.391
+Et l'accélération angulaire, thêta deux points :
+
+17
+00:01:04.391 --> 00:01:06.413
+ce que oméga gagne en une seconde.
+
+18
+00:01:07.313 --> 00:01:12.089
+Avant tout calcul, je convertis. Un tour : deux pi radians.
+
+19
+00:01:12.089 --> 00:01:13.870
+Des tours par minute :
+
+20
+00:01:13.870 --> 00:01:18.079
+je multiplie par deux pi, et je divise par soixante.
+
+21
+00:01:19.579 --> 00:01:22.490
+Sur une courbe, l'accélération a deux morceaux.
+
+22
+00:01:23.390 --> 00:01:25.662
+Le long de la vitesse : a tau.
+
+23
+00:01:25.662 --> 00:01:28.010
+La valeur de la vitesse change.
+
+24
+00:01:28.910 --> 00:01:32.772
+Vers le centre : a n. La direction change.
+
+25
+00:01:33.672 --> 00:01:36.125
+L'accélération totale : Pythagore.
+
+26
+00:01:37.025 --> 00:01:41.701
+Si la roue tourne régulièrement, a tau est nulle. Mais pas a n !
+
+27
+00:01:41.701 --> 00:01:46.303
+Le mouvement est uniforme, et pourtant il y a une accélération.
+
+28
+00:01:47.803 --> 00:01:51.381
+Une roue de trente centimètres de rayon fait cent vingt tours par minute.
+
+29
+00:01:52.281 --> 00:01:56.923
+Je convertis : quatre pi radians par seconde, environ douze virgule six.
+
+30
+00:01:57.823 --> 00:02:01.174
+La période, c'est la durée d'un tour : une demi-seconde.
+
+31
+00:02:02.074 --> 00:02:06.777
+Un point du bord : v égale R oméga, trois mètres virgule huit par seconde.
+
+32
+00:02:07.677 --> 00:02:12.257
+Son accélération : R oméga carré, quarante-sept, vers le centre.
+
+33
+00:02:13.757 --> 00:02:17.830
+Un ventilateur passe de zéro à vingt radians par seconde en cinq secondes.
+
+34
+00:02:18.730 --> 00:02:21.801
+Les formules sont celles de la ligne droite.
+
+35
+00:02:21.801 --> 00:02:26.129
+Je remplace x par thêta, v par oméga, a par thêta deux points.
+
+36
+00:02:27.029 --> 00:02:28.811
+L'accélération angulaire :
+
+37
+00:02:28.811 --> 00:02:30.866
+vingt divisé par cinq, quatre.
+
+38
+00:02:31.766 --> 00:02:33.909
+L'angle : cinquante radians.
+
+39
+00:02:33.909 --> 00:02:37.965
+En tours, je divise par deux pi : environ huit tours.
+
+40
+00:02:38.865 --> 00:02:43.603
+Le piège : mettre des tours dans ces formules. Toujours des radians.
+
+41
+00:02:44.503 --> 00:02:51.400
+À toi. Une roue lancée à trente radians par seconde s'arrête après avoir tourné de quarante-cinq radians.
+
+42
+00:02:51.400 --> 00:02:53.962
+Quelle est son accélération angulaire ?
+
+43
+00:03:03.062 --> 00:03:05.893
+Pas de durée : la relation sans le temps.
+
+44
+00:03:05.893 --> 00:03:11.693
+Moins neuf cents égale quatre-vingt-dix fois thêta deux points. On trouve moins dix.
+
+45
+00:03:13.193 --> 00:03:14.124
+Récapitulons.
+
+46
+00:03:15.024 --> 00:03:17.623
+Un : je convertis en radians et en secondes.
+
+47
+00:03:18.523 --> 00:03:20.385
+Deux : v égale R oméga.
+
+48
+00:03:21.285 --> 00:03:26.098
+Trois : a n égale v carré sur R, ou R oméga carré, vers le centre.
+
+49
+00:03:26.998 --> 00:03:30.929
+Quatre : circulaire uniforme, l'accélération n'est pas nulle.
+
+50
+00:03:31.829 --> 00:03:36.928
+Cinq : quand la roue démarre ou freine, les formules de la ligne droite, avec des angles.
+
+51
+00:03:37.828 --> 00:03:41.705
+Passe aux fiches, puis au manège guidé. À bientôt !

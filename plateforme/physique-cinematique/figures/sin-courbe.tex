@@ -1,0 +1,4 @@
+\begin{tikzpicture}
+\draw[mngris!30,very thin,step=.5] (0,-2) grid (8,2); \draw[axe] (0,0) -- (8.5,0) node[right] {$t$ (s)}; \draw[axe] (0,-2.3) -- (0,2.6) node[above] {$x$ (cm)};
+\foreach \x/\l in {1/{0,2},2/{0,4},3/{0,6},4/{0,8},5/{1,0},6/{1,2},7/{1,4}} {\draw (\x,.06) -- (\x,-.06) node[below,font=\small] {\l};} \foreach \y in {-2,-1,1,2} {\draw (.06,\y) -- (-.06,\y) node[left,font=\small] {$\y$};} \draw[mnbleu,line width=1.2pt,domain=0:8,samples=120] plot (\x,{2*cos(90*\x-60)});
+\end{tikzpicture}

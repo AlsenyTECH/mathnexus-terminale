@@ -1,0 +1,4 @@
+\begin{tikzpicture}
+\draw[axe] (-3,0) -- (4.2,0) node[right] {$x$ (m)}; \foreach \x/\l in {-2/{$-4$},0/{$0$},2.5/{$5$}} {\draw (\x,.08) -- (\x,-.08) node[below] {\l};} \fill[mnbleu] (2.5,0) circle (2pt); \node[above=1pt,font=\small] at (3.2,.05) {d\'epart};
+\draw[vitesse] (2.5,.7) -- (-1.9,.7) node[midway,above] {ralentit}; \draw[vitesse] (-1.9,1.5) -- (4,1.5) node[midway,above] {acc\'el\`ere}; \draw[mnviolet,line width=1.1pt] (-1.9,.7) arc (270:90:.4); \node[left,font=\small] at (-2.3,1.1) {demi-tour};
+\end{tikzpicture}

@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.663
+Bonjour ! Jusqu'ici, on négligeait l'air.
+
+2
+00:00:03.663 --> 00:00:07.921
+Aujourd'hui, l'objet tombe dans un fluide qui le freine :
+
+3
+00:00:07.921 --> 00:00:11.731
+une bille dans l'huile, un parachutiste dans l'air.
+
+4
+00:00:12.631 --> 00:00:16.451
+À quoi ça sert ? À mesurer la viscosité d'une huile.
+
+5
+00:00:16.451 --> 00:00:21.740
+Et à comprendre pourquoi un parachutiste ne va pas de plus en plus vite.
+
+6
+00:00:22.640 --> 00:00:27.096
+Les outils : le T C I au début, et le principe de l'inertie à la fin.
+
+7
+00:00:28.596 --> 00:00:32.479
+Regarde cette bille qu'on lâche dans l'huile, et sa vitesse sur le graphe.
+
+8
+00:00:39.179 --> 00:00:44.152
+Au départ, pas de vitesse, donc pas de frottement : elle accélère.
+
+9
+00:00:44.152 --> 00:00:48.145
+Ensuite, plus elle va vite, plus le fluide la freine.
+
+10
+00:00:49.045 --> 00:00:51.856
+À la fin, la vitesse ne change plus.
+
+11
+00:00:51.856 --> 00:00:53.730
+C'est la vitesse limite.
+
+12
+00:00:55.230 --> 00:00:56.936
+Trois forces agissent sur la bille.
+
+13
+00:00:57.836 --> 00:01:00.120
+Le poids, vers le bas : m g.
+
+14
+00:01:01.020 --> 00:01:03.702
+La poussée d'Archimède, vers le haut.
+
+15
+00:01:03.702 --> 00:01:06.094
+C'est le poids du fluide déplacé.
+
+16
+00:01:06.094 --> 00:01:11.024
+Donc on utilise la masse volumique du fluide, pas celle de la bille.
+
+17
+00:01:11.924 --> 00:01:15.005
+Et le frottement, opposé à la vitesse.
+
+18
+00:01:15.005 --> 00:01:18.654
+Il est proportionnel à la vitesse : k fois v.
+
+19
+00:01:18.654 --> 00:01:23.195
+Pour une bille, six pi êta r v, où êta est la viscosité.
+
+20
+00:01:24.695 --> 00:01:28.693
+On écrit le T C I, projeté sur la verticale, vers le bas.
+
+21
+00:01:29.593 --> 00:01:34.326
+m g, moins la poussée, moins k v, égale m fois d v sur d t.
+
+22
+00:01:35.226 --> 00:01:38.353
+On divise tout par m, et on met les v du même côté.
+
+23
+00:01:39.253 --> 00:01:41.660
+On l'écrit sous cette forme.
+
+24
+00:01:41.660 --> 00:01:43.895
+Tau est un temps, m sur k.
+
+25
+00:01:43.895 --> 00:01:46.560
+C est l'accélération au départ.
+
+26
+00:01:47.460 --> 00:01:49.951
+Le piège : utiliser v égale a t.
+
+27
+00:01:49.951 --> 00:01:54.311
+C'est faux ici, car l'accélération change tout le temps.
+
+28
+00:01:55.811 --> 00:01:58.632
+À la fin, la vitesse est constante.
+
+29
+00:01:58.632 --> 00:02:00.727
+Donc sa dérivée est nulle.
+
+30
+00:02:01.627 --> 00:02:03.528
+d v sur d t égale zéro :
+
+31
+00:02:03.528 --> 00:02:05.665
+il reste v sur tau égale C.
+
+32
+00:02:05.665 --> 00:02:08.278
+La vitesse limite est C fois tau.
+
+33
+00:02:09.178 --> 00:02:13.196
+Sur la courbe : l'asymptote donne la vitesse limite.
+
+34
+00:02:13.196 --> 00:02:15.513
+Ici, trois mètres par seconde.
+
+35
+00:02:16.413 --> 00:02:19.607
+Et tau ? On trace la tangente à l'origine.
+
+36
+00:02:19.607 --> 00:02:22.497
+Elle coupe l'asymptote à la date tau :
+
+37
+00:02:22.497 --> 00:02:24.626
+zéro virgule quatre seconde.
+
+38
+00:02:25.526 --> 00:02:28.801
+Attention, la courbe n'est pas plate à cette date.
+
+39
+00:02:28.801 --> 00:02:31.420
+Elle ne l'est qu'après cinq tau environ.
+
+40
+00:02:32.320 --> 00:02:34.201
+Pour mesurer une viscosité :
+
+41
+00:02:34.201 --> 00:02:38.298
+on chronomètre la bille, une fois la vitesse limite atteinte.
+
+42
+00:02:38.298 --> 00:02:41.925
+On écrit que les forces se compensent, et on tire êta.
+
+43
+00:02:42.825 --> 00:02:46.985
+À toi. Un parachutiste ouvre son parachute.
+
+44
+00:02:46.985 --> 00:02:49.114
+Il ralentit d'un coup.
+
+45
+00:02:49.114 --> 00:02:53.565
+Pourtant, son poids n'a pas changé. Pourquoi ?
+
+46
+00:03:00.665 --> 00:03:03.957
+Le frottement devient d'un coup plus grand que le poids.
+
+47
+00:03:03.957 --> 00:03:06.191
+La somme des forces est vers le haut :
+
+48
+00:03:06.191 --> 00:03:09.954
+il est freiné, jusqu'à une nouvelle vitesse limite, plus petite.
+
+49
+00:03:11.454 --> 00:03:12.385
+Récapitulons.
+
+50
+00:03:13.285 --> 00:03:18.771
+Un : trois forces. Le poids, la poussée d'Archimède, le frottement.
+
+51
+00:03:19.671 --> 00:03:22.854
+Deux : le T C I donne une équation différentielle.
+
+52
+00:03:23.754 --> 00:03:26.790
+Trois : vitesse limite, la dérivée est nulle.
+
+53
+00:03:27.690 --> 00:03:32.278
+Quatre : l'asymptote donne la vitesse limite, la tangente à l'origine donne tau.
+
+54
+00:03:33.178 --> 00:03:37.712
+Passe aux fiches, puis à la mesure de la viscosité. À bientôt !

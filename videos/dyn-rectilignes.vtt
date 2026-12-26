@@ -1,0 +1,289 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.192
+Bonjour ! Aujourd'hui, tous les mouvements en ligne droite :
+
+2
+00:00:05.192 --> 00:00:09.553
+tirer, freiner, descendre une pente, la remonter, tomber.
+
+3
+00:00:10.454 --> 00:00:14.745
+Pourquoi ? C'est presque toujours le début d'un problème.
+
+4
+00:00:14.745 --> 00:00:17.908
+La vitesse trouvée ici sert pour la suite.
+
+5
+00:00:18.808 --> 00:00:21.276
+Comment ? Avec une seule méthode.
+
+6
+00:00:21.276 --> 00:00:25.687
+D'un cas à l'autre, il n'y a que deux choses qui changent :
+
+7
+00:00:25.687 --> 00:00:28.080
+les forces, et le sens de l'axe.
+
+8
+00:00:29.580 --> 00:00:31.919
+Que me demande-t-on, et quel outil je prends ?
+
+9
+00:00:32.819 --> 00:00:35.803
+Une accélération, une force, une durée :
+
+10
+00:00:35.803 --> 00:00:38.639
+le T C I, puis les équations horaires.
+
+11
+00:00:39.539 --> 00:00:43.058
+Une vitesse ou une distance, sans durée : le T E C.
+
+12
+00:00:43.958 --> 00:00:45.835
+Et si la vitesse est constante :
+
+13
+00:00:45.835 --> 00:00:47.301
+le principe de l'inertie.
+
+14
+00:00:48.801 --> 00:00:51.592
+Premier cas, le plus fréquent : la pente.
+
+15
+00:00:51.592 --> 00:00:57.107
+Un solide de deux kilos descend une pente de trente degrés, longue de six mètres.
+
+16
+00:00:58.007 --> 00:01:01.560
+Il part sans vitesse, et il y a un frottement de quatre newtons.
+
+17
+00:01:02.460 --> 00:01:10.625
+Trois forces : le poids, la réaction normale, et le frottement, opposé à la vitesse. On écrit le T C I.
+
+18
+00:01:11.525 --> 00:01:15.719
+Je projette sur l'axe des x, le long de la pente.
+
+19
+00:01:15.719 --> 00:01:18.372
+Le poids donne m g sinus alpha.
+
+20
+00:01:18.372 --> 00:01:20.341
+La réaction donne zéro.
+
+21
+00:01:20.341 --> 00:01:22.737
+Le frottement donne moins f.
+
+22
+00:01:23.637 --> 00:01:27.158
+Donc a égale g sinus alpha moins f sur m. Cinq moins deux :
+
+23
+00:01:27.158 --> 00:01:29.188
+trois mètres par seconde au carré.
+
+24
+00:01:30.088 --> 00:01:34.868
+Sur l'axe des y, le solide ne décolle pas : pas d'accélération.
+
+25
+00:01:34.868 --> 00:01:37.979
+Donc la réaction égale m g cosinus alpha.
+
+26
+00:01:38.879 --> 00:01:44.819
+La vitesse en bas, avec le T E C. Le poids travaille : soixante joules.
+
+27
+00:01:44.819 --> 00:01:50.006
+Le frottement enlève vingt-quatre joules. Il reste trente-six.
+
+28
+00:01:50.906 --> 00:01:53.075
+La vitesse est de six mètres par seconde.
+
+29
+00:01:53.975 --> 00:01:56.692
+L'autre façon, avec le T C I :
+
+30
+00:01:56.692 --> 00:01:58.775
+v carré égale deux a d.
+
+31
+00:01:58.775 --> 00:02:03.394
+Deux fois trois fois six, trente-six. C'est pareil.
+
+32
+00:02:04.294 --> 00:02:08.337
+Et la durée ? v égale a t, donc deux secondes.
+
+33
+00:02:09.837 --> 00:02:14.609
+Deuxième cas : on lance le solide vers le haut, à six mètres par seconde.
+
+34
+00:02:14.609 --> 00:02:17.551
+Le frottement est maintenant de deux newtons.
+
+35
+00:02:18.451 --> 00:02:23.558
+Regarde. Il monte, il ralentit, il s'arrête, puis il redescend.
+
+36
+00:02:23.558 --> 00:02:26.801
+Il va moins vite au retour qu'à l'aller.
+
+37
+00:02:32.601 --> 00:02:36.685
+En montée, le poids et le frottement freinent tous les deux.
+
+38
+00:02:36.685 --> 00:02:39.408
+a vaut moins cinq, moins un : moins six.
+
+39
+00:02:40.308 --> 00:02:41.853
+Il s'arrête après trois mètres.
+
+40
+00:02:42.753 --> 00:02:49.840
+Va-t-il redescendre ? Oui, car m g sinus alpha, dix newtons, est plus grand que le frottement.
+
+41
+00:02:50.740 --> 00:02:54.287
+En descente, le frottement a changé de sens.
+
+42
+00:02:54.287 --> 00:02:57.351
+Il freine toujours, mais vers le haut.
+
+43
+00:02:57.351 --> 00:02:59.769
+a vaut cinq moins un : quatre.
+
+44
+00:03:00.669 --> 00:03:05.337
+Il revient à quatre virgule neuf mètres par seconde. Moins qu'au départ :
+
+45
+00:03:05.337 --> 00:03:07.511
+le frottement a pris de l'énergie.
+
+46
+00:03:08.411 --> 00:03:12.268
+Le piège : garder la même accélération pour l'aller et le retour.
+
+47
+00:03:13.768 --> 00:03:17.624
+Dernier cas : la chute libre. Libre veut dire :
+
+48
+00:03:17.624 --> 00:03:19.757
+une seule force, le poids.
+
+49
+00:03:20.657 --> 00:03:23.440
+Le T C I donne : m g égale m a.
+
+50
+00:03:23.440 --> 00:03:25.415
+La masse se simplifie.
+
+51
+00:03:25.415 --> 00:03:29.276
+L'accélération est g, pour tous les objets.
+
+52
+00:03:32.776 --> 00:03:35.527
+Et si on lance une balle vers le haut ?
+
+53
+00:03:35.527 --> 00:03:40.607
+On garde un seul axe, vers le haut, et une seule accélération : moins g.
+
+54
+00:03:40.607 --> 00:03:42.865
+À la montée comme à la descente.
+
+55
+00:03:43.765 --> 00:03:46.440
+Une seule équation, de la main jusqu'au sol.
+
+56
+00:03:47.340 --> 00:03:49.701
+Au sommet, la vitesse est nulle.
+
+57
+00:03:49.701 --> 00:03:51.546
+Mais pas l'accélération :
+
+58
+00:03:51.546 --> 00:03:53.243
+le poids agit toujours.
+
+59
+00:03:54.143 --> 00:03:59.326
+À toi. Une voiture freine sur quarante mètres, à vingt mètres par seconde.
+
+60
+00:03:59.326 --> 00:04:04.929
+À quarante mètres par seconde, avec la même force, quelle distance lui faut-il ?
+
+61
+00:04:12.029 --> 00:04:15.593
+La distance est proportionnelle au carré de la vitesse.
+
+62
+00:04:15.593 --> 00:04:20.324
+Deux fois plus vite, quatre fois plus de distance : cent soixante mètres.
+
+63
+00:04:21.824 --> 00:04:22.755
+Récapitulons.
+
+64
+00:04:23.655 --> 00:04:28.054
+Un : l'axe des x dans le sens du mouvement donne l'accélération.
+
+65
+00:04:28.054 --> 00:04:30.116
+L'axe des y donne la réaction.
+
+66
+00:04:31.016 --> 00:04:37.274
+Deux : sur une pente, m g sinus alpha le long du plan, m g cosinus alpha perpendiculairement.
+
+67
+00:04:38.174 --> 00:04:41.650
+Trois : le frottement est opposé à la vitesse.
+
+68
+00:04:41.650 --> 00:04:44.597
+Si le sens change, je refais le schéma.
+
+69
+00:04:45.497 --> 00:04:47.949
+Quatre : une durée, T C I.
+
+70
+00:04:47.949 --> 00:04:51.248
+Une vitesse ou une distance, T E C.
+
+71
+00:04:52.148 --> 00:04:55.263
+Cinq : en chute libre, l'accélération est g.
+
+72
+00:04:56.163 --> 00:05:01.655
+À toi de jouer : les fiches, puis l'exercice du skieur. À bientôt !

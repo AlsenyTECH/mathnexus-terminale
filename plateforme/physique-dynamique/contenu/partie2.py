@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_dynamique_chocs.py. Sources d'inspiration : cours de Wahab Diop (chocs, recul), sa série TS 2024/2025
 sur la dynamique, fascicule du lycée de Bambey Sérère, étapes d1 et d2 de physique-p2-dynamique ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import copie, fiche, guide, objectif, p, tableau, volet
 from _figures import figure
@@ -30,7 +30,9 @@ CORPS["chocs"] = etape(
 autre, et c'est cet autre qui continue. Sans la vitesse après le choc, on ne peut pas continuer.</p>
 <p><strong>Comment ?</strong> Avec un seul outil, la <strong>quantité de mouvement</strong>. S'il manque une équation, on ajoute
 l'énergie cinétique, mais seulement si le choc est élastique.</p>
-
+"""
+    + video("dyn-chocs.mp4", "Chocs et recul : la quantité de mouvement", "6 min 17")
+    + r"""
 <h4>Que me demande-t-on, et quel outil je prends ?</h4>
 <p>On demande une vitesse. On pense donc au TEC. Mais pour l'écrire, il faut le travail des forces pendant le choc. Or ces
 forces sont très grandes, elles durent un instant, et <strong>on ne les connaît pas</strong>. Le TEC est bloqué.</p>
@@ -360,6 +362,7 @@ CORPS["rectilignes"] = etape(
              r"suite : un cercle, un choc, un projectile.",
              r"Avec <strong>une seule méthode</strong>. D'un cas à l'autre, il n'y a que deux choses qui changent : les forces et le "
              r"sens de l'axe.")
+    + video("dyn-rectilignes.mp4", "Descendre, monter, tomber : les mouvements en ligne droite", "5 min 04")
     + r"""<h4>Que me demande-t-on, et quel outil je prends ?</h4>"""
     + tableau(["La question", "L'outil"],
               [["Une accélération, une force, une durée", "<strong>TCI</strong>, puis les équations horaires"],

@@ -216,10 +216,32 @@ function appliquer(a, p, O, scene, svg){
     case 'chariot': { const g = svgEl('g', {opacity: lisse(p) * (a.pale ? .4 : 1), transform: 'translate(' + a.x + ',' + a.y + ') rotate(' + (a.angle || 0) + ')'}, svg);
       dessineChariot(g, a.w, a.h, a.texte, a.couleur || 'bleu'); O[a.id] = {type:'svg', el:g}; break; }
     case 'jauge': { const g = svgEl('g', {opacity: lisse(p)}, svg); O[a.id] = {type:'svg', el:g, jauge:a}; majJauge(O[a.id], 0); break; }
+    // une figure du cours (SVG recopié dans le plan), un mobile quelconque et sa trajectoire
+    case 'image': { const el = document.createElement('div'); el.className = 'o fig'; place(el, a); el.style.width = a.w + 'px'; el.style.opacity = lisse(p); el.innerHTML = a.svg;
+      const s = el.querySelector('svg'); s.setAttribute('width', a.w); s.setAttribute('height', a.h); s.style.display = 'block'; scene.appendChild(el); O[a.id] = {type:'el', el}; break; }
+    case 'mobile': { const g = svgEl('g', {opacity: lisse(p)}, svg); const M = {type:'svg', el:g, mob:a, tr:svgEl('g', {}, g)};
+      if (a.ancre) M.fil = svgEl('line', {x1:a.ancre[0], y1:a.ancre[1], x2:a.x, y2:a.y, stroke:'#1b2233', 'stroke-width':2.5}, g);
+      M.c = svgEl('g', {}, g); dessineMobile(M.c, a); poseMobile(M, a.x, a.y, a.angle || 0); O[a.id] = M; break; }
+    case 'suit': { if (!o) break; const N = a.pts.length - 1, u = p * N, i = Math.min(N - 1, Math.floor(u)), f = u - i, A = a.pts[i], B = a.pts[i+1];
+      const q = [0,1,2].map(k => (A[k]||0) + ((B[k]||0) - (A[k]||0)) * f); poseMobile(o, q[0], q[1], q[2]);
+      if (a.trace) svgEl('polyline', {points: a.pts.slice(0, i+1).concat([q]).map(z => z[0].toFixed(1) + ',' + z[1].toFixed(1)).join(' '), fill:'none', stroke: COUL[a.trace] || a.trace, 'stroke-width': 3, 'stroke-dasharray': a.tirets ? '3 9' : 'none', 'stroke-linecap':'round'}, o.tr);
+      break; }
     case 'pause': break;
   }
 }
 
+function poseMobile(M, x, y, ang){ M.c.setAttribute('transform', 'translate(' + x + ',' + y + ') rotate(' + ang + ')'); if (M.fil){ M.fil.setAttribute('x2', x); M.fil.setAttribute('y2', y); } }
+// balle (centre), caisse et moto (milieu du dessous), bonhomme (pieds), point
+function dessineMobile(g, a){
+  const c = COUL[a.couleur || 'bleu'], clair = {bleu:'#dfe6fb', vert:'#dff1e6', rouge:'#fbe0e2', orange:'#fbead2', violet:'#efe0f5'}[a.couleur || 'bleu'] || '#eee';
+  const st = {stroke: c, 'stroke-width': 3};
+  if (a.forme === 'balle' || a.forme === 'point') svgEl('circle', {cx:0, cy:0, r:a.r || 14, fill: a.forme === 'point' ? c : clair, ...st}, g);
+  else if (a.forme === 'caisse') svgEl('rect', {x:-a.w/2, y:-a.h, width:a.w, height:a.h, rx:4, fill:clair, ...st}, g);
+  else if (a.forme === 'bus') { svgEl('rect', {x:-a.w/2, y:-a.h, width:a.w, height:a.h-8, rx:8, fill:clair, ...st}, g); for (const k of [-.3,.3]) svgEl('circle', {cx:k*a.w, cy:-9, r:9, fill:'#1b2233'}, g); for (const k of [-.3,-.02,.26]) svgEl('rect', {x:k*a.w-9, y:-a.h+8, width:20, height:16, rx:2, fill:'#fff', stroke:c, 'stroke-width':1.5}, g); }
+  else if (a.forme === 'moto') { for (const k of [-22,22]) svgEl('circle', {cx:k, cy:-11, r:11, fill:'none', stroke:'#1b2233', 'stroke-width':3.5}, g); svgEl('polygon', {points:'-20,-16 -8,-32 10,-32 20,-16', fill:c}, g); svgEl('polyline', {points:'22,-13 14,-44 4,-46', fill:'none', stroke:'#1b2233', 'stroke-width':3.5}, g); svgEl('line', {x1:-8, y1:-32, x2:-4, y2:-50, stroke:'#1b2233', 'stroke-width':6, 'stroke-linecap':'round'}, g); svgEl('circle', {cx:-3, cy:-60, r:8, fill:'#1b2233'}, g); }
+  else if (a.forme === 'bonhomme') { const L = (x1,y1,x2,y2) => svgEl('line', {x1,y1,x2,y2, stroke:c, 'stroke-width':4.5, 'stroke-linecap':'round'}, g); L(0,-24,-9,0); L(0,-24,10,-3); L(0,-24,3,-46); L(3,-42,15,-34); L(3,-42,-9,-32); svgEl('circle', {cx:5, cy:-55, r:8, fill:c}, g); }
+  if (a.texte){ const y = a.forme === 'caisse' || a.forme === 'bus' ? -a.h/2 + 8 : 8; const z = svgEl('text', {x:0, y, 'text-anchor':'middle', fill:'#1b2233', 'font-size':a.taille || 24}, g); z.textContent = a.texte; }
+}
 // Le chariot : point de contact au milieu, à l'origine ; roues puis caisse.
 function dessineChariot(g, w, h, texte, couleur){
   const r = h * .17;

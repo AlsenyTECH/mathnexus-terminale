@@ -1,0 +1,253 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.329
+Bonjour ! Tu as tous les outils de la cinématique.
+
+2
+00:00:04.329 --> 00:00:08.430
+Aujourd'hui, on les rassemble dans un problème complet.
+
+3
+00:00:09.330 --> 00:00:13.779
+Au bac, la cinématique termine souvent un exercice de dynamique.
+
+4
+00:00:13.779 --> 00:00:16.767
+Il faut donc reconnaître vite le mouvement.
+
+5
+00:00:17.667 --> 00:00:21.104
+Un réflexe en deux temps. De quoi je pars ?
+
+6
+00:00:21.104 --> 00:00:23.182
+Et quel mouvement est-ce ?
+
+7
+00:00:24.682 --> 00:00:27.188
+D'abord, reconnaître le mouvement.
+
+8
+00:00:27.188 --> 00:00:29.325
+Tout est dans l'accélération.
+
+9
+00:00:30.225 --> 00:00:33.114
+Accélération nulle : rectiligne uniforme.
+
+10
+00:00:34.014 --> 00:00:37.601
+Accélération constante sur une droite : uniformément varié.
+
+11
+00:00:38.501 --> 00:00:43.950
+Accélération constante, et une vitesse de départ dans une autre direction : une parabole.
+
+12
+00:00:44.850 --> 00:00:49.821
+Vitesse constante, accélération vers un point fixe : circulaire uniforme.
+
+13
+00:00:50.721 --> 00:00:54.279
+Accélération proportionnelle à moins x : sinusoïdal.
+
+14
+00:00:55.779 --> 00:00:59.797
+Le problème : un ballon part d'une hauteur de trois mètres vingt.
+
+15
+00:00:59.797 --> 00:01:02.640
+Au même instant, une coureuse, à vingt mètres,
+
+16
+00:01:02.640 --> 00:01:05.916
+se met à courir pour l'attraper à son point de chute.
+
+17
+00:01:10.816 --> 00:01:12.453
+Elle arrive juste à temps.
+
+18
+00:01:12.453 --> 00:01:14.405
+À quelle vitesse courait-elle ?
+
+19
+00:01:15.905 --> 00:01:20.237
+On connaît l'accélération du ballon : zéro, moins dix.
+
+20
+00:01:20.237 --> 00:01:23.767
+On connaît sa vitesse de départ : huit, six.
+
+21
+00:01:23.767 --> 00:01:26.174
+Donc je prends les primitives.
+
+22
+00:01:27.074 --> 00:01:29.309
+La vitesse : huit sur x.
+
+23
+00:01:29.309 --> 00:01:31.824
+Moins dix t plus six sur y.
+
+24
+00:01:32.724 --> 00:01:37.752
+La position. N'oublie pas la hauteur de départ, trois virgule deux.
+
+25
+00:01:38.652 --> 00:01:40.388
+Le point le plus haut :
+
+26
+00:01:40.388 --> 00:01:43.557
+v y est nulle, à zéro virgule six seconde.
+
+27
+00:01:43.557 --> 00:01:45.821
+La hauteur est de cinq mètres.
+
+28
+00:01:45.821 --> 00:01:48.537
+Et la vitesse est de huit, pas zéro.
+
+29
+00:01:49.437 --> 00:01:53.719
+La chute : y est nul. Une équation du second degré.
+
+30
+00:01:53.719 --> 00:01:56.322
+On garde la solution positive :
+
+31
+00:01:56.322 --> 00:01:58.337
+une seconde virgule six.
+
+32
+00:01:58.337 --> 00:02:01.192
+x vaut douze mètres quatre-vingts.
+
+33
+00:02:02.091 --> 00:02:06.018
+La vitesse au sol : huit et moins dix. Avec Pythagore :
+
+34
+00:02:06.018 --> 00:02:09.301
+douze virgule huit mètres par seconde environ.
+
+35
+00:02:10.801 --> 00:02:13.915
+On demande maintenant les deux accélérations au départ :
+
+36
+00:02:13.915 --> 00:02:15.250
+tangentielle et normale.
+
+37
+00:02:16.150 --> 00:02:19.811
+La vitesse au départ vaut dix. a tau :
+
+38
+00:02:19.811 --> 00:02:26.364
+le produit scalaire de v et a, divisé par v. Moins six. Il ralentit.
+
+39
+00:02:27.264 --> 00:02:29.726
+a n, par Pythagore : huit.
+
+40
+00:02:30.626 --> 00:02:33.814
+Le rayon de courbure : v carré sur a n.
+
+41
+00:02:33.814 --> 00:02:35.694
+Douze mètres cinquante.
+
+42
+00:02:36.594 --> 00:02:41.346
+Et la coureuse ? Elle doit arriver au même endroit, à la même date.
+
+43
+00:02:41.346 --> 00:02:44.680
+Sept mètres vingt, en une seconde virgule six :
+
+44
+00:02:44.680 --> 00:02:47.091
+quatre mètres et demi par seconde.
+
+45
+00:02:48.591 --> 00:02:50.322
+Cinq erreurs reviennent sans arrêt.
+
+46
+00:02:51.222 --> 00:02:55.131
+Les unités. Kilomètres-heure, tours, centimètres :
+
+47
+00:02:55.131 --> 00:02:57.554
+je convertis avant de calculer.
+
+48
+00:02:58.454 --> 00:03:02.738
+L'origine des dates : une phase qui commence à t un s'écrit avec t moins t un.
+
+49
+00:03:03.638 --> 00:03:07.644
+Les formules de l'accélération constante, utilisées partout.
+
+50
+00:03:07.644 --> 00:03:10.182
+Elles sont fausses pour le sinusoïdal.
+
+51
+00:03:11.082 --> 00:03:16.459
+Le signe : a négatif ne veut pas dire qu'il ralentit. Je regarde a fois v.
+
+52
+00:03:17.359 --> 00:03:18.968
+La valeur de la vitesse :
+
+53
+00:03:18.968 --> 00:03:20.963
+Pythagore, jamais une addition.
+
+54
+00:03:21.863 --> 00:03:26.285
+À toi. L'accélération d'un mobile est égale à moins seize x.
+
+55
+00:03:26.285 --> 00:03:29.160
+Quelle est la nature de son mouvement ?
+
+56
+00:03:36.260 --> 00:03:39.161
+Accélération égale moins oméga carré x :
+
+57
+00:03:39.161 --> 00:03:43.514
+c'est un mouvement rectiligne sinusoïdal. Oméga vaut quatre.
+
+58
+00:03:45.014 --> 00:03:45.945
+Récapitulons.
+
+59
+00:03:46.845 --> 00:03:49.880
+Un : je reconnais le mouvement grâce à l'accélération.
+
+60
+00:03:50.780 --> 00:03:54.415
+Deux : je pose l'origine, les axes, et les dates.
+
+61
+00:03:55.315 --> 00:03:58.320
+Trois : je dérive, ou je prends les primitives.
+
+62
+00:03:59.220 --> 00:04:01.950
+Quatre : je vérifie les unités et le signe.
+
+63
+00:04:02.850 --> 00:04:09.536
+Fais maintenant le problème guidé, puis les problèmes seul, et enfin les évaluations. Bon courage !
