@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\pente{30}{6}
+\begin{scope}[rotate=-30, shift={(-3.4,0)}] \draw[solide] (-.6,0) rectangle (.6,.8); \coordinate (G) at (0,.4);
+\draw[reaction] (G) -- ++(0,1.73) node[right] {$\vec R_N$}; \draw[poids] (G) -- ++(1,-1.73) node[right] {$\vec P$}; \draw[frottement] (G) -- ++(1.2,0) node[above right=-1pt] {$\vec f$};
+\draw[vitesse] (-.7,.6) -- ++(-1,0) node[above] {$\vec v$}; \draw[axe] (3.2,1.4) -- ++(-1,0) node[left] {$x$}; \draw[axe] (3.2,1.4) -- ++(0,1) node[above] {$y$}; \pointG{G}; \end{scope}
+\node[below] at (0,0) {$O$};
+\end{tikzpicture}

@@ -1,0 +1,6 @@
+\begin{tikzpicture}
+\fill[matiere] (-1.4,-.2) rectangle (0,4); \draw[sol] (-1.4,4) -- (0,4) -- (0,0) -- (7.4,0); \fill[matiere] (0,-.2) rectangle (7.4,0);
+\draw[axe] (0,0) node[below left] {$O$} -- (8,0) node[right] {$x$}; \draw[axe] (0,4) -- (0,5) node[above] {$y$};
+\draw[mnbleu,line width=1.1pt,domain=0:6,samples=50] plot (\x,{4-\x*\x/9}); \fill (0,4) circle (2pt) node[above left] {$A$}; \draw[vitesse] (0,4) -- (1.6,4) node[above] {$\vec v_0$};
+\draw[cote] (-1.7,0) -- (-1.7,4) node[midway,left,black] {$h$}; \fill (6,0) circle (1.6pt) node[above right] {$I$}; \draw[vitesse] (6,0) ++(0,0) -- ++(.9,-1.2) node[right] {$\vec v_I$};
+\end{tikzpicture}

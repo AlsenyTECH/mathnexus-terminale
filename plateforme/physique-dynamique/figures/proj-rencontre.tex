@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\draw[axe] (-.3,0) -- (6.4,0) node[right] {$x$}; \draw[axe] (0,-.3) -- (0,4.4) node[above] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[dashed,mngris] (0,0) -- (5,3.75); \draw[mnbleu,line width=1.1pt,domain=0:5,samples=40] plot (\x,{.75*\x-.078125*\x*\x}); \draw[solide,fill=mnorange!30] (5,3.75) circle (.16) node[right=3pt] {$C$}; \draw[dashed,mnorange] (5,3.6) -- (5,1.8);
+\fill[mnrouge] (5,1.797) circle (2pt) node[right=2pt] {$M$}; \draw[vitesse] (0,0) -- (1.6,1.2) node[above] {$\vec v_0$}; \draw (.9,0) arc (0:36.87:.9); \node at (1.2,.38) {$\alpha$}; \draw[dashed,mngris] (5,1.8) -- (5,0) node[below,black] {$D$}; \draw[cote] (5.8,0) -- (5.8,3.75) node[midway,right,black] {$H$};
+\end{tikzpicture}

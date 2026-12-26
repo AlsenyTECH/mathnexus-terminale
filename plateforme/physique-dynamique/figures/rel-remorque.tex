@@ -1,0 +1,6 @@
+\begin{tikzpicture}
+\fill[matiere] (-6,-.25) rectangle (4.4,0); \draw[sol] (-6,0) -- (4.4,0);
+\foreach \a/\b/\c/\t in {-4.6/-2.6/mnvert/$m_2$, 0/2.4/mnbleu/$m_1$} {\draw[solide,fill=\c!12] (\a,.25) rectangle (\b,1.35); \fill (\a+.4,.15) circle (.15) (\b-.4,.15) circle (.15); \node at (\a+1,.55) {\t};}
+\draw[line width=1.2pt] (-2.6,.9) -- (0,.9); \draw[traction] (-2.6,.9) -- ++(1.1,0) node[above] {$\vec T$}; \draw[force,mnvert] (0,.9) -- ++(-1.1,0) node[below] {$\vec T\,'$}; \draw[traction] (2.4,.9) -- ++(1.5,0) node[above] {$\vec F$};
+\draw[frottement] (-4.6,.6) -- ++(-.9,0) node[above] {$\vec f_2$}; \draw[frottement] (0,.45) -- ++(-.7,0) node[below left=-2pt] {$\vec f_1$}; \draw[axe] (-1.6,2) -- ++(1.4,0) node[right] {$x$};
+\end{tikzpicture}

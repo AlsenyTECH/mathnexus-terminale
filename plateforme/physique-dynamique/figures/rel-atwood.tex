@@ -1,0 +1,4 @@
+\begin{tikzpicture}
+\draw[sol] (-1,.9) -- (1,.9); \fill[matiere] (-1,.9) rectangle (1,1.1); \draw (0,.9) -- (0,0); \draw[fill=white] (0,0) circle (.6); \fill (0,0) circle (1.5pt); \draw (-.6,0) -- (-.6,-1.6); \draw (.6,0) -- (.6,-2.6);
+\draw[solide,fill=mnvert!12] (-1,-2.3) rectangle (-.2,-1.6); \node at (-.6,-1.95) {$m_2$}; \draw[solide] (.1,-3.6) rectangle (1.1,-2.6); \node at (.6,-3.1) {$m_1$}; \draw[traction] (-.6,-1.6) -- ++(0,.9) node[left] {$\vec T$}; \draw[traction] (.6,-2.6) -- ++(0,.9) node[right] {$\vec T$}; \draw[poids] (-.6,-2.3) -- ++(0,-.75) node[left] {$\vec P_2$}; \draw[poids] (.6,-3.6) -- ++(0,-1.1) node[right] {$\vec P_1$};
+\end{tikzpicture}

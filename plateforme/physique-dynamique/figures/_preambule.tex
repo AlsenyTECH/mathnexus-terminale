@@ -26,3 +26,9 @@
   matiere/.style={fill=mngris!14},
   cote/.style={{Stealth[length=4pt]}-{Stealth[length=4pt]}, mngris, thin}}
 \newcommand{\pointG}[1]{\fill (#1) circle (1.5pt)}
+% Aides : une pente qui descend vers la droite (angle, longueur), un repère, une plaque de condensateur
+\newcommand{\pente}[2]{\fill[matiere] (180-#1:#2) -- (0,0) -- ({-#2*cos(#1)},0) -- cycle;
+  \draw[sol] (180-#1:#2) -- (0,0) -- ({-#2*cos(#1)},0);
+  \draw (-1.1,0) arc (180:180-#1:1.1) node[midway, left] {$\alpha$};}
+\newcommand{\repere}[4]{\draw[axe] (#1,#2) -- ++(#3,0) node[right] {$x$}; \draw[axe] (#1,#2) -- ++(0,#4) node[above] {$y$};}
+\newcommand{\plaque}[4]{\fill[mngris!55] (#1,#2) rectangle (#3,#4); \draw (#1,#2) rectangle (#3,#4);}

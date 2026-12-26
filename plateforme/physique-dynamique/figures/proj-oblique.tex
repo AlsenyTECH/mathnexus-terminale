@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\draw[axe] (-.4,0) -- (8.6,0) node[right] {$x$}; \draw[axe] (0,-.4) -- (0,3) node[above] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[mnbleu,line width=1.1pt,domain=0:7.68,samples=60] plot (\x,{.75*\x-.0976563*\x*\x});
+\draw[vitesse] (0,0) -- (1.6,1.2) node[above] {$\vec v_0$}; \draw (.9,0) arc (0:36.87:.9); \node at (1.2,.38) {$\alpha$};
+\fill (3.84,1.44) circle (1.6pt) node[above] {$S$}; \draw[dashed,mngris] (3.84,1.44) -- (3.84,0); \node[right] at (3.84,.65) {fl\`eche $H$}; \fill (7.68,0) circle (1.6pt) node[above right] {$I$};
+\draw[cote] (0,-.7) -- (7.68,-.7) node[midway,fill=white,text=black] {port\'ee $OI$}; \fill (5.9,1.0254) circle (1.6pt); \draw[poids] (5.9,1.0254) -- ++(0,-.8) node[right] {$\vec P$};
+\end{tikzpicture}

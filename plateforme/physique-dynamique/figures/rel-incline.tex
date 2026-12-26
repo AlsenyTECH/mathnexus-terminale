@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\fill[matiere] (0,0) -- (5.2,3) -- (5.2,0) -- cycle; \draw[sol] (0,0) -- (5.2,3) -- (5.2,0) -- (0,0); \draw (1.1,0) arc (0:30:1.1); \node at (1.4,.35) {$\alpha$};
+\begin{scope}[rotate=30] \draw[solide] (2.4,0) rectangle (3.5,.8); \coordinate (G) at (2.95,.4); \draw (3.5,.42) -- (6.1,.42); \draw[traction] (3.5,.42) -- ++(1.1,0) node[above] {$\vec T_1$}; \draw[reaction] (G) -- ++(0,1.3) node[left] {$\vec R_N$}; \draw[frottement] (2.4,.12) -- ++(-1,0) node[above] {$\vec f$}; \draw[axe] (4,1.5) -- ++(1.2,0) node[right] {$x$}; \draw[fill=white] (6.15,.07) circle (.35); \coordinate (Q) at (6.15,.07); \end{scope}
+\draw[poids] (G) -- ++(0,-1.5) node[left] {$\vec P_1$}; \node at ($(G)+(.25,.12)$) {$m_1$}; \fill (Q) circle (1.5pt); \draw (Q) ++(.35,0) -- ++(0,-1.6) coordinate (H); \draw[solide,fill=mnvert!12] ($(H)+(-.3,-.9)$) rectangle ($(H)+(.45,0)$); \node at ($(H)+(-.08,-.45)$) {$m_2$}; \draw[traction] (H) -- ++(0,.9) node[right] {$\vec T_2$}; \draw[poids] ($(H)+(.2,-.45)$) -- ++(0,-1.2) node[right] {$\vec P_2$};
+\end{tikzpicture}

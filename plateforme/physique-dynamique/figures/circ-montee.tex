@@ -1,0 +1,6 @@
+\begin{tikzpicture}
+\fill[matiere] (-2.5,-3.2) -- (0,-3.2) arc (270:350:3.2) -- (3.6,-.556) -- (3.6,-3.5) -- (-2.5,-3.5) -- cycle; \draw[sol] (-2.5,-3.2) -- (0,-3.2) arc (270:350:3.2);
+\fill (0,0) circle (1.5pt) node[above] {$O$}; \draw[dashed,mngris] (0,0) -- (0,-3.2) node[below,black] {$B$}; \coordinate (M) at (320:3.05); \draw[dashed,mngris] (0,0) -- (M);
+\draw[solide] (M) circle (.15); \draw[reaction] (M) -- ++(140:1.5) node[above] {$\vec R_N$}; \draw[poids] (M) -- ++(0,-1.1) node[left] {$\vec P$}; \draw[vitesse] (M) ++(50:.2) -- ++(50:1) node[left] {$\vec v$}; \node[right=4pt] at (M) {$M$};
+\draw (0,-.8) arc (270:320:.8); \node at (295:1.1) {$\theta$}; \draw[vitesse] (-1.8,-3) -- ++(1.2,0) node[above] {$\vec v_B$};
+\end{tikzpicture}

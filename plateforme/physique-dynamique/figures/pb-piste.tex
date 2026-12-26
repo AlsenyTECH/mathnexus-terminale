@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\coordinate (B) at (0,0); \coordinate (A) at (150:3.2); \coordinate (C) at (3.4,0); \fill[matiere] (A) -- (B) -- (C) arc (270:330:1.6) -- (4.786,-.3) -- (A |- 0,-.3) -- cycle; \fill[matiere] (4.786,-.3) rectangle (9.6,0);
+\draw[sol] (A) node[left] {$A$} -- (B) node[below] {$B$} -- (C) node[below] {$C$} arc (270:330:1.6) coordinate (D) -- (4.786,0) -- (9.6,0); \draw[mnorange,line width=2pt] (B) -- (C); \fill (3.4,1.6) circle (1.5pt) node[above] {$\Omega$}; \draw[dashed,mngris] (C) -- (3.4,1.6) -- (D); \draw (3.4,.95) arc (270:330:.65); \node at (3.85,.8) {$\theta$};
+\node[right=2pt] at (D) {$D$}; \draw[mnbleu,line width=1.1pt,domain=0:3.6,samples=40] plot ({4.786+\x},{.8+1.732*\x-.5429*\x*\x}); \fill (8.386,0) circle (1.6pt) node[above right] {$I$}; \draw[vitesse] (D) -- ++(60:1.1) node[left] {$\vec v_D$}; \draw[dashed,mngris] (B) -- (-1.5,0); \draw (180:.9) arc (180:150:.9); \node at (165:1.2) {$\alpha$};
+\end{tikzpicture}

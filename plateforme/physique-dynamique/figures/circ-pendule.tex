@@ -1,0 +1,6 @@
+\begin{tikzpicture}
+\draw[sol] (-1,0) -- (1,0); \fill[matiere] (-1,0) rectangle (1,.2); \node[above] at (0,.2) {$O$}; \draw[dashed,mngris] (0,0) -- (0,-4);
+\draw[dashed,mngris] (0,0) -- (210:4) coordinate (A); \draw[dashed,mngris] (A) arc (210:300:4); \draw[solide,opacity=.5] (A) circle (.16) node[left=4pt,opacity=1] {$A$}; 
+\coordinate (M) at (240:4); \draw (0,0) -- (M); \draw[solide] (M) circle (.16); \draw[traction] (M) -- ++(60:1.7) node[left] {$\vec T$}; \draw[poids] (M) -- ++(0,-1.2) node[left] {$\vec P$};
+\draw[axe] (M) -- ++(-30:1.2) node[right] {$\vec\tau$}; \node[left=5pt] at (M) {$M$}; \draw (0,-1.1) arc (270:240:1.1); \node at (255:1.4) {$\theta$}; \draw (0,-.7) arc (270:210:.7); \node at (222:1) {$\theta_0$}; \node[below] at (0,-4) {$B$}; \fill (0,-4) circle (1.5pt);
+\end{tikzpicture}

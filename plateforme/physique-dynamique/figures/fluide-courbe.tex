@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\draw[axe] (0,0) -- (7.6,0) node[right] {$t$ (s)}; \draw[axe] (0,0) -- (0,4) node[above] {$v$ (m$\cdot$s$^{-1}$)}; \node[below left] at (0,0) {$0$}; \draw[mngris!35,very thin,step=.5] (0,0) grid (7,3.5);
+\draw[mnbleu,line width=1.2pt,domain=0:7,samples=80] plot (\x,{3*(1-exp(-\x))}); \draw[dashed,mnrouge] (0,3) -- (7,3); \draw[mnorange,line width=1pt] (0,0) -- (1.13,3.39); \draw[dashed,mngris] (1,3) -- (1,0); 
+\node[left] at (0,3) {$3$}; \node[left] at (0,1) {$1$}; \node[left] at (0,2) {$2$}; \foreach \x/\t in {1/{0,4},2/{0,8},3/{1,2},4/{1,6},5/{2,0},6/{2,4}} {\draw (\x,.06) -- (\x,-.06) node[below,font=\small] {\t};} \node[mnorange,right,font=\small] at (1.1,3.45) {tangente \`a l'origine};
+\end{tikzpicture}
