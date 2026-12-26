@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\newcommand{\moto}[1]{\begin{scope}[shift={(#1)}] \draw[line width=1.1pt] (-.32,.17) circle (.17) (.32,.17) circle (.17); \fill[mnbleu] (-.3,.25) -- (-.12,.5) -- (.15,.5) -- (.3,.25) -- cycle; \draw[line width=1.1pt] (.32,.2) -- (.2,.68) -- (.05,.7); \fill (-.08,.82) circle (.12); \draw[line width=2pt] (-.08,.75) -- (-.12,.5); \end{scope}}
+\draw[sol] (-.5,0) -- (9.5,0); \moto{0,.05} \draw[solide,fill=mnvert!15,rounded corners=2pt] (8.5,.15) rectangle (9.5,.7); \fill (8.7,.12) circle (.12) (9.3,.12) circle (.12); \draw[vitesse] (.6,.45) -- ++(1.6,0) node[above] {20 m/s}; \draw[vitesse] (8.4,.45) -- ++(-.8,0) node[above] {10 m/s};
+\draw[axe] (-.5,-.6) -- (9.9,-.6) node[right] {$x$}; \draw (0,-.52) -- (0,-.68) node[below] {$0$}; \draw (9,-.52) -- (9,-.68) node[below] {300 m}; \fill[mnrouge] (6,0) circle (2pt) node[above] {?};
+\end{tikzpicture}

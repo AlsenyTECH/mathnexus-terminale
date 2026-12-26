@@ -1,0 +1,4 @@
+\begin{tikzpicture}
+\draw[mnbleu,line width=1.1pt,domain=-2.4:3,samples=50] plot (\x,{.22*\x*\x}); \coordinate (M) at (1.2,.317); \draw[force] (M) -- ++(27.8:.9) node[below=2pt] {$\vec\tau$}; \draw[force] (M) -- ++(117.8:.9) node[left] {$\vec n$}; \draw[vitesse] (M) -- ++(27.8:2.1) node[right] {$\vec v$};
+\draw[force,mnrouge] (M) -- ++(80:2) node[above] {$\vec a$}; \draw[dashed,mnrouge!60] (M) ++(80:2) -- ++(-62.2:1.577) (M) ++(80:2) -- ++(207.8:1.228); \pointG{M} node[below] {$M$}; \node[mngris,font=\small] at (3,-.35) {$a_\tau$ le long de $\vec v$, $a_n$ vers l'int\'erieur};
+\end{tikzpicture}

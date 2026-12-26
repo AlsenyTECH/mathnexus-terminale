@@ -1,0 +1,3 @@
+\begin{tikzpicture}
+\draw[mngris!30,very thin,step=.5] (0,0) grid (6.5,4.5); \draw[axe] (0,0) -- (7.0,0) node[right] {$x$ (m)}; \draw[axe] (0,0) -- (0,4.9) node[above] {$y$ (m)}; \node[below left] at (0,0) {$0$};\draw (3,.06) -- (3,-.06) node[below,font=\small] {3};\draw (6,.06) -- (6,-.06) node[below,font=\small] {6};\draw (.06,4) -- (-.06,4) node[left,font=\small] {4};\draw[mnbleu,line width=1.2pt,domain=0:6.6,samples=60] plot (\x,{-\x*\x/9+4*\x/3}); \coordinate (M) at (3,3); \draw[axe,black] (0,0) -- (M) node[midway,above left] {$\overrightarrow{OM}$}; \draw[vitesse] (M) -- ++(1.5,1) node[right] {$\vec v$}; \draw[force,mnrouge] (M) -- ++(0,-1.2) node[right] {$\vec a$}; \pointG{M} node[above=3pt] {$M$};
+\end{tikzpicture}
