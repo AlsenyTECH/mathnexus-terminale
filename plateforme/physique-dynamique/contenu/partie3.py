@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_dynamique_suite.py. Sources d'inspiration : cours et séries de Wahab Diop (pendule, pistes
 circulaires), fascicules TS2, bac S2 ; énoncés réécrits. Programme S2 : pas de dynamique de rotation.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import fiche, guide, objectif, p, tableau, volet
 from _figures import figure
@@ -26,6 +26,7 @@ CORPS["circulaires-1"] = etape(
              r"On demande presque toujours deux choses : la <strong>vitesse</strong> en un point, puis la <strong>force</strong> qui tient "
              r"l'objet sur le cercle (la tension du fil ou la réaction de la piste).",
              r"En deux temps, toujours dans cet ordre : <strong>TEC pour la vitesse, puis TCI pour la force</strong>.")
+    + video("dyn-circulaires-1.mp4", "Pendule et piste creuse : la vitesse, puis la force", "4 min 23")
     + r"""<h4>Un nouveau repère : la base de Frenet</h4>
 <p>Sur une ligne droite, les axes ne bougent pas. Sur un cercle, la direction du mouvement change à chaque instant. On prend donc deux
 axes <strong>qui suivent l'objet</strong> :</p>
@@ -236,6 +237,7 @@ CORPS["circulaires-2"] = etape(
              r"le virage ?",
              r"Avec les mêmes outils que l'étape précédente. Une seule idée nouvelle : <strong>l'objet touche la piste tant que "
              r"\(R_N\geq0\)</strong>.")
+    + video("dyn-circulaires-2.mp4", "La bosse, le looping et le virage", "4 min 15")
     + r"""
 <h4>Que me demande-t-on, et quel outil je prends ?</h4>"""
     + tableau(["La question", "Ce que j'écris"],

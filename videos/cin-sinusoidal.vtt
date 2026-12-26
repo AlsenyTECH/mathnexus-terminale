@@ -1,0 +1,281 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:06.781
+Bonjour ! Aujourd'hui, un objet qui fait des allers-retours réguliers sur un segment.
+
+2
+00:00:06.781 --> 00:00:09.907
+Un poids au bout d'un ressort, par exemple.
+
+3
+00:00:10.807 --> 00:00:13.001
+Ce mouvement revient toute l'année :
+
+4
+00:00:13.001 --> 00:00:16.474
+le ressort, le pendule, le circuit électrique, les ondes.
+
+5
+00:00:17.374 --> 00:00:21.784
+Bonne nouvelle : il y a une seule équation, et seulement trois nombres à trouver.
+
+6
+00:00:23.284 --> 00:00:27.159
+Regarde ce point qui tourne régulièrement sur un cercle.
+
+7
+00:00:27.159 --> 00:00:29.927
+Et regarde son ombre, sur l'axe, en bas.
+
+8
+00:00:37.427 --> 00:00:39.614
+L'ombre fait des allers-retours.
+
+9
+00:00:39.614 --> 00:00:43.439
+Elle va vite au milieu, et elle s'arrête aux deux bouts.
+
+10
+00:00:43.439 --> 00:00:46.240
+C'est exactement le mouvement sinusoïdal.
+
+11
+00:00:47.740 --> 00:00:49.482
+Trois nombres décrivent ce mouvement.
+
+12
+00:00:50.382 --> 00:00:54.847
+X m, l'amplitude : jusqu'où il va, de chaque côté.
+
+13
+00:00:54.847 --> 00:00:58.240
+Attention, le segment mesure deux X m.
+
+14
+00:00:59.140 --> 00:01:01.819
+Oméga, la pulsation : le rythme.
+
+15
+00:01:01.819 --> 00:01:06.089
+Deux pi sur T, où T est la durée d'un aller-retour.
+
+16
+00:01:06.989 --> 00:01:11.224
+Et phi, la phase : où il est au départ, et dans quel sens il va.
+
+17
+00:01:12.124 --> 00:01:14.482
+On dérive pour avoir la vitesse.
+
+18
+00:01:14.482 --> 00:01:17.209
+On dérive encore pour l'accélération.
+
+19
+00:01:18.109 --> 00:01:20.003
+Regarde : on retrouve x.
+
+20
+00:01:20.003 --> 00:01:23.713
+L'accélération est égale à moins oméga carré x.
+
+21
+00:01:23.713 --> 00:01:27.186
+Elle ramène toujours l'objet vers le centre.
+
+22
+00:01:27.186 --> 00:01:29.948
+C'est la signature de ce mouvement.
+
+23
+00:01:31.448 --> 00:01:34.359
+Le point difficile, c'est phi. Exemple :
+
+24
+00:01:34.359 --> 00:01:38.871
+un segment de dix centimètres, une période d'une demi-seconde.
+
+25
+00:01:39.771 --> 00:01:44.211
+Au départ, il est en deux virgule cinq, et il va vers les x négatifs.
+
+26
+00:01:45.111 --> 00:01:48.481
+X m vaut cinq. Oméga vaut quatre pi.
+
+27
+00:01:49.381 --> 00:01:53.919
+À t égale zéro, cinq cosinus phi égale deux virgule cinq.
+
+28
+00:01:53.919 --> 00:01:55.989
+Cosinus phi égale un demi.
+
+29
+00:01:55.989 --> 00:01:57.821
+Deux angles possibles :
+
+30
+00:01:57.821 --> 00:02:00.687
+pi sur trois, ou moins pi sur trois.
+
+31
+00:02:01.587 --> 00:02:04.654
+C'est le sens du départ qui choisit.
+
+32
+00:02:04.654 --> 00:02:06.953
+Il va vers les x négatifs :
+
+33
+00:02:06.953 --> 00:02:08.997
+la vitesse est négative.
+
+34
+00:02:08.997 --> 00:02:11.297
+Donc sinus phi est positif.
+
+35
+00:02:11.297 --> 00:02:13.682
+Phi égale plus pi sur trois.
+
+36
+00:02:14.582 --> 00:02:19.053
+Retiens : s'il part vers la gauche, phi est positif.
+
+37
+00:02:19.053 --> 00:02:21.805
+Vers la droite, phi est négatif.
+
+38
+00:02:21.805 --> 00:02:26.018
+La calculatrice, elle, donne toujours le positif.
+
+39
+00:02:27.518 --> 00:02:29.484
+On te donne souvent la courbe.
+
+40
+00:02:29.484 --> 00:02:31.646
+Il faut y lire les trois nombres.
+
+41
+00:02:32.546 --> 00:02:34.165
+La hauteur du sommet :
+
+42
+00:02:34.165 --> 00:02:35.784
+X m, deux centimètres.
+
+43
+00:02:36.684 --> 00:02:38.427
+D'un sommet au suivant :
+
+44
+00:02:38.427 --> 00:02:41.188
+la période, zéro virgule huit seconde.
+
+45
+00:02:41.188 --> 00:02:43.514
+Oméga vaut deux virgule cinq pi.
+
+46
+00:02:44.414 --> 00:02:49.692
+À zéro, x vaut un : cosinus phi égale un demi. Et la courbe monte :
+
+47
+00:02:49.692 --> 00:02:53.316
+la vitesse est positive, donc phi est négatif.
+
+48
+00:02:54.216 --> 00:02:59.260
+Le piège : mesurer la période entre deux passages par zéro qui se suivent.
+
+49
+00:02:59.260 --> 00:03:01.510
+C'est seulement une demi-période.
+
+50
+00:03:03.010 --> 00:03:05.408
+Dernière question : la vitesse.
+
+51
+00:03:05.408 --> 00:03:07.805
+Reprenons le premier mouvement.
+
+52
+00:03:08.705 --> 00:03:14.044
+La plus grande vitesse, au centre : X m oméga. Avec X m en mètres.
+
+53
+00:03:14.044 --> 00:03:17.764
+Zéro virgule soixante-trois mètre par seconde.
+
+54
+00:03:18.664 --> 00:03:22.692
+La plus grande accélération, aux deux bouts : X m oméga carré.
+
+55
+00:03:23.592 --> 00:03:28.435
+Et la vitesse en un point, sans connaître la date ? Cette relation.
+
+56
+00:03:28.435 --> 00:03:32.339
+Elle vient de cosinus carré plus sinus carré égale un.
+
+57
+00:03:33.239 --> 00:03:34.979
+En x égale trois centimètres :
+
+58
+00:03:34.979 --> 00:03:36.952
+cinquante centimètres par seconde.
+
+59
+00:03:37.852 --> 00:03:42.350
+Le piège : utiliser les formules de l'accélération constante.
+
+60
+00:03:42.350 --> 00:03:44.635
+Ici, elle change tout le temps.
+
+61
+00:03:45.535 --> 00:03:52.520
+À toi. Au départ, il passe par le centre, dans le sens positif. Que vaut phi ?
+
+62
+00:04:01.620 --> 00:04:06.510
+x est nul : cosinus phi égale zéro, donc plus ou moins pi sur deux.
+
+63
+00:04:06.510 --> 00:04:11.326
+La vitesse est positive, donc phi est négatif : moins pi sur deux.
+
+64
+00:04:12.826 --> 00:04:13.758
+Récapitulons.
+
+65
+00:04:14.658 --> 00:04:16.858
+Un : une équation, trois nombres.
+
+66
+00:04:17.758 --> 00:04:22.447
+Deux : phi, le cosinus donne deux angles, le sens du départ choisit.
+
+67
+00:04:23.347 --> 00:04:27.540
+Trois : vitesse maximale au centre, accélération maximale aux bouts.
+
+68
+00:04:28.440 --> 00:04:31.100
+Quatre : a égale moins oméga carré x.
+
+69
+00:04:32.000 --> 00:04:37.380
+Cinq : sans la date, v carré égale oméga carré, fois X m carré moins x carré.
+
+70
+00:04:38.280 --> 00:04:42.401
+Passe aux fiches, puis à l'exercice guidé. À bientôt !

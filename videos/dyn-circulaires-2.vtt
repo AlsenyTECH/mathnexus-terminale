@@ -1,0 +1,257 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:06.872
+Bonjour ! On continue les cercles, avec les cas où l'objet peut quitter sa trajectoire :
+
+2
+00:00:06.872 --> 00:00:08.512
+la bosse et le looping.
+
+3
+00:00:08.512 --> 00:00:10.579
+Puis les cercles horizontaux.
+
+4
+00:00:11.479 --> 00:00:13.643
+Les questions : où décolle-t-il ?
+
+5
+00:00:13.643 --> 00:00:17.249
+De quelle hauteur faut-il partir pour réussir le tour ?
+
+6
+00:00:18.149 --> 00:00:20.079
+Les outils ne changent pas :
+
+7
+00:00:20.079 --> 00:00:21.733
+T E C, puis T C I sur n.
+
+8
+00:00:21.733 --> 00:00:23.801
+Avec une seule idée nouvelle :
+
+9
+00:00:23.801 --> 00:00:27.798
+l'objet touche la piste tant que la réaction est positive.
+
+10
+00:00:28.698 --> 00:00:32.016
+Pourquoi ? Une piste peut pousser l'objet.
+
+11
+00:00:32.016 --> 00:00:34.307
+Elle ne peut jamais le tirer.
+
+12
+00:00:35.807 --> 00:00:44.428
+Regarde ce looping. On lâche la bille exactement à la hauteur du sommet. Deux rayons. Est-ce que ça passe ?
+
+13
+00:00:49.528 --> 00:00:52.398
+Non. Elle décroche avant le sommet.
+
+14
+00:00:52.398 --> 00:00:55.432
+Maintenant, partons un peu plus haut.
+
+15
+00:01:01.832 --> 00:01:04.113
+Cette fois, elle fait le tour.
+
+16
+00:01:04.113 --> 00:01:07.915
+Voyons pourquoi, et calculons la hauteur minimale.
+
+17
+00:01:09.415 --> 00:01:12.105
+Au sommet, le centre est en dessous.
+
+18
+00:01:12.105 --> 00:01:13.824
+Donc n est vers le bas.
+
+19
+00:01:13.824 --> 00:01:15.767
+Et les deux forces aussi :
+
+20
+00:01:15.767 --> 00:01:17.561
+le poids et la réaction.
+
+21
+00:01:18.461 --> 00:01:21.173
+La vitesse au sommet, avec le T E C.
+
+22
+00:01:21.173 --> 00:01:24.261
+La bille est descendue de h moins deux R.
+
+23
+00:01:25.161 --> 00:01:29.720
+Puis le T C I sur n : m g plus la réaction égale m v carré sur R.
+
+24
+00:01:30.620 --> 00:01:34.007
+Elle touche la piste si la réaction est positive.
+
+25
+00:01:34.007 --> 00:01:36.495
+Donc v carré doit être au moins g R.
+
+26
+00:01:37.395 --> 00:01:42.333
+On remplace : deux g, fois h moins deux R, plus grand que g R.
+
+27
+00:01:42.333 --> 00:01:45.679
+On trouve h plus grand que cinq demi de R.
+
+28
+00:01:46.579 --> 00:01:48.625
+Pas deux R : deux R et demi.
+
+29
+00:01:48.625 --> 00:01:51.768
+Il faut arriver en haut avec de la vitesse.
+
+30
+00:01:53.268 --> 00:01:55.278
+Deuxième cas : la bosse.
+
+31
+00:01:55.278 --> 00:02:00.138
+Un solide part du sommet, presque sans vitesse, et glisse.
+
+32
+00:02:00.138 --> 00:02:02.400
+À quel angle décolle-t-il ?
+
+33
+00:02:03.300 --> 00:02:10.374
+Le centre est en bas. C'est donc le poids qui est vers le centre, et la réaction vers l'extérieur.
+
+34
+00:02:10.374 --> 00:02:11.673
+Le signe a changé.
+
+35
+00:02:12.573 --> 00:02:14.332
+Le T E C donne v carré :
+
+36
+00:02:14.332 --> 00:02:17.117
+deux g R, fois un moins cosinus thêta.
+
+37
+00:02:18.017 --> 00:02:23.537
+On remplace. La réaction vaut m g, fois trois cosinus thêta moins deux.
+
+38
+00:02:24.437 --> 00:02:26.714
+Il décolle quand elle s'annule :
+
+39
+00:02:26.714 --> 00:02:30.485
+cosinus thêta égale deux tiers. Quarante-huit degrés.
+
+40
+00:02:30.485 --> 00:02:33.972
+Quelle que soit la masse, quel que soit le rayon.
+
+41
+00:02:35.472 --> 00:02:38.290
+Dernier cas : le cercle horizontal.
+
+42
+00:02:38.290 --> 00:02:43.040
+Le pendule qui tourne, ou la voiture dans un virage relevé.
+
+43
+00:02:43.040 --> 00:02:46.744
+La hauteur ne change pas, la vitesse non plus.
+
+44
+00:02:46.744 --> 00:02:48.676
+Le T E C ne sert à rien.
+
+45
+00:02:49.576 --> 00:02:53.272
+On écrit seulement le T C I, sur deux axes.
+
+46
+00:02:53.272 --> 00:02:57.312
+La verticale, et n, horizontal, vers le centre.
+
+47
+00:02:58.212 --> 00:03:01.447
+On divise la deuxième équation par la première.
+
+48
+00:03:01.447 --> 00:03:04.061
+La réaction et la masse disparaissent.
+
+49
+00:03:04.961 --> 00:03:08.399
+À vingt mètres par seconde, dans un virage de cent mètres de rayon,
+
+50
+00:03:08.399 --> 00:03:11.169
+il faut relever la route de vingt-deux degrés environ.
+
+51
+00:03:12.069 --> 00:03:15.869
+Le piège : prendre les axes le long de la pente.
+
+52
+00:03:15.869 --> 00:03:18.719
+Ici, l'accélération est horizontale.
+
+53
+00:03:19.619 --> 00:03:25.494
+À toi. Le calcul te donne une réaction de moins trois newtons en un point de la piste.
+
+54
+00:03:25.494 --> 00:03:27.543
+Qu'est-ce que cela veut dire ?
+
+55
+00:03:34.643 --> 00:03:36.514
+Une piste ne peut pas tirer.
+
+56
+00:03:36.514 --> 00:03:39.921
+Donc l'objet a déjà quitté la piste avant ce point.
+
+57
+00:03:41.421 --> 00:03:42.352
+Récapitulons.
+
+58
+00:03:43.252 --> 00:03:46.413
+Un : contact, réaction positive.
+
+59
+00:03:46.413 --> 00:03:48.980
+Décollage, réaction nulle.
+
+60
+00:03:49.880 --> 00:03:53.557
+Deux : looping, il faut partir d'au moins deux rayons et demi.
+
+61
+00:03:54.457 --> 00:03:58.663
+Trois : sur une bosse, le centre est en bas, et le signe change.
+
+62
+00:03:59.563 --> 00:04:02.769
+Quatre : cercle horizontal, pas de T E C.
+
+63
+00:04:02.769 --> 00:04:06.444
+Je projette sur la verticale et vers le centre.
+
+64
+00:04:07.344 --> 00:04:12.837
+À toi : les fiches, puis le wagonnet de l'exercice guidé. À bientôt !

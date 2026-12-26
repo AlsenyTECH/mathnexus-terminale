@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_cinematique.py. Sources d'inspiration : TD de cinématique de Wahab Diop, fascicule du lycée de Thiaroye,
 étapes de physique-p1-cinematique ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import fiche, guide, objectif, p, tableau, volet
 from _figures import figure
@@ -19,6 +19,7 @@ CORPS["rectilignes"] = etape(
     objectif(r"On étudie tous les mouvements sur une ligne droite : vitesse constante, accélération constante, freinage, trajet en plusieurs phases.",
              r"Ces équations reviennent dans toute la physique de Terminale, à chaque fois que les forces sont constantes.",
              r"Avec les outils de la première étape. L'important est de <strong>bien poser le départ</strong> : où est l'origine, quand commence-t-on à compter.")
+    + video("cin-rectilignes.mp4", "Accélérer, freiner, faire demi-tour", "4 min 20")
     + r"""<h4>Que me demande-t-on, et quel outil je prends ?</h4>"""
     + tableau(["La question", "Ce que j'écris"], [["Une durée, une date", "\\(v=at+v_0\\) ou \\(x=\\frac12at^2+v_0t+x_0\\)"], ["Une distance ou une vitesse, sans durée", "\\(v^2-v_0^2=2a\\,(x-x_0)\\)"], ["« S'arrête », « fait demi-tour »", "\\(v=0\\)"],
                ["« Passe par l'origine »", "\\(x=0\\)"], ["La distance parcourue", "je découpe à chaque demi-tour"]])
@@ -106,6 +107,7 @@ CORPS["deux-mobiles"] = etape(
     objectif(r"On suit deux mobiles à la fois : vont-ils se croiser ? Où ? Quand ? Puis on apprend à lire un mouvement sur un enregistrement ou sur une courbe.",
              r"Une poursuite, un dépassement, un bus qu'on veut rattraper : ce sont des questions classiques. Et l'enregistrement est ce que l'on fait en travaux pratiques.",
              r"Avec les équations de l'étape précédente, écrites pour <strong>chaque</strong> mobile. Une seule règle nouvelle : <strong>le même repère et le même chronomètre pour les deux</strong>.")
+    + video("cin-deux-mobiles.mp4", "Rattraper le bus : rencontres et graphiques", "4 min 11")
     + r"""<h4>Que me demande-t-on, et quel outil je prends ?</h4>"""
     + tableau(["La question", "Ce que j'écris"], [["« Se croisent », « rattrape »", "\\(x_1(t)=x_2(t)\\)"], ["« Jamais rattrapé ? »", "\\(\\Delta\\lt0\\)"], ["L'écart est le plus grand ou le plus petit", "les vitesses sont égales : \\(v_1=v_2\\)"], ["Un enregistrement", "les différences entre distances "
                "successives"], ["Une courbe \\(x(t)\\)", "la pente donne \\(v\\)"], ["Une courbe \\(v(t)\\)", "la pente donne \\(a\\), l'aire donne la distance"]])

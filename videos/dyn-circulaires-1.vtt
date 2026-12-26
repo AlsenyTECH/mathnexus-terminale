@@ -1,0 +1,237 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.451
+Bonjour ! Aujourd'hui, l'objet tourne :
+
+2
+00:00:03.451 --> 00:00:07.836
+une boule au bout d'un fil, un solide dans une piste creuse.
+
+3
+00:00:08.736 --> 00:00:13.381
+On te demandera presque toujours deux choses. D'abord sa vitesse.
+
+4
+00:00:13.381 --> 00:00:16.596
+Ensuite la force qui le tient sur le cercle :
+
+5
+00:00:16.596 --> 00:00:19.883
+la tension du fil, ou la réaction de la piste.
+
+6
+00:00:20.783 --> 00:00:23.378
+Et la réponse est toujours dans cet ordre :
+
+7
+00:00:23.378 --> 00:00:26.274
+T E C pour la vitesse, puis T C I pour la force.
+
+8
+00:00:27.774 --> 00:00:31.053
+Sur une ligne droite, les axes ne bougent pas.
+
+9
+00:00:31.053 --> 00:00:34.333
+Sur un cercle, la direction change sans arrêt.
+
+10
+00:00:34.333 --> 00:00:37.541
+Alors on prend deux axes qui suivent l'objet.
+
+11
+00:00:38.441 --> 00:00:42.326
+Tau, tangent au cercle, dans le sens du mouvement.
+
+12
+00:00:42.326 --> 00:00:45.201
+Et n, toujours dirigé vers le centre.
+
+13
+00:00:46.101 --> 00:00:50.933
+L'accélération a deux morceaux. Le long de tau : d v sur d t.
+
+14
+00:00:50.933 --> 00:00:54.339
+Elle dit si la valeur de la vitesse change.
+
+15
+00:00:55.239 --> 00:00:57.612
+Le long de n : v carré sur R.
+
+16
+00:00:57.612 --> 00:01:00.313
+Elle dit que la direction change.
+
+17
+00:01:01.213 --> 00:01:04.718
+Attention : l'accélération change tout le temps.
+
+18
+00:01:04.718 --> 00:01:08.296
+Donc v égale a t plus v zéro, c'est interdit ici.
+
+19
+00:01:09.796 --> 00:01:14.991
+Regarde ce pendule. On l'écarte de soixante degrés, et on le lâche.
+
+20
+00:01:22.291 --> 00:01:25.232
+Où va-t-il le plus vite ? En bas.
+
+21
+00:01:25.232 --> 00:01:31.472
+Calculons sa vitesse et la tension du fil. Masse : cent grammes. Fil :
+
+22
+00:01:31.472 --> 00:01:34.057
+quatre-vingt-dix centimètres.
+
+23
+00:01:34.957 --> 00:01:40.421
+La vitesse, avec le T E C, de A à B. Il part sans vitesse.
+
+24
+00:01:41.321 --> 00:01:46.088
+La tension est perpendiculaire à la trajectoire : son travail est nul.
+
+25
+00:01:46.088 --> 00:01:48.404
+Le poids fait descendre la boule :
+
+26
+00:01:48.404 --> 00:01:49.902
+son travail est m g h.
+
+27
+00:01:50.802 --> 00:01:56.714
+D'où vient h ? En bas, la boule est à une distance L sous le point O.
+
+28
+00:01:56.714 --> 00:02:00.826
+Au départ, elle est à L cosinus soixante degrés.
+
+29
+00:02:00.826 --> 00:02:02.797
+La différence, c'est h.
+
+30
+00:02:03.697 --> 00:02:06.308
+v carré égale deux g h, soit neuf.
+
+31
+00:02:06.308 --> 00:02:09.611
+La vitesse est de trois mètres par seconde.
+
+32
+00:02:10.511 --> 00:02:15.472
+Maintenant la tension, avec le T C I, projeté sur n, vers le haut.
+
+33
+00:02:15.472 --> 00:02:19.080
+La tension moins le poids égale m v carré sur L.
+
+34
+00:02:19.980 --> 00:02:23.452
+Un newton de poids, plus un newton pour tourner :
+
+35
+00:02:23.452 --> 00:02:26.924
+la tension vaut deux newtons. Deux fois le poids.
+
+36
+00:02:27.824 --> 00:02:31.807
+Le piège : écrire que la tension est égale au poids en bas.
+
+37
+00:02:31.807 --> 00:02:35.116
+Le fil doit porter la boule, et la faire tourner.
+
+38
+00:02:36.616 --> 00:02:42.551
+Deuxième cas : un solide descend un quart de cercle, sans frottement. Même méthode.
+
+39
+00:02:43.451 --> 00:02:47.639
+Mais attention : ici, l'angle part de l'horizontale.
+
+40
+00:02:47.639 --> 00:02:50.781
+La hauteur descendue est R sinus thêta.
+
+41
+00:02:50.781 --> 00:02:53.680
+Pour le pendule, c'était un cosinus.
+
+42
+00:02:54.580 --> 00:02:57.894
+T E C : v carré égale deux g R sinus thêta.
+
+43
+00:02:58.794 --> 00:03:06.038
+T C I sur n : la réaction moins m g sinus thêta égale m v carré sur R. On remplace v carré.
+
+44
+00:03:06.938 --> 00:03:12.038
+La réaction vaut trois m g sinus thêta. En bas : trois fois le poids.
+
+45
+00:03:12.938 --> 00:03:15.757
+Et s'il y a un frottement constant ?
+
+46
+00:03:15.757 --> 00:03:18.733
+On utilise le T E C avec son travail :
+
+47
+00:03:18.733 --> 00:03:21.473
+moins f, fois la longueur de l'arc.
+
+48
+00:03:21.473 --> 00:03:24.371
+Pas la hauteur, pas la corde : l'arc.
+
+49
+00:03:25.271 --> 00:03:30.086
+À toi. Une voiture tourne dans un rond-point à vitesse constante.
+
+50
+00:03:30.086 --> 00:03:32.531
+Son accélération est-elle nulle ?
+
+51
+00:03:39.631 --> 00:03:44.875
+Non. La valeur de la vitesse ne change pas, mais sa direction change.
+
+52
+00:03:44.875 --> 00:03:48.068
+L'accélération est dirigée vers le centre.
+
+53
+00:03:49.568 --> 00:03:50.499
+Récapitulons.
+
+54
+00:03:51.399 --> 00:03:56.678
+Un : sur un cercle, T E C pour la vitesse, puis T C I sur n pour la force.
+
+55
+00:03:57.578 --> 00:04:02.856
+Deux : n est toujours dirigé vers le centre, et l'accélération normale est v carré sur R.
+
+56
+00:04:03.756 --> 00:04:07.127
+Trois : je regarde d'où part l'angle avant d'écrire la hauteur.
+
+57
+00:04:08.027 --> 00:04:11.422
+Quatre : la tension et la réaction normale ne travaillent pas.
+
+58
+00:04:12.322 --> 00:04:15.754
+Cinq : pour le frottement, je prends la longueur de l'arc.
+
+59
+00:04:16.654 --> 00:04:21.446
+Passe aux fiches, puis à l'exercice de la balançoire. À bientôt !

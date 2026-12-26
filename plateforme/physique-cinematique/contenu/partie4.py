@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_cinematique.py. Sources d'inspiration : TD de cinématique de Wahab Diop, évaluations de
 physique-p1-cinematique ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, video
 
 from _fiches import guide, objectif, p, tableau, volet
 from _figures import figure
@@ -19,6 +19,7 @@ CORPS["problemes-bac"] = etape(
     objectif(r"On rassemble tout le chapitre dans des problèmes où plusieurs mouvements se suivent ou se croisent.",
              r"Au bac, la cinématique est rarement seule : elle termine un exercice de dynamique. Il faut donc reconnaître vite le mouvement et sortir la bonne équation.",
              r"Un réflexe en deux temps : <strong>de quoi je pars ?</strong> (une équation, une accélération, un graphe, un texte) puis <strong>quel mouvement est-ce ?</strong>")
+    + video("cin-problemes-bac.mp4", "Le ballon et la coureuse : mener un problème", "4 min 11")
     + r"""<h4>Reconnaître le mouvement</h4>"""
     + tableau(["Ce que je vois", "Le mouvement", "Mes équations"], [["\\(\\vec a=\\vec 0\\)", "rectiligne uniforme", "\\(x=vt+x_0\\)"], ["\\(a\\) constante, sur une droite", "rectiligne uniformément varié", "\\(v=at+v_0\\) ; \\(x=\\frac12at^2+v_0t+x_0\\)"],
                ["\\(\\vec a\\) constante, \\(\\vec v_0\\) d'une autre direction", "parabolique", "les précédentes, sur chaque axe"], ["\\(v\\) constante, \\(\\vec a\\) vers un point fixe", "circulaire uniforme", "\\(a=\\dfrac{v^2}{R}=R\\omega^2\\)"],

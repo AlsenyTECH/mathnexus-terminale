@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_cinematique.py. Sources d'inspiration : cours et TD de cinématique de Wahab Diop (2024 à 2026), fascicule du
 lycée de Thiaroye, étapes de physique-p1-cinematique ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import copie, fiche, guide, memo, objectif, p, tableau, volet
 from _figures import figure
@@ -25,6 +25,7 @@ durée, la vitesse et la distance.</p>
 <p><strong>Comment ?</strong> Avec une seule histoire : le trajet d'une moto-taxi, et cinq questions. Chaque outil arrive quand on en a besoin.</p>
 <p>À la fin, tu sauras quels sont les outils, à quoi ils servent, et <strong>lequel choisir</strong> devant une question.</p>
 """
+    + video("cin-outils.mp4", "Le trajet d'une moto : cinq questions, cinq outils", "4 min 31")
     + figure("cin-trajet", alt="Une moto démarre en A, atteint B en 5 secondes, roule à 10 mètres par seconde jusqu'en C, prend un virage de rayon 20 mètres jusqu'en D, "
              "puis freine et s'arrête en E.",
              legende=r"\(AB\) : elle démarre. \(BC\) : vitesse constante. \(CD\) : virage. \(DE\) : elle freine et s'arrête.")
@@ -166,6 +167,7 @@ CORPS["vecteurs"] = etape(
     objectif(r"L'objet ne va plus en ligne droite : un ballon, un drone. Il faut deux coordonnées, \(x\) et \(y\).",
              r"C'est la base du projectile et de la particule dans un champ électrique, deux grands classiques du bac.",
              r"Rien de nouveau : on applique les outils <strong>une fois sur \(x\), une fois sur \(y\)</strong>. Ensuite, on rassemble.")
+    + video("cin-vecteurs.mp4", "Le mouvement dans le plan : une fois sur x, une fois sur y", "4 min 00")
     + figure("plan-vecteurs", alt="Une trajectoire courbe ; au point M, le vecteur position part de O, la vitesse est tangente et l'accélération est vers le bas.",
              legende=r"\(\overrightarrow{OM}\) part de l'origine. \(\vec v\) est tangent à la trajectoire. \(\vec a\) est du côté creux.")
     + retenir(corps=r"\[\overrightarrow{OM}\begin{pmatrix}x\\y\end{pmatrix}\ \longrightarrow\ \vec v\begin{pmatrix}\dot x\\\dot y\end{pmatrix}\ \longrightarrow\ \vec a\begin{pmatrix}\ddot x\\\ddot y\end{pmatrix}\]"

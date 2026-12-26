@@ -1,0 +1,249 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.273
+Bonjour ! Aujourd'hui, on lance des électrons.
+
+2
+00:00:04.273 --> 00:00:08.744
+On les accélère, on les dévie, et ils frappent un écran.
+
+3
+00:00:09.644 --> 00:00:13.292
+C'est ainsi que marchait l'écran des anciennes télévisions.
+
+4
+00:00:13.292 --> 00:00:15.641
+Et c'est un exercice classique du bac.
+
+5
+00:00:16.541 --> 00:00:19.364
+Bonne nouvelle : tu connais déjà tout.
+
+6
+00:00:19.364 --> 00:00:23.376
+Accélérer, c'est un mouvement en ligne droite : T E C.
+
+7
+00:00:23.376 --> 00:00:27.090
+Dévier, c'est un projectile : T C I, et la chaîne.
+
+8
+00:00:28.590 --> 00:00:32.748
+Regarde un électron. Il entre au milieu de deux plaques.
+
+9
+00:00:32.748 --> 00:00:36.757
+Celle du haut est positive, celle du bas est négative.
+
+10
+00:00:42.057 --> 00:00:44.917
+Entre les plaques, il est attiré par le haut :
+
+11
+00:00:44.917 --> 00:00:46.471
+sa trajectoire se courbe.
+
+12
+00:00:46.471 --> 00:00:49.082
+Après les plaques, plus rien ne l'attire :
+
+13
+00:00:49.082 --> 00:00:51.258
+il file tout droit jusqu'à l'écran.
+
+14
+00:00:52.758 --> 00:00:55.244
+Une seule chose est nouvelle : la force.
+
+15
+00:00:56.144 --> 00:01:01.372
+Entre deux plaques distantes de d, sous la tension U, le champ électrique vaut U sur d.
+
+16
+00:01:01.372 --> 00:01:04.076
+Il va de la plaque plus vers la plaque moins.
+
+17
+00:01:04.977 --> 00:01:06.564
+La force est q fois E.
+
+18
+00:01:06.564 --> 00:01:11.759
+Si q est négative, comme pour l'électron, la force est opposée au champ.
+
+19
+00:01:12.659 --> 00:01:16.687
+En pratique : la particule est attirée par la plaque de signe contraire.
+
+20
+00:01:17.587 --> 00:01:24.115
+Et le poids ? Pour un électron, il est presque cent mille milliards de fois plus petit que la force
+
+21
+00:01:24.115 --> 00:01:27.676
+électrique. On le néglige, et on l'écrit sur la copie.
+
+22
+00:01:29.176 --> 00:01:32.299
+Première partie : le canon à électrons.
+
+23
+00:01:32.299 --> 00:01:37.425
+L'électron part sans vitesse, et on veut sa vitesse à la sortie.
+
+24
+00:01:37.425 --> 00:01:39.987
+Une vitesse, sans durée : T E C.
+
+25
+00:01:40.887 --> 00:01:45.655
+La variation d'énergie cinétique est égale au travail de la force électrique.
+
+26
+00:01:45.655 --> 00:01:48.256
+Ce travail vaut la charge fois la tension.
+
+27
+00:01:49.156 --> 00:01:52.525
+D'où la vitesse : racine de deux q U zéro sur m.
+
+28
+00:01:53.425 --> 00:01:57.561
+Avec mille volts, un électron atteint dix-neuf mille kilomètres par seconde.
+
+29
+00:01:59.061 --> 00:02:01.567
+Deuxième partie : la déviation.
+
+30
+00:02:01.567 --> 00:02:06.740
+La vitesse est horizontale, la force est verticale et constante.
+
+31
+00:02:06.740 --> 00:02:08.842
+Cela ne te rappelle rien ?
+
+32
+00:02:08.842 --> 00:02:10.782
+C'est un tir horizontal.
+
+33
+00:02:11.682 --> 00:02:14.377
+T C I : sur x, pas de force.
+
+34
+00:02:14.377 --> 00:02:18.129
+Sur y, l'accélération vaut e U sur m d.
+
+35
+00:02:19.029 --> 00:02:21.775
+Les primitives. x égale v zéro t.
+
+36
+00:02:21.775 --> 00:02:24.188
+y égale un demi de a t carré.
+
+37
+00:02:25.088 --> 00:02:28.176
+On chasse le temps. C'est une parabole.
+
+38
+00:02:29.076 --> 00:02:31.507
+Sort-il sans toucher la plaque ?
+
+39
+00:02:31.507 --> 00:02:36.520
+Je calcule y à la sortie, et je le compare à d sur deux. Pas à d :
+
+40
+00:02:36.520 --> 00:02:38.267
+il est entré au milieu.
+
+41
+00:02:39.767 --> 00:02:42.764
+Troisième partie : après les plaques.
+
+42
+00:02:42.764 --> 00:02:45.517
+Plus de champ, donc plus de force.
+
+43
+00:02:45.517 --> 00:02:48.837
+Principe de l'inertie : il va tout droit.
+
+44
+00:02:49.737 --> 00:02:54.483
+Et cette droite, si on la prolonge en arrière, passe par le milieu C des plaques.
+
+45
+00:02:55.383 --> 00:02:57.981
+L'angle de sortie : tangente alpha.
+
+46
+00:02:57.981 --> 00:03:01.024
+C'est la pente de la parabole au point S.
+
+47
+00:03:01.924 --> 00:03:03.796
+La déviation sur l'écran :
+
+48
+00:03:03.796 --> 00:03:08.043
+Y égale L, la distance de C à l'écran, fois tangente alpha.
+
+49
+00:03:08.943 --> 00:03:11.214
+Y est proportionnelle à la tension U.
+
+50
+00:03:11.214 --> 00:03:15.081
+C'est comme cela qu'on mesure une tension avec un oscilloscope.
+
+51
+00:03:15.981 --> 00:03:18.945
+À toi. Un proton est dévié vers le haut.
+
+52
+00:03:18.945 --> 00:03:21.909
+Quel est le signe de la plaque du haut ?
+
+53
+00:03:29.009 --> 00:03:30.812
+Le proton est positif.
+
+54
+00:03:30.812 --> 00:03:33.844
+Il est attiré par le signe contraire.
+
+55
+00:03:33.844 --> 00:03:36.384
+La plaque du haut est négative.
+
+56
+00:03:37.884 --> 00:03:38.815
+Récapitulons.
+
+57
+00:03:39.715 --> 00:03:44.314
+Un : la force est q E, et la particule va vers la plaque de signe contraire.
+
+58
+00:03:45.214 --> 00:03:47.874
+Deux : accélérer, c'est le T E C.
+
+59
+00:03:48.774 --> 00:03:53.416
+Trois : dévier, c'est un tir horizontal. Une parabole.
+
+60
+00:03:54.316 --> 00:03:57.431
+Quatre : elle sort si y S est plus petit que d sur deux.
+
+61
+00:03:58.331 --> 00:04:01.981
+Cinq : après, une droite qui vient du milieu des plaques.
+
+62
+00:04:02.881 --> 00:04:06.721
+Passe aux fiches, puis au tube complet. À bientôt !

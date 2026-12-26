@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_dynamique_suite.py. Sources d'inspiration : cours et séries de Wahab Diop, fascicules TS2, bac S2 2013
 (viscosité d'une huile) ; énoncés réécrits. Poulies de masse négligeable : la poulie qui tourne avec une inertie est au programme S1.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import fiche, guide, objectif, p, tableau, volet
 from _figures import figure
@@ -21,6 +21,7 @@ CORPS["solides-relies"] = etape(
     objectif(r"On étudie plusieurs objets qui bougent ensemble : une voiture et sa remorque, deux masses reliées par un fil qui passe sur une poulie, un pendule accroché dans un véhicule.",
              r"On cherche l'accélération commune et la <strong>force qui relie</strong> les objets : la tension du fil ou de la barre.",
              r"Avec le TCI, écrit <strong>une fois par objet</strong>. La seule question nouvelle est : <strong>quel système je choisis ?</strong>")
+    + video("dyn-solides-relies.mp4", "Fils et poulies : quel système choisir ?", "4 min 22")
     + r"""<h4>Le bon choix du système</h4>
 <p>Une force n'apparaît dans le TCI que si elle est <strong>extérieure</strong> au système. Donc :</p>"""
     + tableau(["Je cherche", "Je prends comme système"],
@@ -145,6 +146,7 @@ CORPS["chute-fluide"] = etape(
     objectif(r"Jusqu'ici, on négligeait l'air. On étudie maintenant un objet qui tombe dans un fluide qui le freine : une bille dans l'huile, une goutte dans l'air, un parachutiste.",
              r"C'est ainsi qu'on mesure la <strong>viscosité</strong> d'une huile, c'est-à-dire sa résistance à l'écoulement. Et c'est ce qui explique pourquoi la pluie ne nous blesse pas.",
              r"Avec le TCI au début, et le principe de l'inertie à la fin. Entre les deux, une nouveauté : la force de frottement <strong>dépend de la vitesse</strong>. On obtient donc une équation différentielle.")
+    + video("dyn-chute-fluide.mp4", "La chute freinée : équation différentielle et vitesse limite", "3 min 40")
     + r"""<h4>L'histoire en trois temps</h4>
 <p>On lâche une bille dans l'huile.</p>
 <ol>

@@ -3,7 +3,7 @@
 Calculs contrôlés par outils/verif_cinematique.py. Sources d'inspiration : cours et TD de Wahab Diop, fascicule du lycée de Thiaroye, étapes de
 physique-p1-cinematique ; énoncés réécrits.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir
+from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
 from _fiches import fiche, guide, objectif, p, tableau, volet
 from _figures import figure
@@ -19,6 +19,7 @@ CORPS["circulaires"] = etape(
     objectif(r"On étudie les mouvements sur un cercle : une roue, un manège, un ventilateur. Et on apprend à décrire l'accélération sur n'importe quelle courbe.",
              r"En dynamique, les pendules, les pistes circulaires et les virages utilisent tous \(a_n=\dfrac{v^2}{R}\).",
              r"Avec un repère qui suit le mobile, la <strong>base de Frenet</strong>, et avec une idée simple : sur un cercle, on remplace la distance par un <strong>angle</strong>.")
+    + video("cin-circulaires.mp4", "Le manège : on compte en angles", "3 min 44")
     + r"""<h4>L'accélération en deux morceaux</h4>
 <p>En chaque point, on prend deux directions : \(\vec\tau\), le long de la vitesse, et \(\vec n\), perpendiculaire, vers l'intérieur de la courbe.</p>"""
     + figure("circ-frenet2", alt="Sur une courbe, l'accélération se décompose le long de la tangente et le long de la normale, vers l'intérieur.")
@@ -107,6 +108,7 @@ CORPS["sinusoidal"] = etape(
     objectif(r"On étudie un objet qui fait des allers-retours réguliers sur un segment : un poids au bout d'un ressort, l'aiguille d'une machine à coudre.",
              r"Ce mouvement revient toute l'année : ressort, pendule, circuit électrique, ondes. L'équation est toujours la même.",
              r"Avec une seule équation, \(x(t)=X_m\cos(\omega t+\varphi)\), et trois nombres à trouver : \(X_m\), \(\omega\) et \(\varphi\).")
+    + video("cin-sinusoidal.mp4", "Le cercle et son ombre : le mouvement sinusoïdal", "4 min 44")
     + figure("sin-axe", alt="Un mobile oscille entre moins X m et X m ; la vitesse est nulle aux extrémités et maximale au centre O.")
     + r"""<h4>Ce que veulent dire les trois nombres</h4>
 <ul>

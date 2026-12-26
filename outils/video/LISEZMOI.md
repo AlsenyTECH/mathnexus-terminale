@@ -14,3 +14,12 @@ Différences avec la version prépa : gestes `piste`, `roule`, `poly`, `chariot`
 suit la phrase où il tombe (`a` est une fraction du texte entier) ; une image fixe n'est pas recapturée.
 
 `dynamique.py` : gestes communs aux tutos de dynamique (objectif, question, pente en gros plan, résumé).
+
+`cours.py` : la couche à utiliser pour un nouveau tuto (une étape = un tuto). `Lecon(nom, titre, parcours=…)`, puis `objectif`, `choix`
+(tableau de choix), `page` (tableau neuf, avec une figure SVG du cours à droite), `l` (une phrase et ses lignes au tableau), `atoi`,
+`resume`. Modèles : `tutos/dyn-*.py` et `tutos/cin-*.py`.
+
+    python3 controle.py tutos/cin-outils.py /tmp/planche.png        # durée estimée, formules fausses, débordements, planche des pages
+
+Gestes ajoutés : `mobile` (balle, point, caisse, bus, moto, bonhomme ; `ancre` dessine un fil), `suit` (le mobile suit une liste de
+points calculés, avec ou sans trace), `image` (une figure du cours). En KaTeX, écrire `{\vec v_1}'` et jamais `\vec v_1\,'`.
