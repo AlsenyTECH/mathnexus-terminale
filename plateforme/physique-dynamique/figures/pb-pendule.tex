@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\draw[sol] (-3,0) -- (0,0) -- (0,-3.2) -- (6.6,-3.2); \fill[matiere] (-3,0) -- (0,0) -- (0,-3.2) -- (6.6,-3.2) -- (6.6,-3.4) -- (-3,-3.4) -- cycle; \draw[sol] (-1.2,3.2) -- (.6,3.2); \fill (-.4,3.2) circle (1.5pt) node[above] {$O'$};
+\draw (-.4,3.2) -- (-3.4,3.2); \draw[solide] (-3.4,3.2) circle (.18) node[above=5pt] {$B_1$}; \draw[dashed,mngris] (-3.4,3.2) arc (180:270:3); \draw[dashed] (-.4,.2) circle (.18); \draw[solide,fill=mnvert!15] (-.07,.15) circle (.15); \node[above right] at (0,.25) {$B_2$};
+\draw[mnbleu,line width=1.1pt,domain=0:4.9,samples=40] plot ({\x},{.15-.1395*\x*\x}); \fill (4.9,-3.2) circle (1.6pt) node[above right] {$I$}; \draw[cote] (-.35,-3.2) -- (-.35,0) node[midway,left,black] {$h$}; \node[above] at (-1.9,3.2) {$L$};
+\end{tikzpicture}

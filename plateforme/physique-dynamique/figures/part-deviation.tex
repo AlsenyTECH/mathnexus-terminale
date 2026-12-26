@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\plaque{0}{1.2}{4}{1.4} \plaque{0}{-1.4}{4}{-1.2} \node[left] at (0,1.3) {$+$}; \node[left] at (0,-1.3) {$-$}; \draw[axe] (-1.4,0) -- (9.6,0) node[right] {$x$}; \draw[axe] (0,0) -- (0,2.4) node[above] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[mnbleu,line width=1.1pt,domain=0:4,samples=30] plot (\x,{.05*\x*\x}); \draw[mnbleu,line width=1.1pt] (4,.8) -- (8.4,2.56); \draw[dashed,mngris] (2,0) -- (4,.8); \fill (2,0) circle (1.5pt) node[below] {$C$}; \fill (4,.8) circle (1.6pt) node[above left=-1pt] {$S$};
+\draw[vitesse] (-1.3,0) -- (-.2,0) node[midway,above] {$\vec v_0$}; \draw[mnvert,line width=1.3pt,-{Stealth}] (.7,1.05) -- (.7,-1.05) node[pos=.75,right] {$\vec E$}; \fill[mnbleu] (1.6,.128) circle (.09); \draw[traction] (1.6,.128) -- ++(0,.8) node[right] {$\vec F$};
+\draw[line width=2pt,black!70] (8.4,-1.6) -- (8.4,3); \node[above] at (8.4,3) {\'ecran}; \fill[mnrouge] (8.4,2.56) circle (2pt) node[right] {$I$}; \draw[cote] (8.8,0) -- (8.8,2.56) node[midway,right,black] {$Y$}; \draw (3.2,0) arc (0:21.8:1.2); \node at (3.5,.27) {$\alpha$};
+\draw[cote] (0,-1.75) -- (4,-1.75) node[midway,below,black] {$\ell$}; \draw[cote] (2,-2.5) -- (8.4,-2.5) node[midway,below,black] {$L$}; \draw[cote] (-.7,-1.2) -- (-.7,1.2) node[pos=.25,left,black] {$d$};
+\end{tikzpicture}

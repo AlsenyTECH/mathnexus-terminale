@@ -1,0 +1,16 @@
+% Choc élastique : deux boules (vitesses à l'échelle : 0,4 cm par m/s)
+\begin{tikzpicture}
+  \newcommand{\boule}[4]{\draw[solide, fill=#4!15] (#1,#2) circle (#2);\node[font=\small] at (#1,#2) {#3};}
+  \foreach \y/\t in {2.2/Avant, 0/{Apr\`es}} {
+    \draw[sol] (-.6,\y) -- (9,\y);
+    \node[left] at (-.7,\y+.5) {\textbf{\t}};}
+  \begin{scope}[shift={(0,2.2)}]
+    \boule{.6}{.5}{$m_1$}{mnbleu} \boule{4.4}{.35}{$m_2$}{mnvert}
+    \draw[vitesse] (1.15,.5) -- ++(1.6,0) node[midway, above] {$v_1=4$ m/s};
+    \node[font=\small, mnviolet, right] at (4.85,.4) {immobile};
+  \end{scope}
+  \boule{3.9}{.5}{$m_1$}{mnbleu} \boule{5.9}{.35}{$m_2$}{mnvert}
+  \draw[vitesse] (4.45,.5) -- ++(.8,0) node[midway, above] {$v_1'$ ?};
+  \draw[vitesse] (6.3,.35) -- ++(2.4,0) node[midway, above] {$v_2'$ ?};
+  \draw[axe] (-.6,-.45) -- (9,-.45) node[right] {$x$};
+\end{tikzpicture}

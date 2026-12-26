@@ -1,0 +1,7 @@
+\begin{tikzpicture}
+\begin{scope} \fill[matiere] (-2,-.2) rectangle (2,0); \draw[sol] (-2,0) -- (2,0); \draw[solide,rounded corners=3pt] (-.7,.15) rectangle (.7,1.1); \fill (-.5,0) rectangle (-.3,.25) (.3,0) rectangle (.5,.25); \coordinate (G) at (0,.6);
+\draw[poids] (G) -- ++(0,-1.5) node[right] {$\vec P$}; \draw[reaction] (G) -- ++(0,1.5) node[right] {$\vec R_N$}; \draw[frottement] (G) -- ++(-1.4,0) node[above] {$\vec f_n$}; \pointG{G}; \node[font=\bfseries] at (0,-1.6) {virage plat}; \draw[axe] (-1.6,1.8) -- ++(-1,0) node[left] {$\vec n$}; \end{scope}
+\begin{scope}[shift={(6.5,0)}] \fill[matiere] (-2,-.4) -- (2,1.2) -- (2,-.4) -- cycle; \draw[sol] (-2,-.4) -- (2,1.2); \draw (-2,-.4) -- (2,-.4); \draw (-1,-.4) arc (0:21.8:1); \node at (-.65,-.17) {$\alpha$};
+\begin{scope}[shift={(0,.4)},rotate=21.8] \draw[solide,rounded corners=3pt] (-.7,.15) rectangle (.7,1.1); \fill (-.5,0) rectangle (-.3,.25) (.3,0) rectangle (.5,.25); \coordinate (H) at (0,.6); \draw[reaction] (H) -- ++(0,1.62) node[left] {$\vec R_N$}; \end{scope}
+\draw[poids] (H) -- ++(0,-1.5) node[right] {$\vec P$}; \pointG{H}; \node[font=\bfseries] at (0,-1.6) {virage relev\'e}; \end{scope}
+\end{tikzpicture}

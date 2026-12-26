@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\coordinate (B) at (0,0); \coordinate (A) at (150:4.4); \fill[matiere] (A) -- (B) -- (6,0) -- (6,-.3) -- (A |- 0,-.3) -- cycle; \draw[sol] (A) node[above] {$A$} -- (B) node[below] {$B$} -- (6,0);
+\begin{scope}[shift={(150:3.2)},rotate=-30] \draw[line width=1.6pt,mnbleu] (-.6,.06) -- (.6,.06); \draw[solide] (-.25,.1) rectangle (.25,1); \draw[solide] (0,1.2) circle (.2); \draw[vitesse] (.4,.6) -- ++(1,0) node[above] {$\vec v$}; \end{scope}
+\draw[dashed,mngris] (B) -- (-2,0); \draw (180:1) arc (180:150:1); \node at (165:1.35) {$\alpha$}; \node[below] at (5,0) {$C$}; \fill (5,0) circle (1.5pt); \draw[cote] (0,.35) -- (5,.35) node[midway,above,black] {$BC$ ?};
+\end{tikzpicture}

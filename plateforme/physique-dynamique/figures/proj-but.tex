@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\draw[sol] (-.3,0) -- (9.8,0); \draw[mnbleu,line width=1.1pt,domain=0:8.75,samples=60] plot (\x,{.75*\x-.078125*\x*\x}); \node[below] at (0,0) {$O$};
+\draw[vitesse] (0,0) -- (1.2,.9) node[left=2pt] {$\vec v_0$}; \foreach \i in {2.4,2.55,2.7} {\draw[solide] (\i,0) rectangle (\i+.12,.5);} \node[font=\small,above] at (2.6,.5) {mur};
+\draw[line width=2pt,black!70] (8.75,0) -- (8.75,.61) -- (9.4,.61); \node[font=\small,above] at (9.2,.65) {but}; \draw[cote] (0,-.55) -- (2.5,-.55) node[midway,fill=white,text=black] {10 m}; \draw[cote] (0,-1.05) -- (8.75,-1.05) node[midway,fill=white,text=black] {35 m};
+\end{tikzpicture}

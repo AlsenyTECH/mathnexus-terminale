@@ -1,0 +1,12 @@
+% Type bac : plan AB lisse, palier BC rugueux, choc en C, plan CD lisse (1 cm = 0,5 m)
+\begin{tikzpicture}
+  \coordinate (B) at (0,0); \coordinate (A) at (150:3.2); \coordinate (C) at (4,0); \coordinate (D) at ($(C)+(30:4)$);
+  \fill[matiere] (A) -- (B) -- (C) -- (D) -- (D |- 0,-.3) -- (A |- 0,-.3) -- cycle;
+  \draw[sol] (A) -- (B) -- (C) -- (D);
+  \draw[mnorange, line width=2pt] (B) -- (C); \node[mnorange, font=\small, below] at (2,-.3) {frottement $f$};
+  \begin{scope}[shift={(A)}, rotate=-30] \draw[solide] (0,0) rectangle (.6,.45); \node[font=\small] at (.3,.22) {$S_1$}; \end{scope}
+  \draw[solide, fill=mnvert!15] (3.5,0) rectangle (3.95,.4); \node[font=\small, above] at (3.72,.4) {$S_2$};
+  \draw[dashed, mngris] (B) -- (-1.6,0); \draw (180:1) arc (180:150:1); \node at (165:1.35) {$\alpha$};
+  \draw[dashed, mngris] (C) -- (5.8,0); \draw (5,0) arc (0:30:1); \node at ($(C)+(15:1.35)$) {$\alpha$};
+  \node[left] at (A) {$A$}; \node[below] at (B) {$B$}; \node[below] at (C) {$C$}; \node[right] at (D) {$D$};
+\end{tikzpicture}

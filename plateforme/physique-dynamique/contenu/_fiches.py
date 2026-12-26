@@ -42,3 +42,22 @@ def guide(enonce, questions):
         for i, (q, indice, reponse) in enumerate(questions, 1))
     return ('<article class="exo"><p class="exo-n">Exercice guidé</p><div class="exo-q">%s</div>%s</article>'
             % (enonce, corps))
+
+
+def p(*lignes):
+    """Une ligne = un paragraphe."""
+    return "".join("<p>%s</p>" % l for l in lignes)
+
+
+def objectif(ou, pourquoi, comment):
+    """L'ouverture de chaque étape : où l'on va, pourquoi, comment (règle d'Alseny, 25/12/2026)."""
+    return ("<h4>L'objectif : où va-t-on, pourquoi, comment ?</h4>"
+            + p("<strong>Où va-t-on ?</strong> " + ou, "<strong>Pourquoi ?</strong> " + pourquoi,
+                "<strong>Comment ?</strong> " + comment))
+
+
+def tableau(entetes, lignes):
+    """Un petit tableau, qui défile sur téléphone."""
+    return ('<div class="table-wrap"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>'
+            % ("".join("<th>%s</th>" % e for e in entetes),
+               "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % c for c in l) for l in lignes)))

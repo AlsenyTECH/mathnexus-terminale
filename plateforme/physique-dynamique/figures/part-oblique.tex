@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\plaque{-1}{-.2}{7}{0} \plaque{-1}{2.6}{7}{2.8} \node[left] at (-1,-.1) {$+$}; \node[left] at (-1,2.7) {$-$}; \draw[axe] (0,0) -- (7.6,0) node[right] {$x$}; \draw[axe] (0,0) -- (0,2.3) node[left] {$y$}; \node[below] at (0,-.2) {$O$};
+\draw[mnbleu,line width=1.1pt,domain=0:5.7,samples=50] plot (\x,{\x-\x*\x/5.7}); \draw[vitesse] (0,0) -- (1.1,1.1) node[above] {$\vec v_0$}; \draw (.6,0) arc (0:45:.6); \node at (.85,.32) {$\alpha$}; \draw[mnvert,line width=1.3pt,-{Stealth}] (6.4,.3) -- (6.4,2.3) node[midway,right] {$\vec E$};
+\fill[mnbleu] (3.9,1.2316) circle (.1) node[above right] {$e^-$}; \draw[traction] (3.9,1.2316) -- ++(0,-.9) node[left] {$\vec F$}; \fill (5.7,0) circle (1.6pt) node[below=6pt] {$I$};
+\end{tikzpicture}

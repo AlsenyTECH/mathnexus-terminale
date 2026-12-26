@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\fill[matiere] (0,0) -- (7.4,-3.7) -- (0,-3.7) -- cycle; \draw[sol] (-.6,0) -- (0,0) -- (7.4,-3.7); \draw[axe] (0,0) -- (7.6,0) node[right] {$x$}; \draw[axe] (0,0) -- (0,2.2) node[above] {$y$}; \node[below left] at (0,0) {$O$};
+\draw[mnbleu,line width=1.1pt,domain=0:6.4,samples=60] plot (\x,{.75*\x-.1953125*\x*\x}); \fill (6.4,-3.2) circle (1.8pt) node[right=3pt] {$I$}; \draw[vitesse] (0,0) -- (1.4,1.05) node[above] {$\vec v_0$};
+\draw (.8,0) arc (0:36.87:.8); \node at (1.1,.33) {$\alpha$}; \draw (1.4,0) arc (0:-26.57:1.4); \node at (1.75,-.4) {$\beta$};
+\end{tikzpicture}

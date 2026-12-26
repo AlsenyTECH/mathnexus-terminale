@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\draw[sol] (-1,0) -- (1,0); \fill[matiere] (-1,0) rectangle (1,.2); \node[above] at (0,.2) {$O$}; \draw (0,0) -- (210:4) coordinate (A); \draw[dashed,mngris] (A) arc (210:270:4) arc (270:360:2);
+\draw[dashed,mngris] (0,0) -- (0,-4); \fill[mnrouge] (0,-2) circle (.09) node[left=3pt] {clou $C$}; \draw[solide] (A) circle (.16) node[left=4pt] {$A$}; \draw[solide] (0,-4) circle (.16) node[below=4pt] {$B$};
+\draw[dashed] (0,-2) -- (2,-2); \draw[solide,opacity=.5] (2,-2) circle (.16); \node[right=4pt] at (2,-2) {$D$}; \draw (0,-.8) arc (270:210:.8); \node at (240:1.15) {$60^\circ$};
+\end{tikzpicture}

@@ -53,17 +53,24 @@ modifié : on y reprend seulement les bons exercices.
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
 | outils | Les outils de la dynamique | validé par Alseny le 25/12/2026 | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` à `-3.py` | 3 tutos validés | publie (à relire en brouillon dans l'app) |
-| chocs | Chocs et recul | à faire | — | à faire | à faire | brouillon |
-| rectilignes | Mouvements rectilignes | à faire | — | à faire | à faire | brouillon |
-| circulaires-1 | Mouvements circulaires (1) | à faire | — | à faire | à faire | brouillon |
-| circulaires-2 | Mouvements circulaires (2) | à faire | — | à faire | à faire | brouillon |
-| projectile | Le projectile | à faire | — | à faire | à faire | brouillon |
-| particule-e | Particule dans un champ électrique | à faire | — | à faire | à faire | brouillon |
-| solides-relies | Solides reliés | à faire | — | à faire | à faire | brouillon |
-| chute-fluide | Chute dans un fluide | à faire | — | à faire | à faire | brouillon |
-| problemes-bac | Problèmes type bac | à faire | — | à faire | à faire | brouillon |
-| evaluation-1 | Évaluation 1 (entraînement) | à faire | — | sans vidéo | — | brouillon |
-| evaluation-2 | Évaluation 2 (contrôle) | à faire | — | sans vidéo | — | brouillon |
+| chocs | Chocs et recul | écrit le 25/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_chocs.py` | à faire (après validation du texte) | à faire | publie (sur la branche) |
+| rectilignes | Mouvements rectilignes | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| circulaires-1 | Mouvements circulaires (1) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| circulaires-2 | Mouvements circulaires (2) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| projectile | Le projectile | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| particule-e | Particule dans un champ électrique | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| solides-relies | Solides reliés | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| chute-fluide | Chute dans un fluide | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| problemes-bac | Problèmes type bac | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | à faire après validation du texte | à faire | publie (brouillon dans l'app) |
+| evaluation-1 | Évaluation 1 (entraînement) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | sans vidéo | — | publie (brouillon dans l'app) |
+| evaluation-2 | Évaluation 2 (contrôle) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | sans vidéo | — | publie (brouillon dans l'app) |
+
+## Décisions
+
+- 26/12/2026 (Alseny) : `physique-dynamique` remplace `physique-p2-dynamique`, qui n'est plus envoyé à l'app (retiré de
+  `plateforme.yml`). Le dossier reste dans le dépôt : rien n'est effacé.
+- 26/12/2026 (Alseny) : toute la dynamique est envoyée en brouillon, il relit et valide dans l'app. Les textes d'abord, les vidéos
+  ensuite.
 
 ## Technique
 

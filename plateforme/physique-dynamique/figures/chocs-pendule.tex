@@ -1,0 +1,17 @@
+% La balle dans le bloc suspendu : trois instants
+\begin{tikzpicture}
+  \foreach \x/\t in {0/{1. Avant le choc}, 5/{2. Juste apr\`es}, 10/{3. Au plus haut}} {
+    \fill[matiere] (\x-.8,3.2) rectangle (\x+.8,3.4); \draw[sol] (\x-.8,3.2) -- (\x+.8,3.2);
+    \node at (\x,-1.1) {\textbf{\t}};}
+  \draw (0,3.2) -- (0,.6); \draw[solide] (-.45,-.2) rectangle (.45,.6); \node at (0,.2) {$M$};
+  \fill[mnrouge] (-1.9,.2) ellipse (.15 and .07); \node[below, font=\small] at (-1.9,.1) {$m$};
+  \draw[vitesse] (-1.7,.2) -- (-.55,.2) node[midway, above] {$\vec v$};
+  \draw (5,3.2) -- (5,.6); \draw[solide] (4.55,-.2) rectangle (5.45,.6); \fill[mnrouge] (4.85,.2) ellipse (.15 and .07);
+  \draw[vitesse] (5.5,.2) -- (6.3,.2) node[above] {$\vec V$};
+  \draw[dashed, mngris] (10,3.2) -- (10,.2);
+  \draw (10,3.2) -- ++(-55:2.6) coordinate (H);
+  \begin{scope}[shift={(H)}, rotate=35] \draw[solide] (-.45,-.8) rectangle (.45,0); \fill[mnrouge] (-.1,-.4) ellipse (.15 and .07); \coordinate (G) at (0,-.4); \end{scope}
+  \draw[dashed, mngris] (9.7,.2) -- (12.9,.2); \draw[dashed, mngris] (G) -- (12.9,0 |- G);
+  \draw[cote] (12.8,.2) -- (12.8,0 |- G) node[midway, right, black] {$h$ ?};
+  \node[right, font=\small, mnviolet] at (12,2.4) {vitesse nulle};
+\end{tikzpicture}

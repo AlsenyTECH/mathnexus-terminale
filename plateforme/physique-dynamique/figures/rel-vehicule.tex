@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\draw[sol] (-3.6,0) -- (4.6,0); \fill[matiere] (-3.6,-.2) rectangle (4.6,0); \draw[solide,fill=mnbleu!4,rounded corners=4pt] (-2.6,.4) rectangle (2.8,4); \fill (-1.6,.35) circle (.35) (1.8,.35) circle (.35);
+\coordinate (O) at (.4,3.9); \draw[dashed,mngris] (O) -- ++(0,-2.6); \coordinate (M) at ($(O)+(248:2.4)$); \draw (O) -- (M); \draw[solide] (M) circle (.15); \draw[traction] (M) -- ++(68:1.35) node[left=2pt] {$\vec T$}; \draw[poids] (M) -- ++(0,-1.25) node[right] {$\vec P$}; \draw (.4,3.1) arc (270:248:.8); \node at (.2,2.8) {$\alpha$};
+\draw[vitesse] (3,2.3) -- ++(1.4,0) node[above] {$\vec a$};
+\end{tikzpicture}
