@@ -1,0 +1,66 @@
+# Relais : envoie à app.mathnexus.net, en BROUILLON, le parcours du dépôt public AlsenyTECH/parcours-python, avec le secret
+# MATHNEXUS_CLE_DEPLOIEMENT déjà rangé ici. Rien n'est publié : l'admin relit puis publie. Même modèle que « Relais MCS ».
+#
+# Deux temps séparés : « construire » exécute le code de l'autre dépôt SANS la clé ; « envoyer » a la clé, mais
+# n'exécute que le moteur (épinglé) sur un paquet déjà construit.
+#
+# À supprimer le jour où parcours-python a son propre secret.
+name: Relais Python
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branche, étiquette ou commit de parcours-python
+        required: false
+        default: main
+  push:                  # premier envoi, et chaque changement de ce fichier
+    branches: [main]
+    paths: [".github/workflows/relais-python.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: relais-python
+
+env:
+  MOTEUR: e305ad6e1ce410f3580ac0e59e9b04102e7dd3d0   # v0.7.0, sans étiquette pour l'instant
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: AlsenyTECH/parcours-python
+          ref: ${{ inputs.ref || 'main' }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "mathnexus-moteur @ git+https://github.com/AlsenyTECH/mathnexus-moteur@${MOTEUR}"
+      - name: Construire et contrôler le paquet à relire
+        run: python outils/paquet_relecture.py --sortie _paquets/python-de-zero.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paquet-python
+          path: _paquets/
+          if-no-files-found: error
+
+  envoyer:
+    needs: construire
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "mathnexus-moteur @ git+https://github.com/AlsenyTECH/mathnexus-moteur@${MOTEUR}"
+      - uses: actions/download-artifact@v4
+        with:
+          name: paquet-python
+          path: _paquets
+      - name: Envoyer en brouillon
+        env:
+          MATHNEXUS_CLE_DEPLOIEMENT: ${{ secrets.MATHNEXUS_CLE_DEPLOIEMENT }}
+        run: moteur envoyer _paquets/python-de-zero.zip --api https://app.mathnexus.net
