@@ -1,0 +1,20 @@
+# Chapitre 1 de Terminale spécialité maths, programme FRANÇAIS (à ne pas mélanger avec la TS2 sénégalaise des autres dossiers). Le texte des étapes est dans contenu/etapes/,
+# les clés ne doivent plus changer une fois publiées (cles.lock).
+[parcours]
+titre = "Suites et récurrence (Terminale spé)"
+titre_long = "Suites et récurrence (Terminale spé)"
+description = "Démonstration par récurrence, suites bornées et monotones, suites auxiliaires et problèmes type bac."
+auteur = "MathNexus"
+slug = "tspe-suites-recurrence"
+matiere = "Mathématiques"
+cycle = "lycee"
+theme = "Analyse"
+niveau = "Terminale"
+couverture_symbole = "P(n) ⇒ P(n+1)"
+couverture_couleur = "#12408f"
+
+[site]
+url = "https://alsenytech.github.io/mathnexus-terminale/"
+
+[mathjax]
+macros = { R = "\\mathbb{R}", N = "\\mathbb{N}" }

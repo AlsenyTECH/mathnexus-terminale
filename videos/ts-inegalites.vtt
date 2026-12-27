@@ -1,0 +1,213 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.995
+Bonjour ! On va démontrer que pour tout entier n,
+
+2
+00:00:03.995 --> 00:00:07.943
+trois puissance n est supérieur ou égal à un plus deux n.
+
+3
+00:00:08.843 --> 00:00:12.751
+Initialisation. Trois puissance zéro égale un.
+
+4
+00:00:12.751 --> 00:00:15.724
+Et un plus deux fois zéro égale un.
+
+5
+00:00:15.724 --> 00:00:20.481
+Un est bien supérieur ou égal à un. P de zéro est vraie.
+
+6
+00:00:21.381 --> 00:00:27.147
+Hérédité. On suppose que trois puissance n est supérieur ou égal à un plus deux n.
+
+7
+00:00:28.047 --> 00:00:33.167
+Le but : trois puissance n plus un, supérieur ou égal à un plus deux fois n plus un,
+
+8
+00:00:33.167 --> 00:00:35.056
+c'est-à-dire trois plus deux n.
+
+9
+00:00:35.956 --> 00:00:40.606
+Comment passer de trois puissance n à trois puissance n plus un ?
+
+10
+00:00:40.606 --> 00:00:42.251
+On multiplie par trois.
+
+11
+00:00:42.251 --> 00:00:46.614
+Trois est positif, donc le sens de l'inégalité ne change pas.
+
+12
+00:00:47.514 --> 00:00:49.276
+On obtient trois plus six n.
+
+13
+00:00:50.176 --> 00:00:56.662
+On voulait trois plus deux n, et on a trois plus six n. Est-ce un problème ? Non !
+
+14
+00:00:56.662 --> 00:01:01.566
+Six n est plus grand que deux n, puisque n est positif ou nul.
+
+15
+00:01:02.466 --> 00:01:07.571
+Regarde : trois puissance n plus un est plus grand que trois plus six n,
+
+16
+00:01:07.571 --> 00:01:12.959
+qui est lui-même plus grand que trois plus deux n. On enchaîne. C'est gagné.
+
+17
+00:01:13.859 --> 00:01:16.584
+P de n plus un est vraie. Conclusion :
+
+18
+00:01:16.584 --> 00:01:20.601
+l'inégalité est vraie pour tout entier n. Retiens ceci :
+
+19
+00:01:20.601 --> 00:01:23.398
+avec une égalité, il faut tomber juste.
+
+20
+00:01:24.298 --> 00:01:27.254
+Avec une inégalité, on a le droit de perdre un peu.
+
+21
+00:01:28.754 --> 00:01:32.081
+Deuxième situation, très fréquente au bac.
+
+22
+00:01:32.081 --> 00:01:37.151
+u zéro égale un, et u, n plus un, égale racine de u, n plus six.
+
+23
+00:01:37.151 --> 00:01:41.983
+On veut montrer que tous les termes sont entre zéro et trois.
+
+24
+00:01:42.883 --> 00:01:47.214
+Initialisation : u zéro égale un, et un est bien entre zéro et trois.
+
+25
+00:01:48.114 --> 00:01:53.024
+Hérédité. On suppose que u, n est entre zéro et trois.
+
+26
+00:01:53.024 --> 00:01:55.298
+On écrit cet encadrement.
+
+27
+00:01:56.198 --> 00:01:59.474
+Puis on fait subir à u, n ce que fait la formule :
+
+28
+00:01:59.474 --> 00:02:02.554
+d'abord ajouter six, ensuite prendre la racine.
+
+29
+00:02:03.454 --> 00:02:10.637
+On ajoute six partout. Zéro plus six, six. Trois plus six, neuf.
+
+30
+00:02:11.537 --> 00:02:13.165
+On prend la racine carrée.
+
+31
+00:02:13.165 --> 00:02:18.611
+La fonction racine est croissante sur les nombres positifs, donc l'ordre ne change pas.
+
+32
+00:02:18.611 --> 00:02:20.364
+Racine de neuf, c'est trois.
+
+33
+00:02:21.264 --> 00:02:23.985
+Et au milieu, on reconnaît u, n plus un.
+
+34
+00:02:24.885 --> 00:02:26.930
+Racine de six est positive.
+
+35
+00:02:26.930 --> 00:02:30.491
+Donc u, n plus un est bien entre zéro et trois.
+
+36
+00:02:30.491 --> 00:02:35.795
+L'hérédité est démontrée, et tous les termes sont entre zéro et trois.
+
+37
+00:02:36.695 --> 00:02:38.599
+Et n'oublie pas de nommer la règle :
+
+38
+00:02:38.599 --> 00:02:42.619
+le correcteur attend la phrase « la fonction racine carrée est croissante ».
+
+39
+00:02:44.119 --> 00:02:49.868
+Voici les règles à citer. Ajouter un nombre : l'ordre est conservé.
+
+40
+00:02:49.868 --> 00:02:53.644
+Multiplier par un nombre positif : conservé.
+
+41
+00:02:53.644 --> 00:02:56.476
+Par un nombre négatif : renversé.
+
+42
+00:02:57.376 --> 00:03:01.322
+Racine et carré, entre nombres positifs : conservé.
+
+43
+00:03:01.322 --> 00:03:05.964
+Et l'inverse, entre nombres strictement positifs : renversé.
+
+44
+00:03:06.864 --> 00:03:10.474
+Deux est plus petit que quatre, mais un demi est plus grand qu'un quart.
+
+45
+00:03:18.574 --> 00:03:20.236
+L'inverse renverse l'ordre :
+
+46
+00:03:20.236 --> 00:03:24.925
+un tiers est inférieur ou égal à un sur v, qui est inférieur ou égal à un demi.
+
+47
+00:03:26.425 --> 00:03:30.057
+Récapitulons. Voici ce qu'il faut retenir.
+
+48
+00:03:30.957 --> 00:03:32.414
+On écrit le but au brouillon.
+
+49
+00:03:33.314 --> 00:03:37.755
+Avec des puissances : on multiplie l'hypothèse, puis on compare avec le but.
+
+50
+00:03:38.655 --> 00:03:40.481
+Avec une suite récurrente :
+
+51
+00:03:40.481 --> 00:03:44.740
+on part de l'encadrement de u, n, et on construit u, n plus un.
+
+52
+00:03:45.640 --> 00:03:50.171
+À chaque opération, on dit si l'ordre est conservé ou renversé, et pourquoi.
+
+53
+00:03:51.071 --> 00:03:56.847
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

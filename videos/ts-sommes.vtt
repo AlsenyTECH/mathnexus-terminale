@@ -1,0 +1,229 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:06.628
+Bonjour ! Combien vaut un plus deux plus trois, et ainsi de suite, jusqu'à n ?
+
+2
+00:00:06.628 --> 00:00:08.406
+La formule est connue :
+
+3
+00:00:08.406 --> 00:00:10.492
+n fois n plus un, sur deux.
+
+4
+00:00:11.392 --> 00:00:14.142
+Aujourd'hui, on la démontre par récurrence.
+
+5
+00:00:15.042 --> 00:00:17.147
+Notons S, n cette somme.
+
+6
+00:00:17.147 --> 00:00:20.303
+Dessinons S quatre avec des carrés :
+
+7
+00:00:20.303 --> 00:00:25.564
+un, puis deux, puis trois, puis quatre. En tout, dix carrés.
+
+8
+00:00:26.464 --> 00:00:29.817
+Pour passer à S cinq, on ne recompte pas tout.
+
+9
+00:00:29.817 --> 00:00:33.753
+On ajoute seulement la dernière colonne : cinq carrés.
+
+10
+00:00:33.753 --> 00:00:36.085
+S cinq égale S quatre plus cinq.
+
+11
+00:00:36.986 --> 00:00:39.028
+C'est vrai à chaque étape :
+
+12
+00:00:39.028 --> 00:00:44.096
+S, n plus un, égale S, n, plus le nouveau terme, qui est n plus un.
+
+13
+00:00:44.096 --> 00:00:47.274
+Voilà la clé de toutes ces démonstrations.
+
+14
+00:00:48.774 --> 00:00:51.324
+On écrit la propriété. P de n :
+
+15
+00:00:51.324 --> 00:00:56.014
+un plus deux jusqu'à n, égale n fois n plus un, sur deux.
+
+16
+00:00:56.914 --> 00:01:00.476
+Initialisation. Ici on commence à un.
+
+17
+00:01:00.476 --> 00:01:03.076
+À gauche, la somme vaut un.
+
+18
+00:01:03.076 --> 00:01:08.949
+À droite, un fois deux sur deux, un aussi. P de un est vraie.
+
+19
+00:01:09.849 --> 00:01:15.581
+Hérédité. Soit n un entier, au moins égal à un, tel que P de n est vraie.
+
+20
+00:01:15.581 --> 00:01:17.309
+Le but, au brouillon :
+
+21
+00:01:17.309 --> 00:01:20.764
+on remplace n par n plus un dans la formule.
+
+22
+00:01:21.664 --> 00:01:25.066
+n devient n plus un, et n plus un devient n plus deux.
+
+23
+00:01:25.966 --> 00:01:27.990
+On part de la grande somme.
+
+24
+00:01:27.990 --> 00:01:32.936
+Les premiers termes, jusqu'à n, valent n fois n plus un sur deux :
+
+25
+00:01:32.936 --> 00:01:35.335
+c'est l'hypothèse de récurrence.
+
+26
+00:01:35.335 --> 00:01:36.984
+Et il reste n plus un.
+
+27
+00:01:37.884 --> 00:01:42.952
+On met tout sur deux. n plus un, c'est deux fois n plus un, sur deux.
+
+28
+00:01:43.852 --> 00:01:46.412
+Et maintenant, le bon réflexe :
+
+29
+00:01:46.412 --> 00:01:51.945
+n plus un est présent dans les deux morceaux. On le met en facteur.
+
+30
+00:01:51.945 --> 00:01:53.762
+Il reste n, plus deux.
+
+31
+00:01:53.762 --> 00:01:55.743
+C'est exactement le but.
+
+32
+00:01:56.643 --> 00:01:59.664
+Donc P de n plus un est vraie. Conclusion :
+
+33
+00:01:59.664 --> 00:02:03.597
+la formule est vraie pour tout entier n, à partir de un.
+
+34
+00:02:04.497 --> 00:02:07.294
+Pourquoi factoriser, et pas développer ?
+
+35
+00:02:07.294 --> 00:02:09.812
+Parce que le but contient n plus un.
+
+36
+00:02:10.712 --> 00:02:14.053
+Si tu développes, tu fais disparaître ce que tu cherches,
+
+37
+00:02:14.053 --> 00:02:16.515
+et tu devras refaire le chemin à l'envers.
+
+38
+00:02:18.015 --> 00:02:22.376
+Un deuxième exemple. On additionne les n premiers nombres impairs :
+
+39
+00:02:22.376 --> 00:02:25.566
+un plus trois plus cinq, jusqu'à deux n moins un.
+
+40
+00:02:26.466 --> 00:02:29.518
+Un. Un plus trois, quatre.
+
+41
+00:02:29.518 --> 00:02:32.218
+Quatre plus cinq, neuf.
+
+42
+00:02:32.218 --> 00:02:38.674
+Neuf plus sept, seize. Ce sont les carrés ! On devine :
+
+43
+00:02:38.674 --> 00:02:41.256
+S, n égale n au carré.
+
+44
+00:02:50.356 --> 00:02:53.645
+Le dernier terme de S, n est deux n moins un.
+
+45
+00:02:53.645 --> 00:02:55.764
+On remplace n par n plus un :
+
+46
+00:02:55.764 --> 00:02:59.638
+deux fois, n plus un, moins un, c'est deux n plus un.
+
+47
+00:03:00.538 --> 00:03:07.621
+Alors, si S, n égale n au carré, S, n plus un, égale n au carré plus deux n plus un.
+
+48
+00:03:07.621 --> 00:03:12.090
+C'est une identité remarquable : n plus un, au carré.
+
+49
+00:03:12.090 --> 00:03:14.198
+L'hérédité est démontrée.
+
+50
+00:03:15.098 --> 00:03:18.444
+Avec l'initialisation, S un égale un égale un au carré,
+
+51
+00:03:18.444 --> 00:03:21.304
+la formule est démontrée pour tous les entiers.
+
+52
+00:03:22.804 --> 00:03:26.436
+Récapitulons. Voici ce qu'il faut retenir.
+
+53
+00:03:27.336 --> 00:03:30.191
+La nouvelle somme, c'est l'ancienne plus un terme.
+
+54
+00:03:31.091 --> 00:03:34.548
+On trouve ce terme en remplaçant n par n plus un dans le dernier.
+
+55
+00:03:35.448 --> 00:03:38.108
+On écrit le but au brouillon, pour savoir où aller.
+
+56
+00:03:39.008 --> 00:03:40.795
+On factorise avant de développer.
+
+57
+00:03:41.695 --> 00:03:47.471
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

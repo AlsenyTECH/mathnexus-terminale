@@ -1,0 +1,253 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.638
+Bonjour ! Voici une suite.
+
+2
+00:00:02.638 --> 00:00:06.870
+u zéro égale un, et pour passer d'un terme au suivant,
+
+3
+00:00:06.870 --> 00:00:09.848
+on multiplie par deux et on ajoute un.
+
+4
+00:00:10.748 --> 00:00:21.056
+Calculons. Un. Puis deux fois un plus un, trois. Puis sept. Puis quinze. Puis trente et un.
+
+5
+00:00:21.956 --> 00:00:26.667
+Regarde ces nombres. Deux, quatre, huit, seize, trente-deux :
+
+6
+00:00:26.667 --> 00:00:29.834
+ce sont les puissances de deux, moins un.
+
+7
+00:00:30.734 --> 00:00:32.597
+On devine donc une formule :
+
+8
+00:00:32.597 --> 00:00:35.656
+u, n égale deux puissance n plus un, moins un.
+
+9
+00:00:36.556 --> 00:00:38.903
+Mais deviner n'est pas démontrer.
+
+10
+00:00:38.903 --> 00:00:42.602
+On a vérifié cinq termes, et il y en a une infinité.
+
+11
+00:00:43.502 --> 00:00:47.721
+Il existe des propriétés vraies quarante fois de suite, et fausses la fois d'après !
+
+12
+00:00:48.621 --> 00:00:51.765
+Il nous faut un raisonnement qui traite tous les entiers d'un seul coup.
+
+13
+00:00:53.265 --> 00:00:55.725
+Imagine une échelle sans fin.
+
+14
+00:00:55.725 --> 00:00:58.270
+Chaque barreau est un entier :
+
+15
+00:00:58.270 --> 00:01:00.136
+zéro, un, deux, trois.
+
+16
+00:01:00.136 --> 00:01:03.953
+Sur le barreau n, il y a la propriété P de n.
+
+17
+00:01:04.853 --> 00:01:07.161
+Être sur le barreau, cela veut dire :
+
+18
+00:01:07.161 --> 00:01:08.596
+la propriété est vraie.
+
+19
+00:01:09.496 --> 00:01:14.330
+Pour monter aussi haut qu'on veut, il suffit de savoir faire deux choses. Un :
+
+20
+00:01:14.330 --> 00:01:16.128
+atteindre le premier barreau.
+
+21
+00:01:17.028 --> 00:01:21.193
+Deux : passer d'un barreau, n'importe lequel, au barreau suivant.
+
+22
+00:01:22.093 --> 00:01:26.286
+Si on sait faire ces deux choses, alors on atteint tous les barreaux.
+
+23
+00:01:26.286 --> 00:01:29.204
+C'est exactement le raisonnement par récurrence.
+
+24
+00:01:30.104 --> 00:01:33.292
+Le premier barreau s'appelle l'initialisation.
+
+25
+00:01:33.292 --> 00:01:36.272
+Le passage au suivant s'appelle l'hérédité.
+
+26
+00:01:36.272 --> 00:01:38.559
+Et on termine par une conclusion.
+
+27
+00:01:40.059 --> 00:01:42.137
+Faisons-le sur notre suite.
+
+28
+00:01:42.137 --> 00:01:48.522
+On commence toujours par écrire la propriété, en entier, entre guillemets. P de n :
+
+29
+00:01:48.522 --> 00:01:52.061
+u, n égale deux puissance n plus un, moins un.
+
+30
+00:01:52.961 --> 00:01:56.303
+Initialisation. On remplace n par zéro.
+
+31
+00:01:56.303 --> 00:02:01.616
+La formule donne deux puissance un, moins un, c'est-à-dire un.
+
+32
+00:02:01.616 --> 00:02:07.186
+L'énoncé dit u zéro égale un. C'est pareil : P de zéro est vraie.
+
+33
+00:02:08.086 --> 00:02:14.076
+Hérédité. On prend un entier n quelconque, et on suppose que P de n est vraie.
+
+34
+00:02:14.076 --> 00:02:16.533
+C'est l'hypothèse de récurrence.
+
+35
+00:02:17.433 --> 00:02:19.506
+On a donc le droit d'utiliser :
+
+36
+00:02:19.506 --> 00:02:22.582
+u, n égale deux puissance n plus un, moins un.
+
+37
+00:02:23.482 --> 00:02:25.950
+Au brouillon, on écrit le but.
+
+38
+00:02:25.950 --> 00:02:27.842
+P de n plus un, c'est :
+
+39
+00:02:27.842 --> 00:02:34.175
+u, n plus un, égale deux puissance n plus deux, moins un. Il faut arriver là.
+
+40
+00:02:35.075 --> 00:02:37.195
+On part de la définition :
+
+41
+00:02:37.195 --> 00:02:40.375
+u, n plus un, égale deux u, n, plus un.
+
+42
+00:02:40.375 --> 00:02:46.165
+Maintenant, on remplace u, n grâce à l'hypothèse, avec des parenthèses.
+
+43
+00:02:47.065 --> 00:02:52.908
+On développe. Deux fois deux puissance n plus un, c'est deux puissance n plus deux.
+
+44
+00:02:52.908 --> 00:02:55.583
+Et moins deux plus un, c'est moins un.
+
+45
+00:02:56.483 --> 00:02:57.806
+On est arrivé au but :
+
+46
+00:02:57.806 --> 00:02:59.309
+P de n plus un est vraie.
+
+47
+00:03:00.209 --> 00:03:05.560
+Conclusion. P de zéro est vraie, et la propriété est héréditaire.
+
+48
+00:03:05.560 --> 00:03:11.406
+Donc pour tout entier n, u, n égale deux puissance n plus un, moins un.
+
+49
+00:03:12.906 --> 00:03:15.652
+L'initialisation a l'air trop facile.
+
+50
+00:03:15.652 --> 00:03:17.507
+Est-elle vraiment utile ?
+
+51
+00:03:17.507 --> 00:03:19.363
+Regarde cette propriété :
+
+52
+00:03:19.363 --> 00:03:22.480
+deux puissance n est un multiple de trois.
+
+53
+00:03:23.380 --> 00:03:30.039
+L'hérédité marche ! Si deux puissance n est un multiple de trois, alors son double aussi.
+
+54
+00:03:30.039 --> 00:03:33.480
+Or son double, c'est deux puissance n plus un.
+
+55
+00:03:34.380 --> 00:03:37.629
+Et pourtant : un, deux, quatre, huit, seize.
+
+56
+00:03:37.629 --> 00:03:40.066
+Aucun n'est un multiple de trois.
+
+57
+00:03:40.066 --> 00:03:46.047
+On sait passer d'un barreau au suivant, mais on n'est jamais monté sur l'échelle.
+
+58
+00:03:47.547 --> 00:03:51.179
+Récapitulons. Voici ce qu'il faut retenir.
+
+59
+00:03:52.079 --> 00:03:54.855
+On écrit P de n en entier, entre guillemets.
+
+60
+00:03:55.755 --> 00:03:58.495
+Initialisation : on vérifie le premier rang.
+
+61
+00:03:59.395 --> 00:04:04.578
+Hérédité : on suppose P de n pour un entier n, et on démontre P de n plus un.
+
+62
+00:04:05.478 --> 00:04:08.554
+Conclusion : la propriété est vraie pour tout n.
+
+63
+00:04:09.454 --> 00:04:15.231
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

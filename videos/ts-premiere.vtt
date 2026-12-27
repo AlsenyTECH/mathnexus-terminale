@@ -1,0 +1,221 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:06.407
+Bonjour ! Avant de commencer le chapitre, on révise ce qu'il faut savoir de Première.
+
+2
+00:00:07.307 --> 00:00:10.743
+Une suite, c'est une liste de nombres numérotés :
+
+3
+00:00:10.743 --> 00:00:13.548
+u zéro, u un, u deux, et ainsi de suite.
+
+4
+00:00:14.448 --> 00:00:20.266
+On peut la donner de deux façons. Première façon : une formule directe.
+
+5
+00:00:20.266 --> 00:00:23.789
+Par exemple, u, n égale trois n moins cinq.
+
+6
+00:00:24.689 --> 00:00:27.631
+Pour avoir u quatre, on remplace n par quatre :
+
+7
+00:00:27.631 --> 00:00:29.070
+douze moins cinq, sept.
+
+8
+00:00:29.970 --> 00:00:35.111
+Deuxième façon : on donne le premier terme, et la règle pour passer d'un terme au suivant.
+
+9
+00:00:36.011 --> 00:00:42.238
+Par exemple, u zéro égale deux, et u, n plus un, égale trois fois u, n, moins un.
+
+10
+00:00:42.238 --> 00:00:45.850
+Alors u un vaut trois fois deux moins un, cinq.
+
+11
+00:00:46.750 --> 00:00:49.550
+Et u deux vaut trois fois cinq moins un, quatorze.
+
+12
+00:00:50.450 --> 00:00:54.939
+Ici, pour connaître u cent, il faudrait calculer tous les termes d'avant.
+
+13
+00:00:54.939 --> 00:00:59.550
+C'est justement ce problème qu'on va apprendre à résoudre dans ce chapitre.
+
+14
+00:01:01.050 --> 00:01:03.075
+Voici l'erreur numéro un.
+
+15
+00:01:03.075 --> 00:01:06.315
+Reprenons u, n égale trois n moins cinq.
+
+16
+00:01:06.315 --> 00:01:10.608
+On demande le terme suivant, celui de rang n plus un.
+
+17
+00:01:11.508 --> 00:01:15.403
+On remplace n par n plus un, avec des parenthèses.
+
+18
+00:01:15.403 --> 00:01:19.219
+Trois fois, n plus un, moins cinq. On développe :
+
+19
+00:01:19.219 --> 00:01:23.503
+trois n plus trois moins cinq, donc trois n moins deux.
+
+20
+00:01:24.403 --> 00:01:27.043
+Ne confonds pas avec u, n, plus un.
+
+21
+00:01:27.043 --> 00:01:32.775
+Là, on prend le terme de rang n, et on lui ajoute un : trois n moins quatre.
+
+22
+00:01:32.775 --> 00:01:35.415
+Ce n'est pas du tout la même chose.
+
+23
+00:01:36.315 --> 00:01:42.452
+Regarde l'indice. Si le plus un est en bas, dans l'indice, on change de rang.
+
+24
+00:01:42.452 --> 00:01:45.560
+S'il est en haut, à côté, on ajoute un.
+
+25
+00:01:53.660 --> 00:01:56.692
+On remplace n par n plus un, partout :
+
+26
+00:01:56.692 --> 00:01:59.963
+u, n plus un, égale, n plus un, au carré.
+
+27
+00:01:59.963 --> 00:02:04.031
+Si on développe, c'est n carré plus deux n plus un.
+
+28
+00:02:05.531 --> 00:02:08.490
+Deux familles sont à connaître par cœur.
+
+29
+00:02:08.490 --> 00:02:14.409
+Une suite est arithmétique quand on ajoute toujours le même nombre, la raison r.
+
+30
+00:02:14.409 --> 00:02:17.220
+Alors u, n égale u zéro plus n fois r.
+
+31
+00:02:18.120 --> 00:02:22.422
+Exemple : u zéro égale quatre, et la raison est moins trois.
+
+32
+00:02:22.422 --> 00:02:25.433
+Pour aller de zéro à dix, on fait dix pas.
+
+33
+00:02:26.333 --> 00:02:30.310
+Donc u dix égale quatre plus dix fois moins trois : moins vingt-six.
+
+34
+00:02:31.210 --> 00:02:37.142
+Une suite est géométrique quand on multiplie toujours par le même nombre, la raison q.
+
+35
+00:02:37.142 --> 00:02:40.108
+Alors u, n égale u zéro fois q puissance n.
+
+36
+00:02:41.008 --> 00:02:44.452
+Exemple : v zéro égale cinq et la raison est deux.
+
+37
+00:02:44.452 --> 00:02:50.928
+Alors v, n égale cinq fois deux puissance n, et v quatre égale cinq fois seize, quatre-vingts.
+
+38
+00:02:52.428 --> 00:02:54.805
+Dernier outil : les puissances.
+
+39
+00:02:54.805 --> 00:02:57.029
+Trois fois trois puissance n.
+
+40
+00:02:57.029 --> 00:03:00.864
+On a déjà n facteurs trois, on en met un de plus :
+
+41
+00:03:00.864 --> 00:03:03.625
+cela fait trois puissance n plus un.
+
+42
+00:03:04.525 --> 00:03:07.295
+Attention, ce n'est pas neuf puissance n.
+
+43
+00:03:07.295 --> 00:03:09.120
+Vérifie avec n égale deux :
+
+44
+00:03:09.120 --> 00:03:11.013
+trois fois neuf, vingt-sept.
+
+45
+00:03:11.013 --> 00:03:14.189
+Alors que neuf au carré, c'est quatre-vingt-un.
+
+46
+00:03:15.089 --> 00:03:18.426
+Et deux puissance n plus un, moins deux puissance n ?
+
+47
+00:03:18.426 --> 00:03:22.959
+On écrit que deux puissance n plus un, c'est deux fois deux puissance n.
+
+48
+00:03:23.859 --> 00:03:26.277
+On en enlève un : il en reste un.
+
+49
+00:03:26.277 --> 00:03:28.622
+La réponse est deux puissance n.
+
+50
+00:03:30.122 --> 00:03:33.754
+Récapitulons. Voici ce qu'il faut retenir.
+
+51
+00:03:34.654 --> 00:03:39.775
+Le terme suivant : on remplace n par n plus un, partout, avec des parenthèses.
+
+52
+00:03:40.675 --> 00:03:44.158
+Arithmétique : u, n égale u zéro plus n r.
+
+53
+00:03:45.058 --> 00:03:48.959
+Géométrique : u, n égale u zéro fois q puissance n.
+
+54
+00:03:49.859 --> 00:03:53.031
+Trois fois trois puissance n égale trois puissance n plus un.
+
+55
+00:03:53.931 --> 00:03:59.707
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

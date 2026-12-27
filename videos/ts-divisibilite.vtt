@@ -1,0 +1,193 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.957
+Bonjour ! Sept moins un, six.
+
+2
+00:00:02.957 --> 00:00:06.046
+Quarante-neuf moins un, quarante-huit.
+
+3
+00:00:06.046 --> 00:00:11.005
+Trois cent quarante-trois moins un, trois cent quarante-deux.
+
+4
+00:00:11.905 --> 00:00:14.428
+Ce sont tous des multiples de six.
+
+5
+00:00:14.428 --> 00:00:16.061
+Est-ce toujours vrai ?
+
+6
+00:00:16.961 --> 00:00:19.350
+On veut démontrer que pour tout entier n,
+
+7
+00:00:19.350 --> 00:00:22.205
+sept puissance n moins un est un multiple de six.
+
+8
+00:00:23.105 --> 00:00:26.940
+Problème : « être un multiple de six », c'est une phrase.
+
+9
+00:00:26.940 --> 00:00:29.228
+On ne calcule pas avec une phrase.
+
+10
+00:00:30.128 --> 00:00:35.272
+Alors on la traduit : il existe un entier k tel que sept puissance n moins un égale six k.
+
+11
+00:00:36.172 --> 00:00:40.053
+Et on isole la puissance, parce que c'est elle qu'on va remplacer :
+
+12
+00:00:40.053 --> 00:00:42.196
+sept puissance n égale six k plus un.
+
+13
+00:00:43.696 --> 00:00:49.759
+Initialisation. Sept puissance zéro, c'est un. Un moins un, zéro.
+
+14
+00:00:49.759 --> 00:00:56.661
+Et zéro est un multiple de six : c'est six fois zéro. P de zéro est vraie.
+
+15
+00:00:57.561 --> 00:01:01.506
+Hérédité. Soit n un entier tel que P de n est vraie.
+
+16
+00:01:01.506 --> 00:01:06.970
+Il existe donc un entier k tel que sept puissance n égale six k plus un.
+
+17
+00:01:07.870 --> 00:01:09.746
+On regarde le rang suivant :
+
+18
+00:01:09.746 --> 00:01:12.091
+sept puissance n plus un, moins un.
+
+19
+00:01:12.091 --> 00:01:14.570
+On fait apparaître sept puissance n :
+
+20
+00:01:14.570 --> 00:01:17.452
+c'est sept fois sept puissance n, moins un.
+
+21
+00:01:18.352 --> 00:01:23.993
+On remplace sept puissance n par six k plus un, avec des parenthèses. On développe :
+
+22
+00:01:23.993 --> 00:01:28.492
+quarante-deux k plus sept, moins un, donc quarante-deux k plus six.
+
+23
+00:01:29.392 --> 00:01:31.205
+Et on met six en facteur :
+
+24
+00:01:31.205 --> 00:01:32.949
+six fois, sept k plus un.
+
+25
+00:01:33.849 --> 00:01:36.775
+Attention, il manque une petite phrase.
+
+26
+00:01:36.775 --> 00:01:40.526
+Sept k plus un est un entier, car k est un entier.
+
+27
+00:01:41.426 --> 00:01:45.937
+C'est ce mot, entier, qui prouve que c'est un multiple de six.
+
+28
+00:01:45.937 --> 00:01:48.120
+Donc P de n plus un est vraie.
+
+29
+00:01:49.020 --> 00:01:54.129
+Conclusion : pour tout entier n, sept puissance n moins un est un multiple de six.
+
+30
+00:01:55.029 --> 00:01:56.918
+Pourquoi faut-il le dire ?
+
+31
+00:01:56.918 --> 00:02:01.495
+Parce que n'importe quel nombre s'écrit six fois quelque chose.
+
+32
+00:02:01.495 --> 00:02:04.983
+Cinq, par exemple, c'est six fois cinq sixièmes.
+
+33
+00:02:05.883 --> 00:02:07.870
+Mais cinq sixièmes n'est pas un entier.
+
+34
+00:02:09.370 --> 00:02:15.417
+À toi de jouer. Démontre que quatre puissance n plus cinq est toujours un multiple de trois.
+
+35
+00:02:16.317 --> 00:02:21.365
+L'initialisation : quatre puissance zéro plus cinq, six, c'est trois fois deux.
+
+36
+00:02:34.465 --> 00:02:38.040
+On isole quatre puissance n : trois k moins cinq.
+
+37
+00:02:38.040 --> 00:02:41.688
+C'est moins cinq, car le plus cinq change de côté.
+
+38
+00:02:42.588 --> 00:02:46.926
+Au rang suivant : quatre fois, trois k moins cinq, plus cinq.
+
+39
+00:02:46.926 --> 00:02:51.691
+Cela fait douze k moins vingt plus cinq, donc douze k moins quinze.
+
+40
+00:02:52.591 --> 00:02:54.630
+Et trois se met en facteur :
+
+41
+00:02:54.630 --> 00:02:56.961
+trois fois, quatre k moins cinq.
+
+42
+00:02:56.961 --> 00:03:00.676
+Quatre k moins cinq est un entier : c'est démontré.
+
+43
+00:03:02.176 --> 00:03:05.808
+Récapitulons. Voici ce qu'il faut retenir.
+
+44
+00:03:06.708 --> 00:03:10.134
+On traduit la phrase par une égalité, avec un entier k.
+
+45
+00:03:11.034 --> 00:03:12.506
+On isole la puissance.
+
+46
+00:03:13.406 --> 00:03:18.394
+On écrit sept puissance n plus un égale sept fois sept puissance n, et on remplace.
+
+47
+00:03:19.294 --> 00:03:22.766
+On met en facteur, et on dit que la parenthèse est un entier.
+
+48
+00:03:23.665 --> 00:03:29.442
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

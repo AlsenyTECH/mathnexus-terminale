@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.154
+Bonjour ! Voici une suite :
+
+2
+00:00:03.154 --> 00:00:09.115
+u, n égale cinq moins trois sur, n plus un. Plaçons ses points.
+
+3
+00:00:09.115 --> 00:00:11.385
+Pour n égale zéro, deux.
+
+4
+00:00:11.385 --> 00:00:14.318
+Pour n égale un, trois et demi.
+
+5
+00:00:15.218 --> 00:00:19.023
+Puis quatre. Et les points montent de moins en moins vite.
+
+6
+00:00:19.923 --> 00:00:23.462
+Tous ces points sont en dessous de la droite y égale cinq.
+
+7
+00:00:23.462 --> 00:00:27.185
+On dit que cinq est un majorant, et que la suite est majorée.
+
+8
+00:00:28.085 --> 00:00:31.447
+Et ils sont tous au-dessus de la droite y égale deux.
+
+9
+00:00:31.447 --> 00:00:34.238
+Deux est un minorant : la suite est minorée.
+
+10
+00:00:35.138 --> 00:00:39.546
+Quand une suite est à la fois majorée et minorée, on dit qu'elle est bornée.
+
+11
+00:00:39.546 --> 00:00:42.156
+Tous ses points sont enfermés dans une bande.
+
+12
+00:00:43.656 --> 00:00:46.593
+Le dessin ne montre que quelques points.
+
+13
+00:00:46.593 --> 00:00:49.750
+Pour tous les traiter, on calcule. L'idée :
+
+14
+00:00:49.750 --> 00:00:54.890
+partir de ce qu'on sait sur n, et construire u, n morceau par morceau.
+
+15
+00:00:55.790 --> 00:00:58.149
+On sait que n est positif ou nul.
+
+16
+00:00:58.149 --> 00:01:01.152
+Donc n plus un est supérieur ou égal à un.
+
+17
+00:01:02.052 --> 00:01:08.082
+On prend l'inverse. Entre nombres strictement positifs, l'ordre se renverse :
+
+18
+00:01:08.082 --> 00:01:11.684
+un sur, n plus un, est inférieur ou égal à un.
+
+19
+00:01:11.684 --> 00:01:14.190
+Et il reste strictement positif.
+
+20
+00:01:15.090 --> 00:01:17.318
+On multiplie par moins trois.
+
+21
+00:01:17.318 --> 00:01:19.240
+C'est un nombre négatif :
+
+22
+00:01:19.240 --> 00:01:21.314
+l'ordre se renverse encore.
+
+23
+00:01:21.314 --> 00:01:24.158
+On obtient entre moins trois et zéro.
+
+24
+00:01:25.058 --> 00:01:32.661
+Enfin on ajoute cinq. Moins trois plus cinq, deux. Zéro plus cinq, cinq.
+
+25
+00:01:32.661 --> 00:01:35.301
+Et au milieu, c'est u, n.
+
+26
+00:01:36.201 --> 00:01:40.935
+Pour tout entier n, u, n est entre deux et cinq : la suite est bornée.
+
+27
+00:01:40.935 --> 00:01:44.047
+C'est démontré pour tous les termes d'un coup.
+
+28
+00:01:45.547 --> 00:01:53.438
+Attention à ce piège. Pour la suite n au carré, on a toujours n carré inférieur ou égal à n carré plus un.
+
+29
+00:01:53.438 --> 00:01:54.778
+Est-elle majorée ?
+
+30
+00:01:55.678 --> 00:01:59.098
+Non ! Un, quatre, neuf, seize, vingt-cinq :
+
+31
+00:01:59.098 --> 00:02:01.881
+elle dépasse n'importe quel nombre.
+
+32
+00:02:01.881 --> 00:02:07.051
+n carré plus un n'est pas un majorant, parce qu'il change avec n.
+
+33
+00:02:07.951 --> 00:02:11.855
+Un majorant, c'est un seul nombre, qui marche pour tous les termes.
+
+34
+00:02:12.755 --> 00:02:15.242
+En revanche, il n'est pas unique.
+
+35
+00:02:15.242 --> 00:02:19.464
+Si cinq majore la suite, alors six aussi, et cent aussi.
+
+36
+00:02:20.364 --> 00:02:23.770
+Comment montrer qu'une suite n'est pas majorée ?
+
+37
+00:02:23.770 --> 00:02:25.402
+Prenons deux n plus un.
+
+38
+00:02:25.402 --> 00:02:27.744
+Quelqu'un te propose un nombre M.
+
+39
+00:02:28.644 --> 00:02:31.890
+Toi, tu choisis un entier naturel n plus grand que M.
+
+40
+00:02:31.890 --> 00:02:37.095
+Alors deux n plus un est plus grand que n, donc plus grand que M. Aucun M ne résiste.
+
+41
+00:02:38.595 --> 00:02:42.227
+Récapitulons. Voici ce qu'il faut retenir.
+
+42
+00:02:43.127 --> 00:02:46.289
+Majorée : tous les termes sont sous un même nombre M.
+
+43
+00:02:47.189 --> 00:02:50.689
+Minorée : tous les termes sont au-dessus d'un même nombre m.
+
+44
+00:02:51.589 --> 00:02:53.454
+Bornée : les deux à la fois.
+
+45
+00:02:54.354 --> 00:02:59.228
+Pour le démontrer, on construit u, n morceau par morceau, en surveillant l'ordre.
+
+46
+00:03:00.128 --> 00:03:05.904
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !
