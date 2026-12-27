@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:07.729
+Bonjour ! Une suite est croissante quand chaque terme est plus grand que le précédent, ou égal.
+
+2
+00:00:07.729 --> 00:00:11.256
+On compare donc toujours u, n plus un, et u, n.
+
+3
+00:00:12.156 --> 00:00:17.383
+Elle est décroissante quand chaque terme est plus petit que le précédent, ou égal.
+
+4
+00:00:17.383 --> 00:00:20.315
+Et monotone, cela veut dire : l'un ou l'autre.
+
+5
+00:00:21.215 --> 00:00:26.734
+Pour comparer deux nombres, on peut regarder leur différence, ou leur quotient.
+
+6
+00:00:26.734 --> 00:00:29.669
+Et parfois, on peut utiliser une fonction.
+
+7
+00:00:29.669 --> 00:00:31.415
+Voilà nos trois méthodes.
+
+8
+00:00:32.315 --> 00:00:34.917
+Le plus important est de savoir laquelle choisir.
+
+9
+00:00:36.417 --> 00:00:39.168
+Première méthode : la différence.
+
+10
+00:00:39.168 --> 00:00:41.585
+Elle marche presque toujours.
+
+11
+00:00:41.585 --> 00:00:45.086
+Prenons u, n égale n carré moins quatre n.
+
+12
+00:00:45.986 --> 00:00:47.906
+D'abord, le terme suivant.
+
+13
+00:00:48.806 --> 00:00:53.048
+On remplace n par n plus un, avec des parenthèses, et on développe :
+
+14
+00:00:53.048 --> 00:00:56.604
+n carré plus deux n plus un, moins quatre n moins quatre.
+
+15
+00:00:57.504 --> 00:00:59.592
+Donc n carré moins deux n moins trois.
+
+16
+00:01:00.492 --> 00:01:04.421
+On soustrait u, n. Les n carré s'en vont.
+
+17
+00:01:04.421 --> 00:01:07.774
+Moins deux n plus quatre n, deux n.
+
+18
+00:01:07.774 --> 00:01:10.457
+Il reste deux n moins trois.
+
+19
+00:01:11.357 --> 00:01:17.087
+Maintenant, le signe. Pour n égale zéro, moins trois : ça descend.
+
+20
+00:01:17.087 --> 00:01:21.081
+Pour n égale un, moins un : ça descend encore.
+
+21
+00:01:21.081 --> 00:01:25.509
+À partir de n égale deux, c'est positif : ça monte.
+
+22
+00:01:26.409 --> 00:01:30.502
+Conclusion : la suite est croissante à partir du rang deux.
+
+23
+00:01:30.502 --> 00:01:34.319
+Cette précision, à partir du rang deux, est importante.
+
+24
+00:01:35.819 --> 00:01:38.261
+Deuxième méthode : le quotient.
+
+25
+00:01:38.261 --> 00:01:41.256
+Elle est pratique avec des puissances.
+
+26
+00:01:41.256 --> 00:01:44.487
+Prenons trois puissance n, sur n plus un.
+
+27
+00:01:45.387 --> 00:01:51.833
+Avant tout, on vérifie que tous les termes sont strictement positifs. C'est le cas ici.
+
+28
+00:01:51.833 --> 00:01:55.093
+Sans cette condition, la méthode est fausse.
+
+29
+00:01:55.993 --> 00:01:58.542
+On calcule u, n plus un, sur u, n.
+
+30
+00:01:58.542 --> 00:02:02.966
+Diviser par une fraction, c'est multiplier par son inverse.
+
+31
+00:02:02.966 --> 00:02:07.915
+Trois puissance n plus un, sur trois puissance n, cela fait trois.
+
+32
+00:02:08.815 --> 00:02:15.307
+On compare à un. Trois n plus trois est plus grand que n plus deux, donc le quotient est supérieur à un.
+
+33
+00:02:16.207 --> 00:02:21.538
+Et comme u, n est positif, u, n plus un est plus grand que u, n.
+
+34
+00:02:21.538 --> 00:02:23.537
+La suite est croissante.
+
+35
+00:02:25.037 --> 00:02:32.463
+Troisième méthode. Si u, n égale f de n, et si la fonction f est croissante sur zéro, plus l'infini,
+
+36
+00:02:32.463 --> 00:02:34.691
+alors la suite est croissante.
+
+37
+00:02:35.591 --> 00:02:39.594
+Par exemple, deux n plus un, sur n plus un.
+
+38
+00:02:39.594 --> 00:02:41.734
+On dérive la fonction :
+
+39
+00:02:41.734 --> 00:02:45.736
+un sur, x plus un, au carré. C'est positif.
+
+40
+00:02:45.736 --> 00:02:47.970
+La suite est croissante.
+
+41
+00:02:48.870 --> 00:02:51.497
+Et voici le piège du chapitre.
+
+42
+00:02:51.497 --> 00:02:54.037
+Ici, c'est u, n égale f de n.
+
+43
+00:02:54.037 --> 00:02:58.416
+Mais si on te donne u, n plus un, égale f de u, n,
+
+44
+00:02:58.416 --> 00:03:01.919
+ce n'est plus du tout la même situation.
+
+45
+00:03:02.819 --> 00:03:05.127
+Prends f de x égale x sur deux.
+
+46
+00:03:05.127 --> 00:03:07.362
+Cette fonction est croissante.
+
+47
+00:03:08.262 --> 00:03:13.131
+Pourtant, si u zéro égale un, on obtient un, un demi, un quart :
+
+48
+00:03:13.131 --> 00:03:15.186
+la suite est décroissante !
+
+49
+00:03:15.186 --> 00:03:18.229
+Pour ces suites, on fera une récurrence.
+
+50
+00:03:19.129 --> 00:03:20.579
+C'est la vidéo suivante.
+
+51
+00:03:28.679 --> 00:03:33.634
+Il y a une puissance, et tous les termes sont positifs : le quotient.
+
+52
+00:03:33.634 --> 00:03:36.434
+Il vaut deux, il est plus grand que un.
+
+53
+00:03:36.434 --> 00:03:38.157
+La suite est croissante.
+
+54
+00:03:39.657 --> 00:03:43.289
+Récapitulons. Voici ce qu'il faut retenir.
+
+55
+00:03:44.189 --> 00:03:46.521
+Un polynôme en n : la différence.
+
+56
+00:03:47.421 --> 00:03:50.560
+Des puissances et des termes strictement positifs :
+
+57
+00:03:50.560 --> 00:03:52.160
+le quotient, comparé à un.
+
+58
+00:03:53.060 --> 00:03:56.167
+u, n égale f de n : on étudie la fonction.
+
+59
+00:03:57.067 --> 00:03:59.713
+u, n plus un, égale f de u, n :
+
+60
+00:03:59.713 --> 00:04:01.676
+on fait une récurrence.
+
+61
+00:04:02.576 --> 00:04:08.353
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

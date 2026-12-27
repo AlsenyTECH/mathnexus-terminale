@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.746
+Bonjour ! On va faire un problème complet, comme au bac.
+
+2
+00:00:04.746 --> 00:00:10.152
+Si tu ne l'as pas encore cherché, arrête la vidéo et essaie d'abord seul.
+
+3
+00:00:11.052 --> 00:00:14.660
+Un lac contient huit cents poissons au début de l'année 2026.
+
+4
+00:00:15.560 --> 00:00:18.661
+Chaque année, vingt pour cent des poissons disparaissent,
+
+5
+00:00:18.661 --> 00:00:20.674
+puis on en ajoute deux cent quarante.
+
+6
+00:00:21.574 --> 00:00:25.673
+u, n est le nombre de poissons au début de l'année 2026 plus n.
+
+7
+00:00:26.573 --> 00:00:30.771
+Perdre vingt pour cent, c'est garder quatre-vingts pour cent.
+
+8
+00:00:30.771 --> 00:00:33.524
+On multiplie donc par zéro virgule huit.
+
+9
+00:00:33.524 --> 00:00:36.827
+Ensuite seulement, on ajoute deux cent quarante.
+
+10
+00:00:37.727 --> 00:00:44.016
+Les premiers termes : zéro virgule huit fois huit cents, six cent quarante, plus deux cent quarante,
+
+11
+00:00:44.016 --> 00:00:45.525
+huit cent quatre-vingts.
+
+12
+00:00:45.525 --> 00:00:47.475
+Puis neuf cent quarante-quatre.
+
+13
+00:00:48.975 --> 00:00:55.119
+Question deux. Démontrer que pour tout n, u, n est inférieur ou égal à u, n plus un,
+
+14
+00:00:55.119 --> 00:00:58.484
+lui-même inférieur ou égal à mille deux cents.
+
+15
+00:00:59.384 --> 00:01:04.460
+Initialisation : huit cents, huit cent quatre-vingts, mille deux cents.
+
+16
+00:01:04.460 --> 00:01:06.247
+C'est rangé dans l'ordre.
+
+17
+00:01:07.147 --> 00:01:10.393
+Hérédité. On suppose P de n vraie.
+
+18
+00:01:11.293 --> 00:01:14.425
+On fait subir aux trois nombres ce que fait la formule :
+
+19
+00:01:14.425 --> 00:01:19.292
+on multiplie par zéro virgule huit, qui est positif, puis on ajoute deux cent quarante.
+
+20
+00:01:20.192 --> 00:01:21.372
+L'ordre est conservé.
+
+21
+00:01:22.272 --> 00:01:25.736
+À gauche, on reconnaît u, n plus un.
+
+22
+00:01:25.736 --> 00:01:30.355
+Au milieu, u, n plus deux. C'est P de n plus un.
+
+23
+00:01:31.255 --> 00:01:35.323
+Conclusion : la suite est croissante, et majorée par mille deux cents.
+
+24
+00:01:36.823 --> 00:01:42.465
+Question trois. On pose v, n égale u, n moins mille deux cents.
+
+25
+00:01:42.465 --> 00:01:45.421
+Montrons qu'elle est géométrique.
+
+26
+00:01:45.421 --> 00:01:49.003
+On part de v, n plus un, et on remplace.
+
+27
+00:01:49.903 --> 00:01:52.712
+On met zéro virgule huit en facteur.
+
+28
+00:01:52.712 --> 00:01:59.342
+Neuf cent soixante divisé par zéro virgule huit : mille deux cents. On retrouve v, n.
+
+29
+00:02:00.242 --> 00:02:03.372
+v est géométrique de raison zéro virgule huit.
+
+30
+00:02:03.372 --> 00:02:07.930
+v zéro égale huit cents moins mille deux cents, moins quatre cents.
+
+31
+00:02:08.830 --> 00:02:13.551
+Donc v, n égale moins quatre cents fois zéro virgule huit puissance n.
+
+32
+00:02:13.551 --> 00:02:16.855
+Et on remet les mille deux cents pour avoir u, n.
+
+33
+00:02:17.755 --> 00:02:24.750
+Vérification : pour n égale zéro, mille deux cents moins quatre cents, huit cents. C'est bon.
+
+34
+00:02:26.250 --> 00:02:31.330
+Question quatre. En quelle année y aura-t-il au moins mille cent poissons ?
+
+35
+00:02:31.330 --> 00:02:34.446
+On nous donne une fonction Python à compléter.
+
+36
+00:02:34.446 --> 00:02:37.359
+n compte les années, u compte les poissons.
+
+37
+00:02:47.459 --> 00:02:49.125
+While se lit : tant que.
+
+38
+00:02:49.125 --> 00:02:51.137
+On veut atteindre mille cent.
+
+39
+00:02:51.137 --> 00:02:54.191
+Donc on continue tant qu'on est en dessous :
+
+40
+00:02:54.191 --> 00:02:56.758
+u strictement inférieur à mille cent.
+
+41
+00:02:57.658 --> 00:02:59.448
+C'est le contraire de l'objectif.
+
+42
+00:03:00.348 --> 00:03:04.630
+Et à chaque tour, u devient zéro virgule huit u, plus deux cent quarante.
+
+43
+00:03:05.530 --> 00:03:10.980
+À la calculatrice : u six vaut environ mille quatre-vingt-quinze, ce n'est pas assez.
+
+44
+00:03:10.980 --> 00:03:13.352
+u sept vaut environ mille cent seize.
+
+45
+00:03:14.252 --> 00:03:19.407
+La suite est croissante, donc le premier rang est sept. 2026 plus sept :
+
+46
+00:03:19.407 --> 00:03:21.197
+au début de l'année 2033.
+
+47
+00:03:22.097 --> 00:03:26.827
+Question cinq : le lac peut-il dépasser mille deux cents poissons ? Non.
+
+48
+00:03:27.727 --> 00:03:29.997
+On l'a déjà démontré à la question deux :
+
+49
+00:03:29.997 --> 00:03:33.318
+tous les termes sont inférieurs ou égaux à mille deux cents.
+
+50
+00:03:33.318 --> 00:03:35.865
+Pense toujours à relire les questions d'avant.
+
+51
+00:03:37.365 --> 00:03:40.996
+Récapitulons. Voici ce qu'il faut retenir.
+
+52
+00:03:41.896 --> 00:03:45.617
+Vingt pour cent de moins, c'est multiplier par zéro virgule huit.
+
+53
+00:03:46.517 --> 00:03:49.502
+Une récurrence donne à la fois la monotonie et le majorant.
+
+54
+00:03:50.402 --> 00:03:53.392
+La suite auxiliaire donne la formule de u, n.
+
+55
+00:03:54.292 --> 00:03:57.417
+While : la condition est le contraire de l'objectif.
+
+56
+00:03:58.317 --> 00:04:04.093
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

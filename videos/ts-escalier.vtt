@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:08.322
+Bonjour ! Voici une suite définie par u zéro égale zéro, et u, n plus un, égale f de u, n,
+
+2
+00:00:08.322 --> 00:00:11.926
+avec f de x égale un demi de x, plus deux.
+
+3
+00:00:12.826 --> 00:00:15.224
+On va lire la suite sur un dessin.
+
+4
+00:00:15.224 --> 00:00:20.443
+On trace la représentation de f, en bleu, et la droite y égale x, en gris.
+
+5
+00:00:21.343 --> 00:00:25.320
+On part de u zéro égale zéro, sur l'axe des abscisses.
+
+6
+00:00:25.320 --> 00:00:27.751
+On monte jusqu'à la courbe de f :
+
+7
+00:00:27.751 --> 00:00:30.770
+la hauteur, c'est f de u zéro, donc u un.
+
+8
+00:00:31.670 --> 00:00:35.226
+On va horizontalement jusqu'à la droite y égale x :
+
+9
+00:00:35.226 --> 00:00:37.876
+là, l'abscisse est égale à la hauteur.
+
+10
+00:00:37.876 --> 00:00:41.083
+On redescend, et on lit u un sur l'axe : deux.
+
+11
+00:00:41.983 --> 00:00:49.004
+On recommence. De u un, on monte à la courbe, on va jusqu'à la droite, et on lit u deux : trois.
+
+12
+00:00:49.904 --> 00:00:53.376
+Encore une fois : u trois égale trois virgule cinq.
+
+13
+00:00:53.376 --> 00:00:57.392
+L'escalier monte, avec des marches de plus en plus petites.
+
+14
+00:00:58.292 --> 00:01:02.499
+Il s'approche du point où les deux droites se coupent.
+
+15
+00:01:02.499 --> 00:01:04.680
+En ce point, f de x égale x.
+
+16
+00:01:04.680 --> 00:01:06.783
+C'est pour x égale quatre :
+
+17
+00:01:06.783 --> 00:01:09.822
+la moitié de quatre, plus deux, quatre.
+
+18
+00:01:10.722 --> 00:01:12.048
+On devine deux choses :
+
+19
+00:01:12.048 --> 00:01:15.220
+la suite est croissante, et elle ne dépasse pas quatre.
+
+20
+00:01:16.720 --> 00:01:21.225
+L'astuce, c'est de démontrer les deux en même temps, dans une seule propriété.
+
+21
+00:01:22.125 --> 00:01:27.596
+P de n : zéro inférieur ou égal à u, n, inférieur ou égal à u, n plus un,
+
+22
+00:01:27.596 --> 00:01:29.619
+inférieur ou égal à quatre.
+
+23
+00:01:30.519 --> 00:01:33.076
+On a besoin d'une seule information sur f :
+
+24
+00:01:33.076 --> 00:01:38.369
+elle est croissante, parce que c'est une fonction affine de coefficient un demi, positif.
+
+25
+00:01:39.269 --> 00:01:41.990
+Croissante, cela veut dire qu'elle garde l'ordre.
+
+26
+00:01:42.890 --> 00:01:47.986
+Initialisation. u zéro égale zéro, u un égale deux.
+
+27
+00:01:47.986 --> 00:01:54.482
+Zéro, zéro, deux, quatre : c'est bien rangé. P de zéro est vraie.
+
+28
+00:01:55.382 --> 00:01:59.724
+Hérédité. On suppose P de n vraie, pour un entier n.
+
+29
+00:01:59.724 --> 00:02:03.482
+On a donc quatre nombres rangés dans l'ordre.
+
+30
+00:02:03.482 --> 00:02:05.569
+On applique f aux quatre.
+
+31
+00:02:06.469 --> 00:02:08.934
+Comme f est croissante, ils restent dans l'ordre.
+
+32
+00:02:09.834 --> 00:02:14.195
+Maintenant on lit. f de zéro, c'est deux.
+
+33
+00:02:14.195 --> 00:02:17.386
+f de u, n, c'est u, n plus un.
+
+34
+00:02:17.386 --> 00:02:21.640
+f de u, n plus un, c'est u, n plus deux.
+
+35
+00:02:21.640 --> 00:02:24.725
+Et f de quatre, c'est quatre.
+
+36
+00:02:25.625 --> 00:02:33.701
+Zéro est plus petit que deux, donc on a bien zéro, u, n plus un, u, n plus deux, quatre, dans l'ordre.
+
+37
+00:02:33.701 --> 00:02:35.364
+C'est P de n plus un.
+
+38
+00:02:36.264 --> 00:02:43.284
+Conclusion : pour tout n, u, n est inférieur ou égal à u, n plus un, donc la suite est croissante.
+
+39
+00:02:44.184 --> 00:02:48.473
+Et tous les termes sont entre zéro et quatre, donc elle est bornée.
+
+40
+00:02:48.473 --> 00:02:51.161
+Deux résultats pour une seule récurrence !
+
+41
+00:02:52.661 --> 00:02:54.268
+Une dernière question.
+
+42
+00:02:54.268 --> 00:02:59.675
+Une fonction croissante donne-t-elle toujours une suite croissante ? Non !
+
+43
+00:02:59.675 --> 00:03:04.205
+Reprenons la même fonction, mais partons de u zéro égale huit.
+
+44
+00:03:14.305 --> 00:03:20.993
+La moitié de huit, plus deux : six. Puis cinq. Puis quatre et demi.
+
+45
+00:03:20.993 --> 00:03:23.888
+Cette fois, la suite descend.
+
+46
+00:03:24.788 --> 00:03:28.207
+Pourquoi ? Une fonction croissante garde l'ordre.
+
+47
+00:03:28.207 --> 00:03:34.486
+Si u zéro est plus petit que u un, elle garde cet ordre à chaque étape, et la suite monte.
+
+48
+00:03:35.386 --> 00:03:39.957
+Si u zéro est plus grand que u un, elle garde cet ordre-là, et la suite descend.
+
+49
+00:03:40.857 --> 00:03:44.598
+Dans ce cas, on écrit la propriété dans l'autre sens :
+
+50
+00:03:44.598 --> 00:03:49.170
+quatre inférieur ou égal à u, n plus un, inférieur ou égal à u, n,
+
+51
+00:03:49.170 --> 00:03:50.902
+inférieur ou égal à huit.
+
+52
+00:03:52.402 --> 00:03:56.034
+Récapitulons. Voici ce qu'il faut retenir.
+
+53
+00:03:56.934 --> 00:03:58.791
+On lit la suite sur le dessin :
+
+54
+00:03:58.791 --> 00:04:01.906
+à la courbe, à la droite y égale x, puis on descend.
+
+55
+00:04:02.806 --> 00:04:05.304
+On vérifie que f est croissante sur l'intervalle.
+
+56
+00:04:06.204 --> 00:04:11.464
+Une seule propriété, avec u, n et u, n plus un rangés entre les deux bornes.
+
+57
+00:04:12.364 --> 00:04:15.215
+Dans l'hérédité, on applique f aux quatre nombres.
+
+58
+00:04:16.115 --> 00:04:21.892
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

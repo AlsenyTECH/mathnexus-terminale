@@ -1,0 +1,233 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:02.891
+Bonjour ! Voici une suite :
+
+2
+00:00:02.891 --> 00:00:09.677
+u zéro égale un, et u, n plus un, égale zéro virgule huit fois u, n, plus trois.
+
+3
+00:00:10.577 --> 00:00:12.463
+Combien vaut u cinquante ?
+
+4
+00:00:12.463 --> 00:00:14.421
+On multiplie et on ajoute :
+
+5
+00:00:14.421 --> 00:00:18.845
+ce n'est ni une suite arithmétique, ni une suite géométrique.
+
+6
+00:00:18.845 --> 00:00:20.440
+On n'a pas de formule.
+
+7
+00:00:21.340 --> 00:00:29.410
+L'idée : enlever le même nombre à tous les termes, pour que la nouvelle suite, elle, soit géométrique.
+
+8
+00:00:29.410 --> 00:00:31.467
+Ici, ce nombre est quinze.
+
+9
+00:00:31.467 --> 00:00:34.394
+On pose v, n égale u, n moins quinze.
+
+10
+00:00:35.294 --> 00:00:40.493
+Regarde les premiers termes. Un. Trois virgule huit.
+
+11
+00:00:40.493 --> 00:00:42.892
+Six virgule zéro quatre.
+
+12
+00:00:43.792 --> 00:00:49.681
+Et v : moins quatorze, moins onze virgule deux, moins huit virgule quatre-vingt-seize.
+
+13
+00:00:49.681 --> 00:00:53.721
+Chaque v est le précédent, multiplié par zéro virgule huit.
+
+14
+00:00:54.621 --> 00:00:58.674
+Au bac, l'énoncé te donne toujours cette suite auxiliaire.
+
+15
+00:00:58.674 --> 00:01:04.263
+Ton travail, c'est de démontrer qu'elle est géométrique, puis de revenir à u, n.
+
+16
+00:01:05.763 --> 00:01:08.521
+On part toujours de v, n plus un.
+
+17
+00:01:08.521 --> 00:01:12.615
+Par définition, c'est u, n plus un, moins quinze.
+
+18
+00:01:13.515 --> 00:01:17.590
+On remplace u, n plus un par ce que donne l'énoncé :
+
+19
+00:01:17.590 --> 00:01:20.333
+zéro virgule huit u, n, plus trois.
+
+20
+00:01:20.333 --> 00:01:23.076
+Et trois moins quinze, moins douze.
+
+21
+00:01:23.976 --> 00:01:26.025
+Voici le moment important.
+
+22
+00:01:26.025 --> 00:01:29.334
+On veut voir apparaître u, n moins quinze.
+
+23
+00:01:29.334 --> 00:01:32.170
+On met zéro virgule huit en facteur.
+
+24
+00:01:33.070 --> 00:01:38.091
+Douze divisé par zéro virgule huit, c'est quinze. Le quinze revient !
+
+25
+00:01:38.991 --> 00:01:42.317
+Et u, n moins quinze, c'est v, n.
+
+26
+00:01:42.317 --> 00:01:47.155
+Donc v, n plus un, égale zéro virgule huit v, n.
+
+27
+00:01:48.055 --> 00:01:53.402
+La suite v est géométrique, de raison zéro virgule huit. Son premier terme :
+
+28
+00:01:53.402 --> 00:01:58.396
+v zéro égale u zéro moins quinze, donc un moins quinze, moins quatorze.
+
+29
+00:01:59.296 --> 00:02:02.366
+Si tu ne retrouves pas quinze dans la parenthèse,
+
+30
+00:02:02.366 --> 00:02:05.310
+c'est qu'il y a une erreur de calcul au-dessus.
+
+31
+00:02:05.310 --> 00:02:07.315
+C'est une vérification gratuite.
+
+32
+00:02:08.815 --> 00:02:11.751
+Une suite géométrique, on sait l'écrire :
+
+33
+00:02:11.751 --> 00:02:14.400
+v, n égale v zéro fois q puissance n.
+
+34
+00:02:14.400 --> 00:02:18.339
+Donc moins quatorze fois zéro virgule huit puissance n.
+
+35
+00:02:19.239 --> 00:02:24.193
+On revient à u, n. On avait enlevé quinze, on le remet :
+
+36
+00:02:24.193 --> 00:02:26.671
+u, n égale v, n plus quinze.
+
+37
+00:02:27.571 --> 00:02:29.872
+On vérifie avec n égale zéro :
+
+38
+00:02:29.872 --> 00:02:34.705
+quinze moins quatorze, un. C'est bien u zéro. Avec n égale un :
+
+39
+00:02:34.705 --> 00:02:38.618
+quatorze fois zéro virgule huit, onze virgule deux.
+
+40
+00:02:39.518 --> 00:02:44.357
+Quinze moins onze virgule deux, trois virgule huit. C'est bien u un.
+
+41
+00:02:45.257 --> 00:02:48.546
+Maintenant, u cinquante se calcule en une seule ligne,
+
+42
+00:02:48.546 --> 00:02:51.531
+sans passer par les quarante-neuf termes d'avant.
+
+43
+00:02:51.531 --> 00:02:54.089
+On trouve un nombre très proche de quinze.
+
+44
+00:02:55.589 --> 00:02:58.396
+L'énoncé donne quinze, mais d'où vient-il ?
+
+45
+00:02:58.396 --> 00:03:01.333
+C'est le nombre que la formule ne change pas.
+
+46
+00:03:02.233 --> 00:03:08.586
+Si un terme vaut quinze, le suivant vaut zéro virgule huit fois quinze, douze, plus trois, quinze.
+
+47
+00:03:09.486 --> 00:03:12.492
+On le trouve en résolvant l'équation :
+
+48
+00:03:12.492 --> 00:03:15.657
+l égale zéro virgule huit l, plus trois.
+
+49
+00:03:15.657 --> 00:03:19.455
+Zéro virgule deux l égale trois. l égale quinze.
+
+50
+00:03:29.555 --> 00:03:33.343
+l égale zéro virgule cinq l, plus quatre.
+
+51
+00:03:33.343 --> 00:03:37.685
+Zéro virgule cinq l égale quatre. l égale huit.
+
+52
+00:03:37.685 --> 00:03:41.750
+On poserait donc v, n égale u, n moins huit.
+
+53
+00:03:43.250 --> 00:03:46.882
+Récapitulons. Voici ce qu'il faut retenir.
+
+54
+00:03:47.782 --> 00:03:51.810
+On part de v, n plus un, et on remplace u, n plus un.
+
+55
+00:03:52.710 --> 00:03:55.906
+On met la raison en facteur pour retrouver v, n.
+
+56
+00:03:56.806 --> 00:04:00.284
+On écrit v, n égale v zéro fois q puissance n.
+
+57
+00:04:01.184 --> 00:04:04.846
+On revient à u, n, et on vérifie avec n égale zéro.
+
+58
+00:04:05.746 --> 00:04:11.522
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !
