@@ -1,253 +1,305 @@
 WEBVTT
 
 1
-00:00:00.600 --> 00:00:02.638
-Bonjour ! Voici une suite.
+00:00:00.600 --> 00:00:04.443
+Bonjour ! Voici une suite. u zéro égale deux.
 
 2
-00:00:02.638 --> 00:00:06.870
-u zéro égale un, et pour passer d'un terme au suivant,
+00:00:04.443 --> 00:00:11.530
+Et pour passer d'un terme au suivant, on multiplie par cinq, puis on enlève quatre.
 
 3
-00:00:06.870 --> 00:00:09.848
-on multiplie par deux et on ajoute un.
+00:00:12.430 --> 00:00:17.502
+Calculons. Cinq fois deux, dix, moins quatre : six.
 
 4
-00:00:10.748 --> 00:00:21.056
-Calculons. Un. Puis deux fois un plus un, trois. Puis sept. Puis quinze. Puis trente et un.
+00:00:17.502 --> 00:00:24.364
+Cinq fois six, trente, moins quatre : vingt-six. Puis cent vingt-six.
 
 5
-00:00:21.956 --> 00:00:26.667
-Regarde ces nombres. Deux, quatre, huit, seize, trente-deux :
+00:00:24.364 --> 00:00:26.751
+Puis six cent vingt-six.
 
 6
-00:00:26.667 --> 00:00:29.834
-ce sont les puissances de deux, moins un.
+00:00:27.651 --> 00:00:30.396
+Compare avec les puissances de cinq :
 
 7
-00:00:30.734 --> 00:00:32.597
-On devine donc une formule :
+00:00:30.396 --> 00:00:33.215
+un, cinq, vingt-cinq, cent vingt-cinq.
 
 8
-00:00:32.597 --> 00:00:35.656
-u, n égale deux puissance n plus un, moins un.
+00:00:33.215 --> 00:00:36.109
+À chaque fois, il y a juste un de plus.
 
 9
-00:00:36.556 --> 00:00:38.903
-Mais deviner n'est pas démontrer.
+00:00:37.009 --> 00:00:38.642
+On devine la formule :
 
 10
-00:00:38.903 --> 00:00:42.602
-On a vérifié cinq termes, et il y en a une infinité.
+00:00:38.642 --> 00:00:41.389
+u, n égale cinq puissance n, plus un.
 
 11
-00:00:43.502 --> 00:00:47.721
-Il existe des propriétés vraies quarante fois de suite, et fausses la fois d'après !
+00:00:42.289 --> 00:00:44.457
+On l'a vérifiée pour cinq termes.
 
 12
-00:00:48.621 --> 00:00:51.765
-Il nous faut un raisonnement qui traite tous les entiers d'un seul coup.
+00:00:44.457 --> 00:00:46.954
+Est-elle vraie pour tous les entiers ?
 
 13
-00:00:53.265 --> 00:00:55.725
-Imagine une échelle sans fin.
+00:00:46.954 --> 00:00:52.013
+Pour répondre, il faut d'abord dire très précisément ce qu'on veut démontrer.
 
 14
-00:00:55.725 --> 00:00:58.270
-Chaque barreau est un entier :
+00:00:52.913 --> 00:00:55.220
+C'est le rôle de la propriété P de n.
 
 15
-00:00:58.270 --> 00:01:00.136
-zéro, un, deux, trois.
+00:00:56.720 --> 00:01:03.471
+Une propriété, c'est une phrase qui parle de l'entier n, et qui est soit vraie, soit fausse.
 
 16
-00:01:00.136 --> 00:01:03.953
-Sur le barreau n, il y a la propriété P de n.
+00:01:03.471 --> 00:01:05.599
+On lui donne un nom : P de n.
 
 17
-00:01:04.853 --> 00:01:07.161
-Être sur le barreau, cela veut dire :
+00:01:05.599 --> 00:01:07.874
+Et on l'écrit entre guillemets.
 
 18
-00:01:07.161 --> 00:01:08.596
-la propriété est vraie.
+00:01:08.774 --> 00:01:13.486
+Ici, la phrase est : u, n égale cinq puissance n, plus un.
 
 19
-00:01:09.496 --> 00:01:14.330
-Pour monter aussi haut qu'on veut, il suffit de savoir faire deux choses. Un :
+00:01:14.386 --> 00:01:20.447
+On écrit donc : pour n entier naturel, soit P de n la propriété, entre guillemets :
 
 20
-00:01:14.330 --> 00:01:16.128
-atteindre le premier barreau.
+00:01:20.447 --> 00:01:23.149
+u, n égale cinq puissance n, plus un.
 
 21
-00:01:17.028 --> 00:01:21.193
-Deux : passer d'un barreau, n'importe lequel, au barreau suivant.
+00:01:24.049 --> 00:01:28.646
+Pour chaque valeur de n, on obtient une phrase différente.
 
 22
-00:01:22.093 --> 00:01:26.286
-Si on sait faire ces deux choses, alors on atteint tous les barreaux.
+00:01:28.646 --> 00:01:31.658
+Remplaçons n par zéro. P de zéro dit :
 
 23
-00:01:26.286 --> 00:01:29.204
-C'est exactement le raisonnement par récurrence.
+00:01:31.658 --> 00:01:34.986
+u zéro égale cinq puissance zéro, plus un.
 
 24
-00:01:30.104 --> 00:01:33.292
-Le premier barreau s'appelle l'initialisation.
+00:01:35.886 --> 00:01:39.347
+C'est-à-dire deux égale un plus un. C'est vrai.
 
 25
-00:01:33.292 --> 00:01:36.272
-Le passage au suivant s'appelle l'hérédité.
+00:01:40.247 --> 00:01:44.034
+P de un dit : u un égale cinq puissance un, plus un.
 
 26
-00:01:36.272 --> 00:01:38.559
-Et on termine par une conclusion.
+00:01:44.034 --> 00:01:47.093
+Six égale cinq plus un : c'est vrai aussi.
 
 27
-00:01:40.059 --> 00:01:42.137
-Faisons-le sur notre suite.
+00:01:56.193 --> 00:02:00.436
+P de n plus un. On remplace n par n plus un, partout :
 
 28
-00:01:42.137 --> 00:01:48.522
-On commence toujours par écrire la propriété, en entier, entre guillemets. P de n :
+00:02:00.436 --> 00:02:03.973
+dans l'indice, et dans l'exposant. Elle dit :
 
 29
-00:01:48.522 --> 00:01:52.061
-u, n égale deux puissance n plus un, moins un.
+00:02:03.973 --> 00:02:09.238
+u, n plus un, égale cinq à la puissance n plus un, et on ajoute un.
 
 30
-00:01:52.961 --> 00:01:56.303
-Initialisation. On remplace n par zéro.
+00:02:10.138 --> 00:02:12.954
+Garde bien ces deux phrases sous les yeux :
 
 31
-00:01:56.303 --> 00:02:01.616
-La formule donne deux puissance un, moins un, c'est-à-dire un.
+00:02:12.954 --> 00:02:14.656
+P de n, et P de n plus un.
 
 32
-00:02:01.616 --> 00:02:07.186
-L'énoncé dit u zéro égale un. C'est pareil : P de zéro est vraie.
+00:02:14.656 --> 00:02:18.586
+Toute la démonstration consiste à passer de l'une à l'autre.
 
 33
-00:02:08.086 --> 00:02:14.076
-Hérédité. On prend un entier n quelconque, et on suppose que P de n est vraie.
+00:02:20.086 --> 00:02:23.690
+Deux erreurs font perdre des points. La première :
 
 34
-00:02:14.076 --> 00:02:16.533
-C'est l'hypothèse de récurrence.
+00:02:23.690 --> 00:02:26.934
+écrire P de n égale cinq puissance n plus un.
 
 35
-00:02:17.433 --> 00:02:19.506
-On a donc le droit d'utiliser :
+00:02:26.934 --> 00:02:30.178
+P de n n'est pas un nombre, c'est une phrase.
 
 36
-00:02:19.506 --> 00:02:22.582
-u, n égale deux puissance n plus un, moins un.
+00:02:31.078 --> 00:02:34.193
+On met deux points et des guillemets, jamais le signe égal.
 
 37
-00:02:23.482 --> 00:02:25.950
-Au brouillon, on écrit le but.
+00:02:35.093 --> 00:02:39.562
+La deuxième : mettre « pour tout n » à l'intérieur des guillemets.
 
 38
-00:02:25.950 --> 00:02:27.842
-P de n plus un, c'est :
+00:02:39.562 --> 00:02:43.084
+P de n parle d'un seul entier, celui qu'on a choisi.
 
 39
-00:02:27.842 --> 00:02:34.175
-u, n plus un, égale deux puissance n plus deux, moins un. Il faut arriver là.
+00:02:43.984 --> 00:02:47.535
+« Pour tout n », c'est ce qu'on dira à la fin, dans la conclusion.
 
 40
-00:02:35.075 --> 00:02:37.195
-On part de la définition :
+00:02:49.035 --> 00:02:51.998
+On veut que toutes ces phrases soient vraies :
 
 41
-00:02:37.195 --> 00:02:40.375
-u, n plus un, égale deux u, n, plus un.
+00:02:51.998 --> 00:02:55.154
+P de zéro, P de un, P de deux, et ainsi de suite.
 
 42
-00:02:40.375 --> 00:02:46.165
-Maintenant, on remplace u, n grâce à l'hypothèse, avec des parenthèses.
+00:02:55.154 --> 00:02:58.632
+Imagine-les comme les barreaux d'une échelle sans fin.
 
 43
-00:02:47.065 --> 00:02:52.908
-On développe. Deux fois deux puissance n plus un, c'est deux puissance n plus deux.
+00:02:59.532 --> 00:03:03.173
+Première chose : monter sur le premier barreau.
 
 44
-00:02:52.908 --> 00:02:55.583
-Et moins deux plus un, c'est moins un.
+00:03:03.173 --> 00:03:05.884
+On vérifie que P de zéro est vraie.
 
 45
-00:02:56.483 --> 00:02:57.806
-On est arrivé au but :
+00:03:05.884 --> 00:03:07.665
+C'est l'initialisation.
 
 46
-00:02:57.806 --> 00:02:59.309
-P de n plus un est vraie.
+00:03:08.565 --> 00:03:12.727
+Deuxième chose : savoir passer d'un barreau au suivant.
 
 47
-00:03:00.209 --> 00:03:05.560
-Conclusion. P de zéro est vraie, et la propriété est héréditaire.
+00:03:12.727 --> 00:03:18.024
+Si P de n est vraie, alors P de n plus un est vraie. C'est l'hérédité.
 
 48
-00:03:05.560 --> 00:03:11.406
-Donc pour tout entier n, u, n égale deux puissance n plus un, moins un.
+00:03:18.924 --> 00:03:23.698
+Avec ces deux choses, on atteint tous les barreaux. C'est la conclusion :
 
 49
-00:03:12.906 --> 00:03:15.652
-L'initialisation a l'air trop facile.
+00:03:23.698 --> 00:03:26.053
+P de n est vraie pour tout entier n.
 
 50
-00:03:15.652 --> 00:03:17.507
-Est-elle vraiment utile ?
+00:03:27.553 --> 00:03:30.040
+Rédigeons, comme sur une copie.
 
 51
-00:03:17.507 --> 00:03:19.363
-Regarde cette propriété :
+00:03:30.040 --> 00:03:32.366
+On commence par la propriété.
 
 52
-00:03:19.363 --> 00:03:22.480
-deux puissance n est un multiple de trois.
+00:03:33.266 --> 00:03:39.018
+Initialisation. Cinq puissance zéro plus un, c'est un plus un, deux.
 
 53
-00:03:23.380 --> 00:03:30.039
-L'hérédité marche ! Si deux puissance n est un multiple de trois, alors son double aussi.
+00:03:39.018 --> 00:03:42.063
+Et l'énoncé donne u zéro égale deux.
 
 54
-00:03:30.039 --> 00:03:33.480
-Or son double, c'est deux puissance n plus un.
+00:03:42.063 --> 00:03:44.178
+Donc P de zéro est vraie.
 
 55
-00:03:34.380 --> 00:03:37.629
-Et pourtant : un, deux, quatre, huit, seize.
+00:03:45.078 --> 00:03:48.033
+Hérédité. Soit n un entier naturel.
 
 56
-00:03:37.629 --> 00:03:40.066
-Aucun n'est un multiple de trois.
+00:03:48.033 --> 00:03:52.002
+On suppose que P de n est vraie, c'est-à-dire :
 
 57
-00:03:40.066 --> 00:03:46.047
-On sait passer d'un barreau au suivant, mais on n'est jamais monté sur l'échelle.
+00:03:52.002 --> 00:03:55.042
+u, n égale cinq puissance n plus un.
 
 58
-00:03:47.547 --> 00:03:51.179
-Récapitulons. Voici ce qu'il faut retenir.
+00:03:55.042 --> 00:03:57.744
+C'est l'hypothèse de récurrence.
 
 59
-00:03:52.079 --> 00:03:54.855
-On écrit P de n en entier, entre guillemets.
+00:03:58.644 --> 00:04:01.827
+On veut démontrer P de n plus un, c'est-à-dire :
 
 60
-00:03:55.755 --> 00:03:58.495
-Initialisation : on vérifie le premier rang.
+00:04:01.827 --> 00:04:06.270
+u, n plus un, égale cinq à la puissance n plus un, et on ajoute un.
 
 61
-00:03:59.395 --> 00:04:04.578
-Hérédité : on suppose P de n pour un entier n, et on démontre P de n plus un.
+00:04:07.170 --> 00:04:12.637
+On part de l'énoncé : u, n plus un, égale cinq u, n, moins quatre.
 
 62
-00:04:05.478 --> 00:04:08.554
-Conclusion : la propriété est vraie pour tout n.
+00:04:12.637 --> 00:04:17.524
+On remplace u, n grâce à l'hypothèse, avec des parenthèses.
 
 63
-00:04:09.454 --> 00:04:15.231
+00:04:18.424 --> 00:04:27.045
+On développe. Cinq fois cinq puissance n, c'est cinq à la puissance n plus un. Cinq fois un, cinq.
+
+64
+00:04:27.045 --> 00:04:29.244
+Et cinq moins quatre, un.
+
+65
+00:04:30.144 --> 00:04:34.283
+C'est exactement la phrase P de n plus un. Elle est donc vraie.
+
+66
+00:04:35.183 --> 00:04:39.825
+Conclusion. P de zéro est vraie, et P est héréditaire.
+
+67
+00:04:39.825 --> 00:04:45.842
+Donc, pour tout entier naturel n, u, n égale cinq puissance n plus un.
+
+68
+00:04:46.742 --> 00:04:49.182
+Remarque où l'on a utilisé l'hypothèse :
+
+69
+00:04:49.182 --> 00:04:50.890
+au moment de remplacer u, n.
+
+70
+00:04:50.890 --> 00:04:54.124
+Dans une récurrence, ce moment doit toujours se voir.
+
+71
+00:04:55.624 --> 00:04:59.255
+Récapitulons. Voici ce qu'il faut retenir.
+
+72
+00:05:00.155 --> 00:05:05.376
+On définit P de n : une phrase, entre guillemets, qui parle d'un seul entier n.
+
+73
+00:05:06.276 --> 00:05:09.518
+Initialisation : on vérifie que P de zéro est vraie.
+
+74
+00:05:10.418 --> 00:05:14.709
+Hérédité : on suppose P de n, et on démontre P de n plus un.
+
+75
+00:05:15.609 --> 00:05:18.699
+Conclusion : P de n est vraie pour tout entier n.
+
+76
+00:05:19.599 --> 00:05:25.375
 Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !
