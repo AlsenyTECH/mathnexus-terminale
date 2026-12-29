@@ -1,0 +1,81 @@
+# Relais : envoie à app.mathnexus.net, en BROUILLON, les parcours prépa du dépôt public
+# AlsenyTECH/parcours-algebre-lineaire, avec le secret MATHNEXUS_CLE_DEPLOIEMENT déjà rangé ici. Rien n'est publié :
+# l'admin relit puis publie. Même modèle que « Relais Python ». Un parcours inchangé n'est pas renvoyé (« Rien de nouveau »).
+#
+# Deux temps séparés : « construire » lit l'autre dépôt SANS la clé ; « envoyer » a la clé, mais n'exécute que le
+# moteur (épinglé) sur des paquets déjà construits.
+#
+# À supprimer le jour où parcours-algebre-lineaire a son propre secret.
+name: Relais prépa
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branche, étiquette ou commit de parcours-algebre-lineaire
+        required: false
+        default: main
+      dossiers:
+        description: Dossiers à envoyer, séparés par des espaces
+        required: false
+        default: plateforme/prepa-algebre-lineaire plateforme/prepa-limites-suites plateforme/prepa-suites-fonctions plateforme/prepa-probabilites
+  push:                  # premier envoi, et chaque changement de ce fichier
+    branches: [main]
+    paths: [".github/workflows/relais-prepa.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: relais-prepa
+
+env:
+  MOTEUR: 5e08ad637a9466495824e2bdd330dfb0bfd82d1e   # la version de plateforme.yml dans parcours-algebre-lineaire
+  DOSSIERS: ${{ inputs.dossiers || 'plateforme/prepa-algebre-lineaire plateforme/prepa-limites-suites plateforme/prepa-suites-fonctions plateforme/prepa-probabilites' }}
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: AlsenyTECH/parcours-algebre-lineaire
+          ref: ${{ inputs.ref || 'main' }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "mathnexus-moteur @ git+https://github.com/AlsenyTECH/mathnexus-moteur@${MOTEUR}"
+      - name: Construire et contrôler les paquets
+        run: |
+          set -eu
+          mkdir -p _paquets
+          for d in $DOSSIERS; do
+            moteur paquet --dossier "$d" --sortie "_paquets/$(basename "$d").zip"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paquets-prepa
+          path: _paquets/
+          if-no-files-found: error
+
+  envoyer:
+    needs: construire
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install "mathnexus-moteur @ git+https://github.com/AlsenyTECH/mathnexus-moteur@${MOTEUR}"
+      - uses: actions/download-artifact@v4
+        with:
+          name: paquets-prepa
+          path: _paquets
+      - name: Envoyer en brouillon
+        env:
+          MATHNEXUS_CLE_DEPLOIEMENT: ${{ secrets.MATHNEXUS_CLE_DEPLOIEMENT }}
+        run: |
+          set -eu
+          for d in $DOSSIERS; do
+            moteur envoyer "_paquets/$(basename "$d").zip" --api https://app.mathnexus.net
+          done
