@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:06.501
+Bonjour ! Avant de commencer le chapitre, on révise la dérivation de Première.
+
+2
+00:00:06.501 --> 00:00:11.949
+Voici la courbe de la fonction f de x égale x au carré, divisé par deux.
+
+3
+00:00:12.849 --> 00:00:16.282
+Prenons le point d'abscisse deux. Sa hauteur :
+
+4
+00:00:16.282 --> 00:00:19.641
+deux au carré, quatre, divisé par deux, deux.
+
+5
+00:00:19.641 --> 00:00:24.268
+À quelle vitesse la courbe monte-t-elle, juste à cet endroit ?
+
+6
+00:00:25.168 --> 00:00:29.670
+On prend un deuxième point, un peu plus loin, à l'abscisse deux plus h.
+
+7
+00:00:29.670 --> 00:00:32.778
+On trace la droite qui passe par les deux points.
+
+8
+00:00:33.678 --> 00:00:37.888
+Sa pente est la différence des hauteurs, divisée par h.
+
+9
+00:00:37.888 --> 00:00:40.797
+Le calcul donne deux, plus h sur deux.
+
+10
+00:00:41.697 --> 00:00:44.882
+Maintenant, on rapproche le deuxième point.
+
+11
+00:00:44.882 --> 00:00:48.955
+h devient très petit, et la pente se rapproche de deux.
+
+12
+00:00:48.955 --> 00:00:51.621
+La droite limite, c'est la tangente.
+
+13
+00:00:52.521 --> 00:00:55.427
+Et ce nombre, deux, c'est le nombre dérivé :
+
+14
+00:00:55.427 --> 00:00:57.210
+f prime de deux égale deux.
+
+15
+00:00:58.110 --> 00:01:02.525
+À retenir : le nombre dérivé, c'est la pente de la tangente.
+
+16
+00:01:02.525 --> 00:01:05.541
+J'avance de un, je monte de f prime de a.
+
+17
+00:01:07.041 --> 00:01:09.309
+La formule à connaître par cœur :
+
+18
+00:01:09.309 --> 00:01:12.746
+y égale f prime de a, fois x moins a, plus f de a.
+
+19
+00:01:13.646 --> 00:01:19.540
+Appliquons-la à notre exemple, avec a égale deux. f de deux égale deux.
+
+20
+00:01:19.540 --> 00:01:23.192
+La dérivée d'un demi de x au carré, c'est x.
+
+21
+00:01:23.192 --> 00:01:25.848
+Donc f prime de deux égale deux.
+
+22
+00:01:26.748 --> 00:01:32.402
+On remplace : y égale deux fois, x moins deux, plus deux. On développe :
+
+23
+00:01:32.402 --> 00:01:34.757
+deux x moins quatre plus deux.
+
+24
+00:01:34.757 --> 00:01:37.191
+Donc y égale deux x moins deux.
+
+25
+00:01:38.091 --> 00:01:43.211
+Vérifie toujours. La tangente doit passer par le point de la courbe.
+
+26
+00:01:43.211 --> 00:01:49.459
+Pour x égale deux, deux fois deux moins deux, on trouve deux. C'est bien f de deux.
+
+27
+00:01:50.959 --> 00:01:53.302
+Voici les dérivées à savoir.
+
+28
+00:01:53.302 --> 00:01:57.152
+x puissance n donne n, x puissance n moins un.
+
+29
+00:01:57.152 --> 00:02:00.416
+Un sur x donne moins un sur x au carré.
+
+30
+00:02:01.316 --> 00:02:04.343
+Racine de x donne un sur deux racine de x.
+
+31
+00:02:04.343 --> 00:02:07.298
+Et l'exponentielle est sa propre dérivée.
+
+32
+00:02:08.198 --> 00:02:11.381
+Pour e puissance, a x plus b, on multiplie par a,
+
+33
+00:02:11.381 --> 00:02:14.499
+et on recopie l'exponentielle sans rien changer.
+
+34
+00:02:23.599 --> 00:02:27.051
+La dérivée de x au cube, c'est trois x au carré.
+
+35
+00:02:27.051 --> 00:02:29.136
+Et celle de l'exponentielle :
+
+36
+00:02:29.136 --> 00:02:32.085
+cinq, fois e puissance cinq x moins deux.
+
+37
+00:02:33.585 --> 00:02:36.864
+Si la pente est positive, la courbe monte.
+
+38
+00:02:36.864 --> 00:02:39.987
+Si elle est négative, la courbe descend.
+
+39
+00:02:39.987 --> 00:02:43.968
+Donc le signe de f prime donne les variations de f.
+
+40
+00:02:44.868 --> 00:02:49.819
+Exemple : f prime de x égale, trois moins x, fois e puissance x.
+
+41
+00:02:49.819 --> 00:02:53.687
+L'exponentielle est toujours strictement positive.
+
+42
+00:02:54.587 --> 00:02:57.247
+Le signe est donc celui de trois moins x :
+
+43
+00:02:57.247 --> 00:02:59.464
+positif avant trois, négatif après.
+
+44
+00:03:00.364 --> 00:03:03.412
+f est croissante jusqu'à trois, puis décroissante.
+
+45
+00:03:04.912 --> 00:03:08.544
+Récapitulons. Voici ce qu'il faut retenir.
+
+46
+00:03:09.444 --> 00:03:12.106
+f prime de a, c'est la pente de la tangente.
+
+47
+00:03:13.006 --> 00:03:17.455
+Tangente : y égale f prime de a, fois x moins a, plus f de a.
+
+48
+00:03:18.355 --> 00:03:21.293
+Les formules se savent par cœur, dans les deux sens.
+
+49
+00:03:22.193 --> 00:03:24.838
+Le signe de f prime donne les variations de f.
+
+50
+00:03:25.738 --> 00:03:31.514
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

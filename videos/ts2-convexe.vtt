@@ -1,0 +1,153 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:06.126
+Bonjour ! Deux courbes peuvent monter toutes les deux, et ne pas se ressembler du tout.
+
+2
+00:00:07.026 --> 00:00:11.784
+L'une monte de plus en plus vite, l'autre de moins en moins vite.
+
+3
+00:00:11.784 --> 00:00:14.858
+Ce qui les distingue, c'est leur courbure.
+
+4
+00:00:14.858 --> 00:00:16.468
+On parle de convexité.
+
+5
+00:00:17.368 --> 00:00:20.133
+Voici la courbe de x au carré sur deux.
+
+6
+00:00:20.133 --> 00:00:24.529
+Je choisis deux points dessus, et je les relie par une droite.
+
+7
+00:00:24.529 --> 00:00:27.010
+Cette droite s'appelle une sécante.
+
+8
+00:00:27.910 --> 00:00:29.870
+Regarde entre les deux points.
+
+9
+00:00:29.870 --> 00:00:32.419
+La courbe est en dessous de la sécante.
+
+10
+00:00:32.419 --> 00:00:37.973
+Si c'est vrai pour tous les choix de deux points, on dit que la fonction est convexe.
+
+11
+00:00:38.873 --> 00:00:41.539
+Entre les deux points, c'est important.
+
+12
+00:00:41.539 --> 00:00:45.094
+En dehors, la courbe repasse au-dessus de la droite.
+
+13
+00:00:45.994 --> 00:00:48.067
+Maintenant, les tangentes.
+
+14
+00:00:48.067 --> 00:00:51.736
+En voici une, puis une autre, puis encore une.
+
+15
+00:00:51.736 --> 00:00:54.368
+La courbe est toujours au-dessus.
+
+16
+00:00:55.868 --> 00:00:58.798
+Voici maintenant racine carrée de deux x.
+
+17
+00:00:58.798 --> 00:01:01.657
+Elle monte, mais de moins en moins vite.
+
+18
+00:01:02.557 --> 00:01:05.189
+On prend deux points, et la sécante.
+
+19
+00:01:05.189 --> 00:01:09.501
+Cette fois, entre les deux points, la courbe est au-dessus.
+
+20
+00:01:09.501 --> 00:01:12.059
+On dit que la fonction est concave.
+
+21
+00:01:12.959 --> 00:01:16.664
+Et les tangentes ? Elles sont au-dessus de la courbe.
+
+22
+00:01:16.664 --> 00:01:20.089
+La courbe est en dessous de toutes ses tangentes.
+
+23
+00:01:20.989 --> 00:01:23.971
+Pour t'en souvenir : convexe, avec un V.
+
+24
+00:01:23.971 --> 00:01:27.922
+La courbe est creusée comme un V, elle retient l'eau.
+
+25
+00:01:27.922 --> 00:01:31.650
+Concave, comme la voûte d'une cave : l'eau glisse.
+
+26
+00:01:33.150 --> 00:01:38.914
+Attention au piège. La fonction x au carré sur deux est convexe partout.
+
+27
+00:01:38.914 --> 00:01:41.556
+Pourtant, à gauche, elle descend.
+
+28
+00:01:42.456 --> 00:01:47.440
+Une fonction peut donc être croissante ou décroissante, et convexe ou concave.
+
+29
+00:01:47.440 --> 00:01:49.805
+Il y a quatre combinaisons possibles.
+
+30
+00:01:59.905 --> 00:02:04.935
+À droite de zéro, x au cube monte de plus en plus vite : convexe.
+
+31
+00:02:04.935 --> 00:02:08.341
+À gauche, sa courbe est une bosse : concave.
+
+32
+00:02:08.341 --> 00:02:11.746
+Une même fonction peut changer de convexité.
+
+33
+00:02:13.246 --> 00:02:16.878
+Récapitulons. Voici ce qu'il faut retenir.
+
+34
+00:02:17.778 --> 00:02:21.913
+Convexe : entre deux points, la courbe est en dessous de la sécante.
+
+35
+00:02:22.813 --> 00:02:25.915
+Convexe : la courbe est au-dessus de ses tangentes.
+
+36
+00:02:26.815 --> 00:02:29.294
+Concave : c'est le contraire dans les deux cas.
+
+37
+00:02:30.194 --> 00:02:32.131
+Convexe ne veut pas dire croissante.
+
+38
+00:02:33.031 --> 00:02:38.807
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

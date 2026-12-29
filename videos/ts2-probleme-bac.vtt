@@ -1,0 +1,245 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.998
+Bonjour ! Un patient prend un médicament.
+
+2
+00:00:04.898 --> 00:00:09.475
+t heures plus tard, la concentration dans son sang est f de t égale quatre t,
+
+3
+00:00:09.475 --> 00:00:12.031
+fois e puissance moins zéro virgule cinq t.
+
+4
+00:00:12.931 --> 00:00:14.752
+On étudie les douze premières heures.
+
+5
+00:00:15.652 --> 00:00:24.083
+Si tu n'as pas encore cherché, arrête la vidéo et essaie. On commence. Question un : la dérivée.
+
+6
+00:00:24.083 --> 00:00:25.576
+C'est un produit.
+
+7
+00:00:26.477 --> 00:00:29.327
+u égale quatre t, u prime égale quatre.
+
+8
+00:00:29.327 --> 00:00:36.342
+v égale e puissance moins zéro virgule cinq t, et v prime égale moins zéro virgule cinq, fois v.
+
+9
+00:00:37.242 --> 00:00:43.254
+On remplace. Quatre fois l'exponentielle, plus quatre t fois moins zéro virgule cinq,
+
+10
+00:00:43.254 --> 00:00:46.084
+donc moins deux t, fois l'exponentielle.
+
+11
+00:00:46.984 --> 00:00:50.757
+On factorise : quatre moins deux t, fois l'exponentielle.
+
+12
+00:00:52.257 --> 00:00:54.462
+Question deux : les variations.
+
+13
+00:00:54.462 --> 00:01:02.284
+L'exponentielle est strictement positive, donc f prime a le signe de quatre moins deux t. Il s'annule en deux.
+
+14
+00:01:03.184 --> 00:01:06.142
+Positif avant deux, négatif après.
+
+15
+00:01:06.142 --> 00:01:11.276
+La concentration monte, puis descend. f de zéro égale zéro.
+
+16
+00:01:11.276 --> 00:01:14.930
+f de deux égale huit e puissance moins un.
+
+17
+00:01:15.830 --> 00:01:18.886
+Et f de douze égale quarante-huit e puissance moins six.
+
+18
+00:01:19.786 --> 00:01:21.250
+On conclut avec une phrase :
+
+19
+00:01:21.250 --> 00:01:24.231
+la concentration est maximale deux heures après la prise,
+
+20
+00:01:24.231 --> 00:01:28.101
+et vaut environ deux virgule quatre-vingt-quatorze milligrammes par litre.
+
+21
+00:01:29.601 --> 00:01:32.420
+Question trois : la dérivée seconde.
+
+22
+00:01:32.420 --> 00:01:35.317
+On dérive f prime, encore un produit.
+
+23
+00:01:35.317 --> 00:01:39.544
+u égale quatre moins deux t, u prime égale moins deux.
+
+24
+00:01:40.444 --> 00:01:48.095
+Moins deux, fois l'exponentielle, moins zéro virgule cinq fois, quatre moins deux t, fois l'exponentielle.
+
+25
+00:01:48.095 --> 00:01:50.694
+Zéro virgule cinq fois quatre, deux.
+
+26
+00:01:51.594 --> 00:01:54.346
+Zéro virgule cinq fois deux t, t.
+
+27
+00:01:54.346 --> 00:01:59.099
+Il reste moins deux, moins deux, plus t : t moins quatre.
+
+28
+00:01:59.999 --> 00:02:02.648
+Le signe est celui de t moins quatre.
+
+29
+00:02:02.648 --> 00:02:06.801
+f est concave de zéro à quatre, convexe de quatre à douze.
+
+30
+00:02:06.801 --> 00:02:10.309
+Et il y a un point d'inflexion d'abscisse quatre.
+
+31
+00:02:11.209 --> 00:02:13.484
+Fais bien apparaître la justification :
+
+32
+00:02:13.484 --> 00:02:16.516
+f seconde s'annule en quatre, en changeant de signe.
+
+33
+00:02:18.016 --> 00:02:24.107
+Question quatre : quand la concentration baisse-t-elle le plus vite ? Regardons la courbe.
+
+34
+00:02:24.107 --> 00:02:27.626
+Elle monte jusqu'à deux heures, puis elle redescend.
+
+35
+00:02:28.526 --> 00:02:30.350
+La vitesse, c'est f prime.
+
+36
+00:02:30.350 --> 00:02:34.912
+Baisser le plus vite, c'est avoir f prime le plus petit possible.
+
+37
+00:02:35.812 --> 00:02:39.901
+Or f prime est décroissante jusqu'à quatre, puis croissante.
+
+38
+00:02:39.901 --> 00:02:42.014
+Son minimum est donc en quatre.
+
+39
+00:02:42.914 --> 00:02:47.197
+La concentration baisse le plus vite au bout de quatre heures.
+
+40
+00:02:47.197 --> 00:02:50.996
+Après, elle baisse encore, mais de moins en moins vite.
+
+41
+00:02:50.996 --> 00:02:54.380
+C'est cela, le sens concret du point d'inflexion.
+
+42
+00:02:55.280 --> 00:02:57.927
+Question cinq : la tangente en quatre.
+
+43
+00:02:57.927 --> 00:03:01.201
+f de quatre égale seize e puissance moins deux.
+
+44
+00:03:01.201 --> 00:03:05.380
+f prime de quatre égale moins quatre e puissance moins deux.
+
+45
+00:03:06.280 --> 00:03:11.415
+En factorisant : y égale quatre e puissance moins deux, fois huit moins t.
+
+46
+00:03:11.415 --> 00:03:13.844
+Elle coupe l'axe pour t égale huit.
+
+47
+00:03:15.344 --> 00:03:21.718
+Question six : le médicament n'agit plus quand la concentration passe sous un milligramme par litre.
+
+48
+00:03:21.718 --> 00:03:25.479
+On part de deux heures, et on avance de dixième en dixième.
+
+49
+00:03:26.379 --> 00:03:28.510
+k compte les dixièmes d'heure :
+
+50
+00:03:28.510 --> 00:03:32.566
+vingt dixièmes, c'est deux heures. While se lit : tant que.
+
+51
+00:03:33.466 --> 00:03:36.187
+On continue tant que le médicament agit encore,
+
+52
+00:03:36.187 --> 00:03:39.429
+donc tant que f de k sur dix est supérieur ou égal à un.
+
+53
+00:03:49.529 --> 00:03:53.236
+f de six virgule cinq vaut environ un virgule zéro un.
+
+54
+00:03:53.236 --> 00:03:57.697
+f de six virgule six, environ zéro virgule quatre-vingt-dix-sept.
+
+55
+00:03:58.597 --> 00:04:03.097
+La fonction renvoie six virgule six, c'est-à-dire six heures et trente-six minutes.
+
+56
+00:04:04.597 --> 00:04:08.229
+Récapitulons. Voici ce qu'il faut retenir.
+
+57
+00:04:09.129 --> 00:04:13.234
+On factorise les dérivées, et on dit que l'exponentielle est positive.
+
+58
+00:04:14.134 --> 00:04:16.006
+Les variations donnent le maximum.
+
+59
+00:04:16.906 --> 00:04:20.003
+La convexité donne l'instant où la baisse est la plus rapide.
+
+60
+00:04:20.903 --> 00:04:24.169
+On conclut toujours avec les mots de l'énoncé, et l'unité.
+
+61
+00:04:25.069 --> 00:04:30.845
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

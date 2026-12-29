@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.786
+Bonjour ! Une fonction, c'est une machine :
+
+2
+00:00:03.786 --> 00:00:06.157
+un nombre entre, un nombre sort.
+
+3
+00:00:06.157 --> 00:00:10.454
+Aujourd'hui, on branche deux machines l'une après l'autre.
+
+4
+00:00:11.354 --> 00:00:14.053
+La première, u, ajoute deux.
+
+5
+00:00:14.053 --> 00:00:16.848
+La deuxième, v, met au carré.
+
+6
+00:00:17.748 --> 00:00:22.570
+On fait entrer trois. La machine u ajoute deux : il sort cinq.
+
+7
+00:00:22.570 --> 00:00:26.536
+On met cinq dans la machine v : il sort vingt-cinq.
+
+8
+00:00:27.436 --> 00:00:32.543
+Pour un nombre x quelconque, c'est pareil. u donne x plus deux.
+
+9
+00:00:32.543 --> 00:00:34.651
+Puis v met tout au carré :
+
+10
+00:00:34.651 --> 00:00:36.435
+x plus deux, au carré.
+
+11
+00:00:37.335 --> 00:00:40.589
+Cette nouvelle fonction s'appelle la composée.
+
+12
+00:00:40.589 --> 00:00:43.914
+On la note v rond u, et elle vaut v de, u de x.
+
+13
+00:00:44.814 --> 00:00:46.746
+Attention au sens de lecture.
+
+14
+00:00:46.746 --> 00:00:52.678
+Dans v rond u, c'est u qui travaille en premier, parce que c'est elle qui est collée à x.
+
+15
+00:00:54.178 --> 00:00:57.160
+Que se passe-t-il si on échange les machines ?
+
+16
+00:00:57.160 --> 00:01:00.076
+On met au carré d'abord, puis on ajoute deux.
+
+17
+00:01:08.176 --> 00:01:12.267
+Trois au carré, neuf. Neuf plus deux, onze.
+
+18
+00:01:12.267 --> 00:01:14.646
+Ce n'est pas vingt-cinq !
+
+19
+00:01:15.546 --> 00:01:18.450
+Avec x : x au carré, puis plus deux.
+
+20
+00:01:18.450 --> 00:01:22.160
+Donc u rond v de x égale x au carré plus deux.
+
+21
+00:01:23.060 --> 00:01:25.239
+Ce sont deux fonctions différentes.
+
+22
+00:01:25.239 --> 00:01:28.788
+Comme les chaussettes et les chaussures : l'ordre compte.
+
+23
+00:01:30.288 --> 00:01:32.467
+Dans l'autre sens maintenant.
+
+24
+00:01:32.467 --> 00:01:39.679
+On te donne une formule, et tu dois retrouver les deux machines. La méthode : imagine le calcul.
+
+25
+00:01:40.579 --> 00:01:43.622
+La première opération donne u, la dernière donne v.
+
+26
+00:01:44.522 --> 00:01:46.842
+e puissance, trois x plus un.
+
+27
+00:01:46.842 --> 00:01:51.482
+On calcule trois x plus un, puis on prend l'exponentielle.
+
+28
+00:01:51.482 --> 00:01:56.522
+Donc u de x égale trois x plus un, et v, c'est l'exponentielle.
+
+29
+00:01:57.422 --> 00:02:00.456
+Racine carrée de x au carré plus quatre.
+
+30
+00:02:00.456 --> 00:02:04.248
+D'abord x au carré plus quatre, ensuite la racine.
+
+31
+00:02:12.348 --> 00:02:16.676
+On calcule deux x moins un, puis on met à la puissance cinq.
+
+32
+00:02:16.676 --> 00:02:21.220
+u de x égale deux x moins un, et v de X égale X puissance cinq.
+
+33
+00:02:22.120 --> 00:02:23.741
+Pourquoi c'est important ?
+
+34
+00:02:23.741 --> 00:02:27.543
+Parce que dans la prochaine étape, pour dériver une composée,
+
+35
+00:02:27.543 --> 00:02:30.285
+il faudra d'abord savoir reconnaître u et v.
+
+36
+00:02:31.785 --> 00:02:33.649
+Une dernière précaution.
+
+37
+00:02:33.649 --> 00:02:38.309
+La racine carrée n'accepte que les nombres positifs ou nuls.
+
+38
+00:02:38.309 --> 00:02:40.795
+Prenons racine de, x moins cinq.
+
+39
+00:02:41.695 --> 00:02:46.454
+Il faut que x moins cinq soit positif, donc x supérieur ou égal à cinq.
+
+40
+00:02:47.354 --> 00:02:53.609
+Mais dans l'autre ordre, racine de x, puis moins cinq, il suffit que x soit positif.
+
+41
+00:02:53.609 --> 00:02:56.363
+Encore une fois, l'ordre change tout.
+
+42
+00:02:57.863 --> 00:03:01.495
+Récapitulons. Voici ce qu'il faut retenir.
+
+43
+00:03:02.395 --> 00:03:06.401
+v rond u de x, c'est v de, u de x : u agit d'abord.
+
+44
+00:03:07.301 --> 00:03:08.247
+L'ordre compte.
+
+45
+00:03:09.147 --> 00:03:13.001
+Pour reconnaître : première opération u, dernière opération v.
+
+46
+00:03:13.901 --> 00:03:16.113
+On vérifie que v accepte les valeurs de u.
+
+47
+00:03:17.013 --> 00:03:22.789
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !
