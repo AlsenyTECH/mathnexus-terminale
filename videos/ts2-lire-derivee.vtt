@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:04.795
+Bonjour ! Voici une fonction convexe : x au carré sur deux.
+
+2
+00:00:04.795 --> 00:00:08.848
+Parcourons sa courbe de gauche à droite, comme une route,
+
+3
+00:00:08.848 --> 00:00:11.407
+et notons la pente à chaque endroit.
+
+4
+00:00:12.307 --> 00:00:16.558
+En moins deux, ça descend fort : pente moins deux.
+
+5
+00:00:16.558 --> 00:00:24.719
+En moins un, ça descend moins : pente moins un. En zéro, c'est plat. En un, ça monte : pente un.
+
+6
+00:00:25.619 --> 00:00:28.178
+En deux, ça monte fort : pente deux.
+
+7
+00:00:29.078 --> 00:00:32.393
+Moins deux, moins un, zéro, un, deux :
+
+8
+00:00:32.393 --> 00:00:34.312
+les pentes augmentent.
+
+9
+00:00:34.312 --> 00:00:37.103
+Or la pente, c'est f prime de x.
+
+10
+00:00:37.103 --> 00:00:39.545
+Donc f prime est croissante.
+
+11
+00:00:40.445 --> 00:00:45.452
+Voilà la règle. f est convexe si et seulement si f prime est croissante.
+
+12
+00:00:45.452 --> 00:00:49.694
+Et f est concave si et seulement si f prime est décroissante.
+
+13
+00:00:51.194 --> 00:00:55.334
+Quand on te donne f prime, tu peux donc lire deux choses.
+
+14
+00:00:55.334 --> 00:00:58.168
+Son signe te donne les variations de f.
+
+15
+00:00:58.168 --> 00:01:01.364
+Ses variations te donnent la convexité de f.
+
+16
+00:01:02.264 --> 00:01:07.360
+Le signe : est-ce que f prime est au-dessus ou en dessous de l'axe ? Les variations :
+
+17
+00:01:07.360 --> 00:01:10.237
+est-ce qu'elle monte ou est-ce qu'elle descend ?
+
+18
+00:01:10.237 --> 00:01:12.336
+Ce sont deux questions différentes.
+
+19
+00:01:13.836 --> 00:01:16.319
+Voici un exercice typique du bac.
+
+20
+00:01:16.319 --> 00:01:21.661
+On donne la courbe de f prime, sur l'intervalle de moins trois à trois.
+
+21
+00:01:21.661 --> 00:01:24.671
+Attention, ce n'est pas la courbe de f !
+
+22
+00:01:25.571 --> 00:01:27.030
+Souligne-le dans l'énoncé.
+
+23
+00:01:27.930 --> 00:01:29.893
+Première lecture, le signe.
+
+24
+00:01:29.893 --> 00:01:34.328
+f prime est sous l'axe avant moins deux : f est décroissante.
+
+25
+00:01:34.328 --> 00:01:38.254
+Au-dessus entre moins deux et deux : f est croissante.
+
+26
+00:01:39.154 --> 00:01:41.610
+Puis de nouveau en dessous : décroissante.
+
+27
+00:01:51.710 --> 00:01:54.216
+f prime monte de moins trois à zéro :
+
+28
+00:01:54.216 --> 00:01:56.451
+f est convexe sur cet intervalle.
+
+29
+00:01:56.451 --> 00:01:59.837
+Puis elle descend de zéro à trois : f est concave.
+
+30
+00:02:00.737 --> 00:02:04.101
+Regarde l'intervalle de moins trois à moins deux.
+
+31
+00:02:04.101 --> 00:02:06.504
+f prime est négative et elle monte.
+
+32
+00:02:06.504 --> 00:02:09.594
+Donc f est décroissante et convexe à la fois.
+
+33
+00:02:10.494 --> 00:02:11.802
+Aucune contradiction :
+
+34
+00:02:11.802 --> 00:02:14.063
+ce sont deux informations différentes.
+
+35
+00:02:15.563 --> 00:02:19.009
+Sur ta copie, écris toujours la raison. Par exemple :
+
+36
+00:02:19.009 --> 00:02:23.040
+f prime est croissante sur l'intervalle de moins trois à zéro,
+
+37
+00:02:23.040 --> 00:02:25.511
+donc f est convexe sur cet intervalle.
+
+38
+00:02:26.411 --> 00:02:28.628
+Et la phrase qui ne va pas :
+
+39
+00:02:28.628 --> 00:02:31.875
+f prime est positive, donc f est convexe.
+
+40
+00:02:31.875 --> 00:02:33.854
+Positive, c'est le signe.
+
+41
+00:02:33.854 --> 00:02:37.339
+Cela donne les variations, pas la convexité.
+
+42
+00:02:38.839 --> 00:02:42.470
+Récapitulons. Voici ce qu'il faut retenir.
+
+43
+00:02:43.370 --> 00:02:45.596
+f est convexe quand f prime est croissante.
+
+44
+00:02:46.496 --> 00:02:48.859
+f est concave quand f prime est décroissante.
+
+45
+00:02:49.759 --> 00:02:52.758
+Le signe de f prime ne donne que les variations de f.
+
+46
+00:02:53.658 --> 00:02:56.871
+Avant tout : quelle est la courbe donnée, f ou f prime ?
+
+47
+00:02:57.771 --> 00:03:03.547
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

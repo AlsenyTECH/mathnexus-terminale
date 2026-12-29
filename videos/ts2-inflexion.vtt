@@ -1,0 +1,225 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.373
+Bonjour ! On sait que f est convexe quand f prime est croissante.
+
+2
+00:00:05.373 --> 00:00:09.045
+Et comment savoir si une fonction est croissante ?
+
+3
+00:00:09.045 --> 00:00:11.542
+On regarde le signe de sa dérivée.
+
+4
+00:00:12.442 --> 00:00:14.072
+On va donc dériver f prime.
+
+5
+00:00:14.972 --> 00:00:18.138
+La dérivée de f prime se note f seconde.
+
+6
+00:00:18.138 --> 00:00:23.678
+Si f seconde est positive, f prime est croissante, donc f est convexe.
+
+7
+00:00:23.678 --> 00:00:26.923
+Si f seconde est négative, f est concave.
+
+8
+00:00:27.823 --> 00:00:30.864
+C'est la même règle que d'habitude, un cran plus loin.
+
+9
+00:00:32.364 --> 00:00:36.950
+Prenons f de x égale x au cube, moins trois x, plus un.
+
+10
+00:00:36.950 --> 00:00:40.535
+f prime égale trois x au carré moins trois.
+
+11
+00:00:40.535 --> 00:00:42.619
+Et f seconde égale six x.
+
+12
+00:00:43.519 --> 00:00:47.294
+Six x est négatif avant zéro, positif après.
+
+13
+00:00:47.294 --> 00:00:50.125
+Donc f est concave, puis convexe.
+
+14
+00:00:51.025 --> 00:00:56.344
+Regardons la courbe. À gauche, une bosse. À droite, un creux.
+
+15
+00:00:56.344 --> 00:01:02.360
+Et entre les deux, au point d'abscisse zéro, elle change de courbure.
+
+16
+00:01:03.260 --> 00:01:05.528
+Traçons la tangente en ce point.
+
+17
+00:01:05.528 --> 00:01:09.426
+f de zéro égale un, f prime de zéro égale moins trois :
+
+18
+00:01:09.426 --> 00:01:11.552
+y égale moins trois x plus un.
+
+19
+00:01:12.452 --> 00:01:15.718
+La courbe est d'un côté, puis de l'autre.
+
+20
+00:01:15.718 --> 00:01:17.789
+Elle traverse sa tangente.
+
+21
+00:01:17.789 --> 00:01:19.940
+C'est un point d'inflexion.
+
+22
+00:01:21.440 --> 00:01:25.753
+Pour trouver les points d'inflexion, on cherche où f seconde s'annule.
+
+23
+00:01:25.753 --> 00:01:27.909
+Mais attention, cela ne suffit pas.
+
+24
+00:01:27.909 --> 00:01:29.510
+Prends x puissance quatre.
+
+25
+00:01:30.410 --> 00:01:33.876
+f seconde égale douze x au carré, qui s'annule en zéro.
+
+26
+00:01:34.776 --> 00:01:38.704
+Mais douze x au carré est positif des deux côtés de zéro.
+
+27
+00:01:38.704 --> 00:01:42.425
+Il n'y a pas de changement de signe. f reste convexe :
+
+28
+00:01:42.425 --> 00:01:44.767
+il n'y a pas de point d'inflexion.
+
+29
+00:01:45.667 --> 00:01:47.371
+La phrase à écrire est donc :
+
+30
+00:01:47.371 --> 00:01:50.133
+f seconde s'annule en a, en changeant de signe.
+
+31
+00:02:03.233 --> 00:02:09.119
+f prime égale, un plus x, fois e puissance x. On dérive encore :
+
+32
+00:02:09.119 --> 00:02:13.810
+e puissance x, plus, un plus x, fois e puissance x.
+
+33
+00:02:14.710 --> 00:02:18.973
+Donc f seconde égale, x plus deux, fois e puissance x.
+
+34
+00:02:19.873 --> 00:02:22.054
+L'exponentielle est positive :
+
+35
+00:02:22.054 --> 00:02:24.526
+le signe est celui de x plus deux.
+
+36
+00:02:24.526 --> 00:02:26.271
+Il change en moins deux.
+
+37
+00:02:26.271 --> 00:02:29.034
+C'est l'abscisse du point d'inflexion.
+
+38
+00:02:30.534 --> 00:02:34.250
+Dernière chose : une démonstration à savoir refaire.
+
+39
+00:02:34.250 --> 00:02:39.110
+Si f seconde est positive, la courbe est au-dessus de ses tangentes.
+
+40
+00:02:40.010 --> 00:02:43.102
+On compare, donc on étudie une différence :
+
+41
+00:02:43.102 --> 00:02:46.266
+g de x égale f de x, moins la tangente en a.
+
+42
+00:02:47.166 --> 00:02:51.885
+On dérive. f prime de a et f de a sont des nombres fixes.
+
+43
+00:02:51.885 --> 00:02:56.935
+Il reste g prime de x égale f prime de x, moins f prime de a.
+
+44
+00:02:57.835 --> 00:03:02.113
+f seconde est positive, donc f prime est croissante.
+
+45
+00:03:02.113 --> 00:03:08.365
+Avant a, f prime de x est plus petit que f prime de a : g prime est négatif.
+
+46
+00:03:08.365 --> 00:03:10.339
+Après a, il est positif.
+
+47
+00:03:11.239 --> 00:03:12.995
+g descend, puis monte.
+
+48
+00:03:12.995 --> 00:03:16.428
+Son minimum est en a, et g de a égale zéro.
+
+49
+00:03:16.428 --> 00:03:18.824
+Donc g est toujours positive :
+
+50
+00:03:18.824 --> 00:03:21.937
+la courbe est au-dessus de la tangente.
+
+51
+00:03:23.437 --> 00:03:27.069
+Récapitulons. Voici ce qu'il faut retenir.
+
+52
+00:03:27.969 --> 00:03:31.546
+On dérive deux fois, puis on étudie le signe de f seconde.
+
+53
+00:03:32.446 --> 00:03:36.639
+Positif : convexe. Négatif : concave.
+
+54
+00:03:37.539 --> 00:03:41.013
+Point d'inflexion : f seconde s'annule en changeant de signe.
+
+55
+00:03:41.913 --> 00:03:44.935
+En ce point, la courbe traverse sa tangente.
+
+56
+00:03:45.835 --> 00:03:51.612
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

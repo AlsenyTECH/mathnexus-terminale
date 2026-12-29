@@ -1,0 +1,201 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:06.204
+Bonjour ! On va étudier les variations de cette fonction, du début à la fin :
+
+2
+00:00:06.204 --> 00:00:11.080
+f de x égale, x au carré moins trois x plus un, fois e puissance x.
+
+3
+00:00:11.980 --> 00:00:16.427
+Étape un : la dérivée. C'est un produit.
+
+4
+00:00:16.427 --> 00:00:19.540
+u prime v, plus, u, v prime.
+
+5
+00:00:20.440 --> 00:00:23.388
+On met e puissance x en facteur.
+
+6
+00:00:23.388 --> 00:00:26.151
+Deux x moins trois x, moins x.
+
+7
+00:00:26.151 --> 00:00:29.099
+Moins trois plus un, moins deux.
+
+8
+00:00:29.099 --> 00:00:32.876
+Il reste x au carré, moins x, moins deux.
+
+9
+00:00:33.776 --> 00:00:38.440
+Étape deux : on repère ce qui est toujours positif, et on le dit.
+
+10
+00:00:38.440 --> 00:00:41.167
+e puissance x est strictement positif.
+
+11
+00:00:41.167 --> 00:00:45.688
+Donc f prime a le même signe que x au carré moins x moins deux.
+
+12
+00:00:55.788 --> 00:00:58.173
+Delta égale un plus huit, neuf.
+
+13
+00:00:58.173 --> 00:01:00.865
+Les racines sont moins un, et deux.
+
+14
+00:01:00.865 --> 00:01:05.096
+Un trinôme est du signe de a à l'extérieur des racines.
+
+15
+00:01:05.996 --> 00:01:10.309
+Ici a égale un : positif à l'extérieur, négatif entre les deux.
+
+16
+00:01:11.809 --> 00:01:14.108
+Étape trois : le tableau.
+
+17
+00:01:14.108 --> 00:01:17.235
+Première ligne, les valeurs de x :
+
+18
+00:01:17.235 --> 00:01:23.029
+moins l'infini, moins un, deux, plus l'infini. Deuxième ligne :
+
+19
+00:01:23.029 --> 00:01:25.788
+plus, zéro, moins, zéro, plus.
+
+20
+00:01:26.688 --> 00:01:29.330
+Troisième ligne : les flèches.
+
+21
+00:01:29.330 --> 00:01:32.499
+Quand f prime est positif, ça monte.
+
+22
+00:01:32.499 --> 00:01:35.405
+Quand il est négatif, ça descend.
+
+23
+00:01:35.405 --> 00:01:38.751
+Donc on monte, on descend, on remonte.
+
+24
+00:01:39.651 --> 00:01:43.481
+Étape quatre : les valeurs. f de moins un :
+
+25
+00:01:43.481 --> 00:01:46.153
+un, plus trois, plus un, cinq.
+
+26
+00:01:46.153 --> 00:01:49.359
+Donc cinq fois e puissance moins un.
+
+27
+00:01:50.259 --> 00:01:53.770
+f de deux : quatre moins six plus un, moins un.
+
+28
+00:01:53.770 --> 00:01:55.861
+Donc moins e puissance deux.
+
+29
+00:01:56.761 --> 00:02:04.294
+Un contrôle rapide. La flèche qui descend va d'environ un virgule huit à environ moins sept virgule quatre.
+
+30
+00:02:04.294 --> 00:02:05.350
+C'est cohérent.
+
+31
+00:02:06.250 --> 00:02:10.386
+Si une flèche descend vers un nombre plus grand, il y a une erreur quelque part.
+
+32
+00:02:11.286 --> 00:02:14.408
+Aux deux bouts, on n'écrit rien pour l'instant.
+
+33
+00:02:14.408 --> 00:02:17.862
+Ce sont des limites, tu les verras au chapitre cinq.
+
+34
+00:02:19.362 --> 00:02:22.231
+Dernier cas : une valeur interdite.
+
+35
+00:02:22.231 --> 00:02:25.509
+g de x égale x au carré, sur x moins un.
+
+36
+00:02:25.509 --> 00:02:28.296
+On ne peut pas prendre x égale un.
+
+37
+00:02:29.196 --> 00:02:34.441
+Le quotient donne : x au carré moins deux x, sur, x moins un, au carré.
+
+38
+00:02:34.441 --> 00:02:38.651
+Le bas est positif, et le haut est x fois, x moins deux :
+
+39
+00:02:38.651 --> 00:02:41.458
+positif à l'extérieur de zéro et deux.
+
+40
+00:02:42.358 --> 00:02:48.239
+Dans le tableau, on place aussi un, avec une double barre qui traverse les deux lignes.
+
+41
+00:02:48.239 --> 00:02:51.281
+g de zéro égale zéro, g de deux égale quatre.
+
+42
+00:02:52.181 --> 00:02:58.301
+On écrit : g est décroissante sur l'intervalle de zéro à un, et sur l'intervalle de un à deux.
+
+43
+00:02:58.301 --> 00:03:00.970
+Jamais de zéro à deux : un est au milieu.
+
+44
+00:03:02.470 --> 00:03:06.102
+Récapitulons. Voici ce qu'il faut retenir.
+
+45
+00:03:07.002 --> 00:03:08.941
+On dérive, et on factorise.
+
+46
+00:03:09.841 --> 00:03:12.149
+On dit ce qui est toujours positif :
+
+47
+00:03:12.149 --> 00:03:13.816
+l'exponentielle, un carré.
+
+48
+00:03:14.716 --> 00:03:16.841
+On étudie le signe de ce qui reste.
+
+49
+00:03:17.741 --> 00:03:22.301
+On dresse le tableau, avec les valeurs exactes, et on contrôle les flèches.
+
+50
+00:03:23.201 --> 00:03:28.978
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !

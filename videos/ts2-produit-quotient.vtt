@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.697
+Bonjour ! Avant de dériver, il faut reconnaître la forme de la fonction.
+
+2
+00:00:06.597 --> 00:00:09.926
+L'astuce : imagine que tu calcules avec une calculatrice,
+
+3
+00:00:09.926 --> 00:00:12.729
+et demande-toi quelle est la dernière opération.
+
+4
+00:00:13.629 --> 00:00:18.354
+Premier exemple. x au carré plus x, fois e puissance x.
+
+5
+00:00:18.354 --> 00:00:26.170
+On calcule la parenthèse, puis l'exponentielle, et à la fin on multiplie. C'est un produit.
+
+6
+00:00:27.070 --> 00:00:35.673
+Deuxième exemple. Trois x plus un, sur, x au carré plus deux. À la fin on divise : c'est un quotient.
+
+7
+00:00:37.173 --> 00:00:41.024
+Pour un produit : u prime v, plus, u, v prime.
+
+8
+00:00:41.024 --> 00:00:45.210
+On dérive l'un, on garde l'autre, puis on échange.
+
+9
+00:00:46.110 --> 00:00:50.555
+Pour un quotient, c'est la même chose en haut, mais avec un moins.
+
+10
+00:00:50.555 --> 00:00:53.452
+Et en bas, on met le dénominateur au carré.
+
+11
+00:00:53.452 --> 00:00:55.877
+Il faut aussi que v ne s'annule pas.
+
+12
+00:00:56.777 --> 00:01:02.621
+L'erreur classique, c'est de croire que la dérivée d'un produit est le produit des dérivées.
+
+13
+00:01:02.621 --> 00:01:03.891
+Teste avec x fois x.
+
+14
+00:01:04.791 --> 00:01:08.908
+La fonction est x au carré, sa dérivée est deux x.
+
+15
+00:01:08.908 --> 00:01:12.779
+Mais un fois un, cela fait un. C'est donc faux.
+
+16
+00:01:14.279 --> 00:01:19.105
+Dérivons f. On écrit d'abord les quatre morceaux de côté.
+
+17
+00:01:19.105 --> 00:01:23.847
+u égale x au carré plus x, u prime égale deux x plus un.
+
+18
+00:01:23.847 --> 00:01:27.234
+v égale e puissance x, et v prime aussi.
+
+19
+00:01:28.134 --> 00:01:31.048
+On remplace, avec des parenthèses.
+
+20
+00:01:31.048 --> 00:01:37.904
+Deux x plus un, fois e puissance x, plus, x au carré plus x, fois e puissance x.
+
+21
+00:01:38.804 --> 00:01:43.404
+e puissance x est dans les deux morceaux : on le met en facteur.
+
+22
+00:01:43.404 --> 00:01:46.494
+Il reste x au carré, plus trois x, plus un.
+
+23
+00:01:47.394 --> 00:01:52.757
+Pourquoi factoriser ? Parce qu'ensuite, on aura besoin du signe de f prime.
+
+24
+00:01:52.757 --> 00:01:57.477
+Et le signe d'un produit se lit facilement, pas celui d'une somme.
+
+25
+00:01:58.977 --> 00:02:02.270
+Au tour de g. On vérifie d'abord le dénominateur :
+
+26
+00:02:02.270 --> 00:02:08.001
+x au carré plus deux est toujours supérieur ou égal à deux, donc il ne s'annule jamais.
+
+27
+00:02:17.101 --> 00:02:20.680
+u égale trois x plus un, u prime égale trois.
+
+28
+00:02:20.680 --> 00:02:24.736
+v égale x au carré plus deux, v prime égale deux x.
+
+29
+00:02:25.636 --> 00:02:27.609
+On remplace. En haut :
+
+30
+00:02:27.609 --> 00:02:34.694
+trois, fois x au carré plus deux, moins, trois x plus un, fois deux x. En bas :
+
+31
+00:02:34.694 --> 00:02:37.474
+x au carré plus deux, au carré.
+
+32
+00:02:38.374 --> 00:02:40.679
+On développe seulement le haut.
+
+33
+00:02:40.679 --> 00:02:43.728
+Le signe moins agit sur les deux termes :
+
+34
+00:02:43.728 --> 00:02:46.554
+moins six x au carré, et moins deux x.
+
+35
+00:02:46.554 --> 00:02:50.718
+Il reste moins trois x au carré, moins deux x, plus six.
+
+36
+00:02:51.618 --> 00:02:53.669
+Et on laisse le bas comme il est.
+
+37
+00:02:53.669 --> 00:02:58.954
+Un carré est toujours positif, c'est exactement ce dont on aura besoin pour le signe.
+
+38
+00:03:00.454 --> 00:03:04.086
+Récapitulons. Voici ce qu'il faut retenir.
+
+39
+00:03:04.986 --> 00:03:07.296
+La dernière opération donne la forme :
+
+40
+00:03:07.296 --> 00:03:08.937
+somme, produit ou quotient.
+
+41
+00:03:09.837 --> 00:03:13.378
+On écrit u, u prime, v, v prime de côté.
+
+42
+00:03:14.278 --> 00:03:18.522
+Produit : u prime v, plus, u, v prime. Quotient :
+
+43
+00:03:18.522 --> 00:03:21.467
+un moins en haut, un carré en bas.
+
+44
+00:03:22.367 --> 00:03:26.360
+On factorise le résultat, et on ne développe pas le dénominateur.
+
+45
+00:03:27.260 --> 00:03:33.036
+Maintenant, prends une feuille et refais l'exemple seul, sans regarder. À bientôt !
