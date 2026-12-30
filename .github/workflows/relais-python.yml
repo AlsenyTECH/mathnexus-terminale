@@ -25,7 +25,7 @@ concurrency:
   group: relais-python
 
 env:
-  MOTEUR: e305ad6e1ce410f3580ac0e59e9b04102e7dd3d0   # v0.7.0, sans étiquette pour l'instant
+  MOTEUR: 1ec84972e65227a31b3fe430c08aaa811aebc143   # v0.8.0 (format 5), sans étiquette pour l'instant
 
 jobs:
   construire:
