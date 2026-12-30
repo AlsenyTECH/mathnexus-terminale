@@ -26,7 +26,7 @@ points calculés, avec ou sans trace), `image` (une figure du cours). En KaTeX, 
 
 **`prof.py` : la façon de faire validée le 30/12/2026, à utiliser pour toute nouvelle vidéo.** Un seul problème, un schéma vivant qui reste
 à l'écran (`pente`, `zoom`, réglés par `regle`), une équation dont on surligne puis barre les termes (`surligne`, `barre`), et une voix lue
-par paragraphes entiers. Un geste se place dans la phrase, juste avant le mot où il doit tomber. Modèles : `tutos/dyn-rectilignes-1.py`, `-2.py`.
+par paragraphes entiers. Un geste se place dans la phrase, juste avant le mot où il doit tomber. Modèles : `tutos/dyn-mouvements-rectilignes.py` (une seule vidéo par sujet : une situation à fond, puis ses transformations).
 
-    python3 prof.py tutos/dyn-rectilignes-1.py --images /tmp/x      # une image par paragraphe
-    python3 prof.py tutos/dyn-rectilignes-1.py                      # la vidéo et ses sous-titres
+    python3 prof.py tutos/dyn-mouvements-rectilignes.py --images /tmp/x      # une image par paragraphe
+    python3 prof.py tutos/dyn-mouvements-rectilignes.py                      # la vidéo et ses sous-titres

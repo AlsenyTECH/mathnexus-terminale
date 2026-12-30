@@ -287,10 +287,11 @@ function dessinePente(g, s){
 function dessineZoom(g, s){
   g.innerHTML = ''; const th = s.ang*Math.PI/180, u = [Math.cos(th), Math.sin(th)], n = [Math.sin(th), -Math.cos(th)], G = [975, 300], W = 128, Hh = 82, P = 205, O = [G[0]-n[0]*Hh/2, G[1]-n[1]*Hh/2], N = '#1b2233';
   const e = (k, q) => [O[0]+u[0]*k-n[0]*q, O[1]+u[1]*k-n[1]*q];
-  svgEl('polygon', {points:[e(-265,0), e(265,0), e(265,26), e(-265,26)].map(q=>q.join(',')).join(' '), fill:'#e7e9ee'}, g); lg(g, ...e(-265,0), ...e(265,0), N, 4, 1);
+  svgEl('polygon', {points:[e(-265,0), e(265,0), e(265,26), e(-265,26)].map(q=>q.join(',')).join(' '), fill:'#e7e9ee', opacity:s.sol == null ? 1 : s.sol}, g); lg(g, ...e(-265,0), ...e(265,0), N, 4, s.sol == null ? 1 : s.sol);
   const c = svgEl('g', {transform:'translate('+O[0]+','+O[1]+') rotate('+s.ang+')'}, g); svgEl('rect', {x:-W/2, y:-Hh, width:W, height:Hh, rx:5, fill:'#eef2fd', stroke:COUL.bleu, 'stroke-width':3}, c);
   // axes
-  fl(g, G[0]-u[0]*110, G[1]-u[1]*110, G[0]+u[0]*245, G[1]+u[1]*245, COUL.gris, 3, s.ax||0); et(g, G[0]+u[0]*252+n[0]*24, G[1]+u[1]*252+n[1]*24, 'x', COUL.gris, s.ax||0, {taille:34});
+const xs = s.axs == null ? 1 : s.axs, xa = xs >= 0 ? 1 : -1, xo = (s.ax||0)*Math.min(1, Math.abs(xs)*2); // axs = -1 : axe Ox retourné
+  fl(g, G[0]-u[0]*110*xa, G[1]-u[1]*110*xa, G[0]+u[0]*245*xa, G[1]+u[1]*245*xa, COUL.gris, 3, xo); et(g, G[0]+u[0]*252*xa+n[0]*24, G[1]+u[1]*252*xa+n[1]*24, 'x', COUL.gris, xo, {taille:34});
   fl(g, G[0]-n[0]*110, G[1]-n[1]*110, G[0]+n[0]*205, G[1]+n[1]*205, COUL.gris, 3, s.ay||0); et(g, G[0]+n[0]*205+u[0]*26, G[1]+n[1]*205+u[1]*26+8, 'y', COUL.gris, s.ay||0, {taille:34});
   lg(g, G[0], G[1], G[0]-n[0]*235, G[1]-n[1]*235, COUL.gris, 3, s.prol||0, '9 7');
   const T = [G[0], G[1]+P], X = [G[0]+u[0]*P*Math.sin(th), G[1]+u[1]*P*Math.sin(th)], Y = [G[0]-n[0]*P*Math.cos(th), G[1]-n[1]*P*Math.cos(th)];
@@ -298,7 +299,14 @@ function dessineZoom(g, s){
   arc(g, G[0], G[1], 78, Math.PI/2, Math.PI/2+th, COUL.bleu, s.alpha||0, 'rgba(28,59,176,.18)'); if (s.ang > 6) et(g, G[0]-104*Math.sin(th/2), G[1]+104*Math.cos(th/2)+6, 'α', COUL.bleu, s.alpha||0, {taille:32});
   lg(g, ...T, ...X, COUL.rouge, 2.5, s.dX||0, '6 7'); lg(g, ...T, ...Y, COUL.rouge, 2.5, s.dY||0, '6 7');
   fl(g, ...G, G[0]+n[0]*P*Math.cos(th), G[1]+n[1]*P*Math.cos(th), COUL.vert, 6, s.R||0); et(g, G[0]+n[0]*P*.8-u[0]*44, G[1]+n[1]*P*.8-u[1]*44+8, 'R', COUL.vert, s.R||0, {vec:1, taille:34, ind:'N'});
-  fl(g, ...G, G[0]-u[0]*92, G[1]-u[1]*92, COUL.orange, 6, s.f||0); et(g, G[0]-u[0]*100+n[0]*26, G[1]-u[1]*100+n[1]*26, 'f', COUL.orange, s.f||0, {vec:1, taille:34});
+  const fs = s.fs == null ? 1 : s.fs; // sens du frottement : 1 à l'opposé de Ox, -1 dans le sens de Ox
+const df = -17*(1-fs), F0 = [G[0]+n[0]*df, G[1]+n[1]*df], ne = 26*fs; // retourné, f est dessiné au contact pour ne pas couvrir mg sin α
+  fl(g, ...F0, F0[0]-u[0]*92*fs, F0[1]-u[1]*92*fs, COUL.orange, 6, s.f||0); et(g, F0[0]-u[0]*100*fs+n[0]*ne, F0[1]-u[1]*100*fs+n[1]*ne+(fs<0?14:0), 'f', COUL.orange, s.f||0, {vec:1, taille:34});
+  if (s.v > .01){ const w = s.vs == null ? 1 : s.vs, b = [G[0]+n[0]*78-u[0]*36*w, G[1]+n[1]*78-u[1]*36*w]; fl(g, ...b, b[0]+u[0]*96*w, b[1]+u[1]*96*w, COUL.violet, 5, s.v); et(g, b[0]+u[0]*112*w+n[0]*10, b[1]+u[1]*112*w+n[1]*10+8, 'v', COUL.violet, s.v, {vec:1, taille:32}); }
+  if (s.F > .01){ const b = .62, L = 190, fx = L*Math.cos(b), fy = L*Math.sin(b), Q = [G[0]+u[0]*fx+n[0]*fy, G[1]+u[1]*fx+n[1]*fy], A1 = [G[0]+u[0]*fx, G[1]+u[1]*fx], A2 = [G[0]+n[0]*fy, G[1]+n[1]*fy];
+    lg(g, ...Q, ...A1, '#0b3d91', 2.5, s.Fd||0, '6 7'); lg(g, ...Q, ...A2, '#0b3d91', 2.5, s.Fd||0, '6 7'); fl(g, ...G, ...A1, '#4f7bd9', 6, s.Fd||0); fl(g, ...G, ...A2, '#4f7bd9', 6, s.Fd||0);
+    et(g, A1[0]+20, A1[1]+36, 'F cos θ', '#4f7bd9', s.Fd||0, {taille:28}); et(g, A2[0]-62, A2[1]+6, 'F sin θ', '#4f7bd9', s.Fd||0, {taille:28});
+    fl(g, ...G, ...Q, '#0b3d91', 6, s.F); et(g, Q[0]+26, Q[1]+4, 'F', '#0b3d91', s.F, {vec:1, taille:36}); arc(g, ...G, 62, -b, 0, '#0b3d91', s.F); et(g, G[0]+80, G[1]-15, 'θ', '#0b3d91', s.F, {taille:26}); }
   fl(g, ...G, ...T, COUL.rouge, 6, s.P||0); et(g, T[0]+28, T[1]+6, 'P', COUL.rouge, s.P||0, {vec:1, taille:36});
   fl(g, ...G, ...X, '#d9534f', 6, s.cX||0); fl(g, ...G, ...Y, '#d9534f', 6, s.cY||0);
   if (s.nX > .01) et(g, X[0]+38, X[1]-30, 'mg sin α', '#d9534f', s.nX, {taille:28}); if (s.nY > .01) et(g, Y[0]-66, Y[1]+22, 'mg cos α', '#d9534f', s.nY, {taille:28});
