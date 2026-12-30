@@ -49,7 +49,14 @@ ok("circ exo 2", (sqrt(2*g*.45), 3), (.2 + .02*9/.45, .6), (degrees(asin(.5)), 3
 ok("circ exo 3", (2*g*.8, 16), (1 + .1*16/1.6, 2), (1 + .1*16/.8, 3), (16/20, .8))
 ok("circ exo 4", (2*5*2/.5, 40), (sqrt(40), 6.3), (sqrt(20), 4.5), (.5*40 + .5*g*(0 - 2), 10), (.5*20, 10), (20/20, 1), (.5*.5*20/2, 2.5))
 
+ok("circ vidéo", (2*10*.9*.5, 9), (1 + .1*9/.9, 2), (.1*g*(3 - 2*.5), 2), (16/20, .8), (2 + .2*16/.8, 6))
+# le TCI sur la tangente, vérifié par dérivation de v² : v dv/ds = g sin θ (pendule), g cos θ (quart, angle depuis l'horizontale)
+_d = 1e-5
+_v2 = lambda a: 2*g*.9*(cos(a) - .5)
+ok("circ tangente", (-(_v2(.6 + _d) - _v2(.6 - _d))/(2*_d)/(2*.9), g*sin(.6)), ((sin(.6 + _d) - sin(.6 - _d))/(2*_d)*g, g*cos(.6)))
+
 # --- circulaires 2
+ok("dôme vidéo", (2*g*.9*(1 - 2/3), 6), (g*2/3 - 6/.9, 0), (2*g*(2.5*.4 - .8), g*.4))
 ok("bosse", (degrees(acos(2/3)), 48.2), (sqrt(2*g*.9/3), 2.4), (sqrt(400), 20))
 ok("looping", (2*g*(1.2 - .8), 8), (sqrt(8), 2.8), (.1*(8/.4 - g), 1), (2.5*.4, 1))
 ok("conique", (.2*.5*25, 2.5), (g/(.5*25), .8), (degrees(acos(.8)), 37), (.5*.6*5, 1.5), (sqrt(20), 4.5))

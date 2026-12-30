@@ -91,7 +91,7 @@ function rendre(t){
     appliquer(a, p, O, scene, svg);
     if (a.type === 'pause' && t < a.debut + a.duree) pauseOn = {a, p};
   }
-  for (const k in O) if (O[k].st && O[k].el.isConnected) (O[k].forme === 'zoom' ? dessineZoom : dessinePente)(O[k].el, O[k].st);
+  for (const k in O) if (O[k].st && O[k].el.isConnected) ({zoom: dessineZoom, cercle: dessineCercle}[O[k].forme] || dessinePente)(O[k].el, O[k].st);
   const pz = document.getElementById('pause');
   if (pauseOn){ pz.style.display = 'block'; pz.querySelector('.t').textContent = pauseOn.a.titre || 'À toi !';
     pz.querySelector('.m').innerHTML = riche(pauseOn.a.texte); pz.querySelector('.barre i').style.width = (100*(1-pauseOn.p))+'%'; }
@@ -229,7 +229,7 @@ function appliquer(a, p, O, scene, svg){
       if (a.trace) svgEl('polyline', {points: a.pts.slice(0, i+1).concat([q]).map(z => z[0].toFixed(1) + ',' + z[1].toFixed(1)).join(' '), fill:'none', stroke: COUL[a.trace] || a.trace, 'stroke-width': 3, 'stroke-dasharray': a.tirets ? '3 9' : 'none', 'stroke-linecap':'round'}, o.tr);
       break; }
     // ── Le schéma vivant : une pente (ou un gros plan sur la caisse) dont on règle les grandeurs et ce qu'on montre ──
-    case 'pente': case 'zoom': { const g = svgEl('g', {opacity: lisse(p)}, svg); O[a.id] = {type:'svg', el:g, forme:a.type, st:Object.assign({}, a.st)}; break; }
+    case 'pente': case 'zoom': case 'cercle': { const g = svgEl('g', {opacity: lisse(p)}, svg); O[a.id] = {type:'svg', el:g, forme:a.type, st:Object.assign({}, a.st)}; break; }
     case 'regle': { if (!o) break; const q = a.lineaire ? p : lisse(p); for (const k in a.vers) o.st[k] = (o.st[k] || 0) + (a.vers[k] - (o.st[k] || 0)) * q; break; }
     // un morceau de formule (\\htmlClass{nom}{…}) qu'on surligne, ou qu'on barre avec sa valeur au-dessus
     case 'surligne': { if (!o) break; o.el.querySelectorAll('.' + a.cible).forEach(e => { e.style.background = 'rgba(255,205,60,' + .55 * lisse(p) * (a.off ? 0 : 1) + ')'; e.style.borderRadius = '6px'; e.style.boxShadow = a.off ? '' : '0 0 0 5px rgba(255,205,60,' + .55 * lisse(p) + ')'; }); break; }
@@ -311,6 +311,48 @@ const df = -17*(1-fs), F0 = [G[0]+n[0]*df, G[1]+n[1]*df], ne = 26*fs; // retourn
   fl(g, ...G, ...X, '#d9534f', 6, s.cX||0); fl(g, ...G, ...Y, '#d9534f', 6, s.cY||0);
   if (s.nX > .01) et(g, X[0]+38, X[1]-30, 'mg sin α', '#d9534f', s.nX, {taille:28}); if (s.nY > .01) et(g, Y[0]-66, Y[1]+22, 'mg cos α', '#d9534f', s.nY, {taille:28});
   svgEl('circle', {cx:G[0], cy:G[1], r:5.5, fill:N}, g);
+}
+
+// Le cercle : st.th = angle (degrés) compté depuis la verticale du bas, positif à gauche. L'objet avance vers th décroissant (sens = -1 : l'inverse).
+function dessineCercle(g, s){
+  g.innerHTML = ''; const D = Math.PI/180, O = [s.ox||950, s.oy||110], R = s.R||300, r = 16, N = '#1b2233', G = COUL.gris, V = COUL.vert, C = '#d9534f', pl = (a, q) => [O[0]-(q||R)*Math.sin(a*D), O[1]+(q||R)*Math.cos(a*D)];
+  const th = s.th||0, M = pl(th), sn = s.sens == null ? 1 : s.sens, u = [Math.cos(th*D)*sn, Math.sin(th*D)*sn], n = [Math.sin(th*D), -Math.cos(th*D)], B = pl(0), pt = (k, q) => [M[0]+u[0]*k+n[0]*q, M[1]+u[1]*k+n[1]*q];
+  const ar = (q, a1, a2, c, w, op, ti) => { if (op <= .01) return; const P1 = []; for (let k = 0; k <= 60; k++) P1.push(pl(a1+(a2-a1)*k/60, q).map(z=>z.toFixed(1)).join(',')); svgEl('polyline', {points:P1.join(' '), fill:'none', stroke:c, 'stroke-width':w, opacity:op, 'stroke-dasharray':ti||'none'}, g); };
+  // supports : piste creuse, dôme, rampe d'élan
+  const pi = s.pi||0, p1 = s.p1 == null ? 90 : s.p1, p2 = s.p2 == null ? 0 : s.p2; ar(R+r+9, p1, p2, '#dfe1e7', 18, pi); ar(R+r, p1, p2, N, 4, pi);
+  if (s.bo > .01){ svgEl('path', {d:'M'+(O[0]-R+r)+','+O[1]+' A'+(R-r)+','+(R-r)+' 0 0 1 '+(O[0]+R-r)+','+O[1]+'Z', fill:'#e7e9ee', stroke:N, 'stroke-width':4, opacity:s.bo}, g); lg(g, O[0]-R-30, O[1], O[0]+R+30, O[1], N, 4, s.bo); }
+  if (s.ra > .01){ const y0 = O[1]+R+r, yA = y0-(s.H||2.5*R), x0 = O[0]-R-(s.dx||170); svgEl('path', {d:'M'+(x0-60)+','+yA+' L'+x0+','+yA+' C'+(x0+70)+','+yA+' '+(x0+90)+','+y0+' '+(O[0]-R*.7)+','+y0+' L'+(O[0]+R+60)+','+y0, fill:'none', stroke:N, 'stroke-width':4, opacity:s.ra}, g); }
+  // repères
+  lg(g, O[0], O[1], O[0], O[1]+R+(s.vl == null ? 36 : s.vl), G, 2.5, s.vert||0, '9 7'); lg(g, O[0], O[1], O[0]-R-20, O[1], G, 2.5, s.hor||0, '9 7');
+  if (s.traj > .01) ar(R, s.t1 == null ? 70 : s.t1, s.t2 == null ? -70 : s.t2, G, 2.5, s.traj, '5 8');
+  const aA = s.aA == null ? 60 : s.aA, A = pl(aA);
+  if (s.tri > .01) svgEl('polygon', {points:[O, A, [O[0], A[1]]].map(q=>q.join(',')).join(' '), fill:'rgba(255,205,60,.38)', stroke:'#b8860b', 'stroke-width':2.5, opacity:s.tri}, g);
+  if (s.A > .01){ if (s.fil > .01) lg(g, ...O, ...A, G, 2.5, s.A*.7); svgEl('circle', {cx:A[0], cy:A[1], r, fill:'#fff', stroke:COUL.bleu, 'stroke-width':2.5, 'stroke-dasharray':'5 4', opacity:s.A}, g); et(g, A[0]-34+(s.Ax||0), A[1]+8+(s.Ay||0), 'A', N, s.A); }
+  if (s.B > .01) et(g, B[0]-26, B[1]+48, 'B', N, s.B);
+  const ag = (a1, a2, q, txt, op, dq) => { if (op <= .01 || Math.abs(a2-a1) < 3) return; ar(q, a1, a2, COUL.bleu, 3, op); const m = pl((a1+a2)/2, q+(dq||24)); et(g, m[0], m[1]+9, txt[0], COUL.bleu, op, {taille:30, ind:txt[1]}); };
+  ag(0, aA, s.qA||64, s.lettre > .5 ? ['θ', '0'] : ['60°'], s.angA||0, 30); ag(s.haut > .5 ? (th < 0 ? -180 : 180) : 0, th, s.qM||112, ['θ'], s.ang||0); ag(90, th, 58, ['θ'], s.angH||0, 26);
+  lg(g, ...A, O[0], A[1], V, 2.5, s.hA||0, '7 6'); lg(g, ...M, O[0], M[1], V, 2.5, s.hM||0, '7 6');
+  if (s.h > .01){ const x = O[0]+(s.hx == null ? 34 : s.hx), y1 = s.hO > .5 ? O[1] : (s.hS > .5 ? O[1]-R : (s.hB > .5 ? B[1] : A[1])), y2 = M[1]; if (Math.abs(y2-y1) > 8){ fl(g, x, (y1+y2)/2, x, y2, V, 4, s.h); fl(g, x, (y1+y2)/2, x, y1, V, 4, s.h); et(g, x+((s.hx||0) < 0 ? -24 : 24), (y1+y2)/2+10, 'h', V, s.h, {taille:34}); } }
+  if (s.La > .01) et(g, O[0]-(-70), (O[1]+A[1])/2+8, 'L cos θ', V, s.La, {taille:28, }); if (s.La > .01) { const i = O[0]+118; et(g, i, (O[1]+A[1])/2+15, '0', V, s.La, {taille:18}); }
+  if (s.Lh > .01){ const m = pl(aA, R*.5); et(g, m[0]-20, m[1]-12, s.nR > .5 ? 'R' : 'L', N, s.Lh); }
+  // le fil et l'objet
+  if (s.ray > .01) lg(g, ...O, ...M, G, 2.5, s.ray); if (s.fil > .01){ lg(g, ...O, ...M, N, 3, s.fil); }
+  if (s.fil > .01 || s.pO > .01){ svgEl('circle', {cx:O[0], cy:O[1], r:6, fill:N, opacity:Math.max(s.fil||0, s.pO||0)}, g); et(g, O[0]+26, O[1]-10, 'O', N, Math.max(s.fil||0, s.pO||0)); }
+  svgEl('circle', {cx:M[0], cy:M[1], r, fill:'#dfe6fb', stroke:COUL.bleu, 'stroke-width':3, opacity:s.obj == null ? 1 : s.obj}, g);
+  if (s.mM > .01) et(g, M[0]+(s.mx == null ? 30 : s.mx), M[1]+(s.my == null ? 34 : s.my), 'M', N, s.mM);
+  // axes de Frenet
+  fl(g, ...M, ...pt(170, 0), G, 3, s.ax||0); { const q = pt(182, 20); et(g, q[0], q[1]+10, 'τ', G, s.ax||0, {vec:1, taille:34}); } fl(g, ...M, ...pt(0, 205), G, 3, s.ay||0); { const q = pt(-26, 200); et(g, q[0], q[1]+10, 'n', G, s.ay||0, {vec:1, taille:34}); }
+  // forces
+  const L = s.lP||140, ct = u[1]*L, cn = n[1]*L, X = pt(ct, 0), Y = pt(0, cn), T = [M[0], M[1]+L];
+  lg(g, ...M, ...pt(0, -175), G, 2.5, s.prol||0, '9 7'); lg(g, ...T, ...X, COUL.rouge, 2.5, s.dT||0, '6 7'); lg(g, ...T, ...Y, COUL.rouge, 2.5, s.dT||0, '6 7');
+  if (s.ap > .01){ const a0 = Math.PI/2, a1 = Math.atan2(-n[1], -n[0]); arc(g, ...M, 60, a0, a1, COUL.bleu, s.ap); const m = (a0+a1)/2; et(g, M[0]+84*Math.cos(m), M[1]+84*Math.sin(m)+8, 'θ', COUL.bleu, s.ap, {taille:28}); }
+  fl(g, ...M, ...T, COUL.rouge, 6, s.P||0); et(g, T[0]+(s.Px == null ? 28 : s.Px), T[1]+6, 'P', COUL.rouge, s.P||0, {vec:1, taille:36});
+  const rs = s.rs == null ? 1 : s.rs, K = pt(0, (s.lT||150)*rs); fl(g, ...M, ...K, V, 6, s.T||0); { const q = pt(s.Tx == null ? 30 : s.Tx, (s.lT||150)*rs*.86); et(g, q[0], q[1]+8, s.nR > .5 ? 'R' : 'T', V, s.T||0, {vec:1, taille:36, ind:s.nR > .5 ? 'N' : ''}); }
+  if (s.f > .01){ const q = pt(-85, 0), z = pt(-96, 26); fl(g, ...M, ...q, COUL.orange, 6, s.f); et(g, z[0], z[1]+6, 'f', COUL.orange, s.f, {vec:1, taille:34}); }
+  fl(g, ...M, ...X, C, 6, s.cT||0); fl(g, ...M, ...Y, C, 6, s.cN||0);
+  { const a = s.inv > .5 ? 'mg cos θ' : 'mg sin θ', b = s.inv > .5 ? 'mg sin θ' : 'mg cos θ', q = [X[0]+(s.nTx == null ? 62 : s.nTx), X[1]+(s.nTy == null ? -12 : s.nTy)], z = [Y[0]+(s.nNx == null ? -66 : s.nNx), Y[1]+(s.nNy == null ? 24 : s.nNy)]; et(g, ...q, a, C, s.nT||0, {taille:28}); et(g, ...z, b, C, s.nN||0, {taille:28}); }
+  if (s.v > .01){ const b = pt(20, s.vq||0), k = (s.lv||110), e = pt(20+k, s.vq||0), q = pt(k+34, (s.vq||0)+18); fl(g, ...b, ...e, COUL.violet, 5, s.v); et(g, q[0], q[1]+8, 'v', COUL.violet, s.v, {vec:1, taille:34}); }
+  if (s.an > .01){ fl(g, ...M, ...pt(0, 110), '#8a4b00', 6, s.an); const q = pt(-34, 92); et(g, q[0], q[1]+8, 'a', '#8a4b00', s.an, {vec:1, taille:34, ind:'n'}); }
 }
 
 function poseMobile(M, x, y, ang){ M.c.setAttribute('transform', 'translate(' + x + ',' + y + ') rotate(' + ang + ')'); if (M.fil){ M.fil.setAttribute('x2', x); M.fil.setAttribute('y2', y); } }

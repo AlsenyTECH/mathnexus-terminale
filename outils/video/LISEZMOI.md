@@ -30,3 +30,6 @@ par paragraphes entiers. Un geste se place dans la phrase, juste avant le mot o�
 
     python3 prof.py tutos/dyn-mouvements-rectilignes.py --images /tmp/x      # une image par paragraphe
     python3 prof.py tutos/dyn-mouvements-rectilignes.py                      # la vidéo et ses sous-titres
+
+Schéma vivant du cercle : `cercle(id, th=…, …)` (`dessineCercle` dans `tableau.html`). `th` est l'angle depuis la verticale du bas, positif à gauche ;
+fil (`fil`), piste creuse (`pi`, `p1`, `p2`), dôme (`bo`, avec `sens=-1`, `rs=-1`, `haut=1`), rampe d'élan (`ra`). Modèles : `tutos/dyn-cercle-creux.py`, `-bosse.py`.
