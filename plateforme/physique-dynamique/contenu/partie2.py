@@ -360,11 +360,10 @@ CORPS["rectilignes"] = etape(
     # 1. Comprendre : une seule situation, la rampe
     r"""<h4>Une caisse sur une rampe</h4>
 <p>On pose une caisse en haut d'une rampe et on la lâche. <strong>À quelle vitesse arrive-t-elle en bas ? En combien de temps ?</strong></p>
-<p>Presque tous les problèmes de mécanique commencent ainsi. Regarde les deux vidéos : elles expliquent d'où vient chaque terme. Le texte en dessous en garde
-l'essentiel, pour t'y retrouver ensuite.</p>
+<p>Presque tous les problèmes de mécanique commencent ainsi. La vidéo explique d'où vient chaque terme, puis elle transforme la rampe pour obtenir
+tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, corde, chute libre. Le texte en dessous en garde l'essentiel, pour t'y retrouver ensuite.</p>
 """
-    + video("dyn-rectilignes-1.mp4", "La vitesse en bas : le théorème de l'énergie cinétique, terme par terme", "8 min 24")
-    + video("dyn-rectilignes-2.mp4", "La durée : projeter les forces, trouver l'accélération", "5 min 41")
+    + video("dyn-mouvements-rectilignes.mp4", "Les mouvements rectilignes : la rampe, puis tous les autres cas", "7 min 44")
     + r"""<h4>L'essentiel à l'écrit</h4>"""
     + figure("rect-descente", alt="Un solide descend un plan incliné : poids vertical, réaction perpendiculaire au plan, "
                    "frottement vers le haut de la pente.")
@@ -393,8 +392,8 @@ l'essentiel, pour t'y retrouver ensuite.</p>
     + variante("On lance la caisse vers le haut", figure("rect-montee", alt="Un solide lancé vers le haut du plan : le frottement est dirigé vers le bas de la pente, comme "
                    "la composante du poids.",
                    legende=r"En montée, \(\vec f\) et le poids freinent tous les deux."),
-               r"Une seule force change de sens : le frottement. Il est toujours contre le mouvement, donc maintenant vers le bas de la pente. C'était la question à la fin de la "
-               r"vidéo.",
+               r"Une seule force change de sens : le frottement. Il est toujours contre le mouvement, donc maintenant vers le bas de la pente. L'axe se retourne aussi : "
+               r"il suit toujours le mouvement.",
                r"En montée, axe vers le haut : \(a_1=-\left(g\sin\alpha+\dfrac fm\right)\). En descente, axe vers le bas : \(a_2=g\sin\alpha-\dfrac fm\).",
                r"Garder la même accélération à l'aller et au retour. Et avant de dire qu'il redescend, vérifie que \(mg\sin\alpha\gt f\).",
                p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(f=2\ \mathrm N\), lancé de \(O\) à \(6\ms\).",
@@ -419,7 +418,7 @@ l'essentiel, pour t'y retrouver ensuite.</p>
               r"<strong>La durée</strong> : \(0=at+v_0\), donc \(t=\dfrac{20}{5}\), <u>\(t=4\ \mathrm s\)</u>."))
     + variante("On tire la caisse avec une corde", figure("rect-traction", alt="Une caisse tirée vers la droite par une force F inclinée d'un angle alpha vers le haut, avec "
                  "le poids, la réaction normale et le frottement vers la gauche.",
-                 legende=r"La corde tire en avant, et un peu vers le haut."),
+                 legende=r"La corde tire en avant, et un peu vers le haut. Dans la vidéo, cet angle s'appelle \(\theta\)."),
                r"Une force de plus, \(\vec F\), inclinée. On la coupe en deux, comme le poids sur la rampe : \(F\cos\alpha\) vers l'avant, \(F\sin\alpha\) vers le haut.",
                r"\(a=\dfrac{F\cos\alpha-f}{m}\) et \(R_N=mg-F\sin\alpha\).",
                r"Écrire \(R_N=mg\). La corde soulève un peu la caisse : le sol a moins à porter.",

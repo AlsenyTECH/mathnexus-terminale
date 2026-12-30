@@ -1,0 +1,610 @@
+WEBVTT
+
+1
+00:00:01.007 --> 00:00:01.731
+Bonjour !
+
+2
+00:00:02.718 --> 00:00:06.014
+Un mouvement rectiligne, c'est un mouvement en ligne droite.
+
+3
+00:00:07.008 --> 00:00:10.289
+Sur une pente, sur un sol plat, ou en chute libre.
+
+4
+00:00:11.269 --> 00:00:16.340
+On va en comprendre un seul à fond, celui-ci, et tu verras que tous les autres en sortent.
+
+5
+00:00:17.377 --> 00:00:22.505
+Une caisse de deux kilos part sans vitesse du haut d'une rampe de six mètres, inclinée de trente degrés.
+
+6
+00:00:23.492 --> 00:00:26.659
+La rampe frotte, avec une force de quatre newtons.
+
+7
+00:00:27.640 --> 00:00:28.435
+Deux questions :
+
+8
+00:00:28.733 --> 00:00:32.071
+avec quelle vitesse arrive-t-elle en bas, et au bout de combien de temps ?
+
+9
+00:00:33.108 --> 00:00:34.898
+D'abord, les forces.
+
+10
+00:00:35.885 --> 00:00:37.334
+Qu'est-ce qui attire la caisse ?
+
+11
+00:00:38.314 --> 00:00:38.967
+La Terre :
+
+12
+00:00:39.251 --> 00:00:41.439
+c'est le poids, toujours vertical.
+
+13
+00:00:42.419 --> 00:00:43.555
+Qu'est-ce qui la touche ?
+
+14
+00:00:44.535 --> 00:00:45.260
+La rampe.
+
+15
+00:00:46.240 --> 00:00:48.484
+Elle la soutient, perpendiculairement :
+
+16
+00:00:48.797 --> 00:00:50.132
+c'est la réaction normale.
+
+17
+00:00:51.112 --> 00:00:53.570
+Et elle frotte, toujours contre le mouvement.
+
+18
+00:00:54.756 --> 00:00:56.944
+Première question, la vitesse.
+
+19
+00:00:57.931 --> 00:01:00.871
+On connaît une distance, et on ne parle pas de temps.
+
+20
+00:01:01.851 --> 00:01:04.493
+On prend donc le théorème de l'énergie cinétique :
+
+21
+00:01:04.792 --> 00:01:09.280
+ce que la caisse gagne en énergie de mouvement, c'est le total des travaux des forces.
+
+22
+00:01:10.260 --> 00:01:11.581
+Prenons chaque morceau.
+
+23
+00:01:12.618 --> 00:01:14.422
+Au départ, elle est immobile :
+
+24
+00:01:14.692 --> 00:01:15.175
+zéro.
+
+25
+00:01:16.176 --> 00:01:18.676
+La réaction est perpendiculaire au déplacement :
+
+26
+00:01:18.946 --> 00:01:20.864
+elle n'aide pas, et elle ne freine pas.
+
+27
+00:01:21.858 --> 00:01:23.079
+Son travail est nul.
+
+28
+00:01:24.060 --> 00:01:27.639
+Le frottement, lui, est juste à l'opposé du déplacement.
+
+29
+00:01:28.619 --> 00:01:29.926
+Il prend de l'énergie :
+
+30
+00:01:30.196 --> 00:01:31.730
+moins f, fois A B.
+
+31
+00:01:32.767 --> 00:01:35.125
+Reste le poids, qui est de travers.
+
+32
+00:01:36.112 --> 00:01:38.839
+Son travail ne dépend que du départ et de l'arrivée.
+
+33
+00:01:39.819 --> 00:01:43.328
+Alors, au lieu de la rampe, je vais d'abord à l'horizontale :
+
+34
+00:01:43.640 --> 00:01:46.282
+le poids est perpendiculaire, ça ne compte pas.
+
+35
+00:01:47.262 --> 00:01:49.890
+Puis tout droit vers le bas, d'une hauteur h.
+
+36
+00:01:50.884 --> 00:01:52.703
+Là, le poids travaille à plein :
+
+37
+00:01:53.015 --> 00:01:54.549
+m g, fois h.
+
+38
+00:01:55.586 --> 00:01:57.404
+Et h, on ne nous l'a pas donnée.
+
+39
+00:01:58.391 --> 00:02:00.309
+Mais il y a un triangle rectangle.
+
+40
+00:02:01.289 --> 00:02:04.897
+h est en face de l'angle alpha, et A B est l'hypoténuse.
+
+41
+00:02:05.877 --> 00:02:08.633
+Opposé sur hypoténuse, c'est le sinus.
+
+42
+00:02:09.613 --> 00:02:12.766
+Donc h, c'est A B, fois sinus alpha.
+
+43
+00:02:13.803 --> 00:02:14.641
+On rassemble.
+
+44
+00:02:15.628 --> 00:02:20.486
+Ce que la caisse a gagné, c'est ce que le poids a donné, moins ce que le frottement a pris.
+
+45
+00:02:21.466 --> 00:02:25.741
+Je multiplie par deux, je divise par m, et je mets deux A B devant.
+
+46
+00:02:26.778 --> 00:02:28.724
+Maintenant seulement, les nombres.
+
+47
+00:02:29.711 --> 00:02:31.544
+Deux fois six, douze.
+
+48
+00:02:32.538 --> 00:02:36.260
+Dix fois un demi, cinq, moins quatre sur deux, deux :
+
+49
+00:02:36.487 --> 00:02:37.396
+il reste trois.
+
+50
+00:02:38.376 --> 00:02:40.620
+Douze fois trois, trente-six.
+
+51
+00:02:41.600 --> 00:02:44.171
+La vitesse en bas est de six mètres par seconde.
+
+52
+00:02:45.358 --> 00:02:47.219
+Deuxième question, le temps.
+
+53
+00:02:48.206 --> 00:02:50.053
+Les forces, on les a déjà.
+
+54
+00:02:51.033 --> 00:02:53.206
+Ce qui manque, c'est l'accélération :
+
+55
+00:02:53.533 --> 00:02:55.479
+ce que la vitesse gagne chaque seconde.
+
+56
+00:02:56.459 --> 00:02:59.243
+Et ça, c'est le théorème du centre d'inertie.
+
+57
+00:03:00.223 --> 00:03:02.709
+La somme des forces égale m, fois a.
+
+58
+00:03:03.746 --> 00:03:06.175
+Ce sont des flèches, dans trois directions.
+
+59
+00:03:07.176 --> 00:03:14.519
+Alors on regarde ce que chacune vaut le long de la rampe, sur O x, dans le sens du mouvement, et perpendiculairement, sur O y.
+
+60
+00:03:15.500 --> 00:03:17.162
+La réaction est toute sur O y.
+
+61
+00:03:18.142 --> 00:03:21.196
+Le frottement est tout sur O x, à contresens.
+
+62
+00:03:22.190 --> 00:03:23.667
+Seul le poids est sur les deux :
+
+63
+00:03:23.994 --> 00:03:25.287
+il faut le couper en deux.
+
+64
+00:03:26.323 --> 00:03:27.815
+Où est alpha, ici ?
+
+65
+00:03:28.816 --> 00:03:29.853
+Je couche la rampe :
+
+66
+00:03:30.137 --> 00:03:32.026
+le poids et l'axe O y sont alignés.
+
+67
+00:03:33.006 --> 00:03:34.569
+Je la relève de trente degrés :
+
+68
+00:03:34.910 --> 00:03:38.035
+l'axe tourne avec elle, le poids reste vertical.
+
+69
+00:03:39.015 --> 00:03:41.245
+L'écart entre les deux, c'est alpha.
+
+70
+00:03:42.225 --> 00:03:45.080
+Le côté qui touche l'angle, c'est le cosinus.
+
+71
+00:03:46.060 --> 00:03:49.654
+Le côté en face, le long de la rampe, c'est le sinus.
+
+72
+00:03:50.691 --> 00:03:52.424
+Sur O x, on lit donc :
+
+73
+00:03:52.679 --> 00:03:55.691
+m g sinus alpha, moins f, égale m a.
+
+74
+00:03:56.678 --> 00:04:00.470
+Et sur O y, la caisse ne décolle pas, donc rien ne reste :
+
+75
+00:04:00.783 --> 00:04:02.786
+R N égale m g cosinus alpha.
+
+76
+00:04:03.766 --> 00:04:05.456
+Je divise la première par m :
+
+77
+00:04:05.740 --> 00:04:08.425
+a égale g sinus alpha, moins f sur m.
+
+78
+00:04:08.553 --> 00:04:10.456
+C'est la parenthèse de tout à l'heure !
+
+79
+00:04:11.436 --> 00:04:13.098
+Cinq moins deux, trois.
+
+80
+00:04:14.135 --> 00:04:17.061
+Chaque seconde, elle gagne trois mètres par seconde.
+
+81
+00:04:18.048 --> 00:04:20.463
+Partie de zéro, elle arrive à six.
+
+82
+00:04:21.443 --> 00:04:23.289
+Il lui a donc fallu deux secondes.
+
+83
+00:04:24.576 --> 00:04:25.883
+Garde bien cette formule :
+
+84
+00:04:26.167 --> 00:04:27.247
+elle va tout nous donner.
+
+85
+00:04:28.234 --> 00:04:29.583
+Première transformation :
+
+86
+00:04:29.924 --> 00:04:31.401
+je lance la caisse vers le haut.
+
+87
+00:04:32.381 --> 00:04:33.674
+Le poids ne change pas.
+
+88
+00:04:34.654 --> 00:04:35.577
+Mais le frottement ?
+
+89
+00:04:36.558 --> 00:04:41.273
+Il est toujours contre le mouvement, donc il se retourne, vers le bas de la pente.
+
+90
+00:04:42.254 --> 00:04:43.120
+Et mon axe ?
+
+91
+00:04:44.100 --> 00:04:45.691
+Toujours dans le sens du mouvement :
+
+92
+00:04:46.018 --> 00:04:47.225
+je le tourne vers le haut.
+
+93
+00:04:48.205 --> 00:04:52.310
+Du coup, le poids et le frottement sont tous les deux à contresens de l'axe :
+
+94
+00:04:52.594 --> 00:04:53.390
+deux signes moins.
+
+95
+00:04:54.370 --> 00:04:55.705
+Les deux freinent ensemble.
+
+96
+00:04:56.742 --> 00:04:58.688
+Elle ralentit, elle s'arrête.
+
+97
+00:04:59.675 --> 00:05:00.300
+Et après ?
+
+98
+00:05:01.280 --> 00:05:09.604
+Si m g sinus alpha est plus grand que le frottement, elle redescend, l'axe et le frottement se retournent encore, et on retrouve la première formule.
+
+99
+00:05:10.584 --> 00:05:13.070
+Donc deux trajets, deux accélérations :
+
+100
+00:05:13.354 --> 00:05:14.874
+c'est là que beaucoup se trompent.
+
+101
+00:05:16.061 --> 00:05:17.524
+Deuxième transformation :
+
+102
+00:05:17.879 --> 00:05:18.973
+je couche la rampe.
+
+103
+00:05:19.959 --> 00:05:23.454
+Sol plat, alpha vaut zéro, sinus alpha aussi.
+
+104
+00:05:24.434 --> 00:05:26.181
+Le poids ne tire plus vers l'avant.
+
+105
+00:05:27.161 --> 00:05:28.638
+Il reste moins f sur m :
+
+106
+00:05:28.937 --> 00:05:29.888
+la caisse freine.
+
+107
+00:05:30.925 --> 00:05:32.474
+Reprenons notre caisse.
+
+108
+00:05:33.460 --> 00:05:38.801
+Elle arrive en bas à six mètres par seconde, et elle continue sur du plat, avec le même frottement.
+
+109
+00:05:39.782 --> 00:05:40.705
+Quatre sur deux :
+
+110
+00:05:41.017 --> 00:05:43.943
+elle perd deux mètres par seconde, chaque seconde.
+
+111
+00:05:44.924 --> 00:05:46.813
+Donc elle s'arrête en trois secondes.
+
+112
+00:05:47.793 --> 00:05:48.787
+Et la distance ?
+
+113
+00:05:49.767 --> 00:05:52.594
+Pas de temps dans la question, énergie cinétique :
+
+114
+00:05:52.864 --> 00:05:55.151
+tout ce qu'elle avait, le frottement l'a pris.
+
+115
+00:05:56.131 --> 00:05:57.424
+On trouve neuf mètres.
+
+116
+00:05:58.610 --> 00:06:00.656
+Et si on tire la caisse avec une corde ?
+
+117
+00:06:01.643 --> 00:06:03.120
+La corde est de travers.
+
+118
+00:06:04.100 --> 00:06:05.137
+On sait quoi faire :
+
+119
+00:06:05.435 --> 00:06:06.359
+on la coupe en deux.
+
+120
+00:06:07.339 --> 00:06:10.023
+Un morceau vers l'avant, avec le cosinus.
+
+121
+00:06:11.004 --> 00:06:13.631
+Un morceau vers le haut, avec le sinus.
+
+122
+00:06:14.611 --> 00:06:15.350
+Vers l'avant :
+
+123
+00:06:15.563 --> 00:06:18.290
+F cosinus thêta, moins f, sur m.
+
+124
+00:06:18.390 --> 00:06:21.103
+Et vers le haut, la corde soulève un peu la caisse :
+
+125
+00:06:21.373 --> 00:06:22.779
+le sol a moins à porter.
+
+126
+00:06:23.759 --> 00:06:26.245
+Donc la réaction n'est plus égale à m g.
+
+127
+00:06:27.432 --> 00:06:28.952
+Dernière transformation.
+
+128
+00:06:29.953 --> 00:06:34.101
+Je redresse la rampe, de plus en plus, jusqu'à la verticale.
+
+129
+00:06:35.081 --> 00:06:36.132
+Le sinus vaut un.
+
+130
+00:06:37.126 --> 00:06:38.745
+Et la caisse ne touche plus rien :
+
+131
+00:06:39.001 --> 00:06:41.118
+plus de réaction, plus de frottement.
+
+132
+00:06:42.098 --> 00:06:43.404
+Il ne reste que le poids.
+
+133
+00:06:44.385 --> 00:06:47.481
+C'est ça, une chute libre, et a égale g.
+
+134
+00:06:48.476 --> 00:06:49.711
+La masse a disparu :
+
+135
+00:06:50.024 --> 00:06:52.211
+lourd ou léger, tout tombe pareil.
+
+136
+00:06:53.248 --> 00:06:54.995
+Et si je lance une balle vers le haut ?
+
+137
+00:06:55.982 --> 00:06:58.496
+Elle monte, elle s'arrête, elle retombe.
+
+138
+00:06:59.491 --> 00:07:02.133
+Mais la force, elle, n'a jamais changé :
+
+139
+00:07:02.474 --> 00:07:04.207
+toujours le poids, vers le bas.
+
+140
+00:07:05.187 --> 00:07:08.170
+Donc une seule accélération, du début à la fin.
+
+141
+00:07:09.164 --> 00:07:13.539
+Même au sommet, où la vitesse est nulle, l'accélération vaut encore g.
+
+142
+00:07:14.826 --> 00:07:16.005
+Regarde ce tableau :
+
+143
+00:07:16.317 --> 00:07:18.732
+cinq situations, et une seule méthode.
+
+144
+00:07:19.733 --> 00:07:21.054
+Je cherche les forces.
+
+145
+00:07:22.034 --> 00:07:23.952
+Je mets l'axe dans le sens du mouvement.
+
+146
+00:07:24.932 --> 00:07:27.063
+Je coupe en deux ce qui est de travers.
+
+147
+00:07:28.043 --> 00:07:28.938
+Et pour finir :
+
+148
+00:07:29.236 --> 00:07:32.659
+s'il y a du temps dans la question, je passe par l'accélération.
+
+149
+00:07:33.639 --> 00:07:36.054
+Sinon, par l'énergie cinétique.
+
+150
+00:07:37.034 --> 00:07:38.895
+À toi de jouer avec le skieur :
+
+151
+00:07:39.222 --> 00:07:40.728
+une pente, puis du plat.
+
+152
+00:07:41.708 --> 00:07:42.460
+À bientôt !
+

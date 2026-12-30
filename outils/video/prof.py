@@ -49,6 +49,7 @@ class Cours:
 def pente(id, d=0.6, **st): return _g("pente", 0, d, id=id, st=st)
 def zoom(id, d=0.6, **st): return _g("zoom", 0, d, id=id, st=st)
 def regle(id, d=0.7, lineaire=False, **vers): return _g("regle", 0, d, id=id, vers=vers, lineaire=lineaire)
+def echant(f, a, b, n=70): return [list(map(float, f(a + (b - a) * i / n))) for i in range(n + 1)]
 def surligne(id, cible, off=False): return _g("surligne", 0, 0.4, id=id, cible=cible, off=off)
 def barre(id, sur, cible, valeur="0"): return _g("barre", 0, 0.6, id=sur, cible=cible, valeur=valeur, id2=id)
 
