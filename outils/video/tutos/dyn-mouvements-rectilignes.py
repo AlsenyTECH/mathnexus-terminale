@@ -9,6 +9,7 @@ s = lambda d=0.7, **k: regle("s", d, **k)
 z = lambda d=0.7, **k: regle("z", d, **k)
 R = r"\textcolor{#0a7441}{\vec R_N}"; P = r"\textcolor{#bd1f2b}{\vec P}"; F = r"\textcolor{#b15c00}{\vec f}"
 
+OX = r"\text{sur }Ox:\quad "; OY = r"\text{sur }Oy:\quad "
 T.section("Le problème", "Une situation comprise à fond, puis on la transforme.")
 T.montre(0.4, pente("s", x=0))
 T.dit("Bonjour ! Un mouvement rectiligne, c'est un mouvement en ligne droite. Sur une pente, sur un sol plat, ou en chute libre. On va en comprendre un seul à fond, celui-ci, ", [s(2.0, lineaire=True, t=2)],
@@ -42,40 +43,60 @@ T.dit("Ce sont des flèches, dans ", [efface(["s"], d=0.4), zoom("z", ang=30, P=
       "La réaction est toute sur O y. Le frottement est tout sur O x, à contresens. Seul le poids est sur les deux : il faut ", [z(R=.12, f=.12, dX=1, dY=1, cX=1, cY=1, prol=1)], "le couper en deux.")
 T.dit("Où est alpha, ici ? ", [z(0.3, cX=0, cY=0, dX=0, dY=0), z(1.3, ang=0)], "Je couche la rampe : le poids et l'axe O y sont alignés. Je la relève de ", [z(2.0, ang=30, alpha=1)], "trente degrés : l'axe tourne avec elle, le poids reste vertical. L'écart entre les deux, c'est alpha. ",
       "Le côté qui touche l'angle, c'est ", [z(dY=1, cY=1, nY=1)], "le cosinus. Le côté en face, le long de la rampe, c'est ", [z(dX=1, cX=1, nX=1)], "le sinus.")
-T.dit("Sur O x, on lit donc : ", [formule("l1", 40, 190, r"\text{sur }Ox:\quad mg\sin\alpha-f=ma", taille=33)], "m g sinus alpha, moins f, égale m a. Et sur O y, la caisse ne décolle pas, donc rien ne reste : ", [formule("l4", 40, 245, r"\text{sur }Oy:\quad R_N-mg\cos\alpha=0", taille=33, couleur="vert")],
-      "R N égale m g cosinus alpha. Je divise la première par m : ", [formule("l2", 40, 320, r"a=g\sin\alpha-\dfrac fm", taille=37, cadre="rouge")], "a égale g sinus alpha, moins f sur m. C'est la parenthèse de tout à l'heure ! ",
-      "Cinq moins deux, ", [formule("l3", 410, 344, r"=3\ \text{m/s}^2", couleur="rouge", taille=35)], "trois.")
-T.dit("Chaque seconde, elle gagne trois mètres par seconde. Partie de zéro, elle arrive à six. Il lui a donc fallu ", [formule("t1", 40, 450, r"v_B=a\,t\quad\Rightarrow\quad t=\dfrac63=2\ \text{s}", taille=36)], "deux secondes.", apres=1.0)
+T.dit("On projette donc cette égalité, force par force, dans le même ordre. Sur O x : ", [formule("l1", 40, 165, OX + r"mg\sin\alpha+0-f=ma", taille=33)], "le poids donne m g sinus alpha, la réaction donne zéro, le frottement donne moins f. Et sur O y : ",
+      [formule("l4", 40, 222, OY + r"-mg\cos\alpha+R_N+0=0", taille=33, couleur="vert")], "le poids donne moins m g cosinus alpha, la réaction donne R N, le frottement zéro. Et le total est nul, car la caisse ne décolle pas de la rampe.")
+T.dit("La première ligne donne l'accélération. Je divise par m : ", [formule("l2", 40, 292, r"a=g\sin\alpha-\dfrac fm", taille=35, cadre="rouge")], "a égale g sinus alpha, moins f sur m. Cinq moins deux, ", [formule("l3", 385, 312, r"=3\ \text{m/s}^2", couleur="rouge", taille=33)],
+      "trois mètres par seconde au carré.", apres=0.9)
 
-T.section("Vers le haut", "Le frottement est toujours contre le mouvement.")
-T.dit("Garde bien cette formule : elle va tout nous donner. ", [efface(["a2", "l1", "l4", "l3", "t1", "l2"], d=0.5), formule("G", 40, 88, r"\text{descendre : }\quad a=\htmlClass{gs}{g\sin\alpha}-\dfrac fm", taille=31)],
-      "Première transformation : ", [z(0.6, cX=1, cY=0, dX=0, dY=0, nY=0, nX=0, alpha=0, prol=0, ay=.3, R=.2, f=1, v=1, vs=-1)], "je lance la caisse vers le haut. Le poids ne change pas. Mais le frottement ? Il est toujours contre le mouvement, donc ", [z(1.0, fs=-1)],
-      "il se retourne, vers le bas de la pente. Et mon axe ? Toujours dans le sens du mouvement : ", [z(1.0, axs=-1, nX=1)], "je le tourne vers le haut. Du coup, le poids et le frottement sont tous les deux à contresens de l'axe : ", [formule("G1", 40, 178, r"\text{monter : }\quad a=-\left(g\sin\alpha+\dfrac fm\right)", taille=31, couleur="orange")], "deux signes moins. Les deux freinent ensemble.")
-T.dit("Elle ralentit, elle s'arrête. Et après ? Si m g sinus alpha est plus grand que le frottement, elle redescend, ", [z(1.0, fs=1, vs=1, axs=1)], "l'axe et le frottement se retournent encore, et on retrouve la première formule. Donc deux trajets, deux accélérations : c'est là que beaucoup se trompent.", apres=0.9)
+T.section("Deux formules utiles", "Elles relient l'accélération à la vitesse, au temps et à la distance.")
+T.dit([efface(["z", "a2", "l1", "l4", "l2", "l3"], d=0.5), pente("s", x=6, lon=1), formule("l5", 40, 335, r"a=3\ \text{m/s}^2", couleur="rouge", taille=33)], "On a l'accélération, on veut le temps. Il nous faut un lien entre les deux. Et là, il y a deux formules à connaître, quand l'accélération est constante. La première : l'accélération, c'est ce que la vitesse gagne, divisé par le temps qu'il a fallu. ",
+      [formule("u1", 40, 95, r"a=\dfrac{\Delta v}{\Delta t}", taille=34, cadre="vert"), ecrire("u1t", 240, 118, "avec le temps", couleur="vert", taille=30)], "Delta v, sur delta t.")
+T.dit("La deuxième sert quand on ne parle pas de temps, mais d'une distance d : ", [formule("u2", 40, 208, r"a=\dfrac{\Delta(v^2)}{2\,d}", taille=34, cadre="vert"), ecrire("u2t", 285, 230, "avec la distance", couleur="vert", taille=30)],
+      "a égale delta de v carré, sur deux fois la distance. Attention : c'est v carré à l'arrivée, moins v carré au départ. D'où vient-elle ? Du théorème de l'énergie cinétique : ", [formule("u3", 480, 160, r"\tfrac12m\,\Delta(v^2)=ma\times d", taille=28)],
+      "la somme des forces, c'est m a, et son travail, c'est m a fois d. La masse s'en va, et il reste la formule.")
+T.dit([efface(["u3"])], "Ici, on veut le temps, donc la première. La vitesse passe de zéro à six, avec une accélération de trois : ", [formule("t1", 40, 405, r"\Delta t=\dfrac{\Delta v}{a}=\dfrac{6-0}{3}=2\ \text{s}", taille=33, couleur="rouge")],
+      "six sur trois, deux secondes. Et la deuxième confirme : ", [formule("t2", 40, 510, r"a=\dfrac{36-0}{2\times6}=3\ \text{m/s}^2", taille=30)], "trente-six, sur deux fois six, on retrouve bien trois.", apres=1.0)
 
-T.section("Sur un sol plat", "α = 0 : le sinus vaut zéro, il ne reste que le frottement.")
-T.dit("Deuxième transformation : ", [z(1.6, ang=0, ax=1, ay=.3, cX=0, nX=0, v=1)], "je couche la rampe. Sol plat, alpha vaut zéro, sinus alpha aussi. ", [barre("b3", "G", "gs")], "Le poids ne tire plus vers l'avant. Il reste ", [formule("G2", 40, 268, r"\text{sol plat : }\quad a=-\dfrac fm", taille=31, couleur="violet")],
-      "moins f sur m : la caisse freine.")
-xs = lambda t: (110 + 100 * (6 * t - t * t), 600)
-T.dit("Reprenons notre caisse. ", [efface(["z"], d=0.4), trait("sol", 60, 601, 1240, 601, couleur="noir", epaisseur=4), _g("mobile", 0, 0.4, id="m", x=110, y=600, forme="caisse", w=74, h=48, couleur="bleu")],
-      "Elle arrive en bas à six mètres par seconde, et elle continue sur du plat, avec le même frottement. Quatre sur deux : elle perd ", [formule("q1", 400, 279, r"=-2\ \text{m/s}^2", taille=31, couleur="violet")], "deux mètres par seconde, chaque seconde. ",
-      [_g("suit", 0, 3.0, id="m", pts=echant(xs, 0, 3))], "Donc elle s'arrête en trois secondes. ", "Et la distance ? Pas de temps dans la question, énergie cinétique : tout ce qu'elle avait, le frottement l'a pris.",
-      [formule("q2", 640, 420, r"0-\tfrac12mv^2=-f\,d\ \Rightarrow\ d=\dfrac{36}{4}=9\ \text{m}", taille=32)], " On trouve neuf mètres.", apres=0.9)
+T.section("Vers le haut", "Nouveau schéma, même routine : TCI, projection sur Ox, projection sur Oy.")
+T.dit([efface(["s", "l5", "t1", "t2", "u1", "u1t", "u2", "u2t"], d=0.5)], "Maintenant, je change la situation : ", [zoom("z", ang=30, P=1, R=1, f=1, ax=1, ay=1, v=1, vs=-1)], "je lance la caisse vers le haut. Qu'est-ce qui change sur le schéma ? Le poids et la réaction, rien. Le frottement, lui, est toujours contre le mouvement : ",
+      [z(1.0, fs=-1)], "il se retourne. Et mon axe suit toujours le mouvement : ", [z(1.0, axs=-1)], "je le tourne vers le haut.")
+T.dit("Et la méthode ? Exactement la même. Théorème du centre d'inertie : ", [formule("a2", 40, 100, P + "+" + R + "+" + F + r"=m\,\vec a", taille=36)], "la somme des forces égale m a. Puis je projette. Sur O x, le poids tire vers le bas de la pente, ", [z(0.7, R=.12, f=.12, dX=1, dY=1, cX=1, cY=1, nX=1, nY=1)], "donc à contresens de l'axe : ",
+      [formule("l1", 40, 172, OX + r"-mg\sin\alpha+0-f=ma", taille=33)], "moins m g sinus alpha. La réaction, zéro. Le frottement aussi est à contresens, ", [z(0.5, f=1)], "moins f.")
+T.dit("Sur O y, rien n'a changé : ", [formule("l4", 40, 232, OY + r"-mg\cos\alpha+R_N+0=0", taille=33, couleur="vert")], "la caisse reste sur la rampe. Je divise la première ligne par m : ", [formule("l2", 40, 310, r"a=-\left(g\sin\alpha+\dfrac fm\right)", taille=35, cadre="rouge")],
+      "deux signes moins. Le poids et le frottement freinent tous les deux, et la caisse ralentit.")
+T.dit("Quand elle s'arrête, si m g sinus alpha est plus grand que le frottement, elle redescend. ", [z(1.0, fs=1, vs=1, axs=1)], "L'axe et le frottement se retournent, et on retrouve la toute première situation. Donc à l'aller et au retour, ce n'est pas la même accélération : c'est le piège classique.", apres=0.9)
 
-T.section("On tire avec une corde", "Une force de travers : on la coupe en deux, comme le poids.")
-T.dit("Et si on tire la caisse avec une corde ? ", [efface(["sol", "m", "q1", "q2", "b3"], d=0.4), zoom("z", ang=0, P=1, R=1, f=1, ax=.6, ay=.6, F=1)], "La corde est de travers. On sait quoi faire : on la coupe en deux. ", [z(Fd=1)], "Un morceau vers l'avant, avec le cosinus. Un morceau vers le haut, avec le sinus. ",
-      "Vers l'avant : ", [formule("G3", 40, 358, r"\text{corde : }\quad a=\dfrac{F\cos\theta-f}{m}", taille=31, couleur="bleu")], "F cosinus thêta, moins f, sur m. Et vers le haut, la corde soulève un peu la caisse : le sol a moins à porter. Donc la réaction ",
-      [formule("G3b", 110, 446, r"R_N=mg-F\sin\theta\quad(\text{et pas }mg)", taille=28, couleur="vert")], "n'est plus égale à m g.", apres=0.9)
+T.section("Sur un sol plat", "Nouveau schéma, même routine : TCI, Ox, Oy.")
+T.dit([efface(["a2", "l1", "l4", "l2"], d=0.5)], "Deuxième changement : ", [z(1.6, ang=0, ax=1, ay=1, cX=0, cY=0, dX=0, dY=0, nX=0, nY=0, R=1, f=1, v=1)], "je couche la rampe. La caisse avance sur un sol plat, et elle freine. Quelles forces ? Les trois mêmes : ", [formule("a2", 40, 100, P + "+" + R + "+" + F + r"=m\,\vec a", taille=36)],
+      "le poids, la réaction, le frottement. Même théorème du centre d'inertie.")
+T.dit("Je projette. Regarde le schéma : cette fois, le poids est tout droit sur O y. Il n'y a plus rien à couper. Donc sur O x : ", [formule("l1", 40, 172, OX + r"0+0-f=ma", taille=33)], "le poids donne zéro, la réaction zéro, le frottement moins f. Et sur O y : ",
+      [formule("l4", 40, 232, OY + r"-mg+R_N+0=0", taille=33, couleur="vert")], "moins m g, plus R N, égale zéro. Il reste ", [formule("l2", 40, 305, r"a=-\dfrac fm", taille=35, cadre="rouge")], "a égale moins f sur m.")
+xs = lambda t: (110 + 100 * (6 * t - t * t), 640)
+T.dit("Prenons notre caisse, arrivée en bas à six mètres par seconde. ", [z(0.4, v=0), trait("sol", 60, 641, 1240, 641, couleur="noir", epaisseur=4), _g("mobile", 0, 0.4, id="m", x=110, y=640, forme="caisse", w=66, h=42, couleur="bleu")],
+      "Moins quatre sur deux : ", [formule("l3", 260, 325, r"=-2\ \text{m/s}^2", couleur="rouge", taille=33)], "elle perd deux mètres par seconde, chaque seconde. ", [_g("suit", 0, 3.0, id="m", pts=echant(xs, 0, 3))], "Et elle s'arrête. En combien de temps ? Il y a du temps, première formule : ",
+      [formule("t1", 40, 420, r"\Delta t=\dfrac{\Delta v}{a}=\dfrac{0-6}{-2}=3\ \text{s}", taille=32)], "trois secondes. Sur quelle distance ? Deuxième formule : ", [formule("t2", 40, 512, r"d=\dfrac{\Delta(v^2)}{2\,a}=\dfrac{0-36}{2\times(-2)}=9\ \text{m}", taille=32)], "neuf mètres.", apres=0.9)
 
-T.section("La chute libre", "α = 90° : le sinus vaut 1, et plus rien ne touche l'objet.")
-T.dit("Dernière transformation. ", [z(0.5, F=0, Fd=0, ay=0, R=0, f=0), z(0.1, v=0)], "Je redresse la rampe, ", [z(2.2, ang=90, ax=1)], "de plus en plus, jusqu'à la verticale. Le sinus vaut un. Et la caisse ne touche plus rien : ", [z(0.6, sol=0)],
-      "plus de réaction, plus de frottement. Il ne reste que le poids. C'est ça, une chute libre, et ", [formule("G4", 40, 510, r"\text{chute libre : }\quad a=g", taille=33, couleur="rouge", cadre="rouge")], "a égale g. La masse a disparu : lourd ou léger, tout tombe pareil.")
-yb = lambda t: (1000, 560 - 115 * (2 * t - t * t / 1.0) * 3.2)
-T.dit("Et si je lance une balle vers le haut ? ", [efface(["z"], d=0.4), trait("so2", 860, 575, 1150, 575, couleur="noir", epaisseur=4), _g("mobile", 0, 0.3, id="ba", x=1000, y=560, forme="balle", r=15, couleur="rouge")],
-      [_g("suit", 0, 2.8, id="ba", pts=echant(yb, 0, 2), trace="gris", tirets=True)], "Elle monte, elle s'arrête, elle retombe. Mais la force, elle, n'a jamais changé : toujours le poids, vers le bas. Donc une seule accélération, du début à la fin. Même au sommet, où la vitesse est nulle, l'accélération vaut encore g.", apres=1.0)
+T.section("On tire avec une corde", "Nouveau schéma, une force de plus dans le TCI.")
+T.dit([efface(["sol", "m", "t1", "t2", "a2", "l1", "l4", "l2", "l3"], d=0.4)], "Troisième changement : ", [z(0.8, F=1)], "on tire la caisse avec une corde. Il y a une force de plus, donc un terme de plus dans le théorème du centre d'inertie : ", [formule("a2", 40, 100, P + "+" + R + "+" + F + r"+\textcolor{#0b3d91}{\vec F}=m\,\vec a", taille=36)],
+      "poids, réaction, frottement, et la force de la corde. Elle est de travers. On sait quoi faire : ", [z(Fd=1)], "on la coupe en deux. Vers l'avant, F cosinus thêta. Vers le haut, F sinus thêta.")
+T.dit("Je projette dans l'ordre. Sur O x : ", [formule("l1", 40, 172, OX + r"0+0-f+F\cos\theta=ma", taille=33)], "zéro, zéro, moins f, plus F cosinus thêta. Sur O y : ", [formule("l4", 40, 232, OY + r"-mg+R_N+0+F\sin\theta=0", taille=33, couleur="vert")],
+      "moins m g, plus R N, zéro, plus F sinus thêta. La première donne l'accélération : ", [formule("l2", 40, 305, r"a=\dfrac{F\cos\theta-f}{m}", taille=35, cadre="rouge")], "F cosinus thêta moins f, sur m. La deuxième donne la réaction : ",
+      [formule("l3", 40, 425, r"R_N=mg-F\sin\theta", taille=33, couleur="vert")], "elle est plus petite que m g, parce que la corde soulève un peu la caisse.", apres=0.9)
 
-T.section("À retenir", "On ne retient pas cinq formules : on en retrouve cinq avec la même méthode.")
-T.dit([efface(["so2", "ba"], d=0.4)], "Regarde ce tableau : ", "cinq situations, et une seule méthode. Je cherche les forces. Je mets l'axe dans le sens du mouvement. Je coupe en deux ce qui est de travers. ",
-      [ecrire("k1", 720, 190, "1.  Les forces", taille=36), ecrire("k2", 720, 250, "2.  L'axe, dans le sens du mouvement", taille=36), ecrire("k3", 720, 310, "3.  Couper ce qui est de travers", taille=36)],
-      "Et pour finir : s'il y a du temps dans la question, ", [ecrire("k4", 720, 400, "Du temps ?  → accélération", couleur="vert", taille=36)], "je passe par l'accélération. Sinon, ", [ecrire("k5", 720, 460, "Pas de temps ?  → énergie cinétique", couleur="vert", taille=36)], "par l'énergie cinétique. ",
-      "À toi de jouer avec le skieur : une pente, puis du plat. À bientôt !")
+T.section("La chute libre", "Nouveau schéma, une seule force dans le TCI.")
+T.dit([efface(["a2", "l1", "l4", "l2", "l3"], d=0.4)], "Dernier changement. ", [z(0.5, F=0, Fd=0, ay=0, R=0, f=0)], "Je redresse la rampe ", [z(2.2, ang=90, ax=1)], "jusqu'à la verticale. La caisse ne touche plus rien : ", [z(0.6, sol=0)], "plus de réaction, plus de frottement. C'est une chute libre. Théorème du centre d'inertie, avec une seule force : ",
+      [formule("a2", 40, 100, P + r"=m\,\vec a", taille=36)], "le poids égale m a.")
+T.dit("Je projette sur l'axe, qui descend, comme le poids : ", [formule("l1", 40, 172, OX + r"mg=ma", taille=33)], "m g égale m a. La masse s'en va des deux côtés : ", [formule("l2", 40, 245, r"a=g", taille=36, cadre="rouge")], "a égale g. Lourd ou léger, tout tombe pareil.")
+yb = lambda t: (1000, 560 - 368 * (2 * t - t * t))
+T.dit("Et si je lance une balle vers le haut ? ", [efface(["z"], d=0.4), trait("so2", 860, 575, 1150, 575, couleur="noir", epaisseur=4), fleche("axb", 900, 560, 900, 200, couleur="gris"), ecrire("axz", 868, 200, "z", couleur="gris", taille=32), _g("mobile", 0, 0.3, id="ba", x=1000, y=560, forme="balle", r=15, couleur="rouge")],
+      [_g("suit", 0, 2.8, id="ba", pts=echant(yb, 0, 2), trace="gris", tirets=True)], "Elle monte, puis elle retombe. La seule force, c'est toujours le poids. Mais cette fois mon axe monte, et le poids descend : ", [formule("t1", 40, 360, r"\text{axe vers le haut :}\quad -mg=ma\ \Rightarrow\ a=-g", taille=32)],
+      "moins m g égale m a, donc a égale moins g. Et c'est vrai tout le temps : à la montée, à la descente, et même au sommet.", apres=1.0)
+
+T.section("À retenir", "Une seule routine pour tous les mouvements rectilignes.")
+def rang(k, y, nom, ox, a, coul): return [ecrire(k + "n", 40, y + 8, nom, couleur=coul, taille=32), formule(k + "o", 290, y, ox, taille=29, couleur=coul), formule(k + "a", 760, y, a, taille=29, couleur=coul)]
+T.dit([efface(["so2", "ba", "axb", "axz", "a2", "l1", "l2", "t1"], d=0.4)], "On rassemble tout, et regarde bien : c'est à chaque fois la même ligne, le théorème du centre d'inertie projeté sur O x. ",
+      rang("r1", 90, "descendre", r"mg\sin\alpha-f=ma", r"a=g\sin\alpha-\tfrac fm", "bleu"), "Je descends. ", rang("r2", 156, "monter", r"-mg\sin\alpha-f=ma", r"a=-\left(g\sin\alpha+\tfrac fm\right)", "orange"), "Je monte. ",
+      rang("r3", 226, "sol plat", r"-f=ma", r"a=-\tfrac fm", "violet"), "Je freine sur du plat. ", rang("r4", 290, "corde", r"F\cos\theta-f=ma", r"a=\tfrac{F\cos\theta-f}{m}", "bleu"), "Je tire avec une corde. ", rang("r5", 350, "chute libre", r"mg=ma", r"a=g", "rouge"), "Je tombe.")
+T.dit("N'apprends pas ces cinq résultats. Apprends la routine : ", [ecrire("k1", 40, 425, "1. Les forces  →  2. Le TCI  →  3. Projeter sur Ox, puis sur Oy  →  4. Tirer a", taille=33)], "je cherche les forces, j'écris le théorème, je projette sur O x puis sur O y, et j'en tire a. Ensuite, s'il me faut un temps, ",
+      [formule("k4", 40, 505, r"a=\dfrac{\Delta v}{\Delta t}", taille=34, cadre="vert"), ecrire("k5", 240, 525, "avec le temps", couleur="vert", taille=30)], "delta v sur delta t. S'il me faut une vitesse ou une distance, ", [formule("k6", 560, 505, r"a=\dfrac{\Delta(v^2)}{2\,d}", taille=34, cadre="vert"), ecrire("k7", 810, 525, "avec la distance", couleur="vert", taille=30)],
+      "delta de v carré sur deux d. À toi de jouer avec le skieur : une pente, puis du plat. À bientôt !")

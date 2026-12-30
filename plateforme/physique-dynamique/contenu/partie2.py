@@ -363,7 +363,7 @@ CORPS["rectilignes"] = etape(
 <p>Presque tous les problèmes de mécanique commencent ainsi. La vidéo explique d'où vient chaque terme, puis elle transforme la rampe pour obtenir
 tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, corde, chute libre. Le texte en dessous en garde l'essentiel, pour t'y retrouver ensuite.</p>
 """
-    + video("dyn-mouvements-rectilignes.mp4", "Les mouvements rectilignes : la rampe, puis tous les autres cas", "7 min 44")
+    + video("dyn-mouvements-rectilignes.mp4", "Les mouvements rectilignes : la rampe, puis tous les autres cas", "10 min 22")
     + r"""<h4>L'essentiel à l'écrit</h4>"""
     + figure("rect-descente", alt="Un solide descend un plan incliné : poids vertical, réaction perpendiculaire au plan, "
                    "frottement vers le haut de la pente.")
@@ -377,8 +377,12 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
     + copie(p(r"<strong>La durée.</strong> Il faut l'accélération : TCI, \(\vec P+\vec R_N+\vec f=m\vec a\).",
               r"Sur \((Ox)\), le long de la rampe, dans le sens du mouvement : \(mg\sin\alpha+0-f=ma\), donc \(a=g\sin\alpha-\dfrac fm\), <u>\(a=3\mss\)</u>.",
               r"Sur \((Oy)\), perpendiculaire : \(-mg\cos\alpha+R_N+0=0\), donc <u>\(R_N=mg\cos\alpha\approx17{,}3\ \mathrm N\)</u>.",
-              r"Elle part de zéro : \(v_B=at\), donc \(t=\dfrac63\), <u>\(t=2\ \mathrm s\)</u>."),
+              r"On veut un temps, on connaît la variation de vitesse : \(a=\dfrac{\Delta v}{\Delta t}\), donc \(\Delta t=\dfrac{6-0}{3}\), <u>\(\Delta t=2\ \mathrm s\)</u>."),
             "La durée, sur la copie")
+    + retenir(corps=r"<p>Quand \(a\) est constante :</p>\[a=\dfrac{\Delta v}{\Delta t}\]<p>si la question parle de <strong>temps</strong> ;</p>"
+              r"\[a=\dfrac{\Delta (v^2)}{2\,d}\]<p>si elle parle de <strong>distance</strong>. \(\Delta(v^2)\), c'est \(v^2\) à l'arrivée moins \(v^2\) au départ.</p>"
+              r"<p>La deuxième vient du TEC : la somme des forces vaut \(ma\), son travail vaut \(ma\,d\), donc \(\frac12m\,\Delta(v^2)=ma\,d\), et la masse se simplifie.</p>",
+              label="Deux formules utiles")
     + p(r"<strong>Quel outil je prends ?</strong>", r"Une vitesse ou une distance, sans durée : <strong>TEC</strong>.",
         r"Une accélération, une force ou une durée : <strong>TCI</strong>, sur deux axes.",
         r"La vitesse est constante : <strong>principe de l'inertie</strong>, les forces se compensent.")
@@ -387,14 +391,16 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
               r"<p>\(a\cdot v\gt0\) : accéléré. \(a\cdot v\lt0\) : retardé.</p>", label="Les équations horaires"),
 
     # 2. Les cas voisins : seulement ce qui change
-    p(r"<strong>La méthode de la rampe marche pour tous les mouvements en ligne droite.</strong> Voici les quatre cas voisins. Pour chacun, lis seulement ce qui change. "
+    p(r"<strong>La méthode de la rampe marche pour tous les mouvements en ligne droite.</strong> Voici les quatre cas voisins. À chaque nouveau schéma, on refait la même routine : "
+      r"les forces, le TCI, la projection sur \((Ox)\), la projection sur \((Oy)\), puis \(a\). "
       r"L'exemple corrigé est là si tu en as besoin.")
     + variante("On lance la caisse vers le haut", figure("rect-montee", alt="Un solide lancé vers le haut du plan : le frottement est dirigé vers le bas de la pente, comme "
                    "la composante du poids.",
                    legende=r"En montée, \(\vec f\) et le poids freinent tous les deux."),
                r"Une seule force change de sens : le frottement. Il est toujours contre le mouvement, donc maintenant vers le bas de la pente. L'axe se retourne aussi : "
                r"il suit toujours le mouvement.",
-               r"En montée, axe vers le haut : \(a_1=-\left(g\sin\alpha+\dfrac fm\right)\). En descente, axe vers le bas : \(a_2=g\sin\alpha-\dfrac fm\).",
+               r"<br>TCI : \(\vec P+\vec R_N+\vec f=m\vec a\).<br>Sur \((Ox)\), vers le haut : \(-mg\sin\alpha+0-f=ma_1\).<br>Sur \((Oy)\) : \(-mg\cos\alpha+R_N+0=0\).<br>"
+               r"Donc \(a_1=-\left(g\sin\alpha+\dfrac fm\right)\).<br>Quand il redescend, l'axe et \(\vec f\) se retournent : on retrouve \(a_2=g\sin\alpha-\dfrac fm\).",
                r"Garder la même accélération à l'aller et au retour. Et avant de dire qu'il redescend, vérifie que \(mg\sin\alpha\gt f\).",
                p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(f=2\ \mathrm N\), lancé de \(O\) à \(6\ms\).",
               r"<strong>Montée.</strong> Sur \((Ox)\) vers le haut : \(-mg\sin\alpha-f=ma_1\), donc \(a_1=-5-1=-6\mss\).",
@@ -407,7 +413,8 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
     + variante("La rampe devient plate : freiner", figure("rect-freinage", alt="Une voiture lancée à la vitesse v0, avec une force de freinage f vers l'arrière, s'arrête "
                    "après la distance d."),
                r"Le poids est perpendiculaire au mouvement : son travail est nul, et sa projection sur \((Ox)\) aussi. Il ne reste que \(\vec f\).",
-               r"\(a=-\dfrac fm\) et \(d=\dfrac{mv_0^2}{2f}\).",
+               r"<br>TCI : \(\vec P+\vec R_N+\vec f=m\vec a\).<br>Sur \((Ox)\) : \(0+0-f=ma\).<br>Sur \((Oy)\) : \(-mg+R_N+0=0\).<br>Donc \(a=-\dfrac fm\).<br>"
+               r"Avec \(a=\dfrac{\Delta(v^2)}{2d}\) et \(\Delta(v^2)=0-v_0^2\) : \(d=\dfrac{mv_0^2}{2f}\).",
                r"La distance dépend de \(v_0^2\) : deux fois plus vite, c'est <strong>quatre fois</strong> plus de distance.",
                p(r"Une voiture de \(1000\ \mathrm{kg}\) roule à \(20\ms\) et freine avec \(f=5000\ \mathrm N\).",
               r"<strong>Façon 1, le TEC</strong>, de \(v_0\) jusqu'à l'arrêt : \(0-\frac12mv_0^2=W(\vec P)+W(\vec R_N)+W(\vec f)\). "
@@ -420,7 +427,8 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                  "le poids, la réaction normale et le frottement vers la gauche.",
                  legende=r"La corde tire en avant, et un peu vers le haut. Dans la vidéo, cet angle s'appelle \(\theta\)."),
                r"Une force de plus, \(\vec F\), inclinée. On la coupe en deux, comme le poids sur la rampe : \(F\cos\alpha\) vers l'avant, \(F\sin\alpha\) vers le haut.",
-               r"\(a=\dfrac{F\cos\alpha-f}{m}\) et \(R_N=mg-F\sin\alpha\).",
+               r"<br>TCI : \(\vec P+\vec R_N+\vec f+\vec F=m\vec a\).<br>Sur \((Ox)\) : \(0+0-f+F\cos\alpha=ma\).<br>Sur \((Oy)\) : \(-mg+R_N+0+F\sin\alpha=0\).<br>"
+               r"Donc \(a=\dfrac{F\cos\alpha-f}{m}\) et \(R_N=mg-F\sin\alpha\).",
                r"Écrire \(R_N=mg\). La corde soulève un peu la caisse : le sol a moins à porter.",
                p(r"\(m=10\ \mathrm{kg}\), \(F=50\ \mathrm N\), \(\cos\alpha=0{,}8\), \(\sin\alpha=0{,}6\), \(f=20\ \mathrm N\), "
             r"\(g=10\mss\). La caisse part du repos. Vitesse après \(3\ \mathrm s\) ?",
@@ -431,7 +439,8 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
     + variante("Plus de rampe du tout : la chute libre", figure("rect-chute", alt="À gauche, une bille lâchée d'une hauteur H, axe vers le bas. À droite, une bille lancée vers le haut "
                    "depuis une hauteur h, axe vers le haut."),
                r"Il ne reste qu'une force, le poids. C'est cela, une chute <strong>libre</strong>.",
-               r"\(m\vec g=m\vec a\), donc \(\vec a=\vec g\) : toutes les masses tombent de la même façon.",
+               r"<br>TCI : \(\vec P=m\vec a\).<br>Axe vers le bas : \(mg=ma\), donc \(a=g\).<br>Axe vers le haut : \(-mg=ma\), donc \(a=-g\).<br>"
+               r"La masse se simplifie : tous les objets tombent de la même façon.",
                r"Découper un lancer vers le haut en deux mouvements. Avec un axe vers le haut, \(a=-g\) tout le temps, à la montée comme à la descente : une seule équation suffit.",
                p(r"<strong>Lâcher</strong> de \(H=20\ \mathrm m\). Axe vers le bas : \(z=\frac12gt^2\). \(20=5t^2\), donc "
               r"<u>\(t=2\ \mathrm s\)</u> et \(v=gt\), <u>\(v=20\ms\)</u>.",
