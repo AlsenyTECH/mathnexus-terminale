@@ -55,6 +55,9 @@ _d = 1e-5
 _v2 = lambda a: 2*g*.9*(cos(a) - .5)
 ok("circ tangente", (-(_v2(.6 + _d) - _v2(.6 - _d))/(2*_d)/(2*.9), g*sin(.6)), ((sin(.6 + _d) - sin(.6 - _d))/(2*_d)*g, g*cos(.6)))
 
+# problème complet de la vidéo dyn-bac : pente 3,2 m, plat 2 m avec 1,4 N, choc mou à masses égales, table 0,8 m
+ok("bac vidéo", (2*g*3.2, 64), (.5*.2*36, 6.4 - 1.4*2), (.2*6/.4, 3), (5*.4**2, .8), (3*.4, 1.2))
+
 # --- circulaires 2
 ok("dôme vidéo", (2*g*.9*(1 - 2/3), 6), (g*2/3 - 6/.9, 0), (2*g*(2.5*.4 - .8), g*.4))
 ok("bosse", (degrees(acos(2/3)), 48.2), (sqrt(2*g*.9/3), 2.4), (sqrt(400), 20))

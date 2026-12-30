@@ -49,6 +49,12 @@ class Cours:
 def pente(id, d=0.6, **st): return _g("pente", 0, d, id=id, st=st)
 def zoom(id, d=0.6, **st): return _g("zoom", 0, d, id=id, st=st)
 def cercle(id, d=0.6, **st): return _g("cercle", 0, d, id=id, st=st)
+def ligne(id, pts, couleur="noir", w=4, d=1.0, tirets=False, fond=None, net=False): return _g("ligne", 0, d, id=id, pts=[list(map(float, q)) for q in pts], couleur=couleur, w=w, tirets=tirets, fond=fond, net=net)
+def vec(id, x, y, dx, dy, nom="", couleur="rouge", d=0.6, **k): return _g("vecteur", 0, d, id=id, x=x, y=y, dx=dx, dy=dy, nom=nom, couleur=couleur, **k)
+def lettre(id, x, y, nom, couleur="noir", d=0.4, **k): return _g("lettre", 0, d, id=id, x=x, y=y, nom=nom, couleur=couleur, **k)
+def disque(id, x, y, r, couleur="bleu", d=0.5, **k): return _g("disque", 0, d, id=id, x=x, y=y, r=r, couleur=couleur, **k)
+def mobile(id, x, y, forme="balle", d=0.4, **k): return _g("mobile", 0, d, id=id, x=x, y=y, forme=forme, **k)
+def suit(id, pts, d=1.5, **k): return _g("suit", 0, d, id=id, pts=pts, **k)
 def regle(id, d=0.7, lineaire=False, **vers): return _g("regle", 0, d, id=id, vers=vers, lineaire=lineaire)
 def echant(f, a, b, n=70): return [list(map(float, f(a + (b - a) * i / n))) for i in range(n + 1)]
 def surligne(id, cible, off=False): return _g("surligne", 0, 0.4, id=id, cible=cible, off=off)

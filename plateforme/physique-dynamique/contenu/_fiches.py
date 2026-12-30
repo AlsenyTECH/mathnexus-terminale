@@ -76,3 +76,30 @@ def en_plus(titre, enonce, indice, correction):
     return ('<details><summary>Pour aller plus loin (facultatif) : %s</summary><div class="exo-q">%s</div>'
             '<details class="indice"><summary>Un indice</summary><div class="prof">%s</div></details>'
             "<details><summary>Voir la correction</summary>%s</details></details>" % (titre, enonce, indice, copie(correction, "Correction")))
+
+
+# ── Le format court appliqué aux fiches déjà écrites (30/12/2026) : mêmes arguments, exemple replié, questions en trop facultatives ──
+
+def cas(titre, schema, cherche, outil, resultat, piege, exemple, demonstration=""):
+    """Un cas voisin : ce que je cherche, l'outil, le résultat, le piège ; l'exemple corrigé est dans un volet."""
+    return ("<h4>%s</h4>%s<p><strong>Ce que je cherche.</strong> %s</p><p><strong>L'outil.</strong> %s</p>%s"
+            "<p><strong>Le piège.</strong> %s</p>%s%s"
+            % (titre, schema, cherche, outil, resultat, piege, volet("Voir un exemple corrigé", copie(exemple, "Exemple corrigé")), demonstration))
+
+
+def guide_court(enonce, questions, garde=3, sujet="cet exercice"):
+    """L'exercice guidé réduit à l'essentiel ; les questions suivantes sont proposées en facultatif."""
+    reste = questions[garde:]
+    corps = guide(enonce, questions[:garde])
+    if reste:
+        corps += volet("Pour aller plus loin (facultatif) : la suite de %s" % sujet, "".join(
+            p("<strong>%d. %s</strong>" % (i, q)) + '<details class="indice"><summary>Un indice</summary><div class="prof">%s</div></details>' % ind
+            + volet("Voir la réponse", copie(r, "Réponse")) for i, (q, ind, r) in enumerate(reste, garde + 1)))
+    return corps
+
+
+def modele(titre, schema, cherche, outil, resultat, piege, exemple, demonstration=""):
+    """La situation modèle de l'étape : même contenu que `cas`, mais la rédaction est visible."""
+    return ("<h4>L'essentiel à l'écrit : %s</h4>%s<p><strong>Ce que je cherche.</strong> %s</p><p><strong>L'outil.</strong> %s</p>%s%s"
+            "<p><strong>Le piège.</strong> %s</p>%s"
+            % (titre, schema, cherche, outil, copie(exemple, "Sur la copie"), resultat, piege, demonstration))

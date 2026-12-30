@@ -5,7 +5,7 @@ physique-p2-dynamique ; énoncés réécrits.
 """
 from moteur.blocs import a_retenir, etape, examen, exercice, qcm, video
 
-from _fiches import guide, objectif, p, tableau, volet
+from _fiches import en_plus, guide_court, p, tableau, volet
 from _figures import figure
 
 CORPS = {}
@@ -18,11 +18,13 @@ CORPS["problemes-bac"] = etape(
         (r"Un solide quitte une piste en \(D\). Juste après, son accélération est :", [r"\(\vec g\)", r"la même que juste avant", r"nulle"], 0,
          r"Plus de contact : il ne reste que le poids."),
     ]),
-    objectif(r"On apprend à mener un problème long, comme au bac : plusieurs situations qui se suivent.",
-             r"Tu connais déjà chaque morceau. La difficulté est de <strong>changer d'outil au bon moment</strong>, et de ne pas rester bloqué si une "
-             r"question résiste.",
-             r"On découpe, on choisit un outil par morceau, et on fait passer la vitesse d'un morceau au suivant.")
-    + video("dyn-problemes-bac.mp4", "Mener un problème de bac : découper, choisir, passer le relais", "3 min 41")
+
+    # 1. Comprendre
+    r"""<h4>Un long problème, ce sont des petits</h4>
+<p>Un solide descend une pente, glisse, en heurte un autre, et tombe de la table. <strong>Par où commencer ?</strong></p>
+<p>Par ne rien calculer. On coupe dès que les forces changent, on choisit un outil par morceau, et la vitesse passe le relais.</p>
+"""
+    + video("dyn-bac.mp4", 'Un problème complet : couper, choisir, passer le relais', "2 min 57")
     + r"""<h4>La méthode : découper avant de calculer</h4>
 <ol>
 <li><strong>Je lis tout l'énoncé</strong>, et je refais le schéma en grand.</li>
@@ -38,6 +40,7 @@ CORPS["problemes-bac"] = etape(
     + examen(p(r"Une question te bloque ? Quand l'énoncé dit « montre que \(v=\ldots\) », tu peux <strong>utiliser le résultat donné</strong> pour la "
                r"suite, même sans l'avoir démontré. Écris « on admet que » et avance."), label="Au bac"),
 
+    # 2. Les cas voisins
     p(r"Voici les enchaînements les plus courants. Chaque ligne est un problème que tu sais déjà faire, morceau par morceau.")
     + tableau(["Le problème", "Morceau 1", "Morceau 2", "Morceau 3"],
               [["Pente, piste, saut", "TEC (ou TCI) sur la pente", "Arc : TEC, puis TCI sur \\(\\vec n\\)", "Projectile"],
@@ -56,15 +59,15 @@ CORPS["problemes-bac"] = etape(
 </ul>
 """,
 
+    # 3. Avec un guide
     p(r"<strong>Pente, frottement, arc, saut.</strong> Avant de commencer, découpe : combien de morceaux ? Quel outil pour chacun ?")
     + volet("Vérifier mon découpage",
             p(r"\(AB\) : pente lisse → TEC.", r"\(BC\) : plat rugueux → TEC.", r"\(CD\) : arc lisse → TEC pour la vitesse, TCI sur \(\vec n\) pour la réaction.",
               r"\(DI\) : projectile → TCI et la chaîne. Vitesse en \(I\) → TEC."))
-    + guide(p(r"Un solide de masse \(m=100\ \mathrm g\) part sans vitesse de \(A\), à \(1{,}8\ \mathrm m\) au-dessus du plan horizontal \(BC\). La pente "
+    + guide_court(p(r"Un solide de masse \(m=100\ \mathrm g\) part sans vitesse de \(A\), à \(1{,}8\ \mathrm m\) au-dessus du plan horizontal \(BC\). La pente "
               r"\(AB\) est lisse. Sur \(BC=2\ \mathrm m\) agit un frottement constant \(f\). \(CD\) est un arc lisse de rayon \(R=0{,}5\ \mathrm m\) et "
               r"d'angle \(\theta=60^\circ\). En \(D\), le solide quitte la piste ; il retombe en \(I\) sur le sol, au niveau de \(BC\). \(g=10\mss\).")
-            + figure("pb-piste", alt="Pente AB, plat BC avec frottement, arc CD de centre Oméga et d'angle thêta, puis vol jusqu'en I."),
-            [(r"Calcule la vitesse en \(B\).", p(r"TEC ; la réaction ne travaille pas."), p(r"\(\frac12mv_B^2=mgh\), \(v_B=\sqrt{36}\), <u>\(v_B=6\ms\)</u>.")),
+            + figure("pb-piste", alt="Pente AB, plat BC avec frottement, arc CD de centre Oméga et d'angle thêta, puis vol jusqu'en I."), [(r"Calcule la vitesse en \(B\).", p(r"TEC ; la réaction ne travaille pas."), p(r"\(\frac12mv_B^2=mgh\), \(v_B=\sqrt{36}\), <u>\(v_B=6\ms\)</u>.")),
              (r"On mesure \(v_C=5\ms\). Calcule \(f\).", p(r"TEC entre \(B\) et \(C\) ; l'inconnue est \(f\)."),
               p(r"\(\frac12m(v_C^2-v_B^2)=-f\,BC\), donc \(f=\dfrac{0{,}05\times11}{2}\), <u>\(f=0{,}275\ \mathrm N\)</u>.")),
              (r"Calcule la réaction normale juste avant \(C\), puis juste après.", p(r"Avant : ligne droite. Après : cercle."),
@@ -80,19 +83,17 @@ CORPS["problemes-bac"] = etape(
               p(r"Sommet : \(v_y=0\). En \(I\) : \(y=-0{,}25\ \mathrm m\). Vitesse : TEC depuis \(C\)."),
               p(r"\(y_S=\dfrac{v_D^2\sin^260^\circ}{2g}=0{,}75\ \mathrm m\), soit <u>\(1{,}0\ \mathrm m\) au-dessus du sol</u>.",
                 r"\(-x^2+1{,}73x=-0{,}25\) : <u>\(x_I\approx1{,}87\ \mathrm m\)</u>.",
-                r"De \(C\) à \(I\), même hauteur et pas de frottement : <u>\(v_I=v_C=5\ms\)</u>."))]),
+                r"De \(C\) à \(I\), même hauteur et pas de frottement : <u>\(v_I=v_C=5\ms\)</u>."))], garde=4, sujet='ce problème'),
 
-    exercice(1, "★★★ type bac",
-             p(r"<strong>Pendule, choc, chute.</strong> Une boule \(B_1\) (\(m_1=300\ \mathrm g\)) est attachée à un fil de longueur \(L=0{,}8\ \mathrm m\). On "
+    # 4. Seul
+    exercice(1, "★★★ type bac", p(r"<strong>Pendule, choc, chute.</strong> Une boule \(B_1\) (\(m_1=300\ \mathrm g\)) est attachée à un fil de longueur \(L=0{,}8\ \mathrm m\). On "
                r"l'écarte jusqu'à ce que le fil soit horizontal, et on la lâche sans vitesse. Au point le plus bas, elle heurte une bille \(B_2\) "
                r"(\(m_2=100\ \mathrm g\)) immobile au bord d'une table de hauteur \(h=0{,}8\ \mathrm m\). Le choc est parfaitement élastique. \(g=10\mss\).")
              + figure("pb-pendule", alt="Le pendule lâché à l'horizontale heurte la bille B2 posée au bord de la table ; elle tombe en I.")
              + p(r"1. Calcule la vitesse \(v_1\) de \(B_1\) juste avant le choc.", r"2. Calcule la tension du fil à cet instant.",
                  r"3. Établis les expressions des vitesses juste après le choc, puis calcule-les.", r"4. De quel angle le fil s'écarte-t-il ensuite ?",
                  r"5. À quelle distance du pied de la table \(B_2\) touche-t-elle le sol ? Quelle est alors sa vitesse ?",
-                 r"6. On recommence avec un choc mou : les deux boules restent collées, et le fil se détache au choc. Où tombent-elles ?"),
-             p(r"Trois morceaux : TEC, choc, projectile horizontal. Question 4 : \(B_1\) seule, avec sa vitesse après le choc."),
-             p(r"1. TEC, \(W(\vec T)=0\) : \(v_1=\sqrt{2gL}\), <u>\(v_1=4\ms\)</u>.",
+                 r"6. On recommence avec un choc mou : les deux boules restent collées, et le fil se détache au choc. Où tombent-elles ?"), p(r"Trois morceaux : TEC, choc, projectile horizontal. Question 4 : \(B_1\) seule, avec sa vitesse après le choc."), p(r"1. TEC, \(W(\vec T)=0\) : \(v_1=\sqrt{2gL}\), <u>\(v_1=4\ms\)</u>.",
                r"2. TCI sur \(\vec n\) : \(T=m_1g+m_1\dfrac{v_1^2}L=3+6\), <u>\(T=9\ \mathrm N\)</u>.",
                r"3. Système {\(B_1\) ; \(B_2\)}, pseudo-isolé sur l'axe horizontal : \(m_1(v_1-v_1')=m_2v_2'\) et \(m_1(v_1^2-v_1'^2)=m_2v_2'^2\). On divise "
                r"(\(v_2'\neq0\)) : \(v_1+v_1'=v_2'\). Donc \(v_1'=\dfrac{m_1-m_2}{m_1+m_2}v_1\) et \(v_2'=\dfrac{2m_1}{m_1+m_2}v_1\) : "
@@ -100,10 +101,8 @@ CORPS["problemes-bac"] = etape(
                r"4. TEC pour \(B_1\) : \(h'=\dfrac{v_1'^2}{2g}=0{,}2\ \mathrm m=L(1-\cos\beta)\), donc \(\cos\beta=0{,}75\), <u>\(\beta\approx41^\circ\)</u>.",
                r"5. Tir horizontal : \(0{,}8=5t^2\), \(t=0{,}4\ \mathrm s\) ; \(x=6\times0{,}4\), <u>\(x=2{,}4\ \mathrm m\)</u>. TEC : \(v^2=36+16=52\), "
                r"<u>\(v\approx7{,}2\ms\)</u>.",
-               r"6. \(m_1v_1=(m_1+m_2)v'\) : \(v'=3\ms\). La durée de chute ne change pas : \(x=3\times0{,}4\), <u>\(x=1{,}2\ \mathrm m\)</u>."),
-             p(r"À la question 6, la durée est la même qu'à la question 5 : elle ne dépend que de la hauteur."))
-    + exercice(2, "★★★ type bac",
-               p(r"<strong>Le tube d'un oscilloscope.</strong> Des électrons, émis sans vitesse, sont accélérés par une tension \(U_0=4550\ \mathrm V\). Ils entrent "
+               r"6. \(m_1v_1=(m_1+m_2)v'\) : \(v'=3\ms\). La durée de chute ne change pas : \(x=3\times0{,}4\), <u>\(x=1{,}2\ \mathrm m\)</u>."), p(r"À la question 6, la durée est la même qu'à la question 5 : elle ne dépend que de la hauteur."))
+    + exercice(2, "★★★ type bac", p(r"<strong>Le tube d'un oscilloscope.</strong> Des électrons, émis sans vitesse, sont accélérés par une tension \(U_0=4550\ \mathrm V\). Ils entrent "
                  r"ensuite, au milieu, entre deux plaques horizontales de longueur \(\ell=6\ \mathrm{cm}\), distantes de \(d=2\ \mathrm{cm}\), sous une tension "
                  r"\(U\). L'écran est à \(L=25\ \mathrm{cm}\) du centre \(C\) des plaques. \(e=1{,}6\times10^{-19}\ \mathrm C\), "
                  r"\(m=9{,}1\times10^{-31}\ \mathrm{kg}\), \(g=10\mss\).")
@@ -111,9 +110,7 @@ CORPS["problemes-bac"] = etape(
                + p(r"1. Calcule la vitesse \(v_0\) à l'entrée des plaques.", r"2. Pour \(U=200\ \mathrm V\), compare le poids de l'électron et la force électrique. Conclus.",
                    r"3. Établis l'équation de la trajectoire entre les plaques, en fonction de \(U\), \(U_0\) et \(d\).", r"4. Pour \(U=200\ \mathrm V\), calcule l'ordonnée de sortie.",
                    r"5. Montre que la déviation sur l'écran est \(Y=\dfrac{\ell L}{2dU_0}U\). Calcule-la.",
-                   r"6. Le spot est maintenant à \(Y=3{,}3\ \mathrm{cm}\). Quelle tension a-t-on appliquée ? Quelle est la plus grande tension mesurable ?"),
-               p(r"\(mv_0^2=2eU_0\) simplifie tout. Question 6 : \(Y\) est proportionnelle à \(U\)."),
-               p(r"1. TEC : \(\frac12mv_0^2=eU_0\), <u>\(v_0=4{,}0\times10^7\ms\)</u>.",
+                   r"6. Le spot est maintenant à \(Y=3{,}3\ \mathrm{cm}\). Quelle tension a-t-on appliquée ? Quelle est la plus grande tension mesurable ?"), p(r"\(mv_0^2=2eU_0\) simplifie tout. Question 6 : \(Y\) est proportionnelle à \(U\)."), p(r"1. TEC : \(\frac12mv_0^2=eU_0\), <u>\(v_0=4{,}0\times10^7\ms\)</u>.",
                  r"2. \(P=9{,}1\times10^{-30}\ \mathrm N\) ; \(F=\dfrac{eU}d=1{,}6\times10^{-15}\ \mathrm N\). <u>Le poids est négligeable.</u>",
                  r"3. TCI : \(a_x=0\), \(a_y=\dfrac{eU}{md}\). \(x=v_0t\), \(y=\dfrac{eU}{2md}t^2=\dfrac{eU}{2mdv_0^2}x^2\). Avec \(mv_0^2=2eU_0\) : "
                  r"<u>\(y=\dfrac{U}{4dU_0}x^2\)</u>.",
@@ -122,15 +119,12 @@ CORPS["problemes-bac"] = etape(
                  r"le résultat. <u>\(Y\approx1{,}65\ \mathrm{cm}\)</u>.",
                  r"6. Deux fois plus de déviation : <u>\(U=400\ \mathrm V\)</u>. Limite \(y_S=\dfrac d2\) : \(U_{\max}=\dfrac{2d^2U_0}{\ell^2}\), "
                  r"<u>environ \(1010\ \mathrm V\)</u>."))
-    + exercice(3, "★★★ type bac",
-               p(r"<strong>Le colis et la poulie.</strong> Un colis \(S_1\) (\(m_1=2\ \mathrm{kg}\)), sur une table horizontale où le frottement vaut \(f=5\ \mathrm N\), "
+    + en_plus('le colis et la poulie (★★★ type bac)', p(r"<strong>Le colis et la poulie.</strong> Un colis \(S_1\) (\(m_1=2\ \mathrm{kg}\)), sur une table horizontale où le frottement vaut \(f=5\ \mathrm N\), "
                  r"est relié par un fil et une poulie idéale à une masse \(S_2\) (\(m_2=3\ \mathrm{kg}\)) suspendue. On lâche sans vitesse. Après \(1\ \mathrm m\), le "
                  r"fil casse. Le colis glisse encore sur \(0{,}8\ \mathrm m\), jusqu'au bord de la table, haute de \(0{,}8\ \mathrm m\), et tombe. \(g=10\mss\).",
                  r"1. Calcule l'accélération et la tension avant la rupture.", r"2. Calcule la vitesse au moment de la rupture, de deux façons.",
                  r"3. Calcule la vitesse du colis au bord de la table.", r"4. À quelle distance du pied de la table tombe-t-il ?",
-                 r"5. Quelle énergie mécanique le colis a-t-il perdue depuis la rupture du fil jusqu'au sol ?"),
-               p(r"Trois morceaux : deux solides reliés, glissade freinée, tir horizontal. Fais un schéma pour chacun."),
-               p(r"1. \(S_1\) : \(T-f=m_1a\). \(S_2\) : \(m_2g-T=m_2a\). On ajoute : \(a=\dfrac{30-5}{5}\), <u>\(a=5\mss\)</u>. \(T=5+10\), <u>\(T=15\ \mathrm N\)</u>.",
+                 r"5. Quelle énergie mécanique le colis a-t-il perdue depuis la rupture du fil jusqu'au sol ?"), p(r"Trois morceaux : deux solides reliés, glissade freinée, tir horizontal. Fais un schéma pour chacun."), p(r"1. \(S_1\) : \(T-f=m_1a\). \(S_2\) : \(m_2g-T=m_2a\). On ajoute : \(a=\dfrac{30-5}{5}\), <u>\(a=5\mss\)</u>. \(T=5+10\), <u>\(T=15\ \mathrm N\)</u>.",
                  r"2. \(v^2=2\times5\times1=10\), <u>\(v\approx3{,}2\ms\)</u>. TEC sur l'ensemble : \(\frac12\times5v^2=30-5=25\), donc \(v^2=10\).",
                  r"3. TEC : \(\frac12m_1(v'^2-v^2)=-f\times0{,}8\), donc \(v'^2=10-4=6\), <u>\(v'\approx2{,}4\ms\)</u>.",
                  r"4. \(0{,}8=5t^2\), \(t=0{,}4\ \mathrm s\) ; \(x=2{,}45\times0{,}4\), <u>\(x\approx0{,}98\ \mathrm m\)</u>.",

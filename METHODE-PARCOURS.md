@@ -1,0 +1,53 @@
+# Méthode des parcours de sciences physiques (TS2)
+
+À lire au début de toute conversation qui écrit un parcours. Validé par Alseny le 30/12/2026 sur la dynamique.
+
+## Ce que veut Alseny
+
+- **Pédagogie d'abord, pour un élève moyen.** On n'aligne jamais des résultats : chaque terme est questionné avant d'être écrit (d'où il vient,
+  pourquoi il est nul, quel côté du triangle). Une grandeur nouvelle se comprend avec des mots avant sa formule.
+- **Une seule vidéo par sujet** : une situation expliquée à fond, puis on la transforme pour passer tous les cas en revue. Rien n'est répété.
+- **À chaque nouveau schéma, la routine complète est réécrite** (en mécanique : forces, TCI, projection sur chaque axe terme par terme, zéros compris).
+- **Le juste milieu** : 4 à 10 min de vidéo, 40 à 50 min par étape. Essentiel bien dit, bon rythme ; le reste en facultatif.
+- Montrer les deux façons quand il y en a deux. TEC d'abord en TS2 (l'énergie mécanique sert rarement). g = 10 m/s² en dynamique.
+- Programme officiel S2 seulement : https://officedubac.sn/wp-content/uploads/2026/01/Programme_Sciences-Physiques_Tle_LS.pdf
+- Sources du projet (Wahab Diop, fascicules, annales) = inspiration ; énoncés réécrits, jamais recopiés. Calculs contrôlés par un script `outils/verif_*.py`.
+- Carte blanche : tout part en brouillon dans l'app, il relit et publie lui-même. Voix actuelle : Henri, -12 % (sa propre voix viendra plus tard).
+
+## Une étape
+
+`etape(qcm entrée, comprendre, cas voisins, guide, seul, qcm sortie, à retenir)`, avec les briques de `plateforme/physique-dynamique/contenu/_fiches.py` :
+
+1. **Comprendre** : l'accroche (une situation, une question), `video(...)`, la ou les formules (`retenir`), puis la situation modèle rédigée (`copie` ou `modele`).
+2. **Cas voisins** : `variante` (ce qui change / ce que cela donne / le piège) ou `cas` ; exemple corrigé replié. Cas rares dans `volet("Pour aller plus loin (facultatif)…")`.
+3. **Avec un guide** : `guide_court(enonce, questions, garde=3)`.
+4. **Seul** : un exercice ★★ et un type bac ; les autres en `en_plus`.
+
+Sur téléphone : une équation par ligne, pas de longue égalité en ligne. Les clés des étapes et le slug ne changent jamais.
+
+## Une vidéo (`outils/video/prof.py`)
+
+Paragraphes entiers, gestes placés dans la phrase juste avant le mot. Formules à gauche (x de 40 à 640), schéma à droite (x de 640 à 1260), y de 95 à 640.
+Dessins : `ligne` (qui se trace, `fond=` pour remplir), `vec` (vecteur nommé), `lettre`, `disque`, `mobile` + `suit` (animation, `echant(f, a, b)`), `table`/`cellule`
+(la ligne 0 est l'en-tête), `formule`, `ecrire`, `efface` ; schémas vivants `pente`, `zoom`, `cercle`. Modèles courts : `tutos/dyn-tir.py`, `dyn-choc.py`, `dyn-fluide.py`.
+KaTeX : `{\vec v}^{\,\prime}`, jamais `\vec v\,'`. Lire les symboles en toutes lettres dans la voix.
+
+    python3 prof.py tutos/X.py --images /tmp/x && python3 ../controle/planche.py /tmp/x 1 40 /tmp/planche.png   # regarder CHAQUE paragraphe
+    python3 prof.py tutos/X.py                                                                                  # rendu : environ 4 min, deux en parallèle possibles
+
+## Installation dans une nouvelle session
+
+    git clone https://github.com/AlsenyTECH/mathnexus-terminale && git clone https://github.com/AlsenyTECH/mathnexus-moteur
+    python3 -m venv /home/claude/v5 && (cd mathnexus-moteur && git checkout 5e08ad637a9466495824e2bdd330dfb0bfd82d1e && /home/claude/v5/bin/pip install .)
+    pip install --break-system-packages edge-tts soundfile numpy pillow playwright
+    export NODE_PATH=$(npm root -g) CHROME=/usr/bin/google-chrome PYTHONDONTWRITEBYTECODE=1   # adapter le chemin de Chrome
+    # outils/video a besoin de node_modules (commander, katex) : npm install dans outils/video. Ne jamais les ajouter au dépôt.
+
+    /home/claude/v5/bin/moteur verifier --dossier plateforme/X
+    /home/claude/v5/bin/moteur construire --dossier plateforme/X --sortie /tmp/site && python3 outils/controle/telephone.py "Premier titre de l'étape"
+
+## Envoi
+
+Branche `contenu/…`, demande de fusion par l'API (`gh api repos/AlsenyTECH/mathnexus-terminale/pulls -f title -f head -f base -f body`), `bash outils/controle/ci.sh`,
+puis fusion si tout est vert. Chaque poussée crée une version **brouillon** dans l'app ; les vidéos ne sont servies qu'une fois sur `main`.
+Un nouveau parcours doit être ajouté à la ligne `dossiers:` de `.github/workflows/plateforme.yml`. Lancer les commandes `gh` après `add_repo` en écriture.

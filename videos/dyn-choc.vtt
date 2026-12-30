@@ -1,0 +1,422 @@
+WEBVTT
+
+1
+00:00:01.007 --> 00:00:01.731
+Bonjour !
+
+2
+00:00:02.718 --> 00:00:05.573
+Un wagon de vingt tonnes roule à trois mètres par seconde.
+
+3
+00:00:06.553 --> 00:00:09.650
+Devant lui, un wagon de dix tonnes, immobile.
+
+4
+00:00:10.644 --> 00:00:11.298
+Choc !
+
+5
+00:00:12.278 --> 00:00:14.806
+Ils s'accrochent, et ils repartent ensemble.
+
+6
+00:00:15.786 --> 00:00:16.866
+À quelle vitesse ?
+
+7
+00:00:17.903 --> 00:00:19.352
+On cherche une vitesse.
+
+8
+00:00:20.338 --> 00:00:22.966
+Ton réflexe, c'est l'énergie cinétique.
+
+9
+00:00:23.961 --> 00:00:27.682
+Mais pour l'écrire, il faut le travail des forces pendant le choc.
+
+10
+00:00:28.662 --> 00:00:32.981
+Or ces forces sont énormes, elles durent un instant, et personne ne les connaît.
+
+11
+00:00:33.961 --> 00:00:35.580
+Donc cet outil est bloqué.
+
+12
+00:00:36.560 --> 00:00:37.895
+Il nous en faut un autre.
+
+13
+00:00:38.932 --> 00:00:41.276
+Cet outil, c'est la quantité de mouvement :
+
+14
+00:00:41.631 --> 00:00:43.577
+la masse, fois la vitesse.
+
+15
+00:00:44.564 --> 00:00:45.800
+C'est l'élan de l'objet.
+
+16
+00:00:46.780 --> 00:00:55.075
+Pendant le choc, le premier pousse le second, et le second repousse le premier, avec la même force, en sens contraire, pendant le même temps.
+
+17
+00:00:56.055 --> 00:00:58.925
+Donc ce que l'un perd en élan, l'autre le gagne.
+
+18
+00:00:59.905 --> 00:01:01.396
+Et le total ne change pas.
+
+19
+00:01:02.583 --> 00:01:04.728
+Attention, il y a une condition.
+
+20
+00:01:05.729 --> 00:01:08.130
+Rien d'extérieur ne doit pousser l'ensemble.
+
+21
+00:01:09.110 --> 00:01:11.752
+Ici, le poids est compensé par les rails.
+
+22
+00:01:12.732 --> 00:01:14.806
+On dit que le système est pseudo-isolé.
+
+23
+00:01:15.786 --> 00:01:18.755
+Cette phrase, tu l'écris toujours sur ta copie.
+
+24
+00:01:19.791 --> 00:01:20.757
+On écrit donc :
+
+25
+00:01:21.098 --> 00:01:23.925
+l'élan total avant, égale l'élan total après.
+
+26
+00:01:24.912 --> 00:01:26.744
+Avant, chacun a le sien.
+
+27
+00:01:27.724 --> 00:01:31.758
+Après, ils ne font plus qu'un seul objet, de masse m un plus m deux.
+
+28
+00:01:32.795 --> 00:01:37.298
+Ce sont des vecteurs, donc je projette sur un axe, dans le sens du mouvement :
+
+29
+00:01:37.625 --> 00:01:40.466
+Le wagon deux est immobile, sa vitesse est nulle.
+
+30
+00:01:41.453 --> 00:01:45.473
+Il reste m un v un, égale m un plus m deux, fois v prime.
+
+31
+00:01:46.453 --> 00:01:47.617
+J'isole v prime.
+
+32
+00:01:48.598 --> 00:01:52.049
+Vingt fois trois, soixante, divisé par trente :
+
+33
+00:01:52.333 --> 00:01:53.640
+deux mètres par seconde.
+
+34
+00:01:54.677 --> 00:01:56.907
+Et l'énergie cinétique, dans tout ça ?
+
+35
+00:01:57.894 --> 00:01:59.939
+Avant, quatre-vingt-dix mille joules.
+
+36
+00:02:00.920 --> 00:02:02.695
+Après, soixante mille.
+
+37
+00:02:03.675 --> 00:02:06.857
+Un tiers a disparu, en chaleur et en tôle froissée.
+
+38
+00:02:07.837 --> 00:02:08.704
+Retiens bien :
+
+39
+00:02:08.931 --> 00:02:13.249
+dans un choc mou, l'élan se conserve, l'énergie cinétique, non.
+
+40
+00:02:14.536 --> 00:02:15.800
+Deuxième situation.
+
+41
+00:02:16.787 --> 00:02:18.974
+Deux chariots de trois cents et cent grammes.
+
+42
+00:02:19.955 --> 00:02:22.511
+Le premier arrive à quatre mètres par seconde.
+
+43
+00:02:23.492 --> 00:02:25.509
+Cette fois, ils ne s'accrochent pas :
+
+44
+00:02:25.864 --> 00:02:27.653
+ils repartent chacun de leur côté.
+
+45
+00:02:28.634 --> 00:02:30.906
+Le choc est dit parfaitement élastique.
+
+46
+00:02:31.943 --> 00:02:33.818
+Même système, même loi.
+
+47
+00:02:34.805 --> 00:02:35.998
+L'élan se conserve :
+
+48
+00:02:36.311 --> 00:02:37.063
+Je projette :
+
+49
+00:02:37.277 --> 00:02:41.254
+m un v un, égale m un v un prime, plus m deux v deux prime.
+
+50
+00:02:42.234 --> 00:02:44.166
+Mais là, il y a deux inconnues.
+
+51
+00:02:45.146 --> 00:02:46.765
+Une équation ne suffit pas.
+
+52
+00:02:47.802 --> 00:02:50.416
+La deuxième équation est cachée dans l'énoncé.
+
+53
+00:02:51.403 --> 00:02:53.136
+Élastique, ça veut dire :
+
+54
+00:02:53.420 --> 00:02:56.459
+comme un ressort parfait, aucune énergie n'est perdue.
+
+55
+00:02:57.439 --> 00:03:00.053
+Donc l'énergie cinétique se conserve aussi.
+
+56
+00:03:01.090 --> 00:03:03.022
+Pour résoudre, une astuce.
+
+57
+00:03:04.009 --> 00:03:08.384
+Dans chaque équation, je mets le chariot un d'un côté, et le deux de l'autre.
+
+58
+00:03:09.364 --> 00:03:11.892
+La deuxième contient une différence de deux carrés.
+
+59
+00:03:12.872 --> 00:03:13.526
+Regarde :
+
+60
+00:03:13.767 --> 00:03:14.719
+elles se ressemblent.
+
+61
+00:03:15.699 --> 00:03:22.077
+Je divise l'une par l'autre, tout se simplifie, et il reste v un plus v un prime, égale v deux prime.
+
+62
+00:03:23.114 --> 00:03:24.889
+Et maintenant, c'est facile.
+
+63
+00:03:25.876 --> 00:03:29.470
+Je remplace v deux prime par quatre plus v un prime dans la première :
+
+64
+00:03:29.782 --> 00:03:33.149
+Je trouve v un prime égale deux, et v deux prime égale six.
+
+65
+00:03:34.129 --> 00:03:36.643
+Et si un jour tu trouves une vitesse négative ?
+
+66
+00:03:37.637 --> 00:03:38.518
+Pas de panique :
+
+67
+00:03:38.831 --> 00:03:41.572
+l'objet est simplement reparti dans l'autre sens.
+
+68
+00:03:42.859 --> 00:03:45.771
+Troisième situation, l'inverse d'un choc mou :
+
+69
+00:03:46.098 --> 00:03:47.603
+un objet se sépare en deux.
+
+70
+00:03:48.590 --> 00:03:53.121
+Un fusil de quatre kilos tire une balle de dix grammes, à huit cents mètres par seconde.
+
+71
+00:03:54.101 --> 00:03:55.778
+Pourquoi le fusil recule-t-il ?
+
+72
+00:03:56.814 --> 00:03:59.030
+Avant le tir, tout est immobile :
+
+73
+00:03:59.357 --> 00:04:00.635
+l'élan total est nul.
+
+74
+00:04:01.622 --> 00:04:02.887
+Il reste nul après.
+
+75
+00:04:03.867 --> 00:04:08.327
+Si la balle prend de l'élan vers l'avant, le fusil doit en prendre autant vers l'arrière.
+
+76
+00:04:09.307 --> 00:04:11.551
+Je projette, dans le sens de la balle :
+
+77
+00:04:11.864 --> 00:04:14.634
+zéro égale quatre v un prime, plus huit.
+
+78
+00:04:15.614 --> 00:04:16.750
+Attention aux grammes :
+
+79
+00:04:16.992 --> 00:04:19.762
+dix grammes, c'est zéro virgule zéro un kilo.
+
+80
+00:04:20.742 --> 00:04:22.375
+Moins deux mètres par seconde.
+
+81
+00:04:23.355 --> 00:04:25.415
+Le signe moins, c'est le recul.
+
+82
+00:04:26.702 --> 00:04:29.642
+Au bac, le choc arrive au milieu d'une histoire.
+
+83
+00:04:30.643 --> 00:04:34.351
+Une balle s'enfonce dans un bloc suspendu, et l'ensemble monte.
+
+84
+00:04:35.331 --> 00:04:36.368
+De quelle hauteur ?
+
+85
+00:04:37.362 --> 00:04:42.632
+Le piège, c'est d'écrire l'énergie cinétique du début à la fin, par-dessus le choc.
+
+86
+00:04:43.612 --> 00:04:45.572
+On oublierait toute l'énergie perdue.
+
+87
+00:04:46.609 --> 00:04:47.561
+Alors on coupe.
+
+88
+00:04:48.548 --> 00:04:49.443
+Pendant le choc :
+
+89
+00:04:49.769 --> 00:04:50.891
+quantité de mouvement.
+
+90
+00:04:51.886 --> 00:04:54.258
+L'ensemble part à deux mètres par seconde.
+
+91
+00:04:55.238 --> 00:04:56.190
+Après le choc :
+
+92
+00:04:56.474 --> 00:04:58.604
+énergie cinétique, jusqu'à l'arrêt.
+
+93
+00:04:59.585 --> 00:05:01.147
+On trouve vingt centimètres.
+
+94
+00:05:02.127 --> 00:05:05.948
+La vitesse à la fin d'un morceau, c'est la vitesse au début du suivant.
+
+95
+00:05:07.235 --> 00:05:08.016
+On résume.
+
+96
+00:05:09.003 --> 00:05:10.836
+Juste avant, juste après :
+
+97
+00:05:11.205 --> 00:05:14.827
+quantité de mouvement, toujours, avec les deux objets ensemble.
+
+98
+00:05:15.807 --> 00:05:16.148
+Mou :
+
+99
+00:05:16.503 --> 00:05:18.762
+une seule inconnue, une seule équation.
+
+100
+00:05:19.742 --> 00:05:20.452
+Élastique :
+
+101
+00:05:20.722 --> 00:05:23.833
+deux inconnues, donc j'ajoute l'énergie cinétique.
+
+102
+00:05:24.813 --> 00:05:25.452
+Recul :
+
+103
+00:05:25.722 --> 00:05:26.858
+le total est nul.
+
+104
+00:05:27.838 --> 00:05:31.674
+Et dans tous les cas, je projette sur un axe et je garde les signes.
+
+105
+00:05:32.654 --> 00:05:34.671
+À toi de jouer, à bientôt !
+
