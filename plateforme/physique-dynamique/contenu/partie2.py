@@ -5,7 +5,7 @@ sur la dynamique, fascicule du lycée de Bambey Sérère, étapes d1 et d2 de ph
 """
 from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
 
-from _fiches import copie, fiche, guide, objectif, p, tableau, volet
+from _fiches import en_plus, variante, copie, fiche, guide, objectif, p, tableau, volet
 from _figures import figure
 
 CORPS = {}
@@ -357,92 +357,47 @@ CORPS["rectilignes"] = etape(
          [r"le principe de l'inertie", r"le TEC", r"la quantité de mouvement"], 1, r"Une distance, pas de durée : TEC."),
     ]),
 
-    objectif(r"On étudie tous les mouvements en ligne droite : tirer, freiner, descendre ou monter une pente, tomber.",
-             r"C'est la première partie de presque tous les problèmes. Le résultat obtenu ici (une vitesse, une durée) sert dans la "
-             r"suite : un cercle, un choc, un projectile.",
-             r"Avec <strong>une seule méthode</strong>. D'un cas à l'autre, il n'y a que deux choses qui changent : les forces et le "
-             r"sens de l'axe.")
-    + video("dyn-rectilignes.mp4", "Descendre, monter, tomber : les mouvements en ligne droite", "5 min 04")
-    + r"""<h4>Que me demande-t-on, et quel outil je prends ?</h4>"""
-    + tableau(["La question", "L'outil"],
-              [["Une accélération, une force, une durée", "<strong>TCI</strong>, puis les équations horaires"],
-               ["Une vitesse ou une distance, sans durée", "<strong>TEC</strong> (ou le TCI, puis \\(v^2-v_0^2=2a\\,d\\))"],
-               ["La vitesse est constante", "<strong>Principe de l'inertie</strong> : les forces se compensent"]])
-    + r"""
-<h4>La méthode : deux axes, deux équations</h4>
-<p>On choisit toujours <strong>\((Ox)\) le long du mouvement, dans le sens du mouvement</strong>, et \((Oy)\) perpendiculaire.
-Pourquoi ? Parce que l'accélération n'a alors qu'une seule composante.</p>
-<ul>
-<li><strong>Sur \((Ox)\)</strong> : la somme des projections vaut \(ma\). On trouve \(a\).</li>
-<li><strong>Sur \((Oy)\)</strong> : le solide ne décolle pas et ne s'enfonce pas, donc \(a_y=0\). On trouve \(R_N\).</li>
-</ul>
-<p>Le frottement \(\vec f\) est toujours <strong>opposé à la vitesse</strong>. Sur \((Ox)\), il compte donc en moins. Et si le solide
-change de sens, \(\vec f\) change de sens aussi : il faut refaire le schéma.</p>
+    # 1. Comprendre : une seule situation, la rampe
+    r"""<h4>Une caisse sur une rampe</h4>
+<p>On pose une caisse en haut d'une rampe et on la lâche. <strong>À quelle vitesse arrive-t-elle en bas ? En combien de temps ?</strong></p>
+<p>Presque tous les problèmes de mécanique commencent ainsi. Regarde les deux vidéos : elles expliquent d'où vient chaque terme. Le texte en dessous en garde
+l'essentiel, pour t'y retrouver ensuite.</p>
 """
-    + retenir(corps=r"<p>Si les forces sont constantes, \(a\) est constante : le mouvement est rectiligne uniformément varié.</p>"
-              r"\[v=at+v_0\qquad x=\tfrac12at^2+v_0t+x_0\qquad v^2-v_0^2=2a\,(x-x_0)\]"
-              r"<p>\(a\cdot v\gt0\) : accéléré. \(a\cdot v\lt0\) : retardé.</p>",
-              label="Les équations horaires")
-    + examen(p(r"« Quelle est la nature du mouvement ? » attend trois mots : la <strong>trajectoire</strong> (rectiligne), "
-               r"l'<strong>accélération</strong> (constante, donc uniformément varié), le <strong>sens</strong> (accéléré ou "
-               r"retardé), avec la justification."), label="Au bac"),
+    + video("dyn-rectilignes-1.mp4", "La vitesse en bas : le théorème de l'énergie cinétique, terme par terme", "8 min 24")
+    + video("dyn-rectilignes-2.mp4", "La durée : projeter les forces, trouver l'accélération", "5 min 41")
+    + r"""<h4>L'essentiel à l'écrit</h4>"""
+    + figure("rect-descente", alt="Un solide descend un plan incliné : poids vertical, réaction perpendiculaire au plan, "
+                   "frottement vers le haut de la pente.")
+    + p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(AB=6\ \mathrm m\), \(f=4\ \mathrm N\), \(g=10\mss\), départ sans vitesse.")
+    + copie(p(r"<strong>La vitesse.</strong> Pas de durée dans la question : TEC entre \(A\) et \(B\).",
+              r"\(\frac12mv_B^2-\frac12mv_A^2=W(\vec P)+W(\vec R_N)+W(\vec f)\)",
+              r"\(v_A=0\) : elle part immobile. \(W(\vec R_N)=0\) : \(\vec R_N\) est perpendiculaire au déplacement. \(W(\vec f)=-f\,AB\) : \(\vec f\) est opposé au déplacement.",
+              r"\(W(\vec P)=mgh\), et dans le triangle rectangle \(\sin\alpha=\dfrac{h}{AB}\), donc \(h=AB\sin\alpha\).",
+              r"\(v_B^2=2\,AB\left(g\sin\alpha-\dfrac fm\right)=12\times(5-2)=36\), <u>\(v_B=6\ms\)</u>."),
+            "La vitesse, sur la copie")
+    + copie(p(r"<strong>La durée.</strong> Il faut l'accélération : TCI, \(\vec P+\vec R_N+\vec f=m\vec a\).",
+              r"Sur \((Ox)\), le long de la rampe, dans le sens du mouvement : \(mg\sin\alpha+0-f=ma\), donc \(a=g\sin\alpha-\dfrac fm\), <u>\(a=3\mss\)</u>.",
+              r"Sur \((Oy)\), perpendiculaire : \(-mg\cos\alpha+R_N+0=0\), donc <u>\(R_N=mg\cos\alpha\approx17{,}3\ \mathrm N\)</u>.",
+              r"Elle part de zéro : \(v_B=at\), donc \(t=\dfrac63\), <u>\(t=2\ \mathrm s\)</u>."),
+            "La durée, sur la copie")
+    + p(r"<strong>Quel outil je prends ?</strong>", r"Une vitesse ou une distance, sans durée : <strong>TEC</strong>.",
+        r"Une accélération, une force ou une durée : <strong>TCI</strong>, sur deux axes.",
+        r"La vitesse est constante : <strong>principe de l'inertie</strong>, les forces se compensent.")
+    + retenir(corps=r"<p>Les forces sont constantes, donc \(a\) est constante :</p>"
+              r"\[v=at+v_0\]\[x=\tfrac12at^2+v_0t+x_0\]\[v^2-v_0^2=2a\,(x-x_0)\]"
+              r"<p>\(a\cdot v\gt0\) : accéléré. \(a\cdot v\lt0\) : retardé.</p>", label="Les équations horaires"),
 
-    fiche(1, "Plan horizontal : tirer un objet",
-          figure("rect-traction", alt="Une caisse tirée vers la droite par une force F inclinée d'un angle alpha vers le haut, avec "
-                 "le poids, la réaction normale et le frottement vers la gauche.",
-                 legende=r"La corde tire en avant, et un peu vers le haut."),
-          r"L'accélération, et la réaction \(R_N\).", r"Le TCI, projeté sur les deux axes.",
-          r"\[a=\frac{F\cos\alpha-f}{m}\qquad R_N=mg-F\sin\alpha\]",
-          r"Écrire \(R_N=mg\). La corde soulève un peu la caisse : le sol a moins à porter.",
-          p(r"\(m=10\ \mathrm{kg}\), \(F=50\ \mathrm N\), \(\cos\alpha=0{,}8\), \(\sin\alpha=0{,}6\), \(f=20\ \mathrm N\), "
-            r"\(g=10\mss\). La caisse part du repos. Vitesse après \(3\ \mathrm s\) ?",
-            r"Système : la caisse. Référentiel terrestre supposé galiléen. TCI : \(\vec P+\vec R_N+\vec F+\vec f=m\vec a\).",
-            r"Sur \((Ox)\) : \(0+0+F\cos\alpha-f=ma\), donc \(a=\dfrac{40-20}{10}\), <u>\(a=2\mss\)</u>.",
-            r"Sur \((Oy)\) : \(-mg+R_N+F\sin\alpha+0=0\), donc \(R_N=100-30\), <u>\(R_N=70\ \mathrm N\)</u>.",
-            r"\(v=at+0=2\times3\), <u>\(v=6\ms\)</u>."))
-    + fiche(2, "Plan horizontal : freiner",
-            figure("rect-freinage", alt="Une voiture lancée à la vitesse v0, avec une force de freinage f vers l'arrière, s'arrête "
-                   "après la distance d."),
-            r"La distance d'arrêt \(d\) et la durée du freinage.", r"Distance : TEC ou TCI. Durée : TCI.",
-            r"\[a=-\frac fm\qquad d=\frac{mv_0^2}{2f}\qquad t=\frac{mv_0}{f}\]",
-            r"Oublier que \(d\) dépend de \(v_0^2\) : deux fois plus vite, c'est <strong>quatre fois</strong> plus de distance.",
-            p(r"Une voiture de \(1000\ \mathrm{kg}\) roule à \(20\ms\) et freine avec \(f=5000\ \mathrm N\).",
-              r"<strong>Façon 1, le TEC</strong>, de \(v_0\) jusqu'à l'arrêt : \(0-\frac12mv_0^2=W(\vec P)+W(\vec R_N)+W(\vec f)\). "
-              r"\(\vec P\) et \(\vec R_N\) sont perpendiculaires au déplacement : travaux nuls. \(W(\vec f)=-f\,d\).",
-              r"\(d=\dfrac{1000\times400}{2\times5000}\), <u>\(d=40\ \mathrm m\)</u>.",
-              r"<strong>Façon 2, le TCI.</strong> Sur \((Ox)\) : \(-f=ma\), donc \(a=-5\mss\). "
-              r"\(0-v_0^2=2a\,d\), donc \(d=\dfrac{400}{10}=40\ \mathrm m\).",
-              r"<strong>La durée</strong> : \(0=at+v_0\), donc \(t=\dfrac{20}{5}\), <u>\(t=4\ \mathrm s\)</u>."))
-    + fiche(3, "Plan incliné : descendre",
-            figure("rect-descente", alt="Un solide descend un plan incliné : poids vertical, réaction perpendiculaire au plan, "
-                   "frottement vers le haut de la pente."),
-            r"L'accélération, la vitesse en bas, la durée.", r"TCI, puis équations horaires. Pour la vitesse seule : TEC.",
-            r"\[a=g\sin\alpha-\frac fm\qquad R_N=mg\cos\alpha\]<p>Sans frottement : \(a=g\sin\alpha\). La masse n'y est plus.</p>",
-            r"Échanger sinus et cosinus. Contrôle : si la pente devient plate, \(\alpha=0\), et on doit trouver \(a=0\).",
-            p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(f=4\ \mathrm N\), \(AB=6\ \mathrm m\), départ sans vitesse.",
-              r"TCI : \(\vec P+\vec R_N+\vec f=m\vec a\).",
-              r"Sur \((Ox)\) : \(mg\sin\alpha+0-f=ma\), donc \(a=10\times0{,}5-\dfrac42\), <u>\(a=3\mss\)</u>.",
-              r"Sur \((Oy)\) : \(-mg\cos\alpha+R_N+0=0\), donc <u>\(R_N\approx17{,}3\ \mathrm N\)</u>.",
-              r"<strong>Vitesse, façon 1 (TEC)</strong> : \(\frac12mv_B^2-0=mg\,AB\sin\alpha+0-f\,AB=60-24=36\ \mathrm J\), donc "
-              r"<u>\(v_B=6\ms\)</u>.",
-              r"<strong>Façon 2 (TCI)</strong> : \(v_B^2-0=2a\,AB=36\). C'est pareil.",
-              r"<strong>Durée</strong> : \(v_B=at\), donc <u>\(t=2\ \mathrm s\)</u>."),
-            volet("La réaction totale du plan",
-                  p(r"Le plan exerce deux actions : \(\vec R_N\), perpendiculaire, et \(\vec f\), le long du plan. La réaction totale est "
-                    r"\(\vec R=\vec R_N+\vec f\). Elles sont perpendiculaires, donc \(R=\sqrt{R_N^2+f^2}\).",
-                    r"Ici : \(R=\sqrt{17{,}3^2+4^2}\approx17{,}8\ \mathrm N\).")))
-    + fiche(4, "Plan incliné : monter, puis redescendre",
-            figure("rect-montee", alt="Un solide lancé vers le haut du plan : le frottement est dirigé vers le bas de la pente, comme "
+    # 2. Les cas voisins : seulement ce qui change
+    p(r"<strong>La méthode de la rampe marche pour tous les mouvements en ligne droite.</strong> Voici les quatre cas voisins. Pour chacun, lis seulement ce qui change. "
+      r"L'exemple corrigé est là si tu en as besoin.")
+    + variante("On lance la caisse vers le haut", figure("rect-montee", alt="Un solide lancé vers le haut du plan : le frottement est dirigé vers le bas de la pente, comme "
                    "la composante du poids.",
                    legende=r"En montée, \(\vec f\) et le poids freinent tous les deux."),
-            r"La distance de montée, puis la vitesse au retour.",
-            r"TCI ou TEC, mais <strong>deux fois</strong> : une pour la montée, une pour la descente.",
-            r"<p>Montée, axe vers le haut : \(a_1=-\left(g\sin\alpha+\dfrac fm\right)\).</p>"
-            r"<p>Descente, axe vers le bas : \(a_2=g\sin\alpha-\dfrac fm\).</p>"
-            r"<p>Il redescend seulement si \(mg\sin\alpha\gt f\).</p>",
-            r"Garder la même accélération pour les deux trajets. Avec du frottement, elles sont différentes, et il revient moins vite "
-            r"qu'il n'est parti.",
-            p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(f=2\ \mathrm N\), lancé de \(O\) à \(6\ms\).",
+               r"Une seule force change de sens : le frottement. Il est toujours contre le mouvement, donc maintenant vers le bas de la pente. C'était la question à la fin de la "
+               r"vidéo.",
+               r"En montée, axe vers le haut : \(a_1=-\left(g\sin\alpha+\dfrac fm\right)\). En descente, axe vers le bas : \(a_2=g\sin\alpha-\dfrac fm\).",
+               r"Garder la même accélération à l'aller et au retour. Et avant de dire qu'il redescend, vérifie que \(mg\sin\alpha\gt f\).",
+               p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(f=2\ \mathrm N\), lancé de \(O\) à \(6\ms\).",
               r"<strong>Montée.</strong> Sur \((Ox)\) vers le haut : \(-mg\sin\alpha-f=ma_1\), donc \(a_1=-5-1=-6\mss\).",
               r"\(0-6^2=2\times(-6)\,d\), donc <u>\(d=3\ \mathrm m\)</u>. Durée : \(0=-6t+6\), <u>\(t=1\ \mathrm s\)</u>.",
               r"<strong>Redescend-il ?</strong> \(mg\sin\alpha=10\ \mathrm N\) et \(f=2\ \mathrm N\) : oui.",
@@ -450,16 +405,36 @@ change de sens, \(\vec f\) change de sens aussi : il faut refaire le schéma.</
               r"\(v^2=2\times4\times3=24\), <u>\(v\approx4{,}9\ms\)</u>. C'est moins que \(6\ms\).",
               r"<strong>Contrôle par le TEC</strong> sur l'aller-retour : le poids a un travail total nul (il revient à la même hauteur). "
               r"\(\frac12mv^2-\frac12mv_0^2=-f\times2d\), soit \(\frac12\times2\times v^2=36-12=24\)."))
-    + fiche(5, "La chute libre et le lancer vertical",
-            figure("rect-chute", alt="À gauche, une bille lâchée d'une hauteur H, axe vers le bas. À droite, une bille lancée vers le haut "
+    + variante("La rampe devient plate : freiner", figure("rect-freinage", alt="Une voiture lancée à la vitesse v0, avec une force de freinage f vers l'arrière, s'arrête "
+                   "après la distance d."),
+               r"Le poids est perpendiculaire au mouvement : son travail est nul, et sa projection sur \((Ox)\) aussi. Il ne reste que \(\vec f\).",
+               r"\(a=-\dfrac fm\) et \(d=\dfrac{mv_0^2}{2f}\).",
+               r"La distance dépend de \(v_0^2\) : deux fois plus vite, c'est <strong>quatre fois</strong> plus de distance.",
+               p(r"Une voiture de \(1000\ \mathrm{kg}\) roule à \(20\ms\) et freine avec \(f=5000\ \mathrm N\).",
+              r"<strong>Façon 1, le TEC</strong>, de \(v_0\) jusqu'à l'arrêt : \(0-\frac12mv_0^2=W(\vec P)+W(\vec R_N)+W(\vec f)\). "
+              r"\(\vec P\) et \(\vec R_N\) sont perpendiculaires au déplacement : travaux nuls. \(W(\vec f)=-f\,d\).",
+              r"\(d=\dfrac{1000\times400}{2\times5000}\), <u>\(d=40\ \mathrm m\)</u>.",
+              r"<strong>Façon 2, le TCI.</strong> Sur \((Ox)\) : \(-f=ma\), donc \(a=-5\mss\). "
+              r"\(0-v_0^2=2a\,d\), donc \(d=\dfrac{400}{10}=40\ \mathrm m\).",
+              r"<strong>La durée</strong> : \(0=at+v_0\), donc \(t=\dfrac{20}{5}\), <u>\(t=4\ \mathrm s\)</u>."))
+    + variante("On tire la caisse avec une corde", figure("rect-traction", alt="Une caisse tirée vers la droite par une force F inclinée d'un angle alpha vers le haut, avec "
+                 "le poids, la réaction normale et le frottement vers la gauche.",
+                 legende=r"La corde tire en avant, et un peu vers le haut."),
+               r"Une force de plus, \(\vec F\), inclinée. On la coupe en deux, comme le poids sur la rampe : \(F\cos\alpha\) vers l'avant, \(F\sin\alpha\) vers le haut.",
+               r"\(a=\dfrac{F\cos\alpha-f}{m}\) et \(R_N=mg-F\sin\alpha\).",
+               r"Écrire \(R_N=mg\). La corde soulève un peu la caisse : le sol a moins à porter.",
+               p(r"\(m=10\ \mathrm{kg}\), \(F=50\ \mathrm N\), \(\cos\alpha=0{,}8\), \(\sin\alpha=0{,}6\), \(f=20\ \mathrm N\), "
+            r"\(g=10\mss\). La caisse part du repos. Vitesse après \(3\ \mathrm s\) ?",
+            r"Système : la caisse. Référentiel terrestre supposé galiléen. TCI : \(\vec P+\vec R_N+\vec F+\vec f=m\vec a\).",
+            r"Sur \((Ox)\) : \(0+0+F\cos\alpha-f=ma\), donc \(a=\dfrac{40-20}{10}\), <u>\(a=2\mss\)</u>.",
+            r"Sur \((Oy)\) : \(-mg+R_N+F\sin\alpha+0=0\), donc \(R_N=100-30\), <u>\(R_N=70\ \mathrm N\)</u>.",
+            r"\(v=at+0=2\times3\), <u>\(v=6\ms\)</u>."))
+    + variante("Plus de rampe du tout : la chute libre", figure("rect-chute", alt="À gauche, une bille lâchée d'une hauteur H, axe vers le bas. À droite, une bille lancée vers le haut "
                    "depuis une hauteur h, axe vers le haut."),
-            r"La durée, la vitesse au sol, la hauteur maximale.",
-            r"TCI avec une seule force, le poids. C'est cela, une chute <strong>libre</strong>.",
-            r"\[m\vec g=m\vec a\quad\text{donc}\quad\vec a=\vec g\]<p>Toutes les masses tombent de la même façon.</p>"
-            r"<p>Lâcher d'une hauteur \(H\) : \(t=\sqrt{\dfrac{2H}{g}}\), \(v=\sqrt{2gH}\).</p>",
-            r"Découper le lancer vers le haut en deux mouvements. Une seule équation suffit, de la main jusqu'au sol, si on garde le même "
-            r"axe : \(a=-g\) tout le temps, même quand la balle redescend.",
-            p(r"<strong>Lâcher</strong> de \(H=20\ \mathrm m\). Axe vers le bas : \(z=\frac12gt^2\). \(20=5t^2\), donc "
+               r"Il ne reste qu'une force, le poids. C'est cela, une chute <strong>libre</strong>.",
+               r"\(m\vec g=m\vec a\), donc \(\vec a=\vec g\) : toutes les masses tombent de la même façon.",
+               r"Découper un lancer vers le haut en deux mouvements. Avec un axe vers le haut, \(a=-g\) tout le temps, à la montée comme à la descente : une seule équation suffit.",
+               p(r"<strong>Lâcher</strong> de \(H=20\ \mathrm m\). Axe vers le bas : \(z=\frac12gt^2\). \(20=5t^2\), donc "
               r"<u>\(t=2\ \mathrm s\)</u> et \(v=gt\), <u>\(v=20\ms\)</u>.",
               r"<strong>Lancer</strong> vers le haut à \(15\ms\), d'une hauteur \(h=20\ \mathrm m\). Axe vers le haut, origine au sol : "
               r"\(z=-5t^2+15t+20\) et \(v=-10t+15\).",
@@ -468,10 +443,8 @@ change de sens, \(\vec f\) change de sens aussi : il faut refaire le schéma.</
               r"<strong>Arrivée au sol</strong> : \(z=0\), soit \(t^2-3t-4=0\). Solutions : \(-1\) et \(4\). Une date après le lancer est "
               r"positive : <u>\(t=4\ \mathrm s\)</u>. \(v=-40+15\), <u>\(v=-25\ms\)</u> : elle descend à \(25\ms\).")),
 
+    # 3. Exercice guidé
     p(r"Un skieur descend une piste, puis s'arrête sur le plat. <strong>Écris d'abord l'outil</strong> à côté de chaque question.")
-    + volet("Vérifier mes choix d'outils",
-            p(r"Questions 1 et 2 : une accélération, une force → TCI.", r"Question 3 : vitesse et durée → TEC ou TCI, puis équation horaire.",
-              r"Question 4 : une distance → TEC.", r"Question 5 : une durée → TCI.", r"Question 6 : vitesse constante → principe de l'inertie."))
     + guide(p(r"Un skieur de masse \(m=80\ \mathrm{kg}\) (avec son équipement) part sans vitesse de \(A\). La piste \(AB=24\ \mathrm m\) est "
               r"inclinée de \(\alpha=30^\circ\), puis la piste est horizontale. Sur tout le trajet, le frottement vaut "
               r"\(f=160\ \mathrm N\). On prend \(g=10\mss\).")
@@ -479,52 +452,35 @@ change de sens, \(\vec f\) change de sens aussi : il faut refaire le schéma.</
             [(r"Calcule l'accélération sur \(AB\).", p(r"\((Ox)\) le long de la pente, vers le bas. Le poids se projette avec un sinus."),
               p(r"Système : le skieur. Référentiel terrestre supposé galiléen. TCI : \(\vec P+\vec R_N+\vec f=m\vec a_1\).",
                 r"Sur \((Ox)\) : \(mg\sin\alpha-f=ma_1\), donc \(a_1=5-\dfrac{160}{80}\), <u>\(a_1=3\mss\)</u>.")),
-             (r"Calcule la réaction normale sur la pente.", p(r"Projette sur \((Oy)\), perpendiculaire à la pente. Que vaut \(a_y\) ?"),
-              p(r"\(R_N-mg\cos\alpha=0\), donc \(R_N=800\times0{,}866\), <u>\(R_N\approx693\ \mathrm N\)</u>.")),
              (r"Calcule la vitesse \(v_B\) et la durée de la descente.", p(r"La relation sans le temps, puis \(v=at\)."),
               p(r"\(v_B^2=2\times3\times24=144\), <u>\(v_B=12\ms\)</u>. \(t_1=\dfrac{12}{3}\), <u>\(t_1=4\ \mathrm s\)</u>.",
                 r"Avec le TEC : \(\frac12\times80\,v_B^2=(400-160)\times24=5760\ \mathrm J\), donc \(v_B^2=144\).")),
              (r"Sur quelle distance \(BC\) s'arrête-t-il ?", p(r"TEC entre \(B\) et \(C\). Sur le plat, quelles forces travaillent ?"),
-              p(r"\(0-\frac12mv_B^2=0+0-f\,BC\), donc \(BC=\dfrac{5760}{160}\), <u>\(BC=36\ \mathrm m\)</u>.")),
-             (r"Combien de temps dure ce freinage ?", p(r"Il faut la nouvelle accélération."),
+              p(r"\(0-\frac12mv_B^2=0+0-f\,BC\), donc \(BC=\dfrac{5760}{160}\), <u>\(BC=36\ \mathrm m\)</u>."))])
+    + volet("Pour aller plus loin (facultatif) : trois questions de plus sur le skieur",
+            "".join(p("<strong>" + q + "</strong>") + '<details class="indice"><summary>Un indice</summary><div class="prof">' + i + "</div></details>"
+                    + volet("Voir la réponse", copie(r, "Réponse")) for q, i, r in [
+                (r"Calcule la réaction normale sur la pente.", p(r"Projette sur \((Oy)\), perpendiculaire à la pente. Que vaut \(a_y\) ?"),
+              p(r"\(R_N-mg\cos\alpha=0\), donc \(R_N=800\times0{,}866\), <u>\(R_N\approx693\ \mathrm N\)</u>.")),
+                (r"Combien de temps dure ce freinage ?", p(r"Il faut la nouvelle accélération."),
               p(r"Sur l'horizontale : \(-f=ma_2\), donc \(a_2=-2\mss\). \(0=-2t_2+12\), <u>\(t_2=6\ \mathrm s\)</u>.")),
-             (r"Avec le même frottement, quelle pente \(\alpha'\) lui ferait garder une vitesse constante ?",
+                (r"Avec le même frottement, quelle pente \(\alpha'\) lui ferait garder une vitesse constante ?",
               p(r"Vitesse constante en ligne droite : les forces se compensent, donc \(a=0\)."),
-              p(r"\(mg\sin\alpha'-f=0\), donc \(\sin\alpha'=\dfrac{160}{800}=0{,}2\), <u>\(\alpha'\approx11{,}5^\circ\)</u>."))]),
+              p(r"\(mg\sin\alpha'-f=0\), donc \(\sin\alpha'=\dfrac{160}{800}=0{,}2\), <u>\(\alpha'\approx11{,}5^\circ\)</u>."))])),
 
-    exercice(1, "★",
-             p(r"<strong>Le sac de riz.</strong> Un sac de \(50\ \mathrm{kg}\) est tiré sur un sol horizontal, à vitesse constante, par une "
-               r"corde qui fait \(60^\circ\) avec le sol. La corde tire avec \(F=100\ \mathrm N\). On prend \(g=10\mss\).",
-               r"a) Calcule le frottement \(f\).", r"b) Calcule la réaction normale \(R_N\).",
-               r"c) Quel serait le mouvement si on tirait plus fort ?"),
-             p(r"« Vitesse constante » en ligne droite : que vaut \(a\) ? Puis projette sur les deux axes."),
-             p(r"Principe de l'inertie : \(\vec P+\vec R_N+\vec F+\vec f=\vec 0\).",
-               r"a) Sur \((Ox)\) : \(F\cos60^\circ-f=0\), <u>\(f=50\ \mathrm N\)</u>.",
-               r"b) Sur \((Oy)\) : \(R_N+F\sin60^\circ-mg=0\), donc \(R_N=500-86{,}6\), <u>\(R_N\approx413\ \mathrm N\)</u>.",
-               r"c) \(F\cos60^\circ\) dépasserait \(f\) : \(a\gt0\), le mouvement serait accéléré."))
-    + exercice(2, "★★",
-               p(r"<strong>Mesurer un frottement.</strong> Un solide de \(0{,}5\ \mathrm{kg}\) part sans vitesse et glisse sur un plan incliné de "
+    # 4. Seul : un moyen, un type bac ; le reste est facultatif
+    exercice(1, "★★",
+             p(r"<strong>Mesurer un frottement.</strong> Un solide de \(0{,}5\ \mathrm{kg}\) part sans vitesse et glisse sur un plan incliné de "
                  r"\(30^\circ\). On mesure qu'il parcourt \(AB=1{,}2\ \mathrm m\) en \(1\ \mathrm s\). On prend \(g=10\mss\).",
                  r"a) Calcule son accélération. Est-ce la valeur attendue sans frottement ?", r"b) Déduis-en le frottement \(f\).",
                  r"c) Calcule \(v_B\), puis vérifie ta valeur de \(f\) avec le TEC."),
-               p(r"a) \(x=\frac12at^2\). b) TCI le long de la pente, mais cette fois l'inconnue est \(f\)."),
-               p(r"a) \(1{,}2=\frac12a\times1^2\), <u>\(a=2{,}4\mss\)</u>. Sans frottement, on aurait \(g\sin30^\circ=5\mss\) : il y a donc un "
+             p(r"a) \(x=\frac12at^2\). b) TCI le long de la pente, mais cette fois l'inconnue est \(f\)."),
+             p(r"a) \(1{,}2=\frac12a\times1^2\), <u>\(a=2{,}4\mss\)</u>. Sans frottement, on aurait \(g\sin30^\circ=5\mss\) : il y a donc un "
                  r"frottement.",
                  r"b) \(mg\sin\alpha-f=ma\), donc \(f=0{,}5\,(5-2{,}4)\), <u>\(f=1{,}3\ \mathrm N\)</u>.",
                  r"c) \(v_B=at\), <u>\(v_B=2{,}4\ms\)</u>. \(\frac12mv_B^2=1{,}44\ \mathrm J\). Travaux : "
                  r"\(mg\,AB\sin\alpha-f\,AB=3-1{,}56=1{,}44\ \mathrm J\). C'est cohérent."))
-    + exercice(3, "★★",
-               p(r"<strong>Les deux mangues.</strong> Du haut d'un immeuble de \(45\ \mathrm m\), on lâche une mangue \(M_1\) sans vitesse. "
-                 r"\(1\ \mathrm s\) plus tard, on lance une mangue \(M_2\) verticalement vers le bas. Elles touchent le sol en même temps. On "
-                 r"néglige l'air et on prend \(g=10\mss\).",
-                 r"a) Combien de temps dure la chute de \(M_1\) ?", r"b) Avec quelle vitesse \(v_0\) a-t-on lancé \(M_2\) ?",
-                 r"c) Calcule les deux vitesses d'arrivée au sol."),
-               p(r"Axe vers le bas, origine en haut. \(M_2\) a une seconde de moins pour faire la même distance."),
-               p(r"Une seule force, le poids : \(\vec a=\vec g\).",
-                 r"a) \(45=5t^2\), <u>\(t=3\ \mathrm s\)</u>.",
-                 r"b) \(M_2\) tombe pendant \(2\ \mathrm s\) : \(45=5\times4+v_0\times2\), <u>\(v_0=12{,}5\ms\)</u>.",
-                 r"c) \(v_1=10\times3\), <u>\(v_1=30\ms\)</u>. \(v_2=12{,}5+20\), <u>\(v_2=32{,}5\ms\)</u>."))
-    + exercice(4, "★★★ type bac",
+    + exercice(2, "★★★ type bac",
                p(r"<strong>Aller-retour sur un plan incliné.</strong> Un solide de masse \(m=1\ \mathrm{kg}\) est lancé du point \(O\) vers le "
                  r"haut d'un plan incliné, à \(v_0=8\ms\). L'angle \(\alpha\) vérifie \(\sin\alpha=0{,}6\) et \(\cos\alpha=0{,}8\). Le "
                  r"frottement équivaut à une force constante \(f=2\ \mathrm N\). On prend \(g=10\mss\).",
@@ -532,8 +488,7 @@ change de sens, \(\vec f\) change de sens aussi : il faut refaire le schéma.</
                  r"2. Énonce le théorème du centre d'inertie. Calcule l'accélération et la réaction normale.",
                  r"3. Écris \(v(t)\) et \(x(t)\). À quelle date et à quelle distance de \(O\) s'arrête-t-il ?",
                  r"4. Montre qu'il redescend, puis calcule sa nouvelle accélération.",
-                 r"5. Calcule sa vitesse quand il repasse en \(O\), et la durée totale de l'aller-retour.",
-                 r"6. Calcule l'énergie mécanique perdue. Compare-la au travail du frottement."),
+                 r"5. Calcule sa vitesse quand il repasse en \(O\), et la durée totale de l'aller-retour."),
                p(r"Montée et descente sont deux exercices différents. Refais le schéma pour la descente : \(\vec f\) a changé de sens."),
                p(r"1. Forces : \(\vec P\) vertical, \(\vec R_N\) perpendiculaire au plan, \(\vec f\) vers le bas du plan (opposée à la vitesse).",
                  r"2. Dans un référentiel galiléen, la somme des forces extérieures est égale à la masse multipliée par l'accélération du "
@@ -543,10 +498,29 @@ change de sens, \(\vec f\) change de sens aussi : il faut refaire le schéma.</
                  r"4. \(mg\sin\alpha=6\ \mathrm N\gt f=2\ \mathrm N\) : il redescend. Axe vers le bas, \(\vec f\) vers le haut : "
                  r"\(mg\sin\alpha-f=ma_2\), <u>\(a_2=4\mss\)</u>.",
                  r"5. \(v^2=2\times4\times4=32\), <u>\(v\approx5{,}7\ms\)</u>. \(t_2=\dfrac{5{,}66}{4}\approx1{,}4\ \mathrm s\). Durée totale : "
-                 r"<u>environ \(2{,}4\ \mathrm s\)</u>.",
-                 r"6. En \(O\), la hauteur est la même : la perte est \(\frac12m(v_0^2-v^2)=32-16\), <u>\(16\ \mathrm J\)</u>. Le travail du "
-                 r"frottement est \(-f\times2\times4=-16\ \mathrm J\). Toute l'énergie perdue est passée en chaleur."),
-               p(r"La question 4 demande une justification avant le calcul : compare \(mg\sin\alpha\) et \(f\).")),
+                 r"<u>environ \(2{,}4\ \mathrm s\)</u>."),
+               p(r"La question 4 demande une justification avant le calcul : compare \(mg\sin\alpha\) et \(f\)."))
+    + en_plus("le sac de riz (★)",
+              p(r"<strong>Le sac de riz.</strong> Un sac de \(50\ \mathrm{kg}\) est tiré sur un sol horizontal, à vitesse constante, par une "
+               r"corde qui fait \(60^\circ\) avec le sol. La corde tire avec \(F=100\ \mathrm N\). On prend \(g=10\mss\).",
+               r"a) Calcule le frottement \(f\).", r"b) Calcule la réaction normale \(R_N\).",
+               r"c) Quel serait le mouvement si on tirait plus fort ?"),
+              p(r"« Vitesse constante » en ligne droite : que vaut \(a\) ? Puis projette sur les deux axes."),
+              p(r"Principe de l'inertie : \(\vec P+\vec R_N+\vec F+\vec f=\vec 0\).",
+               r"a) Sur \((Ox)\) : \(F\cos60^\circ-f=0\), <u>\(f=50\ \mathrm N\)</u>.",
+               r"b) Sur \((Oy)\) : \(R_N+F\sin60^\circ-mg=0\), donc \(R_N=500-86{,}6\), <u>\(R_N\approx413\ \mathrm N\)</u>.",
+               r"c) \(F\cos60^\circ\) dépasserait \(f\) : \(a\gt0\), le mouvement serait accéléré."))
+    + en_plus("les deux mangues (★★)",
+              p(r"<strong>Les deux mangues.</strong> Du haut d'un immeuble de \(45\ \mathrm m\), on lâche une mangue \(M_1\) sans vitesse. "
+                 r"\(1\ \mathrm s\) plus tard, on lance une mangue \(M_2\) verticalement vers le bas. Elles touchent le sol en même temps. On "
+                 r"néglige l'air et on prend \(g=10\mss\).",
+                 r"a) Combien de temps dure la chute de \(M_1\) ?", r"b) Avec quelle vitesse \(v_0\) a-t-on lancé \(M_2\) ?",
+                 r"c) Calcule les deux vitesses d'arrivée au sol."),
+              p(r"Axe vers le bas, origine en haut. \(M_2\) a une seconde de moins pour faire la même distance."),
+              p(r"Une seule force, le poids : \(\vec a=\vec g\).",
+                 r"a) \(45=5t^2\), <u>\(t=3\ \mathrm s\)</u>.",
+                 r"b) \(M_2\) tombe pendant \(2\ \mathrm s\) : \(45=5\times4+v_0\times2\), <u>\(v_0=12{,}5\ms\)</u>.",
+                 r"c) \(v_1=10\times3\), <u>\(v_1=30\ms\)</u>. \(v_2=12{,}5+20\), <u>\(v_2=32{,}5\ms\)</u>.")),
 
     qcm("sortie", [
         (r"Une caisse est tirée par une corde inclinée vers le haut, sur un sol horizontal. La réaction normale est :",

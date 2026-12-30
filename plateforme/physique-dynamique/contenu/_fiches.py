@@ -61,3 +61,18 @@ def tableau(entetes, lignes):
     return ('<div class="table-wrap"><table><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>'
             % ("".join("<th>%s</th>" % e for e in entetes),
                "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % c for c in l) for l in lignes)))
+
+
+# ── Le format court (validé par Alseny le 30/12/2026) : une situation modèle expliquée à fond, puis « qu'est-ce qui change ? » ──
+
+def variante(titre, schema, change, donne, piege, exemple, resume="Voir un exemple corrigé"):
+    """Un cas voisin de la situation modèle, en trois lignes ; l'exemple corrigé est dans un volet."""
+    return ("<h4>%s</h4>%s<p><strong>Ce qui change.</strong> %s</p><p><strong>Ce que cela donne.</strong> %s</p>"
+            "<p><strong>Le piège.</strong> %s</p>%s" % (titre, schema, change, donne, piege, volet(resume, copie(exemple, "Exemple corrigé"))))
+
+
+def en_plus(titre, enonce, indice, correction):
+    """Un exercice facultatif, dans un volet « Pour aller plus loin »."""
+    return ('<details><summary>Pour aller plus loin (facultatif) : %s</summary><div class="exo-q">%s</div>'
+            '<details class="indice"><summary>Un indice</summary><div class="prof">%s</div></details>'
+            "<details><summary>Voir la correction</summary>%s</details></details>" % (titre, enonce, indice, copie(correction, "Correction")))

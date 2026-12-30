@@ -48,13 +48,25 @@ modifié : on y reprend seulement les bons exercices.
 - Montrer le contenu à Alseny avant de pousser. Puis branche, pull request, étape en « publie » pour qu'il la relise en brouillon
   dans l'app, et mise à jour de ce fichier.
 
+## Format court (Alseny, 30/12/2026) : à appliquer partout si l'étape pilote `rectilignes` convient
+
+- **On explique à fond une seule fois.** Une étape = une situation modèle, puis les cas voisins en trois lignes : ce qui change, ce que
+  cela donne, le piège (`variante` dans `_fiches.py`, exemple corrigé dans un volet).
+- **Vidéo** : un seul problème suivi du début à la fin, chaque terme questionné avant d'être écrit (pourquoi il est nul, d'où vient mgh,
+  comment on trouve h, où se place l'angle), les nombres à la fin. 5 à 7 min ; ce qui est déjà expliqué ailleurs se rappelle en une phrase.
+  Fabrique : `outils/video/prof.py`. Voix Henri, paragraphes entiers, -12 % (gardée par Alseny).
+- **Pratiquer** : un exercice guidé court, puis deux exercices seul (un ★★, un type bac). Le reste en facultatif (`en_plus`).
+- **Facultatif** : tir au-dessus d'un plan incliné, particule qui entre de travers, pendule dans un véhicule, pendule conique, virage
+  (absents des 19 sujets de bac S2 du projet). `solides-relies` : étape courte, « complément ».
+- Évaluation 1 à la fin du chapitre ; évaluation 2 en révision, quelques semaines plus tard.
+
 ## État
 
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
 | outils | Les outils de la dynamique | validé par Alseny le 25/12/2026 | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` à `-3.py` | 3 tutos validés | publie (à relire en brouillon dans l'app) |
 | chocs | Chocs et recul | écrit le 25/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_chocs.py` | `outils/video/tutos/dyn-chocs.py` | `dyn-chocs.mp4`, 6 min 17, à relire | publie (sur la branche) |
-| rectilignes | Mouvements rectilignes | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-rectilignes.py` | `dyn-rectilignes.mp4`, 5 min 04, à relire | publie (brouillon dans l'app) |
+| rectilignes | Mouvements rectilignes | **format court** écrit le 30/12/2026, étape pilote à chronométrer par Alseny | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-rectilignes-1.py` et `-2.py` (avec `prof.py`) | `dyn-rectilignes-1.mp4` (8 min 24) et `-2.mp4` (5 min 41), façon d'expliquer validée le 30/12/2026 | publie (brouillon dans l'app) |
 | circulaires-1 | Mouvements circulaires (1) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-circulaires-1.py` | `dyn-circulaires-1.mp4`, 4 min 23, à relire | publie (brouillon dans l'app) |
 | circulaires-2 | Mouvements circulaires (2) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-circulaires-2.py` | `dyn-circulaires-2.mp4`, 4 min 15, à relire | publie (brouillon dans l'app) |
 | projectile | Le projectile | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-projectile.py` | `dyn-projectile.mp4`, 4 min 30, à relire | publie (brouillon dans l'app) |

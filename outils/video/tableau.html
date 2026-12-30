@@ -28,7 +28,8 @@ body{background:#fbfcfe;font-family:Caveat,'DejaVu Sans',sans-serif;color:#1c3bb
 .gras{font-weight:700}
 .plume{position:absolute;width:10px;height:10px;border-radius:50%;background:#1c3bb0;margin-top:-5px}
 .fo{color:#1c3bb0}
-.fo.rouge{color:#bd1f2b}.fo.vert{color:#0a7441}.fo.noir{color:#1b2233}
+.fo.rouge{color:#bd1f2b}.fo.vert{color:#0a7441}.fo.noir{color:#1b2233}.fo.orange{color:#b15c00}.fo.violet{color:#6c3483}
+.tab th .katex{font-size:1.45em}
 .cadre{border:2.5px solid #bd1f2b;border-radius:8px;background:#fff;padding:6px 16px}
 .cadre.vert{border-color:#0a7441;background:#f3faf6}
 .cadre.bleu{border-color:#1c3bb0;background:#f4f6fe}
@@ -66,7 +67,7 @@ let PLAN = null;
 const KC = new Map();
 const COUL = {rouge:'#bd1f2b', vert:'#0a7441', bleu:'#1c3bb0', orange:'#b15c00', gris:'#7a849c', noir:'#1b2233', violet:'#6c3483'};
 const FOND = {rouge:'rgba(189,31,43,.22)', vert:'rgba(10,116,65,.22)', bleu:'rgba(28,59,176,.2)', orange:'rgba(230,140,20,.3)', jaune:'rgba(255,205,60,.5)'};
-function tex(s, d){ const k = (d?'D':'I') + s; if (!KC.has(k)) KC.set(k, katex.renderToString(s, {displayMode: !!d, throwOnError: false, macros: {'\\P': '\\mathbb{P}', '\\card': '\\operatorname{card}'}})); return KC.get(k); }
+function tex(s, d){ const k = (d?'D':'I') + s; if (!KC.has(k)) KC.set(k, katex.renderToString(s, {displayMode: !!d, throwOnError: false, trust: true, strict: false, macros: {'\\P': '\\mathbb{P}', '\\card': '\\operatorname{card}'}})); return KC.get(k); }
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
 // texte manuscrit avec des formules entre $…$
 function riche(s){ return String(s).split(/(`[^`]*`|\$[^$]*\$)/).map(x => x.startsWith('`') && x.length > 1 ? '<span class="code">' + esc(x.slice(1, -1)) + '</span>'
@@ -90,6 +91,7 @@ function rendre(t){
     appliquer(a, p, O, scene, svg);
     if (a.type === 'pause' && t < a.debut + a.duree) pauseOn = {a, p};
   }
+  for (const k in O) if (O[k].st && O[k].el.isConnected) (O[k].forme === 'zoom' ? dessineZoom : dessinePente)(O[k].el, O[k].st);
   const pz = document.getElementById('pause');
   if (pauseOn){ pz.style.display = 'block'; pz.querySelector('.t').textContent = pauseOn.a.titre || 'À toi !';
     pz.querySelector('.m').innerHTML = riche(pauseOn.a.texte); pz.querySelector('.barre i').style.width = (100*(1-pauseOn.p))+'%'; }
@@ -226,8 +228,81 @@ function appliquer(a, p, O, scene, svg){
       const q = [0,1,2].map(k => (A[k]||0) + ((B[k]||0) - (A[k]||0)) * f); poseMobile(o, q[0], q[1], q[2]);
       if (a.trace) svgEl('polyline', {points: a.pts.slice(0, i+1).concat([q]).map(z => z[0].toFixed(1) + ',' + z[1].toFixed(1)).join(' '), fill:'none', stroke: COUL[a.trace] || a.trace, 'stroke-width': 3, 'stroke-dasharray': a.tirets ? '3 9' : 'none', 'stroke-linecap':'round'}, o.tr);
       break; }
+    // ── Le schéma vivant : une pente (ou un gros plan sur la caisse) dont on règle les grandeurs et ce qu'on montre ──
+    case 'pente': case 'zoom': { const g = svgEl('g', {opacity: lisse(p)}, svg); O[a.id] = {type:'svg', el:g, forme:a.type, st:Object.assign({}, a.st)}; break; }
+    case 'regle': { if (!o) break; const q = a.lineaire ? p : lisse(p); for (const k in a.vers) o.st[k] = (o.st[k] || 0) + (a.vers[k] - (o.st[k] || 0)) * q; break; }
+    // un morceau de formule (\\htmlClass{nom}{…}) qu'on surligne, ou qu'on barre avec sa valeur au-dessus
+    case 'surligne': { if (!o) break; o.el.querySelectorAll('.' + a.cible).forEach(e => { e.style.background = 'rgba(255,205,60,' + .55 * lisse(p) * (a.off ? 0 : 1) + ')'; e.style.borderRadius = '6px'; e.style.boxShadow = a.off ? '' : '0 0 0 5px rgba(255,205,60,' + .55 * lisse(p) + ')'; }); break; }
+    case 'barre': { if (!o) break; const r = o.el.querySelector('.' + a.cible).getBoundingClientRect(), q = lisse(p); const g = svgEl('g', {}, svg);
+      svgEl('line', {x1:r.left-3, y1:r.bottom+2, x2:r.left-3+(r.width+6)*q, y2:r.bottom+2-(r.height+4)*q, stroke:COUL.rouge, 'stroke-width':4, 'stroke-linecap':'round'}, g);
+      if (p >= 1) { const z = svgEl('text', {x:r.right+2, y:r.top-4, fill:COUL.rouge, 'font-size':32}, g); z.textContent = a.valeur || '0'; }
+      O[a.id2] = {type:'svg', el:g}; break; }
     case 'pause': break;
   }
+}
+
+// petits outils du schéma vivant
+function fl(g, x1, y1, x2, y2, c, w, op, tirets){ if (op <= .01) return; const L = Math.hypot(x2-x1, y2-y1); if (L < 3) return; const a = Math.atan2(y2-y1, x2-x1), s = Math.min(16, L*.6), e = svgEl('g', {opacity:op}, g);
+  svgEl('line', {x1, y1, x2:x2-s*.7*Math.cos(a), y2:y2-s*.7*Math.sin(a), stroke:c, 'stroke-width':w, 'stroke-dasharray':tirets||'none'}, e);
+  svgEl('path', {d:'M'+x2+','+y2+' L'+(x2-s*Math.cos(a-.42))+','+(y2-s*Math.sin(a-.42))+' L'+(x2-s*Math.cos(a+.42))+','+(y2-s*Math.sin(a+.42))+'Z', fill:c}, e); }
+function lg(g, x1, y1, x2, y2, c, w, op, tirets){ if (op > .01) svgEl('line', {x1, y1, x2, y2, stroke:c, 'stroke-width':w, opacity:op, 'stroke-dasharray':tirets||'none', 'stroke-linecap':'round'}, g); }
+// étiquette mathématique ; vec : flèche au-dessus ; ind : indice
+function et(g, x, y, s, c, op, o){ if (op <= .01) return; o = o || {}; const e = svgEl('g', {opacity:op}, g), T = o.taille || 30;
+  const z = svgEl('text', {x, y, fill:c, 'font-size':T, 'text-anchor':'middle'}, e); z.style.fontFamily = o.main ? 'Caveat' : 'KaTeX_Math,serif'; z.style.fontStyle = o.main ? 'normal' : 'italic'; z.style.fontWeight = o.main ? 700 : 400; z.textContent = s;
+  if (o.ind){ const i = svgEl('text', {x:x+T*.36, y:y+T*.22, fill:c, 'font-size':T*.62}, e); i.style.fontFamily = 'KaTeX_Math,serif'; i.style.fontStyle = 'italic'; i.style.fontWeight = 400; i.textContent = o.ind; }
+  if (o.vec) fl(e, x-T*.32, y-T*.86, x+T*.44, y-T*.86, c, 2.2, 1); }
+function arc(g, cx, cy, r, a1, a2, c, op, plein){ if (op <= .01 || Math.abs(a2-a1) < .01) return; const p = a => (cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1);
+  svgEl('path', {d:(plein ? 'M'+cx+','+cy+' L' : 'M')+p(a1)+' A'+r+','+r+' 0 0 '+(a2>a1?1:0)+' '+p(a2)+(plein?'Z':''), fill:plein||'none', stroke:c, 'stroke-width':3, opacity:op}, g); }
+const fr1 = z => z.toFixed(1).replace('.', ',');
+
+// La rampe entière : A en haut à gauche, B en bas à droite, 6 m. st.t : le temps de la descente (a = 3 m/s²).
+function dessinePente(g, s){
+  g.innerHTML = ''; const K = 77, th = Math.PI/6, u = [Math.cos(th), Math.sin(th)], n = [Math.sin(th), -Math.cos(th)], B = [1200, 520], A = [B[0]-6*K*u[0], B[1]-6*K*u[1]], H = [A[0], B[1]], C = [B[0], A[1]];
+  const N = '#1b2233', V = COUL.violet;
+  svgEl('polygon', {points:[A, B, H].map(q=>q.join(',')).join(' '), fill:'#e7e9ee'}, g);
+  if (s.tri > .01) svgEl('polygon', {points:[A, B, H].map(q=>q.join(',')).join(' '), fill:'rgba(255,205,60,.35)', stroke:'#b8860b', 'stroke-width':3, opacity:s.tri}, g);
+  lg(g, A[0]-46, A[1], A[0], A[1], N, 4, 1); lg(g, A[0], A[1], B[0], B[1], N, 4, 1); lg(g, H[0]-46, B[1], 1250, B[1], N, 3, 1);
+  if (s.tri > .01) { lg(g, H[0], H[1]-22, H[0]+22, H[1]-22, '#b8860b', 2.5, s.tri); lg(g, H[0]+22, H[1]-22, H[0]+22, H[1], '#b8860b', 2.5, s.tri); et(g, H[0]-22, H[1]+30, 'H', N, s.tri); }
+  et(g, A[0]-26, A[1]-14, 'A', N, 1); et(g, B[0]+10, B[1]+34, 'B', N, 1);
+  arc(g, B[0], B[1], 92, Math.PI, Math.PI+th, COUL.bleu, s.ang, 'rgba(28,59,176,.12)'); et(g, B[0]-124, B[1]-14, s.ang2 > .5 ? 'α' : '30°', COUL.bleu, s.ang, s.ang2 > .5 ? {taille:34} : {main:1, taille:32});
+  const m = [(A[0]+B[0])/2, (A[1]+B[1])/2];
+  if (s.lon > .01){ const d = 34, a1 = [A[0]-n[0]*d, A[1]-n[1]*d], b1 = [B[0]-n[0]*d-u[0]*70, B[1]-n[1]*d-u[1]*70]; et(g, m[0]-n[0]*32-30, m[1]-n[1]*32+16, s.lon2 > .5 ? 'AB' : '6 m', N, s.lon, s.lon2 > .5 ? {} : {main:1, taille:34}); }
+  // le chemin détourné A → C → B
+  fl(g, A[0], A[1]-2, C[0], C[1]-2, COUL.vert, 4.5, s.ch1||0, '11 7'); fl(g, C[0], C[1], B[0], B[1]-3, COUL.vert, 4.5, s.ch2||0, '11 7'); et(g, C[0]+20, C[1]-8, 'C', N, Math.max(s.ch1||0, s.ch2||0));
+  et(g, C[0]+26, (C[1]+B[1])/2+8, 'h', COUL.vert, s.hC||0, {taille:36}); 
+  if (s.hH > .01){ lg(g, A[0], A[1], H[0], H[1], COUL.vert, 5, s.hH); et(g, A[0]-26, (A[1]+H[1])/2+10, 'h', COUL.vert, s.hH, {taille:36}); }
+  if (s.hyp > .01) lg(g, A[0], A[1], B[0], B[1], COUL.rouge, 7, s.hyp);
+  // la caisse
+  const x = s.t > 0 ? Math.min(6, 1.5*s.t*s.t) : (s.x || 0), W = 74, Hh = 48, px = 37 + x*K*(1 - 74/(6*K)), O = [A[0]+u[0]*px, A[1]+u[1]*px], G = [O[0]+n[0]*Hh/2, O[1]+n[1]*Hh/2];
+  if (s.dep > .01) fl(g, A[0]+n[0]*66, A[1]+n[1]*66, B[0]+n[0]*66-u[0]*60, B[1]+n[1]*66-u[1]*60, V, 4, s.dep);
+  const c = svgEl('g', {transform:'translate('+O[0]+','+O[1]+') rotate(30)', opacity:s.caisse == null ? 1 : s.caisse}, g); svgEl('rect', {x:-W/2, y:-Hh, width:W, height:Hh, rx:4, fill:'#dfe6fb', stroke:COUL.bleu, 'stroke-width':3}, c);
+  if (s.masse > .01){ const z = svgEl('text', {x:0, y:-Hh/2+9, 'text-anchor':'middle', fill:N, 'font-size':27, opacity:s.masse}, c); z.textContent = '2 kg'; }
+  const F = (L, d, col, nom, op, dx, dy, ind) => { if (op > .01){ fl(g, G[0], G[1], G[0]+d[0]*L, G[1]+d[1]*L, col, 6, op); et(g, G[0]+d[0]*L+dx, G[1]+d[1]*L+dy, nom, col, op, {vec:1, taille:34, ind}); } };
+  F(118, [0,1], COUL.rouge, 'P', s.P||0, -26, -2); F(104, n, COUL.vert, 'R', s.R||0, 28, 14, 'N'); F(74, [-u[0],-u[1]], COUL.orange, 'f', s.f||0, -16, -16);
+  if (s.P > .01 || s.R > .01 || s.f > .01) svgEl('circle', {cx:G[0], cy:G[1], r:5, fill:N}, g);
+  if (s.vit > .01){ const vv = 3*Math.min(2, s.t||0); fl(g, G[0]+n[0]*44, G[1]+n[1]*44, G[0]+n[0]*44+u[0]*vv*9, G[1]+n[1]*44+u[1]*vv*9, V, 5, s.vit);
+    et(g, 1010, 150, 'temps : '+fr1(Math.min(2, s.t||0))+' s', N, s.vit, {main:1, taille:38}); et(g, 1010, 196, 'vitesse : '+fr1(vv)+' m/s', V, s.vit, {main:1, taille:38}); }
+}
+// Le gros plan : s.ang (degrés) incline la rampe ET les axes ; le poids, lui, reste vertical.
+function dessineZoom(g, s){
+  g.innerHTML = ''; const th = s.ang*Math.PI/180, u = [Math.cos(th), Math.sin(th)], n = [Math.sin(th), -Math.cos(th)], G = [975, 300], W = 128, Hh = 82, P = 205, O = [G[0]-n[0]*Hh/2, G[1]-n[1]*Hh/2], N = '#1b2233';
+  const e = (k, q) => [O[0]+u[0]*k-n[0]*q, O[1]+u[1]*k-n[1]*q];
+  svgEl('polygon', {points:[e(-265,0), e(265,0), e(265,26), e(-265,26)].map(q=>q.join(',')).join(' '), fill:'#e7e9ee'}, g); lg(g, ...e(-265,0), ...e(265,0), N, 4, 1);
+  const c = svgEl('g', {transform:'translate('+O[0]+','+O[1]+') rotate('+s.ang+')'}, g); svgEl('rect', {x:-W/2, y:-Hh, width:W, height:Hh, rx:5, fill:'#eef2fd', stroke:COUL.bleu, 'stroke-width':3}, c);
+  // axes
+  fl(g, G[0]-u[0]*110, G[1]-u[1]*110, G[0]+u[0]*245, G[1]+u[1]*245, COUL.gris, 3, s.ax||0); et(g, G[0]+u[0]*252+n[0]*24, G[1]+u[1]*252+n[1]*24, 'x', COUL.gris, s.ax||0, {taille:34});
+  fl(g, G[0]-n[0]*110, G[1]-n[1]*110, G[0]+n[0]*205, G[1]+n[1]*205, COUL.gris, 3, s.ay||0); et(g, G[0]+n[0]*205+u[0]*26, G[1]+n[1]*205+u[1]*26+8, 'y', COUL.gris, s.ay||0, {taille:34});
+  lg(g, G[0], G[1], G[0]-n[0]*235, G[1]-n[1]*235, COUL.gris, 3, s.prol||0, '9 7');
+  const T = [G[0], G[1]+P], X = [G[0]+u[0]*P*Math.sin(th), G[1]+u[1]*P*Math.sin(th)], Y = [G[0]-n[0]*P*Math.cos(th), G[1]-n[1]*P*Math.cos(th)];
+  if (s.tri > .01) svgEl('polygon', {points:[G, Y, T].map(q=>q.join(',')).join(' '), fill:'rgba(255,205,60,.38)', opacity:s.tri}, g);
+  arc(g, G[0], G[1], 78, Math.PI/2, Math.PI/2+th, COUL.bleu, s.alpha||0, 'rgba(28,59,176,.18)'); if (s.ang > 6) et(g, G[0]-104*Math.sin(th/2), G[1]+104*Math.cos(th/2)+6, 'α', COUL.bleu, s.alpha||0, {taille:32});
+  lg(g, ...T, ...X, COUL.rouge, 2.5, s.dX||0, '6 7'); lg(g, ...T, ...Y, COUL.rouge, 2.5, s.dY||0, '6 7');
+  fl(g, ...G, G[0]+n[0]*P*Math.cos(th), G[1]+n[1]*P*Math.cos(th), COUL.vert, 6, s.R||0); et(g, G[0]+n[0]*P*.8-u[0]*44, G[1]+n[1]*P*.8-u[1]*44+8, 'R', COUL.vert, s.R||0, {vec:1, taille:34, ind:'N'});
+  fl(g, ...G, G[0]-u[0]*92, G[1]-u[1]*92, COUL.orange, 6, s.f||0); et(g, G[0]-u[0]*100+n[0]*26, G[1]-u[1]*100+n[1]*26, 'f', COUL.orange, s.f||0, {vec:1, taille:34});
+  fl(g, ...G, ...T, COUL.rouge, 6, s.P||0); et(g, T[0]+28, T[1]+6, 'P', COUL.rouge, s.P||0, {vec:1, taille:36});
+  fl(g, ...G, ...X, '#d9534f', 6, s.cX||0); fl(g, ...G, ...Y, '#d9534f', 6, s.cY||0);
+  if (s.nX > .01) et(g, X[0]+38, X[1]-30, 'mg sin α', '#d9534f', s.nX, {taille:28}); if (s.nY > .01) et(g, Y[0]-66, Y[1]+22, 'mg cos α', '#d9534f', s.nY, {taille:28});
+  svgEl('circle', {cx:G[0], cy:G[1], r:5.5, fill:N}, g);
 }
 
 function poseMobile(M, x, y, ang){ M.c.setAttribute('transform', 'translate(' + x + ',' + y + ') rotate(' + ang + ')'); if (M.fil){ M.fil.setAttribute('x2', x); M.fil.setAttribute('y2', y); } }
