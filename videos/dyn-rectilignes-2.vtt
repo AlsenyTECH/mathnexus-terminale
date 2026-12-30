@@ -1,0 +1,426 @@
+WEBVTT
+
+1
+00:00:01.007 --> 00:00:03.123
+On retrouve notre caisse en haut de la rampe.
+
+2
+00:00:04.110 --> 00:00:04.920
+Rappelle-toi :
+
+3
+00:00:05.275 --> 00:00:11.738
+la rampe fait trente degrés et mesure six mètres, la caisse a une masse de deux kilos, et le frottement vaut quatre newtons.
+
+4
+00:00:12.718 --> 00:00:17.122
+Dans la première vidéo, on a trouvé qu'elle arrive en bas à six mètres par seconde.
+
+5
+00:00:18.158 --> 00:00:19.153
+Nouvelle question :
+
+6
+00:00:19.508 --> 00:00:21.212
+combien de temps dure la descente ?
+
+7
+00:00:22.199 --> 00:00:24.571
+Cette fois, c'est le temps que je cherche.
+
+8
+00:00:25.552 --> 00:00:28.591
+Et le théorème de l'énergie cinétique n'en parle jamais.
+
+9
+00:00:29.571 --> 00:00:31.177
+Il faut donc changer d'outil.
+
+10
+00:00:32.213 --> 00:00:34.060
+Qu'est-ce qui relie la vitesse et le temps ?
+
+11
+00:00:35.047 --> 00:00:36.212
+C'est l'accélération :
+
+12
+00:00:36.510 --> 00:00:38.570
+ce que la vitesse gagne à chaque seconde.
+
+13
+00:00:39.550 --> 00:00:41.879
+Et qui donne cette accélération à la caisse ?
+
+14
+00:00:42.859 --> 00:00:43.726
+Les forces.
+
+15
+00:00:44.706 --> 00:00:47.206
+C'est ce que dit le théorème du centre d'inertie :
+
+16
+00:00:47.518 --> 00:00:51.041
+la somme des forces est égale à la masse, fois l'accélération.
+
+17
+00:00:52.078 --> 00:00:53.626
+Mais attention à cette ligne.
+
+18
+00:00:54.613 --> 00:00:59.116
+Ce sont des vecteurs, des flèches, et elles ont trois directions différentes.
+
+19
+00:01:00.096 --> 00:01:03.363
+On n'a pas le droit d'additionner leurs valeurs comme de simples nombres.
+
+20
+00:01:04.358 --> 00:01:08.264
+Alors on va regarder ce que chaque flèche vaut dans deux directions bien choisies.
+
+21
+00:01:09.244 --> 00:01:10.764
+C'est ça, projeter.
+
+22
+00:01:11.801 --> 00:01:12.752
+Quelles directions ?
+
+23
+00:01:13.753 --> 00:01:15.898
+La caisse se déplace le long de la rampe.
+
+24
+00:01:16.878 --> 00:01:21.822
+Donc je prends un premier axe, O x, le long de la rampe, dans le sens du mouvement.
+
+25
+00:01:22.816 --> 00:01:25.572
+Et un deuxième, O y, perpendiculaire.
+
+26
+00:01:26.608 --> 00:01:30.003
+Je fais un petit tableau, et je commence par les plus faciles.
+
+27
+00:01:30.990 --> 00:01:33.206
+La réaction est toute entière sur l'axe O y :
+
+28
+00:01:33.504 --> 00:01:35.891
+rien sur O x, plus R N sur O y.
+
+29
+00:01:36.871 --> 00:01:40.479
+Le frottement est tout entier sur O x, mais à contresens :
+
+30
+00:01:40.678 --> 00:01:41.388
+moins f.
+
+31
+00:01:42.368 --> 00:01:43.689
+Et sur O y, rien.
+
+32
+00:01:44.726 --> 00:01:47.112
+Le poids, lui, est de travers.
+
+33
+00:01:48.099 --> 00:01:49.889
+Il est un peu sur les deux axes.
+
+34
+00:01:50.869 --> 00:01:56.153
+Pour le couper en deux, je pars de sa pointe, et je trace les perpendiculaires aux deux axes.
+
+35
+00:01:57.133 --> 00:01:58.454
+Voilà ses deux morceaux :
+
+36
+00:01:58.724 --> 00:02:01.522
+l'un le long de la rampe, l'autre qui appuie dessus.
+
+37
+00:02:02.559 --> 00:02:04.605
+Maintenant, combien valent-ils ?
+
+38
+00:02:05.592 --> 00:02:07.509
+Il me faut un angle dans ce dessin.
+
+39
+00:02:08.489 --> 00:02:09.299
+Où est alpha ?
+
+40
+00:02:10.279 --> 00:02:11.202
+Regarde bien.
+
+41
+00:02:12.183 --> 00:02:13.589
+Je couche la rampe à plat.
+
+42
+00:02:14.569 --> 00:02:19.526
+Le poids, et l'axe O y qu'on prolonge vers le bas, sont exactement sur la même ligne.
+
+43
+00:02:20.506 --> 00:02:21.870
+L'angle entre eux est nul.
+
+44
+00:02:22.850 --> 00:02:25.648
+Maintenant je relève la rampe, de trente degrés.
+
+45
+00:02:26.629 --> 00:02:29.242
+L'axe tourne avec elle, de trente degrés.
+
+46
+00:02:30.222 --> 00:02:33.021
+Mais le poids, lui, reste vertical.
+
+47
+00:02:34.001 --> 00:02:37.126
+Donc l'écart entre les deux, c'est exactement alpha.
+
+48
+00:02:38.212 --> 00:02:42.076
+Et on retrouve un triangle rectangle, dont le poids est l'hypoténuse.
+
+49
+00:02:43.077 --> 00:02:45.833
+Le côté qui touche l'angle, c'est le cosinus :
+
+50
+00:02:46.032 --> 00:02:47.438
+m g cosinus alpha.
+
+51
+00:02:48.418 --> 00:02:52.168
+Avec un signe moins dans le tableau, parce qu'il va à l'envers de O y.
+
+52
+00:02:53.148 --> 00:02:55.847
+Le côté en face de l'angle, c'est le sinus :
+
+53
+00:02:56.060 --> 00:03:00.108
+m g sinus alpha, dans le sens de O x, donc plus.
+
+54
+00:03:01.145 --> 00:03:05.577
+Une petite vérification, pour ne jamais confondre sinus et cosinus :
+
+55
+00:03:05.833 --> 00:03:08.631
+si la rampe était à plat, alpha vaudrait zéro.
+
+56
+00:03:09.618 --> 00:03:11.493
+Sinus de zéro, zéro :
+
+57
+00:03:11.720 --> 00:03:13.709
+plus rien ne tirerait la caisse vers l'avant.
+
+58
+00:03:14.689 --> 00:03:15.371
+Et c'est vrai :
+
+59
+00:03:15.655 --> 00:03:18.538
+sur un sol plat, une caisse ne part pas toute seule.
+
+60
+00:03:19.575 --> 00:03:22.388
+Dernière ligne du tableau, l'accélération.
+
+61
+00:03:23.389 --> 00:03:25.264
+La caisse accélère le long de la rampe :
+
+62
+00:03:25.576 --> 00:03:26.699
+m a sur O x.
+
+63
+00:03:27.679 --> 00:03:30.335
+Mais elle ne décolle pas, et elle ne s'enfonce pas :
+
+64
+00:03:30.647 --> 00:03:31.642
+zéro sur O y.
+
+65
+00:03:32.729 --> 00:03:35.442
+Il suffit maintenant de lire une colonne à la fois.
+
+66
+00:03:36.429 --> 00:03:37.465
+La première donne :
+
+67
+00:03:37.778 --> 00:03:40.846
+m g sinus alpha, moins f, égale m a.
+
+68
+00:03:41.826 --> 00:03:43.133
+Je divise tout par m :
+
+69
+00:03:43.403 --> 00:03:46.045
+a égale g sinus alpha, moins f sur m.
+
+70
+00:03:46.144 --> 00:03:46.997
+Cinq moins deux :
+
+71
+00:03:47.295 --> 00:03:47.806
+trois.
+
+72
+00:03:48.801 --> 00:03:52.863
+Ça veut dire que chaque seconde, la caisse gagne trois mètres par seconde.
+
+73
+00:03:53.900 --> 00:03:56.031
+La deuxième colonne donnerait la réaction :
+
+74
+00:03:56.386 --> 00:03:58.445
+R N égale m g cosinus alpha.
+
+75
+00:03:59.432 --> 00:04:02.557
+On n'en a pas besoin ici, mais on te la demandera souvent.
+
+76
+00:04:03.594 --> 00:04:04.546
+On y est presque.
+
+77
+00:04:05.533 --> 00:04:06.854
+La caisse part de zéro.
+
+78
+00:04:07.848 --> 00:04:13.146
+Elle gagne trois mètres par seconde à chaque seconde, et on sait qu'elle arrive avec une vitesse de six.
+
+79
+00:04:14.126 --> 00:04:15.661
+Combien de secondes faut-il ?
+
+80
+00:04:16.641 --> 00:04:20.178
+Partie de zéro, sa vitesse est l'accélération fois le temps.
+
+81
+00:04:21.172 --> 00:04:23.771
+Donc le temps, c'est six divisé par trois :
+
+82
+00:04:24.070 --> 00:04:24.851
+deux secondes.
+
+83
+00:04:25.888 --> 00:04:27.436
+Vérifions sur le film.
+
+84
+00:04:28.423 --> 00:04:29.914
+Attention, on lâche.
+
+85
+00:04:33.601 --> 00:04:35.959
+Deux secondes, six mètres par seconde :
+
+86
+00:04:36.215 --> 00:04:37.095
+tout concorde.
+
+87
+00:04:38.132 --> 00:04:39.539
+Et regarde ce détail.
+
+88
+00:04:40.525 --> 00:04:45.156
+Dans la première vidéo, dans la formule de la vitesse, il y avait une parenthèse :
+
+89
+00:04:45.454 --> 00:04:47.642
+g sinus alpha, moins f sur m.
+
+90
+00:04:47.741 --> 00:04:49.034
+C'était l'accélération !
+
+91
+00:04:50.014 --> 00:04:52.287
+Les deux théorèmes racontent la même histoire :
+
+92
+00:04:52.642 --> 00:04:55.298
+l'un avec la distance, l'autre avec le temps.
+
+93
+00:04:56.385 --> 00:04:58.075
+Qu'est-ce qu'il faut garder de tout ça ?
+
+94
+00:04:59.062 --> 00:04:59.943
+Pas les formules :
+
+95
+00:05:00.255 --> 00:05:01.576
+la façon de les trouver.
+
+96
+00:05:02.571 --> 00:05:06.591
+Un, je me demande ce que je cherche, et si le temps est dans l'histoire.
+
+97
+00:05:07.585 --> 00:05:09.133
+C'est ça qui choisit l'outil.
+
+98
+00:05:10.113 --> 00:05:13.409
+Deux, je cherche ce qui attire l'objet et ce qui le touche :
+
+99
+00:05:13.693 --> 00:05:14.730
+ce sont mes forces.
+
+100
+00:05:15.710 --> 00:05:21.164
+Et trois, pour chaque terme, je me demande pourquoi il vaut ça, avant de mettre des nombres.
+
+101
+00:05:22.201 --> 00:05:23.181
+À toi maintenant.
+
+102
+00:05:24.168 --> 00:05:27.691
+On relance la même caisse, mais cette fois vers le haut de la rampe.
+
+103
+00:05:28.671 --> 00:05:30.560
+Une seule force change de sens.
+
+104
+00:05:31.541 --> 00:05:32.151
+Laquelle ?
+
+105
+00:05:33.146 --> 00:05:37.208
+Trouve-la, refais le tableau, et on en reparle dans l'exercice.
+
+106
+00:05:38.188 --> 00:05:38.941
+À bientôt !
+
