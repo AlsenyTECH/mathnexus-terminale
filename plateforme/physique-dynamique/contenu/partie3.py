@@ -3,9 +3,9 @@
 Calculs contrôlés par outils/verif_dynamique_suite.py. Sources d'inspiration : cours et séries de Wahab Diop (pendule, pistes
 circulaires), fascicules TS2, bac S2 ; énoncés réécrits. Programme S2 : pas de dynamique de rotation.
 """
-from moteur.blocs import a_retenir, etape, examen, exercice, qcm, retenir, video
+from moteur.blocs import a_retenir, etape, exercice, qcm, retenir, video
 
-from _fiches import fiche, guide, objectif, p, tableau, volet
+from _fiches import copie, en_plus, guide, p, variante, volet
 from _figures import figure
 
 CORPS = {}
@@ -22,104 +22,87 @@ CORPS["circulaires-1"] = etape(
          r"Le fil est un rayon du cercle ; la vitesse est tangente."),
     ]),
 
-    objectif(r"On étudie un objet qui se déplace sur un arc de cercle : une boule au bout d'un fil, un solide dans une piste creuse.",
-             r"On demande presque toujours deux choses : la <strong>vitesse</strong> en un point, puis la <strong>force</strong> qui tient "
-             r"l'objet sur le cercle (la tension du fil ou la réaction de la piste).",
-             r"En deux temps, toujours dans cet ordre : <strong>TEC pour la vitesse, puis TCI pour la force</strong>.")
-    + video("dyn-circulaires-1.mp4", "Pendule et piste creuse : la vitesse, puis la force", "4 min 23")
-    + r"""<h4>Un nouveau repère : la base de Frenet</h4>
-<p>Sur une ligne droite, les axes ne bougent pas. Sur un cercle, la direction du mouvement change à chaque instant. On prend donc deux
-axes <strong>qui suivent l'objet</strong> :</p>
-<ul>
-<li>\(\vec\tau\), <strong>tangent</strong> au cercle, dans le sens du mouvement ;</li>
-<li>\(\vec n\), <strong>normal</strong>, toujours dirigé <strong>vers le centre</strong>.</li>
-</ul>
+    # 1. Comprendre : une seule situation, le pendule
+    r"""<h4>Une boule au bout d'un fil</h4>
+<p>On écarte la boule, on la lâche. <strong>Quelle vitesse a-t-elle en bas ? Avec quelle force le fil la retient-il ?</strong></p>
+<p>Ce sont les deux questions de tous les exercices sur un cercle, toujours dans cet ordre. La vidéo explique d'où vient chaque terme, puis remplace le fil
+par une piste creuse : on descend, on remonte, on ajoute un frottement. Le texte en dessous garde l'essentiel.</p>
 """
-    + figure("circ-frenet", alt="Un arc de cercle de centre O et de rayon R ; au point M, le vecteur tau est tangent et le vecteur n est "
+    + video("dyn-cercle-creux.mp4", "Le pendule, puis la piste creuse : la vitesse, puis la force", "10 min 17")
+    + r"""<h4>Ce que le cercle change</h4>"""
+    + figure("circ-frenet", alt="Un arc de cercle de centre O et de rayon R ; au point M, le vecteur tau est tangent et le vecteur n est "
              "dirigé vers le centre.")
-    + r"""
-<p>L'accélération a une composante sur chacun. \(a_\tau\) dit si la <strong>valeur</strong> de la vitesse change. \(a_n\) dit que sa
-<strong>direction</strong> change : dans un cercle, elle n'est jamais nulle tant que l'objet avance.</p>
-"""
-    + retenir(corps=r"\[a_\tau=\frac{dv}{dt}\qquad a_n=\frac{v^2}{R}\qquad a=\sqrt{a_\tau^2+a_n^2}\]"
-              r"<p>TCI projeté sur \(\vec n\) :</p>\[\sum F_n=m\,\frac{v^2}{R}\]", label="La base de Frenet")
-    + r"""
-<h4>Que me demande-t-on, et quel outil je prends ?</h4>"""
-    + tableau(["Je cherche", "Je fais"],
-              [["La vitesse en un point", "<strong>TEC</strong> depuis le départ"],
-               ["La tension ou la réaction", "<strong>TCI projeté sur \\(\\vec n\\)</strong>, puis je remplace \\(v^2\\)"],
-               ["L'accélération tangentielle", "<strong>TCI projeté sur \\(\\vec\\tau\\)</strong>"]])
-    + p(r"Pourquoi le TEC et pas les équations horaires ? Parce que l'accélération change tout le temps : le mouvement n'est pas "
-        r"uniformément varié. <strong>Les formules \(v=at+v_0\) et \(v^2-v_0^2=2ax\) sont interdites ici.</strong>")
-    + examen(p(r"Garde \(v^2\) dans tes calculs, sans prendre la racine : c'est lui qui entre dans \(\dfrac{v^2}{R}\)."), label="Au bac"),
+    + p(r"La direction de la vitesse tourne sans arrêt. Changer de direction, c'est déjà accélérer. On projette donc sur deux axes qui <strong>suivent l'objet</strong> :",
+        r"\(\vec\tau\), tangent au cercle, dans le sens du mouvement ;", r"\(\vec n\), toujours dirigé <strong>vers le centre</strong>.")
+    + retenir(corps=r"\[a_n=\frac{v^2}{R}\]<p>la <strong>direction</strong> de la vitesse change ;</p>\[a_\tau=\frac{dv}{dt}\]<p>sa <strong>valeur</strong> change.</p>",
+              label="Les deux accélérations")
+    + r"""<h4>L'essentiel à l'écrit</h4>"""
+    + figure("circ-pendule", alt="Un pendule lâché de A avec l'angle theta zéro, vu en M à l'angle theta : la tension le long du fil et "
+             "le poids vertical.", legende=r"On lâche en \(A\) sans vitesse. \(B\) est le point le plus bas.")
+    + p(r"\(m=100\ \mathrm g\), \(L=0{,}9\ \mathrm m\), \(\theta_0=60^\circ\), \(g=10\mss\).")
+    + copie(p(r"<strong>La vitesse en \(B\).</strong> Pas de durée dans la question : TEC entre \(A\) et \(B\).",
+              r"\(\frac12mv_B^2-\frac12mv_A^2=W(\vec P)+W(\vec T)\)",
+              r"\(v_A=0\) : on la lâche sans vitesse. \(W(\vec T)=0\) : le fil est un rayon, la vitesse est tangente, donc \(\vec T\) est perpendiculaire au mouvement.",
+              r"\(W(\vec P)=mgh\). \(B\) est à \(L\) sous \(O\), \(A\) est à \(L\cos\theta_0\) sous \(O\) : \(h=L(1-\cos\theta_0)\).",
+              r"\(v_B^2=2gL(1-\cos\theta_0)=2\times10\times0{,}9\times0{,}5=9\), <u>\(v_B=3\ms\)</u>."),
+            "La vitesse, sur la copie")
+    + copie(p(r"<strong>La tension en \(B\).</strong> TCI : \(\vec P+\vec T=m\vec a\).",
+              r"Sur \(\vec\tau\) (horizontal) : \(0+0=ma_\tau\).",
+              r"Sur \(\vec n\) (vers le haut) : \(-mg+T=m\dfrac{v_B^2}{L}\).",
+              r"\(T=mg+m\dfrac{v_B^2}{L}=1+0{,}1\times\dfrac{9}{0{,}9}\), <u>\(T=2\ \mathrm N\)</u>.",
+              r"C'est le double du poids : le fil porte la boule <strong>et</strong> la fait tourner."),
+            "La force, sur la copie")
+    + copie(p(r"<strong>En un point \(M\) quelconque.</strong> TEC de \(A\) à \(M\) : \(h=L\cos\theta-L\cos\theta_0\), donc \(v^2=2gL(\cos\theta-\cos\theta_0)\).",
+              r"TCI : \(\vec P+\vec T=m\vec a\).",
+              r"Sur \(\vec\tau\) : \(mg\sin\theta+0=ma_\tau\).",
+              r"Sur \(\vec n\) : \(-mg\cos\theta+T=m\dfrac{v^2}{L}\).",
+              r"On remplace \(v^2\) : <u>\(T=mg\,(3\cos\theta-2\cos\theta_0)\)</u>. Contrôle en \(B\) : \(1\times(3-1)=2\ \mathrm N\)."),
+            "Avec un angle quelconque, sur la copie")
+    + p(r"<strong>Quel outil je prends ?</strong>", r"Une vitesse, une hauteur : <strong>TEC</strong>.",
+        r"La tension ou la réaction : <strong>TCI sur \(\vec n\)</strong>, puis je remplace \(v^2\).",
+        r"<strong>Interdit ici</strong> : \(a=\dfrac{\Delta(v^2)}{2d}\) et \(v=at+v_0\). L'accélération change à chaque instant."),
 
-    fiche(1, "Le pendule simple",
-          figure("circ-pendule", alt="Un pendule lâché de A avec l'angle theta zéro, vu en M à l'angle theta : la tension le long du fil et "
-                 "le poids vertical.", legende=r"On lâche en \(A\) sans vitesse. \(B\) est le point le plus bas."),
-          r"La vitesse \(v\) et la tension \(T\) quand le fil fait l'angle \(\theta\).",
-          r"TEC entre \(A\) et \(M\), puis TCI sur \(\vec n\) (vers \(O\)).",
-          r"\[v^2=2gL(\cos\theta-\cos\theta_0)\]\[T=mg\,(3\cos\theta-2\cos\theta_0)\]"
-          r"<p>\(T\) est maximale en bas : \(\theta=0\).</p>",
-          r"Écrire \(T=mg\) en bas. La boule y passe vite : le fil doit la porter <strong>et</strong> la faire tourner.",
-          p(r"\(m=100\ \mathrm g\), \(L=0{,}9\ \mathrm m\), \(\theta_0=60^\circ\), \(g=10\mss\). Vitesse et tension en \(B\) ?",
-            r"<strong>TEC</strong> entre \(A\) et \(B\) : \(\frac12mv_B^2-0=W(\vec P)+W(\vec T)\). \(W(\vec T)=0\), car \(\vec T\) est "
-            r"perpendiculaire à la trajectoire. \(W(\vec P)=mgh\), avec \(h=L(1-\cos60^\circ)=0{,}45\ \mathrm m\).",
-            r"\(v_B^2=2gh=9\), <u>\(v_B=3\ms\)</u>.",
-            r"<strong>TCI</strong> en \(B\) : \(\vec P+\vec T=m\vec a\). Sur \(\vec n\), vers le haut : \(T-mg=m\dfrac{v_B^2}{L}\).",
-            r"\(T=1+0{,}1\times\dfrac{9}{0{,}9}\), <u>\(T=2\ \mathrm N\)</u> : deux fois le poids."),
-          volet("Démonstration, pour un angle quelconque",
-                p(r"En \(A\), la boule est à \(L\cos\theta_0\) sous \(O\). En \(M\), à \(L\cos\theta\). Elle est donc descendue de "
-                  r"\(h=L(\cos\theta-\cos\theta_0)\).",
-                  r"TEC : \(\frac12mv^2=mgh\), donc \(v^2=2gL(\cos\theta-\cos\theta_0)\).",
-                  r"TCI sur \(\vec n\) (de \(M\) vers \(O\)). Le poids fait l'angle \(\theta\) avec le prolongement du fil : sa projection est "
-                  r"\(-mg\cos\theta\). Donc \(T-mg\cos\theta=m\dfrac{v^2}{L}\).",
-                  r"\(T=mg\cos\theta+2mg(\cos\theta-\cos\theta_0)=mg\,(3\cos\theta-2\cos\theta_0)\)."))
-          + volet("Et l'accélération ?",
-                  p(r"Sur \(\vec\tau\), pendant la descente : \(mg\sin\theta=ma_\tau\), donc \(a_\tau=g\sin\theta\).",
-                    r"Au départ : \(v=0\), donc \(a_n=0\), et \(a=g\sin\theta_0\), tangente. En bas : \(a_\tau=0\), et "
-                    r"\(a=\dfrac{v_B^2}{L}\), vers \(O\).")))
-    + fiche(2, "Descendre un quart de cercle",
+    # 2. Les cas voisins
+    p(r"<strong>On remplace le fil par une piste creuse.</strong> La réaction \(\vec R_N\) joue le rôle de la tension : dirigée vers le centre, elle ne travaille pas. "
+      r"À chaque schéma, on refait la routine : TEC, puis TCI, \(\vec\tau\), \(\vec n\).")
+    + variante("Descendre un quart de cercle",
             figure("circ-quart", alt="Un solide descend l'intérieur d'un quart de cercle, du point A à la hauteur du centre jusqu'au point le "
                    "plus bas B.", legende=r"Ici, \(\theta\) est compté depuis l'horizontale \(OA\)."),
-            r"La vitesse et la réaction en \(M\), puis en \(B\).", r"TEC, puis TCI sur \(\vec n\).",
-            r"\[v^2=2gR\sin\theta\qquad R_N=3mg\sin\theta\]<p>En bas : \(v_B=\sqrt{2gR}\) et \(R_N=3mg\).</p>",
-            r"Réciter la formule du pendule. Ici l'angle part de l'horizontale : c'est un sinus. Regarde toujours <strong>d'où part "
-            r"l'angle</strong> sur le schéma.",
+            r"L'angle part de l'<strong>horizontale</strong>. La hauteur descendue est en face de l'angle : \(h=R\sin\theta\).",
+            r"<br>TEC : \(\frac12mv^2-0=mgR\sin\theta+0\), donc \(v^2=2gR\sin\theta\).<br>TCI : \(\vec P+\vec R_N=m\vec a\).<br>Sur \(\vec\tau\) : \(mg\cos\theta+0=ma_\tau\).<br>"
+            r"Sur \(\vec n\) : \(-mg\sin\theta+R_N=m\dfrac{v^2}{R}\).<br>Donc \(R_N=3mg\sin\theta\).<br>En bas : \(v_B=\sqrt{2gR}\) et \(R_N=3mg\).",
+            r"Réciter la formule du pendule. Regarde toujours <strong>d'où part l'angle</strong> : de la verticale, un cosinus ; de l'horizontale, un sinus.",
             p(r"\(m=200\ \mathrm g\), \(R=0{,}8\ \mathrm m\), départ de \(A\) sans vitesse, sans frottement.",
-              r"<strong>TEC</strong> de \(A\) à \(M\) : \(\frac12mv^2=mgh+0\). La hauteur descendue est \(h=R\sin\theta\) (dans le triangle rectangle "
-              r"d'hypoténuse \(OM=R\)). Donc \(v^2=2gR\sin\theta\).",
-              r"<strong>TCI</strong> sur \(\vec n\), vers \(O\) : \(R_N-mg\sin\theta=m\dfrac{v^2}{R}=2mg\sin\theta\), donc \(R_N=3mg\sin\theta\).",
-              r"<strong>En \(B\)</strong>, \(\sin90^\circ=1\) : \(v_B=\sqrt{16}\), <u>\(v_B=4\ms\)</u> et <u>\(R_N=6\ \mathrm N\)</u>."))
-    + fiche(3, "Monter sur un arc",
-            figure("circ-montee", alt="Un solide arrive en B avec la vitesse v_B et monte sur un arc de cercle ; en M le rayon fait l'angle "
+              r"<strong>En \(B\)</strong>, \(\theta=90^\circ\) et \(\sin\theta=1\).",
+              r"TEC : \(\frac12mv_B^2=mgR\), donc \(v_B^2=2\times10\times0{,}8=16\), <u>\(v_B=4\ms\)</u>.",
+              r"TCI sur \(\vec n\), vers le haut : \(-mg+R_N=m\dfrac{v_B^2}{R}\), donc \(R_N=2+0{,}2\times\dfrac{16}{0{,}8}\), <u>\(R_N=6\ \mathrm N\)</u> : trois fois le poids."))
+    + variante("Monter sur un arc",
+            figure("circ-montee", alt="Un solide arrive en B avec la vitesse v_B et monte sur un arc de cercle ; en M le rayon fait l'angle "
                    "theta avec la verticale."),
-            r"La vitesse et la réaction en \(M\), puis la hauteur atteinte.", r"TEC depuis \(B\), puis TCI sur \(\vec n\).",
-            r"\[v^2=v_B^2-2gR(1-\cos\theta)\]\[R_N=m\,\frac{v_B^2}{R}+mg\,(3\cos\theta-2)\]",
-            r"Oublier la vitesse de départ. En \(B\), l'objet est lancé : \(\frac12mv_B^2\) n'est pas nul.",
-            p(r"\(m=200\ \mathrm g\), \(R=1\ \mathrm m\), \(v_B=4\ms\), sans frottement. Que se passe-t-il à \(\theta=60^\circ\) ?",
-              r"<strong>TEC</strong> : \(\frac12mv^2-\frac12mv_B^2=-mgh\), négatif car il monte, avec \(h=R(1-\cos\theta)=0{,}5\ \mathrm m\).",
-              r"\(v^2=16-10=6\), <u>\(v\approx2{,}4\ms\)</u>.",
-              r"<strong>TCI</strong> sur \(\vec n\) : \(R_N-mg\cos\theta=m\dfrac{v^2}{R}\), donc \(R_N=1+1{,}2\), <u>\(R_N=2{,}2\ \mathrm N\)</u>.",
-              r"<strong>Jusqu'où monte-t-il ?</strong> \(v=0\) : \(h=\dfrac{v_B^2}{2g}=0{,}8\ \mathrm m\). \(\cos\theta=1-\dfrac{0{,}8}{1}=0{,}2\), "
-              r"<u>\(\theta\approx78^\circ\)</u>. Il s'arrête, puis redescend."),
-            volet("Démonstration de \\(R_N\\)",
-                  p(r"\(R_N=mg\cos\theta+m\dfrac{v^2}{R}=mg\cos\theta+m\dfrac{v_B^2}{R}-2mg(1-\cos\theta)\). On regroupe les termes en \(mg\) : "
-                    r"\(\cos\theta-2+2\cos\theta=3\cos\theta-2\).")))
-    + fiche(4, "L'arc avec frottement",
+            r"Il arrive en \(B\) avec de la vitesse, et il monte : le travail du poids est négatif. L'angle part de la verticale : \(h=R(1-\cos\theta)\).",
+            r"<br>TEC : \(\frac12mv^2-\frac12mv_B^2=-mgR(1-\cos\theta)+0\).<br>TCI : \(\vec P+\vec R_N=m\vec a\).<br>Sur \(\vec\tau\), vers le haut : \(-mg\sin\theta+0=ma_\tau\) : il ralentit.<br>"
+            r"Sur \(\vec n\) : \(-mg\cos\theta+R_N=m\dfrac{v^2}{R}\).<br>Il s'arrête à la hauteur \(h=\dfrac{v_B^2}{2g}\).",
+            r"Oublier la vitesse de départ. En \(B\), l'objet est lancé : \(\frac12mv_B^2\) n'est pas nul.",
+            p(r"\(m=200\ \mathrm g\), \(R=1\ \mathrm m\), \(v_B=4\ms\), sans frottement. Que se passe-t-il à \(\theta=60^\circ\) ?",
+              r"<strong>TEC</strong> : \(h=R(1-\cos60^\circ)=0{,}5\ \mathrm m\). \(v^2=v_B^2-2gh=16-10=6\), <u>\(v\approx2{,}4\ms\)</u>.",
+              r"<strong>TCI</strong> sur \(\vec n\) : \(R_N=mg\cos\theta+m\dfrac{v^2}{R}=1+1{,}2\), <u>\(R_N=2{,}2\ \mathrm N\)</u>.",
+              r"<strong>Jusqu'où monte-t-il ?</strong> \(v=0\) : \(h=\dfrac{16}{20}=0{,}8\ \mathrm m\). \(\cos\theta=1-0{,}8=0{,}2\), "
+              r"<u>\(\theta\approx78^\circ\)</u>. Il s'arrête, puis redescend."))
+    + variante("La piste frotte",
             figure("circ-quart", alt="Le même quart de cercle, cette fois avec un frottement.",
                    legende=r"Même piste. On mesure cette fois \(v_B=3\ms\) au lieu de \(4\ms\)."),
-            r"La valeur \(f\) du frottement, supposée constante.", r"Le TEC, avec le travail de \(\vec f\).",
-            r"<p>\(\vec f\) est opposé au déplacement tout le long de l'arc :</p>\[W(\vec f)=-f\times\text{longueur de l'arc}\]"
-            r"<p>Arc d'angle \(\theta\) en radians : \(R\theta\). Quart de cercle : \(\dfrac{\pi R}{2}\).</p>",
+            r"Une force de plus, \(\vec f\), opposée au mouvement tout le long de l'arc. Elle travaille.",
+            r"<br>\(W(\vec f)=-f\times\) longueur de l'arc.<br>Quart de cercle : \(\dfrac{\pi R}{2}\). Arc d'angle \(\theta\) en radians : \(R\theta\).<br>"
+            r"TEC de \(A\) à \(B\) : \(\frac12mv_B^2-0=mgR+0-f\,\dfrac{\pi R}{2}\).",
             r"Prendre la hauteur, ou la corde \(AB\), à la place de la longueur de l'arc.",
             p(r"\(m=200\ \mathrm g\), \(R=0{,}8\ \mathrm m\), \(v_A=0\), \(v_B=3\ms\).",
-              r"TEC de \(A\) à \(B\) : \(\frac12mv_B^2-0=mgR+0-f\,\dfrac{\pi R}{2}\).",
               r"\(0{,}9=1{,}6-1{,}257\,f\), donc \(f=\dfrac{0{,}7}{1{,}257}\), <u>\(f\approx0{,}56\ \mathrm N\)</u>.",
-              r"Réaction normale en \(B\) : \(R_N=mg+m\dfrac{v_B^2}{R}=2+2{,}25\), <u>\(R_N=4{,}25\ \mathrm N\)</u>. La formule \(3mg\) ne marche "
-              r"plus : elle supposait l'absence de frottement.")),
+              r"Réaction en \(B\), sur \(\vec n\) : \(R_N=mg+m\dfrac{v_B^2}{R}=2+2{,}25\), <u>\(R_N=4{,}25\ \mathrm N\)</u>. La formule \(3mg\) ne marche "
+              r"plus : elle supposait l'absence de frottement.")),
 
-    p(r"Une balançoire : c'est un pendule. À chaque question, demande-toi : une <strong>vitesse</strong> (TEC) ou une "
-      r"<strong>force</strong> (TCI) ?")
+    # 3. Exercice guidé
+    p(r"Une balançoire : c'est un pendule. À chaque question, demande-toi : une <strong>vitesse</strong> (TEC) ou une "
+      r"<strong>force</strong> (TCI sur \(\vec n\)) ?")
     + guide(p(r"Une enfant de \(25\ \mathrm{kg}\) est assise sur une balançoire. On remplace les deux cordes par un seul fil de longueur "
               r"\(L=2\ \mathrm m\). On la lâche sans vitesse, le fil faisant avec la verticale un angle \(\theta_0\) tel que "
               r"\(\cos\theta_0=0{,}8\) et \(\sin\theta_0=0{,}6\). On néglige l'air et on prend \(g=10\mss\).")
@@ -129,7 +112,10 @@ axes <strong>qui suivent l'objet</strong> :</p>
              (r"Calcule la tension du fil en \(B\).", p(r"TCI sur \(\vec n\), vers le haut. Utilise \(v_B^2=8\)."),
               p(r"\(T-mg=m\dfrac{v_B^2}{L}\), donc \(T=250+25\times4\), <u>\(T=350\ \mathrm N\)</u>.")),
              (r"Calcule la tension juste au moment du lâcher.", p(r"Quelle est la vitesse à cet instant ? Que devient \(\dfrac{v^2}{L}\) ?"),
-              p(r"\(v=0\), donc \(a_n=0\) : \(T-mg\cos\theta_0=0\), <u>\(T=200\ \mathrm N\)</u>.")),
+              p(r"\(v=0\), donc \(a_n=0\) : \(T-mg\cos\theta_0=0\), <u>\(T=200\ \mathrm N\)</u>."))])
+    + volet("Pour aller plus loin (facultatif) : trois questions de plus sur la balançoire",
+            "".join(p("<strong>" + q + "</strong>") + '<details class="indice"><summary>Un indice</summary><div class="prof">' + i + "</div></details>"
+                    + volet("Voir la réponse", copie(r, "Réponse")) for q, i, r in [
              (r"Calcule l'accélération au lâcher, puis en \(B\). Donne sa direction.", p(r"Au lâcher : projette sur \(\vec\tau\). En \(B\), le poids "
               r"et la tension sont sur \(\vec n\)."),
               p(r"Au lâcher : \(ma_\tau=mg\sin\theta_0\), <u>\(a=6\mss\)</u>, tangente au cercle.",
@@ -141,39 +127,19 @@ axes <strong>qui suivent l'objet</strong> :</p>
                 r"\(250\times(3-1{,}6)=350\ \mathrm N\).")),
              (r"La corde casse au-dessus de \(400\ \mathrm N\). Quel angle de départ ne faut-il pas dépasser ?",
               p(r"Écris \(T\) en \(B\) avec l'angle inconnu, puis \(T\leq400\)."),
-              p(r"\(250\,(3-2\cos\theta_0)\leq400\), donc \(\cos\theta_0\geq0{,}7\), <u>\(\theta_0\leq45{,}6^\circ\)</u>."))]),
+              p(r"\(250\,(3-2\cos\theta_0)\leq400\), donc \(\cos\theta_0\geq0{,}7\), <u>\(\theta_0\leq45{,}6^\circ\)</u>."))])),
 
-    exercice(1, "★",
-             p(r"<strong>La voiture dans le virage.</strong> Une voiture roule sur une route circulaire de rayon \(R=100\ \mathrm m\).",
-               r"a) Elle roule à vitesse constante, \(20\ms\). Son accélération est-elle nulle ? Calcule-la.",
-               r"b) À un instant, elle roule à \(20\ms\) et sa vitesse augmente de \(3\ms\) par seconde. Calcule l'accélération totale."),
-             p(r"Vitesse « constante » veut dire : la valeur ne change pas. Et la direction ?"),
-             p(r"a) Non : la direction de la vitesse change. \(a_\tau=0\) et \(a_n=\dfrac{20^2}{100}\), <u>\(a=4\mss\), vers le centre</u>.",
-               r"b) \(a_\tau=3\mss\) et \(a_n=4\mss\) : \(a=\sqrt{9+16}\), <u>\(a=5\mss\)</u>."))
-    + exercice(2, "★★",
+    # 4. Seul : un moyen, un type bac ; le reste est facultatif
+    exercice(1, "★★",
                p(r"<strong>La bille dans le bol.</strong> Une bille de \(20\ \mathrm g\) est lâchée sans vitesse du bord d'un bol en forme de "
                  r"demi-sphère, de rayon \(R=45\ \mathrm{cm}\). Pas de frottement, \(g=10\mss\).",
                  r"a) Calcule sa vitesse au fond.", r"b) Calcule la réaction du bol au fond. Compare-la au poids.",
                  r"c) Pour quel angle \(\theta\), compté depuis l'horizontale, la réaction vaut-elle la moitié de cette valeur ?"),
-               p(r"C'est la fiche 2. Refais la démonstration : elle tient en quatre lignes."),
+               p(r"C'est la descente d'un quart de cercle. Refais la routine : TEC, puis TCI sur \(\vec n\)."),
                p(r"a) TEC : \(v^2=2gR=9\), <u>\(v=3\ms\)</u>.",
                  r"b) TCI sur \(\vec n\) : \(R_N=mg+m\dfrac{v^2}{R}=0{,}2+0{,}4\), <u>\(R_N=0{,}6\ \mathrm N\)</u>, trois fois le poids.",
                  r"c) \(R_N=3mg\sin\theta\). La moitié : \(\sin\theta=0{,}5\), <u>\(\theta=30^\circ\)</u>."))
-    + exercice(3, "★★",
-               p(r"<strong>Le clou.</strong> Une boule de \(100\ \mathrm g\), au bout d'un fil de \(L=1{,}6\ \mathrm m\), est lâchée sans vitesse "
-                 r"quand le fil fait \(60^\circ\) avec la verticale. Un clou est planté en \(C\), à \(0{,}8\ \mathrm m\) sous \(O\). Quand le fil "
-                 r"devient vertical, il touche le clou, et la boule continue sur un cercle plus petit. \(g=10\mss\).")
-               + figure("circ-clou", alt="Le pendule lâché de A ; le fil heurte un clou C au milieu, la boule remonte jusqu'en D.")
-               + p(r"a) Calcule la vitesse en \(B\).", r"b) Calcule la tension juste avant, puis juste après le contact avec le clou.",
-                   r"c) Jusqu'où la boule remonte-t-elle ?"),
-               p(r"Le clou ne change pas la vitesse : la force qu'il exerce sur le fil ne travaille pas. Qu'est-ce qui change dans "
-                 r"\(\dfrac{v^2}{R}\) ?"),
-               p(r"a) \(h=1{,}6\,(1-0{,}5)=0{,}8\ \mathrm m\). TEC : \(v_B^2=2gh=16\), <u>\(v_B=4\ms\)</u>.",
-                 r"b) Avant, rayon \(1{,}6\ \mathrm m\) : \(T=1+0{,}1\times\dfrac{16}{1{,}6}\), <u>\(T=2\ \mathrm N\)</u>. Après, rayon "
-                 r"\(0{,}8\ \mathrm m\) : \(T'=1+0{,}1\times\dfrac{16}{0{,}8}\), <u>\(T'=3\ \mathrm N\)</u>. La tension augmente d'un coup.",
-                 r"c) TEC jusqu'à l'arrêt : \(h'=\dfrac{v_B^2}{2g}=0{,}8\ \mathrm m\), la même hauteur qu'au départ. C'est aussi le nouveau rayon : "
-                 r"<u>la boule monte jusqu'en \(D\), à la hauteur du clou</u>, fil horizontal."))
-    + exercice(4, "★★★ type bac",
+    + exercice(2, "★★★ type bac",
                p(r"<strong>La piste poussée.</strong> Un solide de masse \(m=0{,}5\ \mathrm{kg}\), au repos en \(A\), est poussé par une force "
                  r"horizontale constante \(F=5\ \mathrm N\) sur \(AB=2\ \mathrm m\). En \(B\), on cesse de pousser. Il monte alors sur un quart de "
                  r"cercle \(BC\) de rayon \(R=1\ \mathrm m\). Pas de frottement, \(g=10\mss\).")
@@ -198,7 +164,28 @@ axes <strong>qui suivent l'objet</strong> :</p>
                  r"\(C\), soit <u>\(2\ \mathrm m\) au-dessus de \(AB\)</u>.",
                  r"6. Il faut \(v_C^2\geq0\), donc \(v_B^2\geq2gR=20\). \(F\,AB=\frac12\times0{,}5\times20=5\ \mathrm J\), "
                  r"<u>\(F_{\min}=2{,}5\ \mathrm N\)</u>."),
-               p(r"« Montre que » : le résultat est donné. Ce qui est noté, c'est le chemin : schéma, TCI en vecteurs, projection, remplacement.")),
+               p(r"« Montre que » : le résultat est donné. Ce qui est noté, c'est le chemin : schéma, TCI en vecteurs, projection, remplacement."))
+    + en_plus("la voiture dans le virage (★)",
+              p(r"<strong>La voiture dans le virage.</strong> Une voiture roule sur une route circulaire de rayon \(R=100\ \mathrm m\).",
+               r"a) Elle roule à vitesse constante, \(20\ms\). Son accélération est-elle nulle ? Calcule-la.",
+               r"b) À un instant, elle roule à \(20\ms\) et sa vitesse augmente de \(3\ms\) par seconde. Calcule l'accélération totale."),
+             p(r"Vitesse « constante » veut dire : la valeur ne change pas. Et la direction ?"),
+             p(r"a) Non : la direction de la vitesse change. \(a_\tau=0\) et \(a_n=\dfrac{20^2}{100}\), <u>\(a=4\mss\), vers le centre</u>.",
+               r"b) \(a_\tau=3\mss\) et \(a_n=4\mss\) : \(a=\sqrt{9+16}\), <u>\(a=5\mss\)</u>."))
+    + en_plus("le clou (★★)",
+              p(r"<strong>Le clou.</strong> Une boule de \(100\ \mathrm g\), au bout d'un fil de \(L=1{,}6\ \mathrm m\), est lâchée sans vitesse "
+                 r"quand le fil fait \(60^\circ\) avec la verticale. Un clou est planté en \(C\), à \(0{,}8\ \mathrm m\) sous \(O\). Quand le fil "
+                 r"devient vertical, il touche le clou, et la boule continue sur un cercle plus petit. \(g=10\mss\).")
+               + figure("circ-clou", alt="Le pendule lâché de A ; le fil heurte un clou C au milieu, la boule remonte jusqu'en D.")
+               + p(r"a) Calcule la vitesse en \(B\).", r"b) Calcule la tension juste avant, puis juste après le contact avec le clou.",
+                   r"c) Jusqu'où la boule remonte-t-elle ?"),
+               p(r"Le clou ne change pas la vitesse : la force qu'il exerce sur le fil ne travaille pas. Qu'est-ce qui change dans "
+                 r"\(\dfrac{v^2}{R}\) ?"),
+               p(r"a) \(h=1{,}6\,(1-0{,}5)=0{,}8\ \mathrm m\). TEC : \(v_B^2=2gh=16\), <u>\(v_B=4\ms\)</u>.",
+                 r"b) Avant, rayon \(1{,}6\ \mathrm m\) : \(T=1+0{,}1\times\dfrac{16}{1{,}6}\), <u>\(T=2\ \mathrm N\)</u>. Après, rayon "
+                 r"\(0{,}8\ \mathrm m\) : \(T'=1+0{,}1\times\dfrac{16}{0{,}8}\), <u>\(T'=3\ \mathrm N\)</u>. La tension augmente d'un coup.",
+                 r"c) TEC jusqu'à l'arrêt : \(h'=\dfrac{v_B^2}{2g}=0{,}8\ \mathrm m\), la même hauteur qu'au départ. C'est aussi le nouveau rayon : "
+                 r"<u>la boule monte jusqu'en \(D\), à la hauteur du clou</u>, fil horizontal.")),
 
     qcm("sortie", [
         (r"Une voiture tourne à vitesse constante. Son accélération est :",
@@ -228,113 +215,113 @@ CORPS["circulaires-2"] = etape(
          [r"sa vitesse est nulle", r"la réaction \(R_N\) s'annule", r"son poids s'annule"], 1, r"Plus de contact, plus de réaction."),
         (r"Au sommet d'une bosse, le centre du cercle est :", [r"au-dessus de l'objet", r"devant l'objet", r"au-dessous de l'objet"], 2,
          r"\(\vec n\) est donc dirigé vers le bas."),
-        (r"Dans un mouvement circulaire uniforme de rayon \(r\) et de vitesse angulaire \(\omega\) :",
-         [r"\(a_n=r\omega^2\)", r"\(a_n=r\omega\)", r"\(a_n=0\)"], 0, r"\(v=r\omega\), donc \(\dfrac{v^2}{r}=r\omega^2\)."),
+        (r"Un solide descend sans frottement d'une hauteur \(h\), sans vitesse au départ. Sa vitesse vérifie :",
+         [r"\(v^2=2gh\)", r"\(v=2gh\)", r"\(v^2=gh\)"], 0, r"TEC : \(\frac12mv^2=mgh\)."),
     ]),
-    objectif(r"On étudie les cas où l'objet <strong>peut quitter sa trajectoire</strong> : la bosse, le looping. Puis les cercles horizontaux : le "
-             r"pendule conique et le virage.",
-             r"Les questions sont : à quel endroit décolle-t-il ? De quelle hauteur faut-il partir pour réussir le tour ? À quelle vitesse prendre "
-             r"le virage ?",
-             r"Avec les mêmes outils que l'étape précédente. Une seule idée nouvelle : <strong>l'objet touche la piste tant que "
-             r"\(R_N\geq0\)</strong>.")
-    + video("dyn-circulaires-2.mp4", "La bosse, le looping et le virage", "4 min 15")
-    + r"""
-<h4>Que me demande-t-on, et quel outil je prends ?</h4>"""
-    + tableau(["La question", "Ce que j'écris"],
-              [["« Quitte la piste », « décolle »", "TEC, TCI sur \\(\\vec n\\), puis <strong>\\(R_N=0\\)</strong>"],
-               ["« Fait le tour complet »", "Au sommet : <strong>\\(R_N\\geq0\\)</strong> (ou \\(T\\geq0\\))"],
-               ["Cercle horizontal, vitesse constante", "TCI sur la <strong>verticale</strong> et sur <strong>\\(\\vec n\\)</strong>. Pas de TEC : la "
-                "hauteur et la vitesse ne changent pas"]])
-    + p(r"<strong>Pourquoi \(R_N\geq0\) ?</strong> Une piste peut pousser l'objet, jamais le tirer. Si le calcul donne \(R_N\lt0\), cela veut dire que "
-        r"la piste devrait le retenir. Elle ne le peut pas : l'objet est déjà parti.",
-        r"<strong>Une vitesse nulle au sommet du looping ne suffit pas.</strong> C'est l'erreur la plus fréquente. Bien avant d'arriver là, l'objet "
-        r"serait tombé.")
-    + retenir(corps=p(r"Contact avec une piste : \(R_N\geq0\). Fil tendu : \(T\geq0\).", r"À la limite, on écrit l'égalité : \(R_N=0\) ou \(T=0\)."),
-              label="La condition de contact"),
+    # 1. Comprendre : une seule situation, le dôme
+    r"""<h4>Un solide sur un dôme lisse</h4>
+<p>Il part du sommet, presque sans vitesse. Il glisse, puis il décolle. <strong>À quel endroit ?</strong></p>
+<p>Une seule idée nouvelle : <strong>une piste peut pousser, elle ne peut jamais tirer</strong>. La vidéo explique le dôme à fond, puis le looping.
+Le texte en dessous garde l'essentiel.</p>
+"""
+    + video("dyn-cercle-bosse.mp4", "Le dôme et le looping : quand l'objet peut quitter le cercle", "6 min 45")
+    + retenir(corps=p(r"Contact avec une piste : \(R_N\geq0\). Fil tendu : \(T\geq0\).", r"Au moment où il décolle : \(R_N=0\)."),
+              label="La condition de contact")
+    + r"""<h4>L'essentiel à l'écrit</h4>"""
+    + figure("circ-dome", alt="Un solide glisse sur l'extérieur d'un dôme depuis le sommet S ; en M la réaction est vers l'extérieur, le centre O "
+             "est en bas.", legende=r"Il part de \(S\) avec une vitesse presque nulle. Pas de frottement.")
+    + copie(p(r"<strong>La vitesse en \(M\).</strong> TEC de \(S\) à \(M\) : \(\frac12mv^2-0=mgh+0\).",
+              r"\(\vec R_N\) ne travaille pas : elle est perpendiculaire à la piste.",
+              r"\(S\) est à la hauteur \(R\), \(M\) à la hauteur \(R\cos\theta\) : \(h=R(1-\cos\theta)\).",
+              r"<u>\(v^2=2gR(1-\cos\theta)\)</u>."),
+            "La vitesse, sur la copie")
+    + copie(p(r"<strong>La réaction en \(M\).</strong> TCI : \(\vec P+\vec R_N=m\vec a\).",
+              r"Le centre est en bas : \(\vec n\) est vers le bas, comme le poids.",
+              r"Sur \(\vec\tau\) : \(mg\sin\theta+0=ma_\tau\).",
+              r"Sur \(\vec n\) : \(mg\cos\theta-R_N=m\dfrac{v^2}{R}\).",
+              r"On remplace \(v^2\) : <u>\(R_N=mg\,(3\cos\theta-2)\)</u>."),
+            "La réaction, sur la copie")
+    + copie(p(r"<strong>Le décollage.</strong> \(R_N=0\) : \(3\cos\theta-2=0\), donc \(\cos\theta=\dfrac23\), <u>\(\theta\approx48^\circ\)</u>. Ni la masse, ni le rayon n'interviennent.",
+              r"Pour \(R=0{,}9\ \mathrm m\) : \(v^2=2\times10\times0{,}9\times\dfrac13=6\), <u>\(v\approx2{,}4\ms\)</u>. Ensuite, c'est un projectile."),
+            "Le décollage, sur la copie")
+    + p(r"<strong>Quel outil je prends ?</strong>", r"« Quitte la piste », « décolle » : TEC, TCI sur \(\vec n\), puis <strong>\(R_N=0\)</strong>.",
+        r"« Fait le tour complet » : au sommet, <strong>\(R_N\geq0\)</strong>.",
+        r"Les signes ? Regarde où est le <strong>centre</strong> : \(\vec n\) va toujours vers lui."),
 
-    fiche(1, "La bosse et le décollage",
-          figure("circ-dome", alt="Un solide glisse sur l'extérieur d'un dôme depuis le sommet S ; en M la réaction est vers l'extérieur, le centre O "
-                 "est en bas.", legende=r"Il part de \(S\) avec une vitesse presque nulle. Pas de frottement."),
-          r"L'angle où il quitte le dôme.", r"TEC, TCI sur \(\vec n\) (vers \(O\), donc vers l'intérieur), puis \(R_N=0\).",
-          r"\[v^2=2gR(1-\cos\theta)\qquad R_N=mg\,(3\cos\theta-2)\]"
-          r"<p>Décollage : \(\cos\theta=\dfrac23\), soit \(\theta\approx48^\circ\), <strong>quels que soient \(m\) et \(R\)</strong>.</p>",
-          r"Le signe. Sur une bosse, c'est le poids qui est vers le centre : \(mg\cos\theta-R_N=m\dfrac{v^2}{R}\). Dans un creux, c'était l'inverse.",
-          p(r"\(R=0{,}9\ \mathrm m\).",
-            r"<strong>TEC</strong> de \(S\) à \(M\) : \(\frac12mv^2-0=mgh+0\), avec \(h=R-R\cos\theta\). Donc \(v^2=2gR(1-\cos\theta)\).",
-            r"<strong>TCI</strong> sur \(\vec n\) : \(mg\cos\theta-R_N=m\dfrac{v^2}{R}=2mg(1-\cos\theta)\), donc \(R_N=mg\,(3\cos\theta-2)\).",
-            r"<strong>Décollage</strong> : \(R_N=0\), \(\cos\theta=\dfrac23\), <u>\(\theta\approx48{,}2^\circ\)</u>.",
-            r"Vitesse à cet instant : \(v^2=2\times10\times0{,}9\times\dfrac13=6\), <u>\(v\approx2{,}4\ms\)</u>. Ensuite, c'est un projectile."),
-          volet("La voiture sur un pont en dos d'âne",
-                p(r"Au sommet, à la vitesse \(v\) : \(mg-R_N=m\dfrac{v^2}{R}\), donc \(R_N=m\left(g-\dfrac{v^2}{R}\right)\) : elle pèse moins sur la route.",
-                  r"Elle décolle si \(v\geq\sqrt{gR}\). Pour \(R=40\ \mathrm m\) : \(20\ms\), soit \(72\ \mathrm{km/h}\).")))
-    + fiche(2, "Le looping",
+    # 2. Les cas voisins
+    p(r"<strong>La routine ne change pas</strong> : TEC pour la vitesse, TCI sur \(\vec\tau\) et \(\vec n\) pour la réaction, puis la condition de contact.")
+    + variante("Le looping",
             figure("circ-looping", alt="Un solide part de A, à la hauteur h, et fait le tour d'un cercle vertical de rayon R. Au sommet S, le poids et la "
                    "réaction sont tous les deux vers le bas."),
-            r"La hauteur de départ minimale pour faire le tour.", r"TEC de \(A\) à \(S\), TCI sur \(\vec n\) en \(S\), puis \(R_N\geq0\).",
-            r"\[v_S^2=2g(h-2R)\qquad R_N=m\left(\frac{v_S^2}{R}-g\right)\]\[h\geq\tfrac52R\]",
+            r"Au sommet, la piste est <strong>au-dessus</strong> : elle pousse vers le bas. Le centre est en bas aussi. Les deux forces sont donc vers \(\vec n\).",
+            r"<br>TEC de \(A\) à \(S\) : \(\frac12mv_S^2-0=mg(h-2R)+0\).<br>TCI en \(S\) : \(\vec P+\vec R_N=m\vec a\).<br>Sur \(\vec\tau\) : \(0+0=ma_\tau\).<br>"
+            r"Sur \(\vec n\) : \(mg+R_N=m\dfrac{v_S^2}{R}\).<br>\(R_N\geq0\) donne \(v_S^2\geq gR\).<br>Donc \(2g(h-2R)\geq gR\), soit \(h\geq\dfrac52R\).",
             r"Croire que \(h=2R\) suffit. Il arriverait au sommet sans vitesse, or il lui faut au moins \(v_S=\sqrt{gR}\).",
             p(r"\(m=100\ \mathrm g\), \(R=0{,}4\ \mathrm m\), \(h=1{,}2\ \mathrm m\), sans frottement.",
-              r"<strong>TEC</strong> de \(A\) à \(S\) : il est descendu de \(h-2R=0{,}4\ \mathrm m\). \(v_S^2=2\times10\times0{,}4=8\), "
-              r"<u>\(v_S\approx2{,}8\ms\)</u>.",
-              r"<strong>TCI</strong> en \(S\). Le centre est en dessous, \(\vec n\) est vers le bas, et les deux forces aussi : "
-              r"\(mg+R_N=m\dfrac{v_S^2}{R}\).",
-              r"\(R_N=0{,}1\times(20-10)\), <u>\(R_N=1\ \mathrm N\)</u>. C'est positif : il touche la piste, il fait le tour.",
-              r"<strong>Hauteur minimale</strong> : \(R_N\geq0\) donne \(v_S^2\geq gR\), soit \(2g(h-2R)\geq gR\), donc \(h\geq\dfrac52R\). Ici, "
-              r"<u>\(h_{\min}=1\ \mathrm m\)</u>."),
-            volet("Avec un fil à la place de la piste",
-                  p(r"Une boule au bout d'un fil lancée du bas avec \(v_B\) : au sommet, \(mg+T=m\dfrac{v_S^2}{L}\) et \(T\geq0\) donne encore "
-                    r"\(v_S^2\geq gL\).", r"TEC du bas au sommet : \(v_B^2=v_S^2+4gL\), donc \(v_B\geq\sqrt{5gL}\).")))
-    + fiche(3, "Le pendule conique",
+              r"<strong>TEC</strong> : il est descendu de \(h-2R=0{,}4\ \mathrm m\). \(v_S^2=2\times10\times0{,}4=8\), <u>\(v_S\approx2{,}8\ms\)</u>.",
+              r"<strong>TCI</strong> en \(S\), sur \(\vec n\) : \(mg+R_N=m\dfrac{v_S^2}{R}\), donc \(R_N=0{,}1\times(20-10)\), <u>\(R_N=1\ \mathrm N\)</u>. "
+              r"C'est positif : il fait le tour.",
+              r"<strong>Hauteur minimale</strong> : \(h_{\min}=\dfrac52\times0{,}4\), <u>\(h_{\min}=1\ \mathrm m\)</u>."))
+    + variante("La voiture sur un pont en bosse", "",
+            r"On connaît la vitesse : pas besoin du TEC. Au sommet, le centre est en bas, comme sur le dôme.",
+            r"<br>TCI au sommet : \(\vec P+\vec R_N=m\vec a\).<br>Sur \(\vec\tau\) : \(0+0=ma_\tau\) (moteur coupé, sans frottement).<br>Sur \(\vec n\) : \(mg-R_N=m\dfrac{v^2}{R}\).<br>"
+            r"Donc \(R_N=m\left(g-\dfrac{v^2}{R}\right)\) : elle pèse moins sur la route.",
+            r"Écrire \(R_N=mg\) au sommet. C'est vrai seulement à l'arrêt.",
+            p(r"À partir de quelle vitesse décolle-t-elle, pour \(R=40\ \mathrm m\) ?",
+              r"\(R_N=0\) : \(v^2=gR=400\), <u>\(v=20\ms\)</u>, soit \(72\ \mathrm{km/h}\)."))
+    + variante("Une boule au bout d'un fil fait le tour", "",
+            r"Un fil peut tirer, il ne peut pas pousser. La condition devient \(T\geq0\) au sommet.",
+            r"<br>TCI au sommet : \(\vec P+\vec T=m\vec a\).<br>Sur \(\vec n\), vers le bas : \(mg+T=m\dfrac{v_S^2}{L}\).<br>\(T\geq0\) donne \(v_S^2\geq gL\).",
+            r"Chercher la vitesse au sommet et oublier la question : on la lance d'<strong>en bas</strong>. Il reste un TEC à faire.",
+            p(r"Quelle vitesse \(v_B\) lui donner en bas ?",
+              r"TEC du bas au sommet : \(\frac12mv_S^2-\frac12mv_B^2=-mg\times2L\), donc \(v_B^2=v_S^2+4gL\).",
+              r"Avec \(v_S^2\geq gL\) : <u>\(v_B\geq\sqrt{5gL}\)</u>."))
+    + volet("Pour aller plus loin (facultatif) : le pendule conique",
             figure("circ-conique", alt="Une boule au bout d'un fil de longueur L décrit un cercle horizontal ; le fil fait l'angle alpha avec la "
-                   "verticale.", legende=r"La boule tourne à la vitesse angulaire \(\omega\), à hauteur constante."),
-            r"L'angle \(\alpha\) et la tension.", r"TCI, projeté sur la <strong>verticale</strong> et sur \(\vec n\) (horizontal, vers \(C\)).",
-            r"\[\cos\alpha=\frac{g}{L\omega^2}\qquad T=\frac{mg}{\cos\alpha}=mL\omega^2\]"
-            r"<p>Le fil ne s'écarte que si \(\omega\gt\sqrt{\dfrac gL}\).</p>",
-            r"Prendre \(L\) pour rayon. Le cercle a pour centre \(C\), pas \(O\) : son rayon est \(r=L\sin\alpha\).",
-            p(r"\(m=200\ \mathrm g\), \(L=0{,}5\ \mathrm m\), \(\omega=5\ \mathrm{rad\cdot s^{-1}}\).",
+                   "verticale.", legende=r"La boule tourne à la vitesse angulaire \(\omega\), à hauteur constante.")
+            + p(r"La boule tourne sur un cercle <strong>horizontal</strong>, à vitesse constante. Sa hauteur ne change pas : pas de TEC. On projette le TCI sur la "
+                r"<strong>verticale</strong> et sur \(\vec n\), horizontal, vers \(C\).", r"Le piège : le rayon est \(r=L\sin\alpha\), pas \(L\).")
+            + copie(p(r"\(m=200\ \mathrm g\), \(L=0{,}5\ \mathrm m\), \(\omega=5\ \mathrm{rad\cdot s^{-1}}\).",
               r"TCI : \(\vec P+\vec T=m\vec a\). Le mouvement est circulaire uniforme : \(\vec a\) est horizontale, vers \(C\).",
               r"Sur la verticale : \(T\cos\alpha-mg=0\). \((1)\)",
               r"Sur \(\vec n\) : \(T\sin\alpha=mr\omega^2=mL\sin\alpha\,\omega^2\), donc \(T=mL\omega^2\). \((2)\)",
               r"\((2)\) : \(T=0{,}2\times0{,}5\times25\), <u>\(T=2{,}5\ \mathrm N\)</u>. \((1)\) : \(\cos\alpha=\dfrac{2}{2{,}5}=0{,}8\), "
               r"<u>\(\alpha\approx37^\circ\)</u>.",
-              r"Rayon : \(r=0{,}5\times0{,}6=0{,}3\ \mathrm m\). Vitesse : \(v=r\omega\), <u>\(v=1{,}5\ms\)</u>."),
-            volet("Pourquoi une vitesse minimale ?",
-                  p(r"Un cosinus est plus petit que 1 : il faut \(\dfrac{g}{L\omega^2}\lt1\), donc \(\omega\gt\sqrt{\dfrac gL}\).",
-                    r"En dessous, on a simplifié par \(\sin\alpha\) alors qu'il est nul : le fil reste vertical. Ici, la limite est "
-                    r"\(\sqrt{20}\approx4{,}5\ \mathrm{rad\cdot s^{-1}}\).")))
-    + fiche(4, "Le virage",
+              r"Rayon : \(r=0{,}5\times0{,}6=0{,}3\ \mathrm m\). Vitesse : \(v=r\omega\), <u>\(v=1{,}5\ms\)</u>."), "Exemple corrigé"))
+    + volet("Pour aller plus loin (facultatif) : le virage",
             figure("circ-virage", alt="À gauche, un virage plat : le frottement f_n vers le centre fait tourner la voiture. À droite, un virage relevé : la "
-                   "réaction inclinée fait tourner la voiture."),
-            r"La force qui fait tourner, ou l'angle à donner à la route.", r"TCI sur la verticale et sur \(\vec n\), horizontal, vers le centre.",
-            r"<p>Virage plat : c'est le frottement des pneus, \(f_n=m\dfrac{v^2}{R}\).</p>"
-            r"<p>Virage relevé, sans compter sur le frottement :</p>\[\tan\alpha=\frac{v^2}{Rg}\]",
-            r"Prendre les axes le long de la pente. L'accélération est <strong>horizontale</strong> : les axes doivent être l'horizontale et la verticale. "
-            r"C'est pour cela qu'ici \(R_N\neq mg\cos\alpha\).",
-            p(r"Une voiture de \(1000\ \mathrm{kg}\) prend un virage de rayon \(100\ \mathrm m\) à \(20\ms\).",
+                   "réaction inclinée fait tourner la voiture.")
+            + p(r"L'accélération est <strong>horizontale</strong>, vers le centre du virage. On projette donc sur l'horizontale et la verticale, pas le long de la pente.")
+            + copie(p(r"Une voiture de \(1000\ \mathrm{kg}\) prend un virage de rayon \(100\ \mathrm m\) à \(20\ms\).",
               r"<strong>Plat.</strong> Sur \(\vec n\) : \(f_n=1000\times\dfrac{400}{100}\), <u>\(f_n=4000\ \mathrm N\)</u>. Sur une route mouillée, les pneus "
               r"peuvent ne pas y arriver : la voiture part tout droit.",
               r"<strong>Relevé.</strong> Sur la verticale : \(R_N\cos\alpha-mg=0\). Sur \(\vec n\) : \(R_N\sin\alpha=m\dfrac{v^2}{R}\). On divise la seconde "
-              r"par la première : \(\tan\alpha=\dfrac{400}{100\times10}=0{,}4\), <u>\(\alpha\approx21{,}8^\circ\)</u>.")),
+              r"par la première : \(\tan\alpha=\dfrac{400}{100\times10}=0{,}4\), <u>\(\alpha\approx21{,}8^\circ\)</u>."), "Exemple corrigé")),
 
-    p(r"Un wagonnet de manège. Le schéma est celui de la fiche 2.")
+    # 3. Exercice guidé
+    p(r"Un wagonnet de manège. Le schéma est celui du looping.")
     + guide(p(r"Un wagonnet de \(200\ \mathrm{kg}\) part sans vitesse d'une hauteur \(H=15\ \mathrm m\). Il arrive au bas \(B\) d'un looping de rayon "
               r"\(R=4\ \mathrm m\) et de sommet \(S\). On néglige d'abord les frottements. \(g=10\mss\).")
             + figure("circ-looping", alt="Le wagonnet part de A, passe en B puis au sommet S du looping."),
             [(r"Calcule \(v_B^2\), puis \(v_B\).", p(r"TEC entre le départ et \(B\)."),
               p(r"\(\frac12mv_B^2-0=mgH\), donc \(v_B^2=300\), <u>\(v_B\approx17{,}3\ms\)</u>.")),
-             (r"Calcule la réaction en \(B\), juste à l'entrée du looping. Combien de fois le poids ?", p(r"En \(B\), le centre est au-dessus : \(\vec n\) vers "
-              r"le haut."), p(r"\(R_N-mg=m\dfrac{v_B^2}{R}\), donc \(R_N=2000+200\times75\), <u>\(R_N=17\,000\ \mathrm N\)</u>, soit \(8{,}5\) fois le poids.")),
              (r"Calcule la vitesse au sommet \(S\).", p(r"\(S\) est à la hauteur \(2R\)."),
               p(r"\(v_S^2=2g(H-2R)=20\times7=140\), <u>\(v_S\approx11{,}8\ms\)</u>.")),
              (r"Calcule la réaction en \(S\). Le wagonnet reste-t-il sur la piste ?", p(r"En \(S\), \(\vec n\) est vers le bas, comme les deux forces."),
-              p(r"\(mg+R_N=m\dfrac{v_S^2}{R}\), donc \(R_N=200\times(35-10)\), <u>\(R_N=5000\ \mathrm N\)</u>. Elle est positive : oui.")),
+              p(r"\(mg+R_N=m\dfrac{v_S^2}{R}\), donc \(R_N=200\times(35-10)\), <u>\(R_N=5000\ \mathrm N\)</u>. Elle est positive : oui."))])
+    + volet("Pour aller plus loin (facultatif) : trois questions de plus sur le wagonnet",
+            "".join(p("<strong>" + q + "</strong>") + '<details class="indice"><summary>Un indice</summary><div class="prof">' + i + "</div></details>"
+                    + volet("Voir la réponse", copie(r, "Réponse")) for q, i, r in [
+             (r"Calcule la réaction en \(B\), juste à l'entrée du looping. Combien de fois le poids ?", p(r"En \(B\), le centre est au-dessus : \(\vec n\) vers "
+              r"le haut."), p(r"\(R_N-mg=m\dfrac{v_B^2}{R}\), donc \(R_N=2000+200\times75\), <u>\(R_N=17\,000\ \mathrm N\)</u>, soit \(8{,}5\) fois le poids.")),
              (r"Quelle est la plus petite hauteur \(H\) qui permet de faire le tour ?", p(r"Écris \(R_N\geq0\) avec des lettres."),
               p(r"\(v_S^2\geq gR\), donc \(2g(H-2R)\geq gR\) et \(H\geq\dfrac52R\), <u>\(H_{\min}=10\ \mathrm m\)</u>.")),
              (r"En réalité, on mesure \(v_S=10\ms\). Quelle énergie les frottements ont-ils fait perdre ? Fait-il quand même le tour ?",
               p(r"Compare les énergies cinétiques en \(S\), avec et sans frottement."),
-              p(r"\(\frac12\times200\times(140-100)\), <u>\(4000\ \mathrm J\) perdus</u>. \(v_S^2=100\gt gR=40\) : <u>oui</u>."))]),
+              p(r"\(\frac12\times200\times(140-100)\), <u>\(4000\ \mathrm J\) perdus</u>. \(v_S^2=100\gt gR=40\) : <u>oui</u>."))])),
 
-    exercice(1, "★",
+    # 4. Seul : un moyen, un type bac ; le reste est facultatif
+    exercice(1, "★★",
              p(r"<strong>Le pont.</strong> Une voiture de \(1200\ \mathrm{kg}\) passe à \(10\ms\) au sommet d'un pont en bosse de rayon \(50\ \mathrm m\). "
                r"\(g=10\mss\).", r"a) Calcule la réaction de la route.", r"b) À partir de quelle vitesse décollerait-elle ? Donne-la en \(\mathrm{km/h}\).",
                r"c) Elle passe ensuite au fond d'un creux de même rayon, à la même vitesse. Calcule la réaction."),
@@ -342,27 +329,7 @@ CORPS["circulaires-2"] = etape(
              p(r"\(\dfrac{v^2}{R}=\dfrac{100}{50}=2\mss\).", r"a) \(mg-R_N=m\dfrac{v^2}{R}\), donc \(R_N=1200\times(10-2)\), <u>\(R_N=9600\ \mathrm N\)</u>.",
                r"b) \(R_N=0\) : \(v=\sqrt{gR}=\sqrt{500}\approx22{,}4\ms\), <u>environ \(80\ \mathrm{km/h}\)</u>.",
                r"c) \(R_N-mg=m\dfrac{v^2}{R}\), donc \(R_N=1200\times12\), <u>\(R_N=14\,400\ \mathrm N\)</u>."))
-    + exercice(2, "★★",
-               p(r"<strong>Le dôme, avec élan.</strong> Un solide glisse sans frottement sur un dôme de rayon \(R=1\ \mathrm m\). Il part du sommet avec une "
-                 r"vitesse horizontale \(v_0\). \(g=10\mss\).",
-                 r"a) Montre qu'il quitte le dôme quand \(\cos\theta=\dfrac23+\dfrac{v_0^2}{3gR}\).", r"b) Calcule l'angle pour \(v_0=1\ms\).",
-                 r"c) À partir de quelle vitesse \(v_0\) quitte-t-il le dôme dès le sommet ?"),
-               p(r"Refais la fiche 1, avec \(\frac12mv_0^2\) au départ. c) Que vaut \(\theta\) au sommet ?"),
-               p(r"a) TEC : \(v^2=v_0^2+2gR(1-\cos\theta)\). TCI sur \(\vec n\) : \(mg\cos\theta-R_N=m\dfrac{v^2}{R}\). Avec \(R_N=0\) : "
-                 r"\(g\cos\theta=\dfrac{v_0^2}{R}+2g-2g\cos\theta\), donc \(3\cos\theta=2+\dfrac{v_0^2}{gR}\). On divise par 3.",
-                 r"b) \(\cos\theta=\dfrac{2{,}1}{3}=0{,}7\), <u>\(\theta\approx45{,}6^\circ\)</u>.",
-                 r"c) \(\cos\theta=1\) donne \(v_0^2=gR\), <u>\(v_0\approx3{,}2\ms\)</u>."))
-    + exercice(3, "★★",
-               p(r"<strong>L'avion au bout du fil.</strong> Un petit avion de \(100\ \mathrm g\), attaché au plafond par un fil de \(L=1\ \mathrm m\), tourne en "
-                 r"cercle horizontal. Le fil fait \(60^\circ\) avec la verticale. On ne tient compte que du poids et de la tension. \(g=10\mss\).",
-                 r"a) Calcule la tension du fil.", r"b) Calcule la vitesse angulaire et la durée d'un tour.",
-                 r"c) Le fil casse à \(4\ \mathrm N\). Quelle vitesse angulaire ne faut-il pas dépasser ?"),
-               p(r"Verticale, puis \(\vec n\). Le rayon est \(L\sin\alpha\). La durée d'un tour est \(\dfrac{2\pi}{\omega}\)."),
-               p(r"a) Verticale : \(T\cos60^\circ=mg\), <u>\(T=2\ \mathrm N\)</u>.",
-                 r"b) Sur \(\vec n\) : \(T\sin\alpha=mL\sin\alpha\,\omega^2\), donc \(\omega^2=\dfrac{T}{mL}=20\), "
-                 r"<u>\(\omega\approx4{,}5\ \mathrm{rad\cdot s^{-1}}\)</u>. Un tour : \(\dfrac{2\pi}{4{,}47}\), <u>environ \(1{,}4\ \mathrm s\)</u>.",
-                 r"c) \(mL\omega^2\leq4\), donc \(\omega^2\leq40\), <u>\(\omega\leq6{,}3\ \mathrm{rad\cdot s^{-1}}\)</u>."))
-    + exercice(4, "★★★ type bac",
+    + exercice(2, "★★★ type bac",
                p(r"<strong>Le jouet à looping.</strong> Une voiturette de \(m=200\ \mathrm g\) est lâchée sans vitesse de \(A\), à la hauteur \(h=1{,}5\ \mathrm m\) "
                  r"au-dessus du sol. Elle fait un looping de rayon \(R=0{,}5\ \mathrm m\) (entrée et sortie en \(B\), au niveau du sol), puis roule sur un sol "
                  r"horizontal rugueux où le frottement vaut \(f=0{,}4\ \mathrm N\). Pas de frottement avant. \(g=10\mss\).")
@@ -381,16 +348,37 @@ CORPS["circulaires-2"] = etape(
                  r"5. En \(B\), à la sortie : \(\frac12mv_B^2=mgh=3\ \mathrm J\). TEC sur le sol : \(0-3=-0{,}4\,d\), <u>\(d=7{,}5\ \mathrm m\)</u>.",
                  r"6. \(h=1\ \mathrm m\lt1{,}25\ \mathrm m\) : elle ne peut pas faire le tour. \(R_N=0\) : \(4+3\cos\theta-2=0\), donc \(\cos\theta=-\dfrac23\), "
                  r"<u>\(\theta\approx132^\circ\)</u>. Elle quitte la piste après le point à la hauteur du centre, avant le sommet."),
-               p(r"Contrôle rapide de la question 2 : en \(B\), \(\theta=0\), et \(R_N=mg+\dfrac{2mgh}{R}\), c'est bien \(mg+m\dfrac{v_B^2}{R}\).")),
+               p(r"Contrôle rapide de la question 2 : en \(B\), \(\theta=0\), et \(R_N=mg+\dfrac{2mgh}{R}\), c'est bien \(mg+m\dfrac{v_B^2}{R}\)."))
+    + en_plus("le dôme, avec élan (★★)",
+              p(r"<strong>Le dôme, avec élan.</strong> Un solide glisse sans frottement sur un dôme de rayon \(R=1\ \mathrm m\). Il part du sommet avec une "
+                 r"vitesse horizontale \(v_0\). \(g=10\mss\).",
+                 r"a) Montre qu'il quitte le dôme quand \(\cos\theta=\dfrac23+\dfrac{v_0^2}{3gR}\).", r"b) Calcule l'angle pour \(v_0=1\ms\).",
+                 r"c) À partir de quelle vitesse \(v_0\) quitte-t-il le dôme dès le sommet ?"),
+               p(r"Refais le calcul du dôme, avec \(\frac12mv_0^2\) au départ. c) Que vaut \(\theta\) au sommet ?"),
+               p(r"a) TEC : \(v^2=v_0^2+2gR(1-\cos\theta)\). TCI sur \(\vec n\) : \(mg\cos\theta-R_N=m\dfrac{v^2}{R}\). Avec \(R_N=0\) : "
+                 r"\(g\cos\theta=\dfrac{v_0^2}{R}+2g-2g\cos\theta\), donc \(3\cos\theta=2+\dfrac{v_0^2}{gR}\). On divise par 3.",
+                 r"b) \(\cos\theta=\dfrac{2{,}1}{3}=0{,}7\), <u>\(\theta\approx45{,}6^\circ\)</u>.",
+                 r"c) \(\cos\theta=1\) donne \(v_0^2=gR\), <u>\(v_0\approx3{,}2\ms\)</u>."))
+    + en_plus("l'avion au bout du fil (★★)",
+              p(r"<strong>L'avion au bout du fil.</strong> Un petit avion de \(100\ \mathrm g\), attaché au plafond par un fil de \(L=1\ \mathrm m\), tourne en "
+                 r"cercle horizontal. Le fil fait \(60^\circ\) avec la verticale. On ne tient compte que du poids et de la tension. \(g=10\mss\).",
+                 r"a) Calcule la tension du fil.", r"b) Calcule la vitesse angulaire et la durée d'un tour.",
+                 r"c) Le fil casse à \(4\ \mathrm N\). Quelle vitesse angulaire ne faut-il pas dépasser ?"),
+               p(r"Verticale, puis \(\vec n\). Le rayon est \(L\sin\alpha\). La durée d'un tour est \(\dfrac{2\pi}{\omega}\)."),
+               p(r"a) Verticale : \(T\cos60^\circ=mg\), <u>\(T=2\ \mathrm N\)</u>.",
+                 r"b) Sur \(\vec n\) : \(T\sin\alpha=mL\sin\alpha\,\omega^2\), donc \(\omega^2=\dfrac{T}{mL}=20\), "
+                 r"<u>\(\omega\approx4{,}5\ \mathrm{rad\cdot s^{-1}}\)</u>. Un tour : \(\dfrac{2\pi}{4{,}47}\), <u>environ \(1{,}4\ \mathrm s\)</u>.",
+                 r"c) \(mL\omega^2\leq4\), donc \(\omega^2\leq40\), <u>\(\omega\leq6{,}3\ \mathrm{rad\cdot s^{-1}}\)</u>.")),
 
     qcm("sortie", [
         (r"Pour faire un looping de rayon \(R\) sans frottement, il faut partir d'au moins :", [r"\(2R\)", r"\(\dfrac52R\)", r"\(3R\)"], 1,
          r"Il faut encore de la vitesse au sommet : \(v_S^2\geq gR\)."),
         (r"Au sommet d'une bosse, la réaction de la route sur une voiture qui roule est :",
          [r"plus petite que le poids", r"égale au poids", r"plus grande que le poids"], 0, r"\(R_N=m\left(g-\dfrac{v^2}{R}\right)\)."),
-        (r"Pour un pendule conique, le rayon du cercle est :", [r"\(L\)", r"\(L\cos\alpha\)", r"\(L\sin\alpha\)"], 2, r"Le centre du cercle est sous le point d'attache."),
-        (r"Dans un virage relevé, on projette le TCI sur :", [r"la pente et sa perpendiculaire", r"l'horizontale et la verticale"], 1,
-         r"L'accélération est horizontale, vers le centre du virage."),
+        (r"Au sommet d'un looping, la réaction de la piste est dirigée :", [r"vers le haut", r"vers le bas", r"vers l'avant"], 1,
+         r"La piste est au-dessus de l'objet, et elle ne peut que pousser."),
+        (r"Un solide glisse sans frottement depuis le sommet d'un dôme. Si on double sa masse, l'angle de décollage :",
+         [r"augmente", r"diminue", r"ne change pas"], 2, r"\(\cos\theta=\dfrac23\) : ni la masse, ni le rayon."),
         (r"Le calcul donne \(R_N=-3\ \mathrm N\) en un point de la piste. Cela veut dire :",
          [r"que la réaction est vers le bas", r"qu'il y a sûrement une erreur de calcul", r"que l'objet a déjà quitté la piste"], 2, r"Une piste ne peut pas tirer."),
     ]),
@@ -398,7 +386,6 @@ CORPS["circulaires-2"] = etape(
         r"Contact : \(R_N\geq0\). Décollage : \(R_N=0\).",
         r"Bosse : \(\vec n\) est vers le bas, \(mg\cos\theta-R_N=m\dfrac{v^2}{R}\).",
         r"Looping : au sommet, \(v_S^2\geq gR\), donc \(h\geq\dfrac52R\).",
-        r"Cercle horizontal : je projette sur la verticale et sur \(\vec n\), et le rayon est celui du cercle décrit.",
-        r"Virage relevé : \(\tan\alpha=\dfrac{v^2}{Rg}\).",
+        r"Les signes : je regarde où est le centre. \(\vec n\) va toujours vers lui.",
     ]),
 )

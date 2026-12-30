@@ -18,13 +18,13 @@ PARTIES = [
           statut="publie"),
     ], cle='chocs-et-rectilignes'),
 
-    Partie(3, 'Mouvements circulaires', "Repère de Frenet, arcs en creux et en bosse, looping, cercle horizontal.", [
-        E('circulaires-1', 'Mouvements circulaires (1)', 45,
-          "Frenet, arc en creux, quart de cercle, arc montant, arc avec frottement, pendule simple.",
+    Partie(3, 'Mouvements circulaires', "Pendule, piste creuse, dôme et looping.", [
+        E('circulaires-1', 'Mouvements circulaires (1)', 50,
+          "Le pendule, puis la piste creuse : la vitesse par l'énergie cinétique, la force par le TCI sur la normale.",
           ['rectilignes'],
           statut="publie"),
-        E('circulaires-2', 'Mouvements circulaires (2)', 45,
-          "Arc en bosse et décollage, looping, pendule conique, virage.", ['circulaires-1'],
+        E('circulaires-2', 'Mouvements circulaires (2)', 50,
+          "Quand l'objet peut quitter le cercle : le dôme, le looping, la condition de contact.", ['circulaires-1'],
           statut="publie"),
     ], cle='circulaires'),
 

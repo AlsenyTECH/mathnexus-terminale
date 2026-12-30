@@ -1,0 +1,538 @@
+WEBVTT
+
+1
+00:00:01.007 --> 00:00:01.731
+Bonjour !
+
+2
+00:00:02.718 --> 00:00:07.022
+Dans la première vidéo, le fil ou la piste retenait l'objet sur son cercle.
+
+3
+00:00:08.002 --> 00:00:09.352
+Mais regarde celui-ci.
+
+4
+00:00:10.332 --> 00:00:12.406
+Il est posé en haut d'un dôme bien lisse.
+
+5
+00:00:13.386 --> 00:00:18.613
+Une toute petite poussée, il glisse, il glisse, et à un moment, il décolle.
+
+6
+00:00:19.593 --> 00:00:20.872
+La question est simple :
+
+7
+00:00:21.113 --> 00:00:21.923
+à quel endroit ?
+
+8
+00:00:22.959 --> 00:00:25.729
+Pour répondre, il faut une seule idée nouvelle.
+
+9
+00:00:26.730 --> 00:00:30.480
+Tant qu'il touche le dôme, le dôme le pousse, vers l'extérieur :
+
+10
+00:00:30.736 --> 00:00:31.631
+c'est la réaction.
+
+11
+00:00:32.611 --> 00:00:36.517
+Une piste peut pousser, elle ne peut jamais tirer, il n'y a pas de colle.
+
+12
+00:00:37.498 --> 00:00:40.140
+Donc la réaction est positive, ou nulle.
+
+13
+00:00:41.134 --> 00:00:44.174
+Et au moment précis où il décolle, elle devient nulle.
+
+14
+00:00:45.154 --> 00:00:46.901
+Notre plan est donc tout trouvé :
+
+15
+00:00:47.213 --> 00:00:50.310
+on calcule la réaction, et on cherche où elle s'annule.
+
+16
+00:00:51.497 --> 00:00:52.761
+D'abord la vitesse.
+
+17
+00:00:53.748 --> 00:00:57.015
+Énergie cinétique, du sommet S jusqu'au point M.
+
+18
+00:00:57.029 --> 00:00:59.458
+Au départ, la vitesse est presque nulle.
+
+19
+00:01:00.438 --> 00:01:02.768
+La réaction est perpendiculaire à la piste :
+
+20
+00:01:02.995 --> 00:01:04.004
+elle ne travaille pas.
+
+21
+00:01:04.984 --> 00:01:07.242
+Il reste le poids, m g h.
+
+22
+00:01:08.279 --> 00:01:08.861
+Et h ?
+
+23
+00:01:09.848 --> 00:01:11.894
+L'angle thêta part de la verticale.
+
+24
+00:01:12.874 --> 00:01:14.919
+S est à la hauteur R au-dessus de O.
+
+25
+00:01:15.914 --> 00:01:18.101
+M est à la hauteur R cosinus thêta.
+
+26
+00:01:19.081 --> 00:01:21.041
+Il est donc descendu de la différence :
+
+27
+00:01:21.255 --> 00:01:23.868
+R, facteur de un moins cosinus thêta.
+
+28
+00:01:24.848 --> 00:01:26.255
+Et la masse se simplifie :
+
+29
+00:01:26.567 --> 00:01:30.431
+v carré égale deux g R, facteur de un moins cosinus thêta.
+
+30
+00:01:31.618 --> 00:01:32.882
+La force ensuite.
+
+31
+00:01:33.869 --> 00:01:35.559
+Théorème du centre d'inertie :
+
+32
+00:01:35.772 --> 00:01:38.727
+le poids, plus la réaction, égale m a.
+
+33
+00:01:39.707 --> 00:01:41.198
+Les axes, maintenant.
+
+34
+00:01:42.178 --> 00:01:43.244
+Tau suit le mouvement.
+
+35
+00:01:44.224 --> 00:01:44.735
+Et n ?
+
+36
+00:01:45.715 --> 00:01:47.065
+Toujours vers le centre.
+
+37
+00:01:48.045 --> 00:01:51.553
+Mais le centre, ici, il est en bas, sous le dôme.
+
+38
+00:01:52.533 --> 00:01:53.783
+Donc n est vers le bas.
+
+39
+00:01:54.764 --> 00:01:56.695
+C'est toute la différence avec le creux.
+
+40
+00:01:57.732 --> 00:01:59.053
+Je coupe le poids en deux.
+
+41
+00:02:00.040 --> 00:02:03.037
+L'angle entre le poids et le rayon, c'est encore thêta :
+
+42
+00:02:03.350 --> 00:02:07.086
+le rayon fait thêta avec la verticale, et le poids est vertical.
+
+43
+00:02:08.066 --> 00:02:13.051
+Donc m g cosinus thêta le long du rayon, m g sinus thêta le long de la tangente.
+
+44
+00:02:14.088 --> 00:02:14.997
+Je projette.
+
+45
+00:02:15.984 --> 00:02:16.638
+Sur tau :
+
+46
+00:02:16.851 --> 00:02:19.294
+plus m g sinus thêta, plus zéro :
+
+47
+00:02:19.564 --> 00:02:20.388
+il accélère.
+
+48
+00:02:21.382 --> 00:02:22.021
+Sur n :
+
+49
+00:02:22.291 --> 00:02:27.007
+cette fois, c'est le poids qui va vers le centre, donc plus m g cosinus thêta.
+
+50
+00:02:27.987 --> 00:02:31.382
+Et la réaction pousse vers l'extérieur, donc moins R N.
+
+51
+00:02:32.362 --> 00:02:35.089
+Dans le creux, c'était exactement l'inverse.
+
+52
+00:02:36.126 --> 00:02:38.995
+J'isole la réaction, et je remplace v carré.
+
+53
+00:02:39.982 --> 00:02:43.661
+On trouve m g, facteur de trois cosinus thêta moins deux.
+
+54
+00:02:44.641 --> 00:02:48.434
+Au sommet, le cosinus vaut un, et la réaction vaut m g.
+
+55
+00:02:49.414 --> 00:02:51.801
+Puis plus il descend, plus elle diminue.
+
+56
+00:02:52.987 --> 00:02:54.294
+Et voilà la réponse.
+
+57
+00:02:55.281 --> 00:02:57.270
+Il décolle quand la réaction s'annule :
+
+58
+00:02:57.596 --> 00:03:00.040
+trois cosinus thêta moins deux égale zéro.
+
+59
+00:03:01.034 --> 00:03:03.434
+Donc cosinus thêta égale deux tiers.
+
+60
+00:03:04.415 --> 00:03:06.105
+L'angle est de quarante-huit degrés.
+
+61
+00:03:07.085 --> 00:03:08.435
+Et regarde ce qui manque :
+
+62
+00:03:08.676 --> 00:03:10.309
+ni la masse, ni le rayon.
+
+63
+00:03:11.290 --> 00:03:16.091
+Une bille ou un gros bloc, sur un petit ou un grand dôme, tous décollent au même angle.
+
+64
+00:03:17.128 --> 00:03:19.485
+Sa vitesse à ce moment-là, on l'a déjà.
+
+65
+00:03:20.472 --> 00:03:22.546
+Pour un dôme de quatre-vingt-dix centimètres :
+
+66
+00:03:22.816 --> 00:03:27.092
+deux fois dix fois zéro virgule neuf, fois un tiers, ça fait six.
+
+67
+00:03:28.072 --> 00:03:30.657
+Environ deux virgule quatre mètres par seconde.
+
+68
+00:03:31.637 --> 00:03:33.640
+Ensuite, il n'y a plus que le poids :
+
+69
+00:03:33.924 --> 00:03:35.075
+c'est un projectile.
+
+70
+00:03:36.361 --> 00:03:37.782
+On change de situation.
+
+71
+00:03:38.769 --> 00:03:43.783
+Un solide part de A, sans vitesse, il prend de l'élan, et il fait le tour complet.
+
+72
+00:03:44.763 --> 00:03:46.652
+À condition de partir d'assez haut.
+
+73
+00:03:47.647 --> 00:03:48.428
+La question :
+
+74
+00:03:48.655 --> 00:03:50.516
+de quelle hauteur, au minimum ?
+
+75
+00:03:51.553 --> 00:03:53.073
+Où est-ce qu'il risque de tomber ?
+
+76
+00:03:54.060 --> 00:03:54.940
+Au sommet S :
+
+77
+00:03:55.210 --> 00:03:56.432
+c'est là qu'il est le plus lent.
+
+78
+00:03:57.412 --> 00:03:58.974
+Donc on étudie le sommet.
+
+79
+00:03:59.955 --> 00:04:01.247
+La vitesse d'abord.
+
+80
+00:04:02.227 --> 00:04:03.804
+Il part de la hauteur h.
+
+81
+00:04:04.784 --> 00:04:07.440
+Il arrive à la hauteur deux R, le diamètre.
+
+82
+00:04:08.420 --> 00:04:14.528
+Il est donc descendu de h moins deux R, et v S carré égale deux g, facteur de h moins deux R.
+
+83
+00:04:15.565 --> 00:04:16.460
+La force.
+
+84
+00:04:17.461 --> 00:04:18.995
+Quelles forces, au sommet ?
+
+85
+00:04:19.990 --> 00:04:21.566
+Le poids, vers le bas.
+
+86
+00:04:22.546 --> 00:04:23.328
+Et la piste ?
+
+87
+00:04:24.308 --> 00:04:27.007
+Elle est au-dessus de lui, et elle ne peut que pousser :
+
+88
+00:04:27.305 --> 00:04:29.549
+donc elle pousse vers le bas, elle aussi.
+
+89
+00:04:30.529 --> 00:04:32.248
+Théorème du centre d'inertie :
+
+90
+00:04:32.561 --> 00:04:34.194
+poids plus réaction égale m a.
+
+91
+00:04:35.231 --> 00:04:37.078
+Au sommet, tau est horizontal :
+
+92
+00:04:37.347 --> 00:04:38.881
+zéro, plus zéro.
+
+93
+00:04:39.868 --> 00:04:43.704
+Et n va vers le centre, donc vers le bas, comme les deux forces :
+
+94
+00:04:43.931 --> 00:04:47.738
+plus m g, plus R N, égale m v S carré sur R.
+
+95
+00:04:48.718 --> 00:04:49.385
+J'isole :
+
+96
+00:04:49.712 --> 00:04:53.718
+R N égale m, facteur de v S carré sur R, moins g.
+
+97
+00:04:54.755 --> 00:04:56.686
+Et maintenant, la condition :
+
+98
+00:04:57.027 --> 00:05:00.039
+il touche la piste, donc R N est positive ou nulle.
+
+99
+00:05:01.026 --> 00:05:03.938
+Il faut que v S carré soit au moins égal à g R.
+
+100
+00:05:04.918 --> 00:05:06.679
+Voilà le grand piège du looping :
+
+101
+00:05:06.992 --> 00:05:09.051
+une vitesse nulle au sommet ne suffit pas.
+
+102
+00:05:10.031 --> 00:05:12.631
+Il doit encore aller assez vite pour rester collé.
+
+103
+00:05:13.668 --> 00:05:15.159
+On remplace v S carré.
+
+104
+00:05:16.146 --> 00:05:20.294
+Deux g, facteur de h moins deux R, plus grand que g R.
+
+105
+00:05:21.274 --> 00:05:22.737
+Je divise par deux g :
+
+106
+00:05:23.049 --> 00:05:25.606
+h moins deux R, plus grand que R sur deux.
+
+107
+00:05:26.586 --> 00:05:29.555
+Donc h doit être au moins égale à cinq demis de R.
+
+108
+00:05:30.535 --> 00:05:31.217
+Pas deux R :
+
+109
+00:05:31.501 --> 00:05:32.453
+deux R et demi.
+
+110
+00:05:33.433 --> 00:05:37.808
+Pour un looping de quarante centimètres de rayon, il faut partir d'au moins un mètre.
+
+111
+00:05:38.845 --> 00:05:42.282
+Et si c'est une boule au bout d'un fil, qui fait un tour complet ?
+
+112
+00:05:43.269 --> 00:05:44.619
+C'est le même calcul.
+
+113
+00:05:45.599 --> 00:05:49.107
+Le fil, lui, peut tirer, mais il ne peut pas pousser.
+
+114
+00:05:50.087 --> 00:05:51.351
+La condition devient :
+
+115
+00:05:51.621 --> 00:05:53.468
+la tension est positive ou nulle.
+
+116
+00:05:54.448 --> 00:05:57.942
+Et au sommet, on retrouve v S carré plus grand que g L.
+
+117
+00:05:59.229 --> 00:06:00.067
+On rassemble.
+
+118
+00:06:01.054 --> 00:06:04.520
+La projection sur n, vers le centre, dans les trois cas.
+
+119
+00:06:05.500 --> 00:06:06.281
+Dans un creux :
+
+120
+00:06:06.551 --> 00:06:08.895
+le poids moins, la réaction plus.
+
+121
+00:06:09.875 --> 00:06:10.770
+Sur une bosse :
+
+122
+00:06:10.997 --> 00:06:11.963
+c'est l'inverse.
+
+123
+00:06:12.943 --> 00:06:13.980
+En haut du looping :
+
+124
+00:06:14.236 --> 00:06:15.742
+plus, et plus.
+
+125
+00:06:16.722 --> 00:06:18.014
+N'apprends pas ces signes :
+
+126
+00:06:18.284 --> 00:06:20.813
+regarde où est le centre, et tu les retrouves.
+
+127
+00:06:21.849 --> 00:06:23.781
+Et la question « est-ce qu'il décolle ?
+
+128
+00:06:24.037 --> 00:06:25.500
+» se traite toujours pareil.
+
+129
+00:06:26.487 --> 00:06:27.978
+La vitesse par l'énergie.
+
+130
+00:06:28.959 --> 00:06:31.785
+La réaction par le théorème du centre d'inertie.
+
+131
+00:06:32.765 --> 00:06:33.774
+Puis la condition :
+
+132
+00:06:34.044 --> 00:06:38.334
+il décolle quand elle s'annule, il fait le tour si elle reste positive au sommet.
+
+133
+00:06:39.314 --> 00:06:41.530
+À toi de jouer, avec le wagonnet.
+
+134
+00:06:42.510 --> 00:06:43.263
+À bientôt !
+

@@ -48,7 +48,7 @@ modifié : on y reprend seulement les bons exercices.
 - Montrer le contenu à Alseny avant de pousser. Puis branche, pull request, étape en « publie » pour qu'il la relise en brouillon
   dans l'app, et mise à jour de ce fichier.
 
-## Format court (Alseny, 30/12/2026) : à appliquer partout si l'étape pilote `rectilignes` convient
+## Format court (Alseny, 30/12/2026) : étape pilote `rectilignes` validée par Alseny le 30/12/2026, à appliquer partout
 
 - **On explique à fond une seule fois.** Une étape = une situation modèle, puis les cas voisins en trois lignes : ce qui change, ce que
   cela donne, le piège (`variante` dans `_fiches.py`, exemple corrigé dans un volet).
@@ -70,9 +70,9 @@ modifié : on y reprend seulement les bons exercices.
 |---|---|---|---|---|---|---|
 | outils | Les outils de la dynamique | validé par Alseny le 25/12/2026 | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` à `-3.py` | 3 tutos validés | publie (à relire en brouillon dans l'app) |
 | chocs | Chocs et recul | écrit le 25/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_chocs.py` | `outils/video/tutos/dyn-chocs.py` | `dyn-chocs.mp4`, 6 min 17, à relire | publie (sur la branche) |
-| rectilignes | Mouvements rectilignes | **format court** écrit le 30/12/2026, étape pilote à chronométrer par Alseny | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-mouvements-rectilignes.py` (avec `prof.py`) | `dyn-mouvements-rectilignes.mp4` (10 min 22), remplace `dyn-rectilignes-1` et `-2`, à relire | publie (brouillon dans l'app) |
-| circulaires-1 | Mouvements circulaires (1) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-circulaires-1.py` | `dyn-circulaires-1.mp4`, 4 min 23, à relire | publie (brouillon dans l'app) |
-| circulaires-2 | Mouvements circulaires (2) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-circulaires-2.py` | `dyn-circulaires-2.mp4`, 4 min 15, à relire | publie (brouillon dans l'app) |
+| rectilignes | Mouvements rectilignes | **format court** écrit le 30/12/2026, validé par Alseny le 30/12/2026 | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-mouvements-rectilignes.py` (avec `prof.py`) | `dyn-mouvements-rectilignes.mp4` (10 min 22), remplace `dyn-rectilignes-1` et `-2`, validée le 30/12/2026 | publie (brouillon dans l'app) |
+| circulaires-1 | Mouvements circulaires (1) | **format court** écrit le 30/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-cercle-creux.py` (avec `prof.py`) | `dyn-cercle-creux.mp4`, 10 min 17, à relire | publie (brouillon dans l'app) |
+| circulaires-2 | Mouvements circulaires (2) | **format court** écrit le 30/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-cercle-bosse.py` (avec `prof.py`) | `dyn-cercle-bosse.mp4`, 6 min 45, à relire | publie (brouillon dans l'app) |
 | projectile | Le projectile | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-projectile.py` | `dyn-projectile.mp4`, 4 min 30, à relire | publie (brouillon dans l'app) |
 | particule-e | Particule dans un champ électrique | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-particule-e.py` | `dyn-particule-e.mp4`, 4 min 09, à relire | publie (brouillon dans l'app) |
 | solides-relies | Solides reliés | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-solides-relies.py` | `dyn-solides-relies.mp4`, 4 min 22, à relire | publie (brouillon dans l'app) |
@@ -88,6 +88,9 @@ modifié : on y reprend seulement les bons exercices.
 - 26/12/2026 (Alseny) : toute la dynamique est envoyée en brouillon, il relit et valide dans l'app. Les textes d'abord, les vidéos
   ensuite.
 - 26/12/2026 (Alseny) : les vidéos sont faites et insérées sans attendre la relecture (« s'il y a des soucis, je corrigerai »).
+
+- 30/12/2026 (Alseny) : on continue étape par étape avec ce format (circulaires, puis chocs, projectile, particule, solides reliés, chute dans un
+  fluide, problèmes). Une fois la dynamique épuisée, retour sur la cinématique pour voir ce qu'il faut changer.
 
 ## Technique
 
