@@ -33,3 +33,5 @@ par paragraphes entiers. Un geste se place dans la phrase, juste avant le mot o�
 
 Schéma vivant du cercle : `cercle(id, th=…, …)` (`dessineCercle` dans `tableau.html`). `th` est l'angle depuis la verticale du bas, positif à gauche ;
 fil (`fil`), piste creuse (`pi`, `p1`, `p2`), dôme (`bo`, avec `sens=-1`, `rs=-1`, `haut=1`), rampe d'élan (`ra`). Modèles : `tutos/dyn-cercle-creux.py`, `-bosse.py`.
+
+Dessins simples (`prof.py`) : `ligne`, `vec`, `lettre`, `disque`, `mobile`, `suit`, `echant`. Résumé et modèles : `METHODE-PARCOURS.md`, à la racine.

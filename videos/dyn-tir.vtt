@@ -1,0 +1,430 @@
+WEBVTT
+
+1
+00:00:01.007 --> 00:00:01.731
+Bonjour !
+
+2
+00:00:02.718 --> 00:00:07.477
+Un ballon est lancé à vingt mètres par seconde, avec un angle alpha au-dessus du sol.
+
+3
+00:00:08.457 --> 00:00:10.019
+Il monte, il redescend.
+
+4
+00:00:10.999 --> 00:00:11.909
+À quelle hauteur ?
+
+5
+00:00:12.889 --> 00:00:14.110
+À quelle distance ?
+
+6
+00:00:15.090 --> 00:00:19.096
+Tout le monde a peur de ce chapitre, et pourtant il n'y a qu'une seule force.
+
+7
+00:00:20.133 --> 00:00:20.744
+Laquelle ?
+
+8
+00:00:21.745 --> 00:00:24.429
+Pendant le vol, le pied ne touche plus le ballon.
+
+9
+00:00:25.409 --> 00:00:27.015
+L'air, on le néglige.
+
+10
+00:00:27.995 --> 00:00:29.302
+Il ne reste que le poids.
+
+11
+00:00:30.282 --> 00:00:32.015
+Théorème du centre d'inertie :
+
+12
+00:00:32.355 --> 00:00:33.549
+le poids égale m a.
+
+13
+00:00:34.529 --> 00:00:35.509
+La masse s'en va :
+
+14
+00:00:35.779 --> 00:00:38.023
+a égale g, du début à la fin.
+
+15
+00:00:39.060 --> 00:00:39.969
+Je projette.
+
+16
+00:00:40.956 --> 00:00:42.874
+Sur O x, l'horizontale :
+
+17
+00:00:43.186 --> 00:00:45.430
+le poids est vertical, il ne donne rien.
+
+18
+00:00:46.410 --> 00:00:47.632
+a x égale zéro.
+
+19
+00:00:48.612 --> 00:00:51.283
+Sur O y, qui monte, le poids descend :
+
+20
+00:00:51.524 --> 00:00:52.675
+a y égale moins g.
+
+21
+00:00:53.655 --> 00:00:54.791
+Voilà toute l'idée :
+
+22
+00:00:55.118 --> 00:00:57.035
+le ballon fait deux mouvements à la fois.
+
+23
+00:00:58.016 --> 00:01:03.513
+Il avance sans jamais accélérer, et il monte puis retombe, comme si on l'avait lancé tout droit.
+
+24
+00:01:04.550 --> 00:01:06.680
+La vitesse de départ, maintenant.
+
+25
+00:01:07.667 --> 00:01:10.238
+Elle est de travers, donc on la coupe en deux.
+
+26
+00:01:11.218 --> 00:01:13.732
+Le côté qui touche l'angle, horizontal :
+
+27
+00:01:14.031 --> 00:01:15.522
+v zéro cosinus alpha.
+
+28
+00:01:16.517 --> 00:01:18.676
+Le côté en face, vertical :
+
+29
+00:01:18.960 --> 00:01:20.380
+v zéro sinus alpha.
+
+30
+00:01:21.360 --> 00:01:24.443
+Ici, seize, et douze mètres par seconde.
+
+31
+00:01:25.479 --> 00:01:28.832
+De l'accélération à la vitesse, on prend une primitive.
+
+32
+00:01:29.833 --> 00:01:31.949
+Sur O x, rien ne change :
+
+33
+00:01:32.233 --> 00:01:34.677
+la vitesse reste v zéro cosinus alpha.
+
+34
+00:01:35.657 --> 00:01:38.000
+Sur O y, elle perd g chaque seconde :
+
+35
+00:01:38.299 --> 00:01:40.841
+moins g t, plus la vitesse de départ.
+
+36
+00:01:41.807 --> 00:01:44.492
+Encore une primitive, et on a la position.
+
+37
+00:01:45.472 --> 00:01:48.370
+x égale v zéro cosinus alpha, fois t.
+
+38
+00:01:48.384 --> 00:01:53.143
+y égale moins un demi de g t carré, plus v zéro sinus alpha, fois t.
+
+39
+00:01:54.123 --> 00:01:56.751
+On part de l'origine, donc on n'ajoute rien.
+
+40
+00:01:57.937 --> 00:01:58.861
+Avec nos nombres :
+
+41
+00:01:59.102 --> 00:02:03.250
+x égale seize t, y égale moins cinq t carré, plus douze t.
+
+42
+00:02:04.237 --> 00:02:06.453
+Ces deux lignes suffisent pour tout le reste.
+
+43
+00:02:07.433 --> 00:02:10.728
+Pour avoir le dessin de la trajectoire, on élimine le temps.
+
+44
+00:02:11.723 --> 00:02:15.742
+De la première, je tire t égale x sur v zéro cosinus alpha.
+
+45
+00:02:16.737 --> 00:02:18.171
+Et je le mets dans la seconde :
+
+46
+00:02:18.498 --> 00:02:20.501
+voilà l'équation de la trajectoire.
+
+47
+00:02:21.481 --> 00:02:22.390
+Du x carré :
+
+48
+00:02:22.674 --> 00:02:23.825
+c'est une parabole.
+
+49
+00:02:25.012 --> 00:02:25.992
+Première question :
+
+50
+00:02:26.290 --> 00:02:27.597
+la hauteur maximale.
+
+51
+00:02:28.584 --> 00:02:32.391
+Au sommet, le ballon ne monte plus, et ne descend pas encore.
+
+52
+00:02:33.371 --> 00:02:35.729
+C'est v y qui est nulle, pas la vitesse :
+
+53
+00:02:36.041 --> 00:02:37.078
+il avance toujours.
+
+54
+00:02:38.072 --> 00:02:40.331
+Donc t égale un virgule deux seconde.
+
+55
+00:02:41.311 --> 00:02:42.561
+Je mets cette date dans y :
+
+56
+00:02:42.803 --> 00:02:43.712
+sept mètres vingt.
+
+57
+00:02:44.748 --> 00:02:45.785
+Deuxième question :
+
+58
+00:02:46.027 --> 00:02:46.851
+où retombe-t-il ?
+
+59
+00:02:47.838 --> 00:02:49.315
+Au sol, y est nul.
+
+60
+00:02:50.295 --> 00:02:51.261
+Deux solutions :
+
+61
+00:02:51.559 --> 00:02:53.661
+t égale zéro, c'est le départ.
+
+62
+00:02:54.642 --> 00:02:57.994
+Et t égale deux virgule quatre secondes, c'est la chute.
+
+63
+00:02:58.974 --> 00:03:00.025
+Je la mets dans x :
+
+64
+00:03:00.323 --> 00:03:01.687
+trente-huit mètres quarante.
+
+65
+00:03:02.724 --> 00:03:03.775
+Troisième question :
+
+66
+00:03:04.087 --> 00:03:05.593
+passe-t-il au-dessus d'un mur ?
+
+67
+00:03:06.580 --> 00:03:09.336
+Le mur est à dix mètres, il fait deux mètres de haut.
+
+68
+00:03:10.330 --> 00:03:13.299
+Je calcule la hauteur du ballon juste au-dessus du mur :
+
+69
+00:03:13.597 --> 00:03:14.961
+cinq mètres cinquante.
+
+70
+00:03:15.941 --> 00:03:16.992
+C'est plus que deux :
+
+71
+00:03:17.290 --> 00:03:18.001
+il passe.
+
+72
+00:03:18.981 --> 00:03:22.802
+N'oublie jamais d'écrire la comparaison, c'est elle qui rapporte les points.
+
+73
+00:03:24.088 --> 00:03:25.509
+On change de situation.
+
+74
+00:03:26.496 --> 00:03:32.618
+Une bille quitte une table, à vingt mètres du sol, avec une vitesse horizontale de quinze mètres par seconde.
+
+75
+00:03:33.598 --> 00:03:34.706
+Quelle est la force ?
+
+76
+00:03:35.686 --> 00:03:37.575
+Toujours le poids, tout seul.
+
+77
+00:03:38.556 --> 00:03:39.592
+Donc a égale g.
+
+78
+00:03:39.607 --> 00:03:42.064
+a x égale zéro, a y égale moins g.
+
+79
+00:03:43.044 --> 00:03:44.067
+Rien n'a changé.
+
+80
+00:03:45.104 --> 00:03:47.178
+Ce qui change, c'est le départ.
+
+81
+00:03:48.164 --> 00:03:49.713
+La vitesse est horizontale :
+
+82
+00:03:50.011 --> 00:03:52.596
+v zéro sur O x, et zéro sur O y.
+
+83
+00:03:53.576 --> 00:03:55.182
+Et la bille part de la hauteur h.
+
+84
+00:03:55.253 --> 00:03:56.503
+x égale v zéro t.
+
+85
+00:03:56.517 --> 00:03:59.514
+y égale moins un demi de g t carré, plus h.
+
+86
+00:04:00.494 --> 00:04:02.227
+Elle touche le sol quand y est nul :
+
+87
+00:04:02.483 --> 00:04:04.343
+deux secondes, à trente mètres.
+
+88
+00:04:05.324 --> 00:04:06.091
+Et remarque :
+
+89
+00:04:06.389 --> 00:04:08.292
+v zéro n'intervient pas dans la durée.
+
+90
+00:04:09.272 --> 00:04:13.122
+Lancée plus vite, elle va plus loin, mais elle tombe dans le même temps.
+
+91
+00:04:14.159 --> 00:04:16.204
+Et si on te demande la vitesse au sol ?
+
+92
+00:04:17.191 --> 00:04:18.569
+Pas besoin de tout cela.
+
+93
+00:04:19.549 --> 00:04:24.052
+Énergie cinétique, une ligne, et on trouve vingt-cinq mètres par seconde.
+
+94
+00:04:25.339 --> 00:04:26.120
+On résume.
+
+95
+00:04:27.107 --> 00:04:29.238
+Le projectile, c'est une chaîne.
+
+96
+00:04:30.218 --> 00:04:32.263
+Le théorème donne l'accélération.
+
+97
+00:04:33.257 --> 00:04:35.218
+Une primitive donne la vitesse.
+
+98
+00:04:36.198 --> 00:04:37.817
+Une autre donne la position.
+
+99
+00:04:38.797 --> 00:04:40.885
+Ensuite, je traduis la question.
+
+100
+00:04:41.865 --> 00:04:42.576
+Le sommet :
+
+101
+00:04:42.874 --> 00:04:43.911
+v y égale zéro.
+
+102
+00:04:44.891 --> 00:04:45.530
+La chute :
+
+103
+00:04:45.786 --> 00:04:46.681
+y égale zéro.
+
+104
+00:04:47.661 --> 00:04:48.485
+L'obstacle :
+
+105
+00:04:48.769 --> 00:04:50.715
+je calcule y, et je compare.
+
+106
+00:04:51.695 --> 00:04:54.195
+À toi de jouer, avec le lancer du poids.
+
+107
+00:04:55.175 --> 00:04:55.928
+À bientôt !
+

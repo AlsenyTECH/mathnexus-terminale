@@ -1,0 +1,250 @@
+WEBVTT
+
+1
+00:00:01.207 --> 00:00:01.931
+Bonjour !
+
+2
+00:00:02.918 --> 00:00:05.248
+Un problème de bac fait peur parce qu'il est long.
+
+3
+00:00:06.242 --> 00:00:07.251
+Mais regarde bien :
+
+4
+00:00:07.535 --> 00:00:10.745
+ce sont des petits exercices que tu connais, mis bout à bout.
+
+5
+00:00:11.725 --> 00:00:21.171
+Un solide de deux cents grammes descend une pente lisse, glisse sur un plat qui frotte, heurte en C un solide identique, reste collé à lui, et les deux tombent de la table.
+
+6
+00:00:22.151 --> 00:00:22.378
+Où ?
+
+7
+00:00:23.415 --> 00:00:24.267
+Première règle :
+
+8
+00:00:24.509 --> 00:00:25.517
+ne calcule rien.
+
+9
+00:00:26.504 --> 00:00:27.016
+Coupe.
+
+10
+00:00:27.996 --> 00:00:32.513
+À chaque fois que les forces changent, ou qu'il y a un choc, tu changes de morceau.
+
+11
+00:00:33.493 --> 00:00:35.240
+Ici, quatre morceaux.
+
+12
+00:00:36.220 --> 00:00:39.544
+La pente, le plat, le choc, la chute.
+
+13
+00:00:40.581 --> 00:00:41.547
+Deuxième règle :
+
+14
+00:00:41.845 --> 00:00:43.081
+un outil par morceau.
+
+15
+00:00:44.068 --> 00:00:47.917
+Sur la pente, une hauteur, une vitesse, pas de temps :
+
+16
+00:00:48.145 --> 00:00:49.380
+énergie cinétique.
+
+17
+00:00:50.361 --> 00:00:53.201
+Sur le plat, une distance, un frottement :
+
+18
+00:00:53.471 --> 00:00:55.105
+encore l'énergie cinétique.
+
+19
+00:00:56.085 --> 00:00:56.681
+Au choc :
+
+20
+00:00:56.966 --> 00:00:59.110
+quantité de mouvement, toujours.
+
+21
+00:01:00.105 --> 00:01:00.815
+Et la chute :
+
+22
+00:01:01.085 --> 00:01:02.022
+un projectile.
+
+23
+00:01:03.003 --> 00:01:06.809
+Ton plan est fait, et tu n'as pas encore touché la calculatrice.
+
+24
+00:01:08.096 --> 00:01:08.849
+On déroule.
+
+25
+00:01:09.836 --> 00:01:10.560
+De A à B :
+
+26
+00:01:10.901 --> 00:01:13.018
+le poids travaille, m g h.
+
+27
+00:01:14.012 --> 00:01:15.503
+La réaction, non :
+
+28
+00:01:15.816 --> 00:01:17.194
+elle est perpendiculaire.
+
+29
+00:01:18.188 --> 00:01:20.333
+v B égale huit mètres par seconde.
+
+30
+00:01:21.370 --> 00:01:22.407
+On passe le relais :
+
+31
+00:01:22.776 --> 00:01:25.901
+ces huit mètres par seconde sont le départ du morceau suivant.
+
+32
+00:01:26.888 --> 00:01:27.783
+De B à C :
+
+33
+00:01:28.110 --> 00:01:31.149
+sur le plat, le poids et la réaction ne travaillent pas.
+
+34
+00:01:32.129 --> 00:01:34.132
+Seul le frottement prend de l'énergie.
+
+35
+00:01:35.112 --> 00:01:38.493
+Il reste six mètres par seconde, juste avant le choc.
+
+36
+00:01:39.530 --> 00:01:40.354
+Le choc.
+
+37
+00:01:41.341 --> 00:01:43.187
+C'est ici que les points se perdent.
+
+38
+00:01:44.167 --> 00:01:46.937
+On n'écrit jamais l'énergie cinétique par-dessus.
+
+39
+00:01:47.917 --> 00:01:50.971
+Système, les deux solides, pseudo-isolé :
+
+40
+00:01:51.213 --> 00:01:53.883
+m v C, égale deux m, fois V.
+
+41
+00:01:54.863 --> 00:01:56.582
+Je projette sur l'horizontale :
+
+42
+00:01:56.852 --> 00:01:58.244
+trois mètres par seconde.
+
+43
+00:01:59.224 --> 00:02:02.335
+La masse a doublé, la vitesse est divisée par deux.
+
+44
+00:02:03.372 --> 00:02:04.380
+Dernier morceau.
+
+45
+00:02:05.367 --> 00:02:06.560
+Ils quittent la table.
+
+46
+00:02:07.541 --> 00:02:09.416
+Une seule force, le poids.
+
+47
+00:02:10.396 --> 00:02:11.546
+Donc a égale g.
+
+48
+00:02:12.526 --> 00:02:14.089
+Sur O x, rien :
+
+49
+00:02:14.373 --> 00:02:15.495
+x égale trois t.
+
+50
+00:02:16.475 --> 00:02:18.066
+Sur O y, vers le bas :
+
+51
+00:02:18.421 --> 00:02:19.742
+y égale cinq t carré.
+
+52
+00:02:20.722 --> 00:02:22.654
+Le sol est à quatre-vingts centimètres :
+
+53
+00:02:22.952 --> 00:02:24.600
+zéro virgule quatre seconde.
+
+54
+00:02:25.580 --> 00:02:28.052
+Et x égale un mètre vingt du pied de la table.
+
+55
+00:02:29.339 --> 00:02:31.924
+Voilà la méthode, pour tous les problèmes.
+
+56
+00:02:32.911 --> 00:02:35.155
+Je lis tout, et je refais le schéma.
+
+57
+00:02:36.135 --> 00:02:37.811
+Je coupe quand les forces changent.
+
+58
+00:02:38.792 --> 00:02:40.723
+Je choisis un outil par morceau.
+
+59
+00:02:41.703 --> 00:02:43.323
+Et la vitesse passe le relais.
+
+60
+00:02:44.303 --> 00:02:50.880
+Et si une question te bloque, mais que l'énoncé donne le résultat, écris « on admet que », et avance.
+
+61
+00:02:51.856 --> 00:02:53.561
+Les points de la suite t'attendent.
+
+62
+00:02:54.544 --> 00:02:55.297
+À bientôt !
+

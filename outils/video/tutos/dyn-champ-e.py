@@ -1,0 +1,45 @@
+# -*- coding: utf-8 -*-
+"""Dynamique, particule dans un champ électrique, en UNE vidéo : accélérer, dévier, arriver sur l'écran.
+Valeurs : outils/verif_dynamique_suite.py (U0 = 1000 V ; v0 = 2,0e7 ; U = 100 V ; d = 2 cm ; l = 4 cm ; L = 20 cm)."""
+from prof import *
+
+T = TUTO = Cours("dyn-champ-e", "La particule dans un champ électrique")
+Fv = r"\textcolor{#bd1f2b}{\vec F}"
+X0, X1, YH, YB, YM = 720, 960, 190, 430, 310       # plaques ; entrée en O(X0, YM)
+Y = lambda x: YM - 0.00115 * (x - X0) ** 2
+pente = 2 * 0.00115 * (X1 - X0)
+IX, IY = 1210, Y(X1) - pente * (1210 - X1)
+def signes(pre, x1, x2, y, s, c): return [ecrire("%s%d" % (pre, i), x1 + 22 + i * (x2 - x1 - 40) / 4 - 8, y, s, couleur=c, taille=34, d=0.2) for i in range(5)]
+
+T.section("Le problème", "Trois morceaux : accélérer, dévier, arriver sur l'écran.")
+T.montre(0.4, ligne("pa", [[800, 180], [800, 440]], "bleu", 8, 0.3), ligne("pb", [[1080, 180], [1080, 290]], "rouge", 8, 0.3), ligne("pb2", [[1080, 330], [1080, 440]], "rouge", 8, 0.3), mobile("e", 830, 310, "point", r=9, couleur="violet"))
+T.dit("Bonjour ! Dans un vieil écran de télévision, des électrons sont lancés très vite, puis déviés, et ils allument un point sur le verre. Trois étapes, et tu connais déjà les trois. ", [suit("e", [[830, 310], [1230, 310]], 0.9)], "La seule nouveauté, c'est la force. Commençons par elle.")
+T.dit("Entre deux plaques sous tension, il y a un champ électrique E. ", [suit("e", [[1230, 310], [900, 310]], 0.4), ecrire("m", 765, 290, "−", couleur="bleu", taille=46), ecrire("p", 1098, 290, "+", couleur="rouge", taille=46), vec("E", 1050, 400, -200, 0, "E", "vert", lx=-24)], "Il va toujours du plus vers le moins. Une particule de charge q y subit une force : ", [formule("f1", 40, 95, Fv + r"=q\,\vec E", taille=40, cadre="vert")],
+      "q fois E. L'électron a une charge négative : la force est donc ", [vec("F", 900, 310, 120, 0, "F", "rouge", ly=-14)], "à l'opposé du champ. Plus simple à retenir : la particule est attirée par la plaque de signe contraire.")
+T.dit("Et la valeur du champ ? ", [formule("f2", 40, 190, r"E=\dfrac{U}{d}", taille=36, cadre="vert"), ecrire("f2t", 222, 210, "la tension, sur l'écart entre les plaques", taille=28)], "La tension, divisée par l'écart entre les plaques. Et le poids ? Pour un électron, il est des milliards de fois plus petit que cette force. ", [ecrire("f3", 40, 310, "Le poids est négligé (à écrire !)", couleur="orange", taille=33)], "On le néglige, et on l'écrit.", apres=0.9)
+
+T.section("Accélérer", "Une vitesse, une tension, pas de temps : énergie cinétique.")
+T.dit([efface(["f1", "f2", "f2t", "f3", "E"], d=0.4), lettre("A", 800, 475, "A"), lettre("B", 1080, 475, "B")], "Première étape. L'électron part de A, presque sans vitesse, et arrive en B. À quelle vitesse ? Pas de temps : énergie cinétique. ", [formule("e1", 40, 95, r"\tfrac12mv_0^2-0=W(" + Fv + ")", taille=34)], "Une seule force travaille, F. Et le travail d'une force électrique, c'est la charge fois la tension : ",
+      [formule("e2", 40, 160, r"W(" + Fv + r")=|q|\,U_0", taille=34)], "q, en valeur, fois U zéro. Il est positif, puisque la force pousse dans le sens du mouvement.")
+T.dit("Donc ", [formule("e3", 40, 235, r"v_0=\sqrt{\dfrac{2\,|q|\,U_0}{m}}", taille=36, cadre="rouge")], "v zéro égale racine de deux q U zéro sur m. ", [suit("e", [[830, 310], [1230, 310]], 0.8), efface(["F"], d=0.2)], "Avec mille volts seulement, l'électron file à ", [formule("e4", 40, 370, r"v_0\approx1{,}9\times10^7\ \text{m/s}", taille=33)], "dix-neuf mille kilomètres par seconde.", apres=0.9)
+
+T.section("Dévier : TCI et projections", "Nouveau schéma. C'est un tir horizontal, avec F à la place du poids.")
+T.dit([efface(d=0.5), ligne("ph", [[X0, YH], [X1, YH]], "rouge", 8, 0.4), ligne("pq", [[X0, YB], [X1, YB]], "bleu", 8, 0.4)] + signes("s", X0, X1, YH - 52, "+", "rouge") + signes("z", X0, X1, YB + 6, "−", "bleu") + [mobile("e", X0, YM, "point", r=9, couleur="violet"), vec("v0", X0 - 95, YM, 80, 0, "v", "violet", ind="0", lx=-40, ly=-16)],
+      "Deuxième étape. L'électron entre maintenant entre deux plaques horizontales, juste au milieu, avec la vitesse v zéro. La plaque du haut est positive : elle l'attire. ", [vec("F", X0, YM, 0, -80, "F", "rouge", lx=-24, ly=20)], "La force est donc vers le haut, toujours la même. Une vitesse horizontale, une force verticale constante : ça ne te rappelle rien ? C'est le tir horizontal !")
+T.dit("Alors on refait la routine. Théorème du centre d'inertie : ", [formule("a1", 40, 95, Fv + r"=m\,\vec a", taille=36)], "F égale m a. Les axes : ", [vec("ax", X0, YM, 330, 0, "x", "gris", w=3, fl=False, ly=30), vec("ay", X0, YM, 0, -165, "y", "gris", w=3, fl=False, lx=-24, ly=6)], "O x dans le sens de l'entrée, O y dans le sens de la force. Sur O x, la force ne donne rien : ", [formule("x1", 40, 160, r"Ox:\quad 0=m\,a_x", taille=33)], "a x égale zéro. Sur O y, elle donne tout : ",
+      [formule("y1", 40, 215, r"Oy:\quad |q|E=m\,a_y\ \Rightarrow\ a_y=\dfrac{|q|\,U}{m\,d}", taille=28, couleur="rouge")], "q E égale m a y. Et comme E, c'est U sur d, a y égale q U sur m d.")
+T.dit("Ensuite, les primitives. Sur O x, il avance à vitesse constante : ", [formule("x2", 40, 315, r"x=v_0\,t", taille=34)], "x égale v zéro t. Sur O y, il part sans vitesse : ", [formule("y2", 40, 370, r"y=\tfrac12\,a_y\,t^2", taille=34, couleur="rouge")], "y égale un demi de a y t carré. Je chasse le temps, ", [formule("t1", 40, 440, r"t=\dfrac{x}{v_0}\ \Rightarrow\ y=\dfrac{|q|\,U}{2\,m\,d\,v_0^2}\;x^2", taille=34, cadre="rouge"), suit("e", echant(lambda x: (x, Y(x)), X0, X1), 1.2, trace="violet")], "t égale x sur v zéro, et je trouve la trajectoire. Du x carré : une parabole, comme le projectile.", apres=0.9)
+
+T.section("Sort-elle des plaques ?", "Elle entre au milieu : elle n'a que d/2 devant elle.")
+T.dit([efface(["a1", "x1", "y1", "x2", "y2", "F", "v0"], d=0.4), lettre("S", X1 + 22, Y(X1) + 26, "S")], "Question classique : sort-il sans toucher la plaque ? La sortie, c'est au bout des plaques, en x égale l. ", [formule("s1", 40, 95, r"y_S=\dfrac{|q|\,U\,\ell^2}{2\,m\,d\,v_0^2}\approx1{,}8\ \text{mm}", taille=33)], "Je calcule y à cet endroit : un virgule huit millimètre. Je compare à quoi ? Il est entré au milieu. Il n'a donc devant lui que la moitié de l'écart, ",
+      [formule("s2", 40, 200, r"y_S<\dfrac d2=10\ \text{mm}\ :\ \text{il sort}", taille=33, couleur="vert")], "d sur deux, dix millimètres. C'est moins : il sort. Le piège, c'est de comparer à d.")
+
+T.section("Arriver sur l'écran", "Après S, plus de champ, plus de force : ligne droite.")
+T.dit("Troisième étape. Après S, il n'y a plus de plaques, donc plus de champ, plus de force. ", [ligne("ec", [[IX, 70], [IX, 470]], "noir", 6), suit("e", [[X1, Y(X1)], [IX, IY]], 0.9, trace="violet"), lettre("I", IX + 24, IY + 8, "I")], "Principe de l'inertie : il continue tout droit, à vitesse constante. Et une propriété très pratique : ", [ligne("pr", [[(X0 + X1) / 2, YM], [X1, Y(X1)]], "violet", 2.5, tirets=True), disque("C", (X0 + X1) / 2, YM, 5, "noir", fond="#1b2233"), lettre("Cn", (X0 + X1) / 2 - 4, YM + 36, "C")],
+      "si on prolonge cette droite vers l'arrière, elle passe exactement par le milieu C des plaques.")
+T.dit("Du coup, un simple triangle rectangle suffit. ", [ligne("tr", [[(X0 + X1) / 2, YM], [IX, YM], [IX, IY], [(X0 + X1) / 2, YM]], "vert", 3, fond="rgba(255,205,60,.3)", net=True), lettre("al", (X0 + X1) / 2 + 82, YM - 10, "α", "bleu"), lettre("Y", IX + 24, (YM + IY) / 2 + 14, "Y", "vert"), lettre("L", 1135, YM + 34, "L", "vert")], "Le côté en face de l'angle, c'est la déviation Y. Le côté qui le touche, c'est L, la distance de C à l'écran. Opposé sur adjacent : la tangente. ",
+      [formule("i1", 40, 300, r"Y=L\tan\alpha\qquad \tan\alpha=\dfrac{y_S}{\ell/2}", taille=33)], "Y égale L tangente alpha. Et la même tangente, dans le petit triangle, c'est y S sur l sur deux. ", [formule("i2", 40, 555, r"\tan\alpha\approx0{,}088\ \Rightarrow\ Y=20\times0{,}088\approx1{,}8\ \text{cm}", taille=31, couleur="rouge")], "On trouve un virgule huit centimètre sur l'écran.", apres=1.0)
+
+T.section("À retenir", "Accélérer : énergie. Dévier : TCI. Après : ligne droite.")
+T.dit([efface(d=0.5)], "On résume. ", [table("t", 40, 105, [["Accélérer", "champ parallèle à la vitesse", "énergie cinétique : $\\frac12mv_0^2=|q|U_0$"], ["Dévier", "champ perpendiculaire à la vitesse", "TCI, puis la chaîne du projectile"], ["Sortir ?", "on est entré au milieu", "$y_S$ comparé à $\\frac d2$"], ["L'écran", "plus de force", "ligne droite, $Y=L\\tan\\alpha$"]], entetes=["L'étape", "L'image", "J'écris"], taille=29)],
+      "Accélérer : énergie cinétique. Dévier : théorème du centre d'inertie, puis la chaîne du projectile. Pour la sortie, je compare à d sur deux. Et après les plaques, une ligne droite. ", [ecrire("k", 40, 440, "La particule va vers la plaque de signe contraire.", couleur="rouge", taille=36)], "Et si on te demande le signe des plaques, pense-y : la particule va toujours vers la plaque de signe contraire. À bientôt !")

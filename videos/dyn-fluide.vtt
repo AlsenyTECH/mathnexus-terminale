@@ -1,0 +1,338 @@
+WEBVTT
+
+1
+00:00:01.007 --> 00:00:01.731
+Bonjour !
+
+2
+00:00:02.718 --> 00:00:04.721
+Je lâche une bille dans un tube d'huile.
+
+3
+00:00:05.701 --> 00:00:10.474
+Elle démarre, elle accélère, et puis très vite, sa vitesse ne change plus.
+
+4
+00:00:11.454 --> 00:00:12.051
+Pourquoi ?
+
+5
+00:00:13.031 --> 00:00:15.417
+Dans le vide, elle accélérerait sans fin.
+
+6
+00:00:16.411 --> 00:00:17.803
+Regardons les forces.
+
+7
+00:00:18.840 --> 00:00:19.749
+Il y en a trois.
+
+8
+00:00:20.736 --> 00:00:22.313
+Le poids, vers le bas.
+
+9
+00:00:23.293 --> 00:00:25.466
+La poussée d'Archimède, vers le haut :
+
+10
+00:00:25.779 --> 00:00:27.284
+l'huile soutient un peu la bille.
+
+11
+00:00:28.265 --> 00:00:33.975
+Elle vaut le poids de l'huile déplacée, donc on y met la masse volumique de l'huile, pas celle de la bille.
+
+12
+00:00:34.955 --> 00:00:38.336
+Et le frottement de l'huile, vers le haut, contre le mouvement.
+
+13
+00:00:39.330 --> 00:00:40.552
+Et voilà la nouveauté :
+
+14
+00:00:40.892 --> 00:00:42.540
+il grandit avec la vitesse.
+
+15
+00:00:43.520 --> 00:00:45.736
+Plus elle va vite, plus elle est freinée.
+
+16
+00:00:46.773 --> 00:00:48.960
+Maintenant tu peux raconter l'histoire.
+
+17
+00:00:49.947 --> 00:00:52.007
+Au départ, la vitesse est nulle :
+
+18
+00:00:52.362 --> 00:00:54.280
+pas de frottement, elle accélère.
+
+19
+00:00:55.274 --> 00:00:56.879
+Ensuite, elle va plus vite :
+
+20
+00:00:57.107 --> 00:01:00.018
+le frottement grandit, elle accélère de moins en moins.
+
+21
+00:01:01.013 --> 00:01:04.734
+Et à un moment, il a tellement grandi que les forces se compensent.
+
+22
+00:01:05.714 --> 00:01:06.908
+Plus d'accélération :
+
+23
+00:01:07.249 --> 00:01:08.555
+la vitesse ne change plus.
+
+24
+00:01:09.536 --> 00:01:10.913
+C'est la vitesse limite.
+
+25
+00:01:12.100 --> 00:01:13.677
+Mettons cela en équation.
+
+26
+00:01:14.664 --> 00:01:16.411
+Théorème du centre d'inertie :
+
+27
+00:01:16.723 --> 00:01:18.641
+les trois forces, égale m a.
+
+28
+00:01:19.621 --> 00:01:20.218
+L'axe :
+
+29
+00:01:20.473 --> 00:01:23.613
+vertical, vers le bas, dans le sens du mouvement.
+
+30
+00:01:24.607 --> 00:01:25.431
+Je projette :
+
+31
+00:01:25.686 --> 00:01:29.863
+plus m g, moins la poussée, moins k v, égale m fois a.
+
+32
+00:01:30.843 --> 00:01:35.644
+Et j'écris a comme la dérivée de la vitesse, parce qu'ici, elle change tout le temps.
+
+33
+00:01:36.681 --> 00:01:39.706
+Je divise par m, et je mets les v du même côté :
+
+34
+00:01:40.033 --> 00:01:43.925
+dérivée de v, plus k sur m fois v, égale une constante.
+
+35
+00:01:44.912 --> 00:01:46.787
+C'est une équation différentielle.
+
+36
+00:01:47.781 --> 00:01:50.295
+Au bac, on ne te demande pas de la résoudre.
+
+37
+00:01:51.290 --> 00:01:54.699
+On te demande de la trouver, et de reconnaître deux nombres.
+
+38
+00:01:55.693 --> 00:01:58.165
+Le premier, tau, c'est m sur k :
+
+39
+00:01:58.435 --> 00:01:59.898
+un temps, en secondes.
+
+40
+00:02:00.878 --> 00:02:05.381
+Le second, C, c'est l'accélération au tout début, quand v vaut zéro.
+
+41
+00:02:06.417 --> 00:02:07.667
+Et la vitesse limite ?
+
+42
+00:02:08.654 --> 00:02:11.552
+Elle ne change plus, donc sa dérivée est nulle.
+
+43
+00:02:12.532 --> 00:02:14.748
+Il reste v limite sur tau égale C.
+
+44
+00:02:15.728 --> 00:02:17.973
+La vitesse limite, c'est C fois tau.
+
+45
+00:02:19.159 --> 00:02:21.020
+Souvent, on te donne la courbe.
+
+46
+00:02:22.021 --> 00:02:24.464
+Elle monte vite, puis elle devient plate.
+
+47
+00:02:25.459 --> 00:02:28.470
+Le niveau où elle devient plate, c'est la vitesse limite :
+
+48
+00:02:28.683 --> 00:02:30.061
+trois mètres par seconde.
+
+49
+00:02:31.098 --> 00:02:31.609
+Et tau ?
+
+50
+00:02:32.596 --> 00:02:35.082
+Je trace la tangente au départ de la courbe.
+
+51
+00:02:36.076 --> 00:02:38.633
+Elle coupe la ligne du haut à une certaine date.
+
+52
+00:02:39.627 --> 00:02:41.090
+Cette date, c'est tau :
+
+53
+00:02:41.375 --> 00:02:42.994
+zéro virgule quatre seconde.
+
+54
+00:02:43.974 --> 00:02:47.411
+Le piège, c'est de lire tau là où la courbe devient plate.
+
+55
+00:02:48.406 --> 00:02:50.068
+Elle ne l'est qu'après cinq fois tau.
+
+56
+00:02:51.048 --> 00:02:54.571
+Et l'accélération de départ, c'est la pente de cette tangente :
+
+57
+00:02:54.812 --> 00:02:55.977
+sept virgule cinq.
+
+58
+00:02:57.264 --> 00:02:58.315
+À quoi ça sert ?
+
+59
+00:02:59.316 --> 00:03:01.432
+À mesurer si une huile est épaisse.
+
+60
+00:03:02.412 --> 00:03:02.853
+On dit :
+
+61
+00:03:03.137 --> 00:03:04.941
+sa viscosité, êta.
+
+62
+00:03:05.921 --> 00:03:09.856
+Pour une petite bille de rayon r, le frottement vaut six pi êta r v.
+
+63
+00:03:10.836 --> 00:03:15.140
+On chronomètre la bille entre deux traits, une fois la vitesse limite atteinte.
+
+64
+00:03:16.134 --> 00:03:18.350
+Vitesse constante, ligne droite :
+
+65
+00:03:18.606 --> 00:03:19.898
+principe de l'inertie.
+
+66
+00:03:20.878 --> 00:03:22.455
+La somme des forces est nulle.
+
+67
+00:03:23.435 --> 00:03:24.273
+Je projette :
+
+68
+00:03:24.529 --> 00:03:27.441
+le poids, moins la poussée, moins le frottement.
+
+69
+00:03:28.478 --> 00:03:31.787
+Le volume de la bille, c'est quatre tiers de pi r au cube.
+
+70
+00:03:32.774 --> 00:03:34.905
+Je simplifie, et j'isole êta :
+
+71
+00:03:35.217 --> 00:03:36.496
+voilà la viscosité.
+
+72
+00:03:37.490 --> 00:03:38.555
+Attention au rayon :
+
+73
+00:03:38.825 --> 00:03:39.635
+il est au carré.
+
+74
+00:03:40.615 --> 00:03:45.828
+Si tu oublies de convertir les millimètres en mètres, ou si tu prends le diamètre, tout est faux.
+
+75
+00:03:47.115 --> 00:03:47.896
+On résume.
+
+76
+00:03:48.883 --> 00:03:49.664
+L'équation :
+
+77
+00:03:49.977 --> 00:03:53.585
+théorème du centre d'inertie, avec a égale dérivée de v.
+
+78
+00:03:54.565 --> 00:03:55.687
+La vitesse limite :
+
+79
+00:03:55.957 --> 00:03:58.699
+la dérivée est nulle, les forces se compensent.
+
+80
+00:03:59.679 --> 00:03:59.977
+Tau :
+
+81
+00:04:00.289 --> 00:04:01.639
+la tangente au départ.
+
+82
+00:04:02.619 --> 00:04:05.559
+Et surtout, pas de v égale a t plus v zéro :
+
+83
+00:04:05.872 --> 00:04:08.485
+ici, l'accélération change tout le temps.
+
+84
+00:04:09.466 --> 00:04:10.218
+À bientôt !
+

@@ -230,6 +230,13 @@ function appliquer(a, p, O, scene, svg){
       break; }
     // ── Le schéma vivant : une pente (ou un gros plan sur la caisse) dont on règle les grandeurs et ce qu'on montre ──
     case 'pente': case 'zoom': case 'cercle': { const g = svgEl('g', {opacity: lisse(p)}, svg); O[a.id] = {type:'svg', el:g, forme:a.type, st:Object.assign({}, a.st)}; break; }
+    // ── Dessins simples et réutilisables : ligne (qui se trace), vecteur avec son nom, lettre, disque ──
+    case 'ligne': { const N = a.pts.length - 1, u = (a.net ? 1 : lisse(p)) * N, i = Math.min(N - 1, Math.floor(u)), f = u - i, A = a.pts[i], B = a.pts[i+1] || A, q = a.pts.slice(0, i+1).concat([[A[0]+(B[0]-A[0])*f, A[1]+(B[1]-A[1])*f]]);
+      const g = svgEl('g', {opacity: a.net ? lisse(p) : 1}, svg); svgEl('polyline', {points: q.map(z => z[0].toFixed(1)+','+z[1].toFixed(1)).join(' '), fill: a.fond || 'none', stroke: COUL[a.couleur] || a.couleur, 'stroke-width': a.w || 4, 'stroke-dasharray': a.tirets ? '9 8' : 'none', 'stroke-linejoin':'round', 'stroke-linecap':'round'}, g); O[a.id] = {type:'svg', el:g}; break; }
+    case 'vecteur': { const g = svgEl('g', {}, svg), q = lisse(p), c = COUL[a.couleur] || a.couleur; fl(g, a.x, a.y, a.x+a.dx*q, a.y+a.dy*q, c, a.w || 6, 1, a.tirets ? '8 6' : null);
+      if (a.nom) et(g, a.x+a.dx+(a.lx == null ? 24 : a.lx), a.y+a.dy+(a.ly == null ? 8 : a.ly), a.nom, c, q, {vec: a.fl === false ? 0 : 1, taille: a.taille || 34, ind: a.ind || ''}); O[a.id] = {type:'svg', el:g}; break; }
+    case 'lettre': { const g = svgEl('g', {}, svg); et(g, a.x, a.y, a.nom, COUL[a.couleur] || a.couleur, lisse(p), {vec:a.vec, taille:a.taille || 32, ind:a.ind || '', main:a.main}); O[a.id] = {type:'svg', el:g}; break; }
+    case 'disque': { const g = svgEl('g', {opacity: lisse(p)}, svg); svgEl('circle', {cx:a.x, cy:a.y, r:a.r, fill:a.fond || '#dfe6fb', stroke:COUL[a.couleur] || a.couleur, 'stroke-width':a.w == null ? 3 : a.w, 'stroke-dasharray':a.tirets ? '8 7' : 'none'}, g); O[a.id] = {type:'svg', el:g}; break; }
     case 'regle': { if (!o) break; const q = a.lineaire ? p : lisse(p); for (const k in a.vers) o.st[k] = (o.st[k] || 0) + (a.vers[k] - (o.st[k] || 0)) * q; break; }
     // un morceau de formule (\\htmlClass{nom}{…}) qu'on surligne, ou qu'on barre avec sa valeur au-dessus
     case 'surligne': { if (!o) break; o.el.querySelectorAll('.' + a.cible).forEach(e => { e.style.background = 'rgba(255,205,60,' + .55 * lisse(p) * (a.off ? 0 : 1) + ')'; e.style.borderRadius = '6px'; e.style.boxShadow = a.off ? '' : '0 0 0 5px rgba(255,205,60,' + .55 * lisse(p) + ')'; }); break; }
@@ -355,7 +362,7 @@ function dessineCercle(g, s){
   if (s.an > .01){ fl(g, ...M, ...pt(0, 110), '#8a4b00', 6, s.an); const q = pt(-34, 92); et(g, q[0], q[1]+8, 'a', '#8a4b00', s.an, {vec:1, taille:34, ind:'n'}); }
 }
 
-function poseMobile(M, x, y, ang){ M.c.setAttribute('transform', 'translate(' + x + ',' + y + ') rotate(' + ang + ')'); if (M.fil){ M.fil.setAttribute('x2', x); M.fil.setAttribute('y2', y); } }
+function poseMobile(M, x, y, ang){ M.c.setAttribute('transform', 'translate(' + x + ',' + y + ') rotate(' + ang + ')'); if (M.fil){ M.fil.setAttribute('x2', x); M.fil.setAttribute('y2', y - (M.mob && M.mob.fy || 0)); } }
 // balle (centre), caisse et moto (milieu du dessous), bonhomme (pieds), point
 function dessineMobile(g, a){
   const c = COUL[a.couleur || 'bleu'], clair = {bleu:'#dfe6fb', vert:'#dff1e6', rouge:'#fbe0e2', orange:'#fbead2', violet:'#efe0f5'}[a.couleur || 'bleu'] || '#eee';

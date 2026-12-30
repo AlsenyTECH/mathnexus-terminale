@@ -69,15 +69,15 @@ modifié : on y reprend seulement les bons exercices.
 | Clé | Étape | Texte | Calculs contrôlés | Script vidéo | Vidéo | Statut dans le registre |
 |---|---|---|---|---|---|---|
 | outils | Les outils de la dynamique | validé par Alseny le 25/12/2026 | `outils/verif_dynamique_outils.py` | `outils/video/tutos/dyn-outils-1.py` à `-3.py` | 3 tutos validés | publie (à relire en brouillon dans l'app) |
-| chocs | Chocs et recul | écrit le 25/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_chocs.py` | `outils/video/tutos/dyn-chocs.py` | `dyn-chocs.mp4`, 6 min 17, à relire | publie (sur la branche) |
+| chocs | Chocs et recul | **format court** le 30/12/2026, à relire par Alseny dans l'app | `outils/verif_dynamique_chocs.py` | `outils/video/tutos/dyn-choc.py` (avec `prof.py`) | `dyn-choc.mp4`, 5 min 37, à relire | publie (brouillon dans l'app) |
 | rectilignes | Mouvements rectilignes | **format court** écrit le 30/12/2026, validé par Alseny le 30/12/2026 | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-mouvements-rectilignes.py` (avec `prof.py`) | `dyn-mouvements-rectilignes.mp4` (10 min 22), remplace `dyn-rectilignes-1` et `-2`, validée le 30/12/2026 | publie (brouillon dans l'app) |
 | circulaires-1 | Mouvements circulaires (1) | **format court** écrit le 30/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-cercle-creux.py` (avec `prof.py`) | `dyn-cercle-creux.mp4`, 10 min 17, à relire | publie (brouillon dans l'app) |
 | circulaires-2 | Mouvements circulaires (2) | **format court** écrit le 30/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-cercle-bosse.py` (avec `prof.py`) | `dyn-cercle-bosse.mp4`, 6 min 45, à relire | publie (brouillon dans l'app) |
-| projectile | Le projectile | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-projectile.py` | `dyn-projectile.mp4`, 4 min 30, à relire | publie (brouillon dans l'app) |
-| particule-e | Particule dans un champ électrique | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-particule-e.py` | `dyn-particule-e.mp4`, 4 min 09, à relire | publie (brouillon dans l'app) |
-| solides-relies | Solides reliés | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-solides-relies.py` | `dyn-solides-relies.mp4`, 4 min 22, à relire | publie (brouillon dans l'app) |
-| chute-fluide | Chute dans un fluide | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-chute-fluide.py` | `dyn-chute-fluide.mp4`, 3 min 40, à relire | publie (brouillon dans l'app) |
-| problemes-bac | Problèmes type bac | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-problemes-bac.py` | `dyn-problemes-bac.mp4`, 3 min 41, à relire | publie (brouillon dans l'app) |
+| projectile | Le projectile | **format court** le 30/12/2026, à relire par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-tir.py` (avec `prof.py`) | `dyn-tir.mp4`, 4 min 58, à relire | publie (brouillon dans l'app) |
+| particule-e | Particule dans un champ électrique | **format court** le 30/12/2026, à relire par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-champ-e.py` (avec `prof.py`) | `dyn-champ-e.mp4`, 4 min 33, à relire | publie (brouillon dans l'app) |
+| solides-relies | Solides reliés | **format court** le 30/12/2026, à relire par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-poulie.py` (avec `prof.py`) | `dyn-poulie.mp4`, 4 min 31, à relire | publie (brouillon dans l'app) |
+| chute-fluide | Chute dans un fluide | **format court** le 30/12/2026, à relire par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-fluide.py` (avec `prof.py`) | `dyn-fluide.mp4`, 4 min 12, à relire | publie (brouillon dans l'app) |
+| problemes-bac | Problèmes type bac | **format court** le 30/12/2026, à relire par Alseny dans l'app | `outils/verif_dynamique_suite.py` | `outils/video/tutos/dyn-bac.py` (avec `prof.py`) | `dyn-bac.mp4`, 2 min 57, à relire | publie (brouillon dans l'app) |
 | evaluation-1 | Évaluation 1 (entraînement) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | sans vidéo | — | publie (brouillon dans l'app) |
 | evaluation-2 | Évaluation 2 (contrôle) | écrit le 26/12/2026, à valider par Alseny dans l'app | `outils/verif_dynamique_suite.py` | sans vidéo | — | publie (brouillon dans l'app) |
 
@@ -91,6 +91,10 @@ modifié : on y reprend seulement les bons exercices.
 
 - 30/12/2026 (Alseny) : on continue étape par étape avec ce format (circulaires, puis chocs, projectile, particule, solides reliés, chute dans un
   fluide, problèmes). Une fois la dynamique épuisée, retour sur la cinématique pour voir ce qu'il faut changer.
+
+- 31/12/2026 : toutes les étapes de cours sont au format court ; la dynamique s'arrête là. La gravitation (`PLAN-gravitation.md`) et la chimie (`PLAN-chimie.md`) se font
+  dans d'autres conversations (demande d'Alseny). Reste : relecture, évaluations inchangées, puis retour sur la cinématique au format court (7 étapes, `PLAN-cinematique.md`).
+- Règles communes à tous les parcours : `METHODE-PARCOURS.md`.
 
 ## Technique
 
