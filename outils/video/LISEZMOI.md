@@ -23,3 +23,10 @@ suit la phrase où il tombe (`a` est une fraction du texte entier) ; une image f
 
 Gestes ajoutés : `mobile` (balle, point, caisse, bus, moto, bonhomme ; `ancre` dessine un fil), `suit` (le mobile suit une liste de
 points calculés, avec ou sans trace), `image` (une figure du cours). En KaTeX, écrire `{\vec v_1}'` et jamais `\vec v_1\,'`.
+
+**`prof.py` : la façon de faire validée le 30/12/2026, à utiliser pour toute nouvelle vidéo.** Un seul problème, un schéma vivant qui reste
+à l'écran (`pente`, `zoom`, réglés par `regle`), une équation dont on surligne puis barre les termes (`surligne`, `barre`), et une voix lue
+par paragraphes entiers. Un geste se place dans la phrase, juste avant le mot où il doit tomber. Modèles : `tutos/dyn-rectilignes-1.py`, `-2.py`.
+
+    python3 prof.py tutos/dyn-rectilignes-1.py --images /tmp/x      # une image par paragraphe
+    python3 prof.py tutos/dyn-rectilignes-1.py                      # la vidéo et ses sous-titres
