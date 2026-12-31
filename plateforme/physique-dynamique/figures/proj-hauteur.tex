@@ -3,4 +3,5 @@
 \draw[axe] (0,0) node[below left] {$O$} -- (8,0) node[right] {$x$}; \draw[axe] (0,4) -- (0,5) node[above] {$y$};
 \draw[mnbleu,line width=1.1pt,domain=0:6,samples=50] plot (\x,{4-\x*\x/9}); \fill (0,4) circle (2pt) node[above left] {$A$}; \draw[vitesse] (0,4) -- (1.6,4) node[above] {$\vec v_0$};
 \draw[cote] (-1.7,0) -- (-1.7,4) node[midway,left,black] {$h$}; \fill (6,0) circle (1.6pt) node[above right] {$I$}; \draw[vitesse] (6,0) ++(0,0) -- ++(.9,-1.2) node[right] {$\vec v_I$};
+\draw[poids,line width=1.2pt] (6.6,4.4) -- ++(0,-1) node[right] {$\vec g$}; \draw[cherche] (0,-.65) -- (6,-.65) node[midway,fill=white,text=mnrose] {$x_I$ ?};
 \end{tikzpicture}

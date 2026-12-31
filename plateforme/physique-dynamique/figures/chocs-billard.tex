@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\node[font=\bfseries] at (-3,2.1) {Avant}; \node[font=\bfseries] at (2.9,2.1) {Apr\`es};
+\draw[axe] (-5,0) -- (-.9,0); \draw[solide,fill=white] (-4.4,0) circle (.28) node {\small 1}; \draw[solide,fill=mnorange!25] (-1.75,-.3) circle (.28) node {\small 2}; \draw[vitesse] (-4.05,0) -- ++(1.4,0) node[midway,above] {$\vec v_1$}; \node[font=\small] at (-1.7,-.85) {immobile};
+\draw[axe] (.6,0) -- (5.4,0) node[right] {$x$}; \draw[axe] (1.5,-2) -- (1.5,2.1) node[above] {$y$}; \coordinate (C) at (1.5,0); \fill (C) circle (1.5pt);
+\draw[dashed,mngris] (C) -- ++(37:3.3) (C) -- ++(-53:2.6); \draw[solide,fill=white] ($(C)+(37:1.5)$) circle (.28) node {\small 1}; \draw[solide,fill=mnorange!25] ($(C)+(-53:1.2)$) circle (.28) node {\small 2};
+\draw[vitesse] ($(C)+(37:1.82)$) -- ++(37:1.5) node[right,mnrose] {$\vec v_1\,'$ ?}; \draw[vitesse] ($(C)+(-53:1.52)$) -- ++(-53:1.1) node[right,mnrose] {$\vec v_2\,'$ ?};
+\draw[mnrose] ($(C)+(.8,0)$) arc (0:37:.8); \node[mnrose] at ($(C)+(18:1.05)$) {$\alpha$}; \draw[mnrose] ($(C)+(.6,0)$) arc (0:-53:.6); \node[mnrose] at ($(C)+(-24:.88)$) {$\beta$};
+\end{tikzpicture}

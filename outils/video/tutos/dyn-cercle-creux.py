@@ -17,7 +17,8 @@ T.dit("Voici le problème. Une boule de ", [ecrire("d1", 40, 95, "m = 100 g,  L 
 T.dit("Les forces, d'abord. ", [c(1.0, th=35, angA=0)], "La Terre attire la boule : ", [c(P=1)], "c'est le poids, vertical. Le fil la retient : ", [c(T=1)], "c'est la tension. Elle est le long du fil, dirigée vers le point d'attache O. Et rien d'autre : on néglige l'air.", apres=0.9)
 
 T.section("La vitesse", "Pas de temps dans la question : théorème de l'énergie cinétique.")
-T.dit([efface(["d1", "d2", "d3"], d=0.4)], "La vitesse, donc. Pas de temps dans la question : théorème de l'énergie cinétique, de A jusqu'à B. ",
+T.question("Question 1 : quelle est la vitesse en B ?")
+T.dit([efface(["d1", "d2", "d3"], d=0.4)], "La vitesse, donc. Pas de temps dans la question : théorème de l'énergie cinétique, du point A au point B, tout en bas. ",
       [formule("E", 40, 95, r"\tfrac12mv_B^2-\htmlClass{va}{\tfrac12mv_A^2}=\htmlClass{wp}{W(" + Pv + r")}+\htmlClass{wt}{W(" + Tv + ")}", taille=34, d=1.4)], "Ce que la boule gagne, c'est le total des travaux du poids et de la tension.")
 T.dit("On la lâche sans vitesse : ", [barre("b1", "E", "va")], "zéro au départ. La tension, maintenant. Regarde le fil : c'est un rayon du cercle. ", [c(v=1, P=.12)], "Et la vitesse, elle, est tangente au cercle. Un rayon et une tangente, c'est toujours un angle droit. ",
       [barre("b2", "E", "wt")], "Donc la tension est perpendiculaire au mouvement, tout le long, et son travail est nul.")
@@ -25,9 +26,10 @@ T.dit("Reste le poids. Son travail ne dépend que de la hauteur descendue : ", [
 T.dit("Pour la calculer, je mesure tout depuis O. B est juste en dessous de O, à la distance L. Et A ? ", [c(tri=1)], "Regarde ce triangle rectangle. L'hypoténuse, c'est le fil, L. Le côté vertical touche l'angle : c'est ", [c(La=1)], "le cosinus. A est donc à L cosinus thêta zéro sous O. ",
       [formule("p2", 40, 250, r"h=L-L\cos\theta_0=L(1-\cos\theta_0)", taille=33, couleur="vert"), c(lettre=1)], "La hauteur h, c'est la différence : L, moins L cosinus thêta zéro.")
 T.dit("Je remplace, et la masse se simplifie : ", [formule("r1", 40, 325, r"v_B^2=2gL(1-\cos\theta_0)", taille=35, cadre="rouge")], "v B carré égale deux g L, facteur de un moins cosinus thêta zéro. Avec les nombres : cosinus soixante, un demi. ", [formule("n1", 40, 410, r"v_B^2=2\times10\times0{,}9\times0{,}5=9", taille=33)],
-      "On trouve neuf, donc ", [formule("n2", 40, 465, r"v_B=3\ \text{m/s}", taille=35, couleur="rouge")], "trois mètres par seconde.", apres=0.9)
+      "On trouve neuf, donc ", [formule("n2", 40, 465, r"v_B=\sqrt{2gL(1-\cos\theta_0)}=3\ \text{m/s}", taille=35, couleur="rouge")], "trois mètres par seconde.", apres=0.9)
 
 T.section("Ce que le cercle change", "Même à vitesse constante, tourner demande une accélération, vers le centre.")
+T.question("Quelle est l'accélération sur un cercle ?")
 T.dit([efface(["E", "b1", "b2", "p1", "p2", "r1", "n1", "n2"], d=0.5), c(tri=0, La=0, hA=0, h=0, A=0, angA=0, Lh=0, B=0)], "Pour la force, il nous faut le théorème du centre d'inertie, donc l'accélération. Et c'est ici que le cercle change quelque chose. ", [c(0.5, th=50, v=1)], "Regarde la flèche de la vitesse : ",
       [c(3.0, lineaire=True, th=-50)], "elle tourne sans arrêt. Même si sa longueur ne changeait pas, sa direction change. Et changer de direction, c'est déjà accélérer.")
 T.dit("Tu le sens dans une voiture qui prend un virage. Cette accélération est dirigée ", [c(an=1)], "vers le centre du cercle. On l'appelle l'accélération normale, et elle vaut ", [formule("f1", 40, 95, r"a_n=\dfrac{v^2}{R}", taille=36, cadre="vert"), ecrire("f1t", 250, 120, "la direction change", couleur="vert", taille=30)],
@@ -35,14 +37,16 @@ T.dit("Tu le sens dans une voiture qui prend un virage. Cette accélération est
 T.dit([c(0.8, th=35, an=0, v=0)], "On prend donc deux axes qui suivent la boule. ", [c(ax=1)], "Tau, tangent au cercle, dans le sens du mouvement. ", [c(ay=1)], "Et n, vers le centre, toujours. Voilà la seule nouveauté : on ne projette plus sur O x et O y, on projette sur tau et sur n.", apres=0.9)
 
 T.section("La force en bas", "TCI, projection sur τ, projection sur n.")
+T.question("Question 2 : quelle est la tension du fil en B ?")
 T.dit([efface(["f1", "f1t", "f2", "f2t"], d=0.5), c(1.0, th=0, T=1, P=1, B=1)], "Revenons en B, tout en bas. Théorème du centre d'inertie : ", [formule("a1", 40, 95, Pv + "+" + Tv + r"=m\,\vec a", taille=36)], "le poids, plus la tension, égale m a. On projette, dans l'ordre. Sur tau, qui est horizontal ici : ",
       [formule("l1", 40, 165, TA + r"0+0=m\,a_\tau", taille=33)], "le poids donne zéro, la tension aussi. Sur n, qui monte : ", [formule("l2", 40, 225, NO + r"-mg+T=m\,\dfrac{v_B^2}{L}", taille=33, couleur="vert")], "le poids descend, moins m g. La tension monte, plus T. Et l'accélération sur n, c'est v B carré sur le rayon. Le rayon, ici, c'est la longueur du fil.")
 T.dit("Je sors la tension : ", [formule("r1", 40, 325, r"T=mg+m\,\dfrac{v_B^2}{L}", taille=35, cadre="rouge")], "m g, plus m v B carré sur L. Le fil fait deux choses à la fois : il porte la boule, et il la fait tourner. Avec les nombres : ", [formule("n1", 40, 440, r"T=1+0{,}1\times\dfrac{9}{0{,}9}=2\ \text{N}", taille=33)],
       "un, plus un, deux newtons. Le double du poids ! Le piège, c'est d'écrire T égale m g : c'est vrai seulement quand la boule ne bouge pas.", apres=0.9)
 
 T.section("N'importe où sur le cercle", "La même routine, avec un angle θ quelconque.")
+T.question("En un point M quelconque : la vitesse, puis la tension ?")
 T.dit([efface(["a1", "l1", "l2", "r1", "n1"], d=0.5), c(1.0, th=35, B=0, A=1, angA=1, ang=1, mM=1, ax=0, ay=0, T=0, P=0)], "Au bac, on demande souvent la même chose en un point M quelconque, quand le fil fait un angle thêta. On refait exactement pareil. La vitesse d'abord, par l'énergie cinétique. ", [c(angA=0, ang=0, hA=1, hM=1, h=1)],
-      "La hauteur descendue va maintenant de A jusqu'à M. M est à L cosinus thêta sous O, A est à L cosinus thêta zéro : ", [formule("p2", 40, 95, r"h=L\cos\theta-L\cos\theta_0", taille=33, couleur="vert")], "h, c'est la différence. Et donc ", [formule("p3", 40, 155, r"v^2=2gh=2gL(\cos\theta-\cos\theta_0)", taille=33)], "v carré égale deux g h.")
+      "La hauteur descendue, maintenant, c'est l'écart entre les points A et M : le point M est à L cosinus thêta sous O, le point A est à L cosinus thêta zéro : ", [formule("p2", 40, 95, r"h=L\cos\theta-L\cos\theta_0", taille=33, couleur="vert")], "h, c'est la différence. Et donc ", [formule("p3", 40, 155, r"v^2=2gh=2gL(\cos\theta-\cos\theta_0)", taille=33)], "v carré égale deux g h.")
 T.dit("La force ensuite. ", [c(hA=0, hM=0, h=0, A=0, ax=1, ay=1, T=1, P=1, mM=0)], "Même théorème : ", [formule("a1", 40, 230, Pv + "+" + Tv + r"=m\,\vec a", taille=36)], "poids plus tension égale m a. Cette fois, le poids est de travers : on le coupe en deux. ", [c(prol=1, T=.12, ap=1, ang=1)],
       "Où est thêta ? Le poids est parallèle à la verticale, et ce trait prolonge le fil. C'est donc le même angle. ", [c(dT=1, cN=1, nN=1, nNx=-46, nNy=36)], "Le côté qui touche l'angle, le long du fil : m g cosinus thêta. ", [c(cT=1, nT=1)], "Le côté en face, le long de la tangente : m g sinus thêta.")
 T.dit("Je projette. Sur tau : ", [formule("l1", 40, 295, TA + r"mg\sin\theta+0=m\,a_\tau", taille=33)], "plus m g sinus thêta, et la tension donne zéro. Tant que la boule descend, elle accélère. Sur n : ", [formule("l2", 40, 350, NO + r"-mg\cos\theta+T=m\,\dfrac{v^2}{L}", taille=33, couleur="vert")], "moins m g cosinus thêta, plus T, égale m v carré sur L.")
@@ -50,6 +54,7 @@ T.dit("J'isole T, et je remplace v carré par ce qu'on a trouvé. L se simplifie
 T.dit("Une remarque importante. Sur la rampe, on utilisait delta v sur delta t, et delta de v carré sur deux d. ", [c(1.8, th=8)], "Ici, c'est interdit : l'accélération change à chaque instant. Sur un cercle, la vitesse vient toujours de l'énergie cinétique.", apres=1.0)
 
 T.section("Nouveau schéma : la piste creuse", "Le fil disparaît, la piste le remplace. Même routine.")
+T.question("Piste creuse : la vitesse, puis la réaction ?")
 T.dit([efface(["p2", "p3", "a1", "l1", "l2", "r1", "r2", "s"], d=0.5), cercle("c", ox=1130, oy=150, R=320, th=90, pi=1, p1=90, p2=0, pO=1, hor=1, nR=1, A=0, aA=90, vl=0, vert=1, inv=1)], "Maintenant, je change la situation. Plus de fil. Un solide glisse, sans frottement, à l'intérieur d'un quart de cercle. ", [regle("c", 1.6, th=40)], "Quelles forces ? Le poids, ", [regle("c", P=1)], "toujours. Et la piste, qui pousse le solide : ", [regle("c", T=1)],
       "c'est la réaction normale. Elle est perpendiculaire à la piste, donc dirigée vers le centre. Exactement comme la tension du fil. C'est le même problème !")
 T.dit("Attention à une seule chose : l'angle. ", [regle("c", angH=1, ray=1)], "Ici, thêta part de l'horizontale. La vitesse d'abord : la réaction est perpendiculaire au mouvement, elle ne travaille pas. ", [formule("p1", 40, 95, r"\tfrac12mv^2-0=mg\,h+0", taille=33), regle("c", P=.12, T=.12, hM=0, h=1, hO=1, hx=34)], "Le solide est descendu de h, et cette fois h est en face de l'angle : ",
@@ -60,7 +65,8 @@ T.dit("Sur tau : ", [formule("l1", 40, 292, TA + r"mg\cos\theta+0=m\,a_\tau", ta
 T.dit("Et si la piste frotte ? La réaction ne travaille toujours pas, mais le frottement, lui, prend de l'énergie sur tout le chemin : ", [regle("c", 0.8, th=40, f=1, T=.12, ax=0, ay=0), formule("f1", 40, 535, r"W(\textcolor{#b15c00}{\vec f})=-f\times\dfrac{\pi R}{2}", taille=33)], "moins f, fois la longueur de l'arc. Pas la hauteur, pas la ligne droite : l'arc. Pour un quart de cercle, c'est pi R sur deux.", apres=1.0)
 
 T.section("Nouveau schéma : remonter", "Il arrive avec de la vitesse, et il monte.")
-T.dit([efface(["p1", "p2", "a1", "l1", "l2", "r1", "f1", "c"], d=0.5), cercle("m", ox=825, oy=150, th=0, pi=1, p1=0, p2=-90, pO=1, nR=1, vert=1, vl=0, B=1, v=1, lv=90)], "Dernière situation. Le solide arrive en bas, en B, à quatre mètres par seconde, et il monte sur un arc d'un mètre de rayon. ", [regle("m", 1.4, th=-50)], "Jusqu'où va-t-il ? Énergie cinétique, de B jusqu'à M. ",
+T.question("Jusqu'à quelle hauteur monte-t-il ? Quelle réaction ?")
+T.dit([efface(["p1", "p2", "a1", "l1", "l2", "r1", "f1", "c"], d=0.5), cercle("m", ox=825, oy=150, th=0, pi=1, p1=0, p2=-90, pO=1, nR=1, vert=1, vl=0, B=1, v=1, lv=90)], "Dernière situation. Le solide arrive en bas, en B, à quatre mètres par seconde, et il monte sur un arc d'un mètre de rayon. ", [regle("m", 1.4, th=-50)], "Jusqu'où va-t-il ? Énergie cinétique, entre le point B et le point M du schéma. ",
       [formule("p1", 40, 95, r"\tfrac12mv^2-\tfrac12mv_B^2=-mg\,h+0", taille=33)], "Deux différences. Au départ, il a déjà de la vitesse : ce terme n'est pas nul. Et il monte : le poids freine, son travail est négatif.")
 T.dit("L'angle part de la verticale, comme pour le pendule. Donc ", [regle("m", ray=1, ang=1, hM=1, h=1, hB=1, v=0, hx=-34), formule("p2", 40, 155, r"h=R(1-\cos\theta)", taille=33, couleur="vert")], "h égale R, facteur de un moins cosinus thêta. Il s'arrête quand sa vitesse est nulle : ", [formule("p3", 40, 220, r"0-\tfrac12v_B^2=-g\,h\ \Rightarrow\ h=\dfrac{v_B^2}{2g}=\dfrac{16}{20}=0{,}8\ \text{m}", taille=31)],
       "h égale v B carré sur deux g. Seize sur vingt : il monte de quatre-vingts centimètres, puis il redescend.")

@@ -249,174 +249,362 @@ Je divise l'une par l'autre, tout se simplifie, et il reste v un plus v un prime
 Et maintenant, c'est facile.
 
 63
-00:03:25.876 --> 00:03:29.470
-Je remplace v deux prime par quatre plus v un prime dans la première :
+00:03:25.876 --> 00:03:28.106
+Je remplace v deux prime dans la première :
 
 64
-00:03:29.782 --> 00:03:33.149
-Je trouve v un prime égale deux, et v deux prime égale six.
+00:03:28.419 --> 00:03:33.589
+je range les v un d'un côté, les v un prime de l'autre, et j'ai l'expression de v un prime.
 
 65
-00:03:34.129 --> 00:03:36.643
-Et si un jour tu trouves une vitesse négative ?
+00:03:34.569 --> 00:03:37.112
+J'ajoute v un, et j'ai celle de v deux prime :
 
 66
-00:03:37.637 --> 00:03:38.518
-Pas de panique :
+00:03:37.453 --> 00:03:40.308
+deux m un, sur m un plus m deux, fois v un.
 
 67
-00:03:38.831 --> 00:03:41.572
-l'objet est simplement reparti dans l'autre sens.
+00:03:41.288 --> 00:03:42.708
+Les nombres, à la fin :
 
 68
-00:03:42.859 --> 00:03:45.771
-Troisième situation, l'inverse d'un choc mou :
+00:03:42.993 --> 00:03:45.081
+deux, et six mètres par seconde.
 
 69
-00:03:46.098 --> 00:03:47.603
-un objet se sépare en deux.
+00:03:46.061 --> 00:03:48.575
+Et si un jour tu trouves une vitesse négative ?
 
 70
-00:03:48.590 --> 00:03:53.121
-Un fusil de quatre kilos tire une balle de dix grammes, à huit cents mètres par seconde.
+00:03:49.569 --> 00:03:50.450
+Pas de panique :
 
 71
-00:03:54.101 --> 00:03:55.778
-Pourquoi le fusil recule-t-il ?
+00:03:50.762 --> 00:03:53.504
+l'objet est simplement reparti dans l'autre sens.
 
 72
-00:03:56.814 --> 00:03:59.030
-Avant le tir, tout est immobile :
+00:03:54.791 --> 00:03:57.205
+Jusqu'ici, tout restait sur une ligne.
 
 73
-00:03:59.357 --> 00:04:00.635
-l'élan total est nul.
+00:03:58.192 --> 00:03:59.059
+Mais au billard ?
 
 74
-00:04:01.622 --> 00:04:02.887
-Il reste nul après.
+00:04:00.039 --> 00:04:05.167
+La boule blanche arrive sur une autre boule, immobile, et elle ne la touche pas en plein milieu.
 
 75
-00:04:03.867 --> 00:04:08.327
-Si la balle prend de l'élan vers l'avant, le fusil doit en prendre autant vers l'arrière.
+00:04:06.161 --> 00:04:06.786
+Regarde :
 
 76
-00:04:09.307 --> 00:04:11.551
-Je projette, dans le sens de la balle :
+00:04:07.070 --> 00:04:09.343
+choc, et chacune part de son côté.
 
 77
-00:04:11.864 --> 00:04:14.634
-zéro égale quatre v un prime, plus huit.
+00:04:10.337 --> 00:04:14.655
+La blanche fait un angle alpha avec l'horizontale, l'autre un angle bêta.
 
 78
-00:04:15.614 --> 00:04:16.750
-Attention aux grammes :
+00:04:15.636 --> 00:04:17.226
+Comment trouver leurs vitesses ?
 
 79
-00:04:16.992 --> 00:04:19.762
-dix grammes, c'est zéro virgule zéro un kilo.
+00:04:18.263 --> 00:04:20.152
+Même système, même loi :
 
 80
-00:04:20.742 --> 00:04:22.375
-Moins deux mètres par seconde.
+00:04:20.479 --> 00:04:22.581
+la quantité de mouvement se conserve.
 
 81
-00:04:23.355 --> 00:04:25.415
-Le signe moins, c'est le recul.
+00:04:23.568 --> 00:04:26.963
+Mais c'est une égalité entre des vecteurs qui ne sont pas alignés.
 
 82
-00:04:26.702 --> 00:04:29.642
-Au bac, le choc arrive au milieu d'une histoire.
+00:04:27.958 --> 00:04:29.577
+Un seul axe ne suffit plus.
 
 83
-00:04:30.643 --> 00:04:34.351
-Une balle s'enfonce dans un bloc suspendu, et l'ensemble monte.
+00:04:30.557 --> 00:04:33.696
+J'en ajoute un deuxième, O y, perpendiculaire.
 
 84
-00:04:35.331 --> 00:04:36.368
-De quelle hauteur ?
+00:04:34.691 --> 00:04:37.105
+Sur O x, je prends les cosinus :
 
 85
-00:04:37.362 --> 00:04:42.632
-Le piège, c'est d'écrire l'énergie cinétique du début à la fin, par-dessus le choc.
+00:04:37.333 --> 00:04:42.716
+m un v un égale m un v un prime cosinus alpha, plus m deux v deux prime cosinus bêta.
 
 86
-00:04:43.612 --> 00:04:45.572
-On oublierait toute l'énergie perdue.
+00:04:43.696 --> 00:04:45.600
+Sur O y, les sinus.
 
 87
-00:04:46.609 --> 00:04:47.561
-Alors on coupe.
+00:04:46.580 --> 00:04:48.753
+Au départ, il n'y a rien sur O y :
 
 88
-00:04:48.548 --> 00:04:49.443
-Pendant le choc :
+00:04:49.023 --> 00:04:49.492
+zéro.
 
 89
-00:04:49.769 --> 00:04:50.891
-quantité de mouvement.
+00:04:50.472 --> 00:04:52.617
+La blanche monte, donc plus.
 
 90
-00:04:51.886 --> 00:04:54.258
-L'ensemble part à deux mètres par seconde.
+00:04:53.597 --> 00:04:55.401
+L'autre descend, donc moins.
 
 91
-00:04:55.238 --> 00:04:56.190
-Après le choc :
+00:04:56.381 --> 00:04:59.889
+Et si le choc est élastique, j'ajoute l'énergie cinétique :
 
 92
-00:04:56.474 --> 00:04:58.604
-énergie cinétique, jusqu'à l'arrêt.
+00:05:00.245 --> 00:05:02.148
+la même équation que tout à l'heure.
 
 93
-00:04:59.585 --> 00:05:01.147
-On trouve vingt centimètres.
+00:05:03.128 --> 00:05:05.884
+Ces trois lignes marchent pour tous les chocs de ce type.
 
 94
-00:05:02.127 --> 00:05:05.948
-La vitesse à la fin d'un morceau, c'est la vitesse au début du suivant.
+00:05:07.071 --> 00:05:09.741
+Au billard, les deux boules ont la même masse.
 
 95
-00:05:07.235 --> 00:05:08.016
-On résume.
+00:05:10.728 --> 00:05:12.191
+Alors tout se simplifie.
 
 96
-00:05:09.003 --> 00:05:10.836
-Juste avant, juste après :
+00:05:13.171 --> 00:05:16.026
+La première dit que v un est la somme des deux vecteurs.
 
 97
-00:05:11.205 --> 00:05:14.827
-quantité de mouvement, toujours, avec les deux objets ensemble.
+00:05:17.006 --> 00:05:17.986
+Je les mets bout à bout :
 
 98
-00:05:15.807 --> 00:05:16.148
-Mou :
+00:05:18.356 --> 00:05:19.506
+ça fait un triangle.
 
 99
-00:05:16.503 --> 00:05:18.762
-une seule inconnue, une seule équation.
+00:05:20.486 --> 00:05:22.489
+Et la deuxième, tu la reconnais ?
 
 100
-00:05:19.742 --> 00:05:20.452
-Élastique :
+00:05:23.469 --> 00:05:24.506
+C'est Pythagore !
 
 101
-00:05:20.722 --> 00:05:23.833
-deux inconnues, donc j'ajoute l'énergie cinétique.
+00:05:25.486 --> 00:05:27.347
+Donc ce triangle est rectangle.
 
 102
-00:05:24.813 --> 00:05:25.452
-Recul :
+00:05:28.327 --> 00:05:30.671
+Les deux boules partent toujours à angle droit.
 
 103
-00:05:25.722 --> 00:05:26.858
-le total est nul.
+00:05:31.665 --> 00:05:34.322
+Et dans ce triangle, v un est l'hypoténuse :
 
 104
-00:05:27.838 --> 00:05:31.674
-Et dans tous les cas, je projette sur un axe et je garde les signes.
+00:05:34.606 --> 00:05:39.293
+v un prime égale v un cosinus alpha, et v deux prime égale v un sinus alpha.
 
 105
-00:05:32.654 --> 00:05:34.671
+00:05:40.330 --> 00:05:41.197
+Un exemple.
+
+106
+00:05:42.183 --> 00:05:46.203
+La blanche arrive à deux mètres par seconde, et repart à trente-sept degrés :
+
+107
+00:05:46.544 --> 00:05:50.166
+cosinus zéro virgule huit, sinus zéro virgule six.
+
+108
+00:05:51.146 --> 00:05:57.482
+Un virgule six pour la blanche, un virgule deux pour l'autre, qui part à cinquante-trois degrés, de l'autre côté.
+
+109
+00:05:58.462 --> 00:05:59.769
+On vérifie l'énergie :
+
+110
+00:06:00.039 --> 00:06:04.399
+deux virgule cinquante-six, plus un virgule quarante-quatre, égale quatre.
+
+111
+00:06:05.379 --> 00:06:06.672
+C'est bien deux au carré.
+
+112
+00:06:07.959 --> 00:06:10.871
+Troisième situation, l'inverse d'un choc mou :
+
+113
+00:06:11.197 --> 00:06:12.703
+un objet se sépare en deux.
+
+114
+00:06:13.690 --> 00:06:18.221
+Un fusil de quatre kilos tire une balle de dix grammes, à huit cents mètres par seconde.
+
+115
+00:06:19.201 --> 00:06:20.878
+Pourquoi le fusil recule-t-il ?
+
+116
+00:06:21.914 --> 00:06:24.130
+Avant le tir, tout est immobile :
+
+117
+00:06:24.457 --> 00:06:25.735
+l'élan total est nul.
+
+118
+00:06:26.722 --> 00:06:27.987
+Il reste nul après.
+
+119
+00:06:28.967 --> 00:06:33.427
+Si la balle prend de l'élan vers l'avant, le fusil doit en prendre autant vers l'arrière.
+
+120
+00:06:34.407 --> 00:06:36.651
+Je projette, dans le sens de la balle :
+
+121
+00:06:36.978 --> 00:06:40.330
+zéro égale m un v un prime, plus m deux v deux prime.
+
+122
+00:06:41.310 --> 00:06:41.935
+J'isole :
+
+123
+00:06:42.234 --> 00:06:45.955
+v un prime égale moins, m deux sur m un, fois v deux prime.
+
+124
+00:06:46.935 --> 00:06:48.072
+Attention aux grammes :
+
+125
+00:06:48.313 --> 00:06:51.083
+dix grammes, c'est zéro virgule zéro un kilo.
+
+126
+00:06:52.063 --> 00:06:53.697
+Moins deux mètres par seconde.
+
+127
+00:06:54.677 --> 00:06:56.737
+Le signe moins, c'est le recul.
+
+128
+00:06:58.023 --> 00:07:00.964
+Au bac, le choc arrive au milieu d'une histoire.
+
+129
+00:07:01.965 --> 00:07:05.672
+Une balle s'enfonce dans un bloc suspendu, et l'ensemble monte.
+
+130
+00:07:06.652 --> 00:07:07.689
+De quelle hauteur ?
+
+131
+00:07:08.684 --> 00:07:13.953
+Le piège, c'est d'écrire l'énergie cinétique du début à la fin, par-dessus le choc.
+
+132
+00:07:14.934 --> 00:07:16.894
+On oublierait toute l'énergie perdue.
+
+133
+00:07:17.931 --> 00:07:18.882
+Alors on coupe.
+
+134
+00:07:19.869 --> 00:07:20.764
+Pendant le choc :
+
+135
+00:07:21.091 --> 00:07:22.213
+quantité de mouvement.
+
+136
+00:07:23.207 --> 00:07:25.579
+L'ensemble part à deux mètres par seconde.
+
+137
+00:07:26.560 --> 00:07:27.511
+Après le choc :
+
+138
+00:07:27.795 --> 00:07:29.926
+énergie cinétique, jusqu'à l'arrêt.
+
+139
+00:07:30.906 --> 00:07:32.469
+On trouve vingt centimètres.
+
+140
+00:07:33.449 --> 00:07:37.270
+La vitesse à la fin d'un morceau, c'est la vitesse au début du suivant.
+
+141
+00:07:38.557 --> 00:07:39.338
+On résume.
+
+142
+00:07:40.325 --> 00:07:42.157
+Juste avant, juste après :
+
+143
+00:07:42.526 --> 00:07:46.149
+quantité de mouvement, toujours, avec les deux objets ensemble.
+
+144
+00:07:47.129 --> 00:07:47.470
+Mou :
+
+145
+00:07:47.825 --> 00:07:50.083
+une seule inconnue, une seule équation.
+
+146
+00:07:51.063 --> 00:07:51.774
+Élastique :
+
+147
+00:07:52.044 --> 00:07:55.154
+deux inconnues, donc j'ajoute l'énergie cinétique.
+
+148
+00:07:56.134 --> 00:07:58.847
+Au billard, je projette sur deux axes.
+
+149
+00:07:59.828 --> 00:08:00.467
+Recul :
+
+150
+00:08:00.737 --> 00:08:01.873
+le total est nul.
+
+151
+00:08:02.853 --> 00:08:06.688
+Et dans tous les cas, je projette sur un axe et je garde les signes.
+
+152
+00:08:07.669 --> 00:08:09.686
 À toi de jouer, à bientôt !
 

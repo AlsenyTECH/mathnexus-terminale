@@ -253,126 +253,142 @@ Second objet, vers le bas :
 m deux g moins T.
 
 64
-00:03:00.651 --> 00:03:01.347
+00:03:00.651 --> 00:03:01.333
 J'ajoute :
 
 65
-00:03:01.602 --> 00:03:04.997
-vingt, moins dix, moins quatre, égale quatre a.
+00:03:01.602 --> 00:03:08.165
+T disparaît, et a égale m deux g, moins m un g sinus alpha, moins f, sur la masse totale.
 
 66
-00:03:05.977 --> 00:03:07.142
-Un virgule cinq.
+00:03:09.145 --> 00:03:10.068
+Avec les nombres :
 
 67
-00:03:08.329 --> 00:03:11.468
-Et si le fil casse, deux secondes après le départ ?
+00:03:10.310 --> 00:03:12.511
+six sur quatre, un virgule cinq.
 
 68
-00:03:12.455 --> 00:03:13.520
-Plus de tension.
+00:03:13.698 --> 00:03:16.837
+Et si le fil casse, deux secondes après le départ ?
 
 69
-00:03:14.515 --> 00:03:15.353
-Mais attention :
+00:03:17.824 --> 00:03:18.890
+Plus de tension.
 
 70
-00:03:15.637 --> 00:03:17.043
-le solide ne s'arrête pas !
+00:03:19.884 --> 00:03:20.722
+Mais attention :
 
 71
-00:03:18.023 --> 00:03:20.324
-À ce moment-là, il a une vitesse :
+00:03:21.006 --> 00:03:22.412
+le solide ne s'arrête pas !
 
 72
-00:03:20.523 --> 00:03:21.915
-trois mètres par seconde.
+00:03:23.393 --> 00:03:25.694
+À ce moment-là, il a une vitesse :
 
 73
-00:03:22.910 --> 00:03:24.600
-Il continue donc de monter.
+00:03:25.893 --> 00:03:27.285
+trois mètres par seconde.
 
 74
-00:03:25.580 --> 00:03:27.469
-Nouveau théorème, sans T :
+00:03:28.279 --> 00:03:29.969
+Il continue donc de monter.
 
 75
-00:03:27.739 --> 00:03:30.225
-moins m un g sinus alpha, moins f.
+00:03:30.949 --> 00:03:32.839
+Nouveau théorème, sans T :
 
 76
-00:03:31.205 --> 00:03:31.915
-Moins sept :
+00:03:33.108 --> 00:03:35.594
+moins m un g sinus alpha, moins f.
 
 77
-00:03:32.199 --> 00:03:37.512
-il est freiné, il s'arrête un peu plus haut, après soixante-quatre centimètres, puis il redescend.
+00:03:36.574 --> 00:03:37.966
+Je divise par la masse :
 
 78
-00:03:38.799 --> 00:03:40.020
-Dernière situation :
+00:03:38.180 --> 00:03:41.390
+a prime égale moins, g sinus alpha plus f sur m un.
 
 79
-00:03:40.319 --> 00:03:44.992
-une voiture tire une remorque, avec une accélération d'un mètre par seconde au carré.
+00:03:42.384 --> 00:03:43.094
+Moins sept :
 
 80
-00:03:45.979 --> 00:03:47.413
-Quelle force dans l'attache ?
+00:03:43.378 --> 00:03:48.691
+il est freiné, il s'arrête un peu plus haut, après soixante-quatre centimètres, puis il redescend.
 
 81
-00:03:48.408 --> 00:03:50.112
-Je prends la remorque toute seule :
+00:03:49.978 --> 00:03:51.199
+Dernière situation :
 
 82
-00:03:50.467 --> 00:03:52.399
-T moins le frottement égale m deux a.
+00:03:51.498 --> 00:03:56.171
+une voiture tire une remorque, avec une accélération d'un mètre par seconde au carré.
 
 83
-00:03:53.394 --> 00:03:55.027
-Six cent cinquante newtons.
+00:03:57.158 --> 00:03:58.592
+Quelle force dans l'attache ?
 
 84
-00:03:56.007 --> 00:03:57.612
-Et pour la force du moteur ?
+00:03:59.587 --> 00:04:01.291
+Je prends la remorque toute seule :
 
 85
-00:03:58.592 --> 00:04:00.041
-Je prends les deux ensemble :
+00:04:01.646 --> 00:04:03.578
+T moins le frottement égale m deux a.
 
 86
-00:04:00.425 --> 00:04:03.109
-l'attache est alors à l'intérieur, elle ne compte plus.
+00:04:04.573 --> 00:04:06.703
+Donc T égale m deux a plus f deux :
 
 87
-00:04:04.396 --> 00:04:05.177
-On résume.
+00:04:07.016 --> 00:04:08.507
+six cent cinquante newtons.
 
 88
-00:04:06.164 --> 00:04:08.494
-Je cherche d'abord dans quel sens ça part.
+00:04:09.487 --> 00:04:11.092
+Et pour la force du moteur ?
 
 89
-00:04:09.474 --> 00:04:13.821
-J'écris un théorème par objet, avec un axe dans le sens de son mouvement.
+00:04:12.073 --> 00:04:13.521
+Je prends les deux ensemble :
 
 90
-00:04:14.801 --> 00:04:15.483
-J'ajoute :
+00:04:13.905 --> 00:04:16.590
+l'attache est alors à l'intérieur, elle ne compte plus.
 
 91
-00:04:15.752 --> 00:04:17.713
-T disparaît, et je trouve a.
+00:04:17.876 --> 00:04:18.658
+On résume.
 
 92
-00:04:18.693 --> 00:04:21.278
-Puis je reviens à un seul objet pour trouver T.
+00:04:19.645 --> 00:04:21.974
+Je cherche d'abord dans quel sens ça part.
 
 93
-00:04:22.258 --> 00:04:25.738
-Et si le fil casse, T vaut zéro, et je recommence.
+00:04:22.954 --> 00:04:27.301
+J'écris un théorème par objet, avec un axe dans le sens de son mouvement.
 
 94
-00:04:26.718 --> 00:04:28.735
+00:04:28.281 --> 00:04:28.963
+J'ajoute :
+
+95
+00:04:29.233 --> 00:04:31.193
+T disparaît, et je trouve a.
+
+96
+00:04:32.173 --> 00:04:34.758
+Puis je reviens à un seul objet pour trouver T.
+
+97
+00:04:35.738 --> 00:04:39.218
+Et si le fil casse, T vaut zéro, et je recommence.
+
+98
+00:04:40.198 --> 00:04:42.216
 À toi de jouer, à bientôt !
 

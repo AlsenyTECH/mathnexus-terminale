@@ -28,7 +28,7 @@ CORPS["chocs"] = etape(
 <p>Un wagon roule vers un autre, immobile. Ils s'accrochent. <strong>À quelle vitesse repartent-ils ?</strong></p>
 <p>Le TEC est bloqué : personne ne connaît les forces du choc. Mais ce que l'un perd en élan, l'autre le gagne. C'est l'idée de toute l'étape.</p>
 """
-    + video("dyn-choc.mp4", 'Choc mou, choc élastique, recul : la quantité de mouvement', "5 min 37")
+    + video("dyn-choc.mp4", 'Choc mou, choc élastique, recul : la quantité de mouvement', "8 min 12")
     + retenir(corps=r"<p>Le système est <strong>isolé</strong> s'il ne subit aucune force extérieure, <strong>pseudo-isolé</strong> "
               r"si elles se compensent. Alors sa quantité de mouvement totale se conserve :</p>"
               r"\[m_1\vec v_1+m_2\vec v_2=m_1\vec v_1\,'+m_2\vec v_2\,'\]"
@@ -40,15 +40,17 @@ CORPS["chocs"] = etape(
                  legende="Deux wagons qui s'attellent sur une voie horizontale."), r"La vitesse commune \(v'\) des deux objets accrochés.", r"La quantité de mouvement, seule. Après le choc, il n'y a plus qu'un objet de masse \(m_1+m_2\).", r"\[v'=\frac{m_1v_1+m_2v_2}{m_1+m_2}\]<p>\(v_1\) et \(v_2\) sont comptées avec leur signe sur l'axe.</p>", r"Écrire que l'énergie cinétique se conserve : elle diminue toujours dans un choc mou. Ou oublier le signe "
           r"moins quand les deux objets arrivent face à face.", r"""<p>Système {deux wagons}, pseudo-isolé : poids et réactions des rails se compensent.</p>
 <p>\(m_1\vec v_1+m_2\vec v_2=(m_1+m_2)\,\vec v\,'\), avec \(\vec v_2=\vec 0\) car le wagon 2 est immobile.</p>
-<p>Sur \((Ox)\) : \(m_1v_1=(m_1+m_2)\,v'\), donc \(v'=\dfrac{20\times3}{30}\), <u>\(v'=2\ms\)</u>. (Les masses peuvent rester en
+<p>Sur \((Ox)\) : \(m_1v_1=(m_1+m_2)\,v'\), donc <u>\(v'=\dfrac{m_1v_1}{m_1+m_2}\)</u>.</p>
+<p>Application numérique : \(v'=\dfrac{20\times3}{30}\), <u>\(v'=2\ms\)</u>. (Les masses peuvent rester en
 tonnes : l'unité se simplifie dans la fraction.)</p>
-<p><strong>Énergie</strong>, avec les masses en kg cette fois. Avant : \(\frac12\times20\,000\times3^2=90\,000\ \mathrm J\). Après :
-\(\frac12\times30\,000\times2^2=60\,000\ \mathrm J\). <u>\(30\,000\ \mathrm J\) sont perdus</u> en chaleur et en déformation.</p>
+<p><strong>Énergie</strong>, avec les masses en kg cette fois. Avant : \(\frac12m_1v_1^2=\frac12\times20\,000\times3^2=90\,000\ \mathrm J\). Après :
+\(\frac12(m_1+m_2)v'^2=\frac12\times30\,000\times2^2=60\,000\ \mathrm J\). <u>\(30\,000\ \mathrm J\) sont perdus</u> en chaleur et en déformation.</p>
 <p><strong>Et s'ils arrivaient face à face</strong>, à \(3\ms\) chacun ? Alors \(v_2=-3\ms\), et
-\(v'=\dfrac{20\times3-10\times3}{30}=1\ms\) : l'ensemble part dans le sens du plus lourd.</p>"""),
+\(v'=\dfrac{m_1v_1+m_2v_2}{m_1+m_2}\)</p>
+<p>\(=\dfrac{20\times3-10\times3}{30}=1\ms\) : l'ensemble part dans le sens du plus lourd.</p>"""),
 
     # 2. Les cas voisins
-    p(r"<strong>Les cas voisins.</strong> Même système, même loi. Demande-toi seulement : <strong>combien d'inconnues ?</strong> Une seule : la quantité de mouvement suffit. Deux : il faut une seconde équation.")
+    p(r"<strong>Les cas voisins.</strong> Même système, même loi. Demande-toi seulement : <strong>combien d'inconnues ?</strong> Une seule : la quantité de mouvement suffit. Deux : il faut une seconde équation. <strong>Et combien de directions ?</strong> Si les objets ne restent pas sur une ligne, on projette sur deux axes.")
     + cas("Le choc élastique", figure("chocs-elastique",
                    alt="Avant : la boule 1 arrive à 4 mètres par seconde sur la boule 2 immobile. Après : les deux boules "
                        "roulent séparément, vers la droite.",
@@ -57,11 +59,11 @@ tonnes : l'unité se simplifie dans la fraction.)</p>
             r"<p>\(m_1\gt m_2\) : l'objet 1 continue. \(m_1=m_2\) : il s'arrête et l'objet 2 part avec la vitesse \(v_1\). "
             r"\(m_1\lt m_2\) : il rebondit.</p>", r"Utiliser ces deux formules quand l'objet 2 roule déjà. Elles ne marchent que s'il est immobile. Dans l'autre cas, on "
             r"repart des deux conservations (volet ci-dessous).", r"""<p>Système {deux boules}, pseudo-isolé. Choc élastique, donc les deux grandeurs se conservent.</p>
-<p>Sur \((Ox)\) : \(m_1v_1=m_1v_1'+m_2v_2'\), soit \(1{,}2=0{,}3\,v_1'+0{,}1\,v_2'\). \((1)\)</p>
+<p>Sur \((Ox)\) : \(m_1v_1=m_1v_1'+m_2v_2'\). \((1)\)</p>
 <p>Énergie cinétique : \(\frac12m_1v_1^2=\frac12m_1v_1'^2+\frac12m_2v_2'^2\). \((2)\)</p>
-<p>\((1)\) et \((2)\) donnent \(v_1+v_1'=v_2'\) (démonstration dans le volet), soit \(v_2'=4+v_1'\).</p>
-<p>On remplace dans \((1)\) : \(1{,}2=0{,}3\,v_1'+0{,}4+0{,}1\,v_1'\), donc \(0{,}4\,v_1'=0{,}8\),
-<u>\(v_1'=2\ms\)</u> et <u>\(v_2'=6\ms\)</u>.</p>
+<p>\((1)\) et \((2)\) donnent \(v_1+v_1'=v_2'\) (démonstration dans le volet). On remplace dans \((1)\) :</p>
+<p><u>\(v_1'=\dfrac{m_1-m_2}{m_1+m_2}\,v_1\)</u> et <u>\(v_2'=\dfrac{2m_1}{m_1+m_2}\,v_1\)</u>.</p>
+<p>Application numérique : \(v_1'=\dfrac{0{,}2}{0{,}4}\times4\), <u>\(v_1'=2\ms\)</u>. \(v_2'=\dfrac{0{,}6}{0{,}4}\times4\), <u>\(v_2'=6\ms\)</u>.</p>
 <p><strong>Vérification.</strong> Quantité de mouvement : \(0{,}6+0{,}6=1{,}2\kgms\). Énergie : avant \(2{,}4\ \mathrm J\), après
 \(0{,}6+1{,}8=2{,}4\ \mathrm J\). Tout est conservé.</p>""", volet("Démonstration des deux formules (à savoir refaire)",
                   r"<p>On met l'objet 1 d'un côté, l'objet 2 de l'autre.</p>"
@@ -81,6 +83,30 @@ tonnes : l'unité se simplifie dans la fraction.)</p>
                     r"\(v_1'=-2v_2'\).</p>"
                     r"<p>Deuxième relation : \(3+v_1'=-1{,}5+v_2'\), donc \(4{,}5=3v_2'\).</p>"
                     r"<p>\(v_2'=1{,}5\ms\) et \(v_1'=-3\ms\) : chacun repart d'où il vient.</p>"))
+    + cas("Le choc à deux dimensions : le billard", figure("chocs-billard",
+                   alt="La boule blanche arrive sur l'axe Ox avec la vitesse v1 et heurte une boule immobile. Après, elle part vers le haut avec l'angle alpha, "
+                       "et l'autre boule part vers le bas avec l'angle bêta.",
+                   legende=r"La boule 1 ne touche pas la boule 2 en plein milieu : chacune part de son côté. En rose, ce que l'on cherche."),
+            r"Les vitesses \(v_1'\) et \(v_2'\), et les angles \(\alpha\) et \(\beta\) avec la direction de départ.",
+            r"La quantité de mouvement, projetée sur <strong>deux axes</strong>. Si le choc est élastique, on ajoute l'énergie cinétique.",
+            r"\[m_1\vec v_1=m_1\vec v_1\,'+m_2\vec v_2\,'\]"
+            r"<p>Sur \((Ox)\) :</p>\[m_1v_1=m_1v_1'\cos\alpha+m_2v_2'\cos\beta\]<p>Sur \((Oy)\) :</p>\[0=m_1v_1'\sin\alpha-m_2v_2'\sin\beta\]"
+            r"<p>Choc élastique :</p>\[\tfrac12m_1v_1^2=\tfrac12m_1v_1'^2+\tfrac12m_2v_2'^2\]"
+            r"<p><strong>Si les masses sont égales</strong> et le choc élastique, les deux boules partent à angle droit :</p>"
+            r"\[\alpha+\beta=90^\circ\]\[v_1'=v_1\cos\alpha\qquad v_2'=v_1\sin\alpha\]",
+            r"Ajouter les valeurs des vitesses, \(v_1=v_1'+v_2'\). Les vecteurs ne sont pas alignés : il faut projeter.",
+            r"""<p>Deux boules de billard de même masse. La blanche arrive à \(v_1=2\ms\) et repart avec un angle \(\alpha=37^\circ\) (\(\cos\alpha=0{,}8\),
+\(\sin\alpha=0{,}6\)). Le choc est élastique.</p>
+<p>Système {deux boules}, pseudo-isolé. Les masses se simplifient : \(\vec v_1=\vec v_1\,'+\vec v_2\,'\) et \(v_1^2=v_1'^2+v_2'^2\).</p>
+<p>Les trois vecteurs forment un triangle, et la seconde égalité est celle de Pythagore : le triangle est rectangle, d'hypoténuse \(v_1\). Donc
+<u>\(\beta=90^\circ-\alpha\)</u>, <u>\(v_1'=v_1\cos\alpha\)</u> et <u>\(v_2'=v_1\sin\alpha\)</u>.</p>
+<p>Application numérique : <u>\(\beta=53^\circ\)</u>, <u>\(v_1'=1{,}6\ms\)</u>, <u>\(v_2'=1{,}2\ms\)</u>.</p>
+<p><strong>Vérification</strong> sur \((Oy)\) : \(v_1'\sin\alpha=1{,}6\times0{,}6=0{,}96\) et \(v_2'\sin\beta=1{,}2\times0{,}8=0{,}96\). C'est égal.</p>""",
+            volet("Démonstration de l'angle droit, par le calcul",
+                  r"<p>On élève \(\vec v_1=\vec v_1\,'+\vec v_2\,'\) au carré (produit scalaire) :</p>"
+                  r"\[v_1^2=v_1'^2+v_2'^2+2\,\vec v_1\,'\cdot\vec v_2\,'\]"
+                  r"<p>L'énergie donne \(v_1^2=v_1'^2+v_2'^2\). Il reste \(\vec v_1\,'\cdot\vec v_2\,'=0\) : les deux vecteurs sont perpendiculaires.</p>"
+                  r"<p>L'exception : le choc de face. La boule 1 s'arrête, \(\vec v_1\,'=\vec 0\), et il n'y a plus d'angle.</p>"))
     + cas("Le recul d'une arme", figure("chocs-recul",
                    alt="Avant : le fusil et la balle sont immobiles. Après : la balle part vers la droite, le fusil recule "
                        "vers la gauche. Les deux quantités de mouvement ont la même valeur.",
@@ -89,10 +115,11 @@ tonnes : l'unité se simplifie dans la fraction.)</p>
 \(800\ms\).</p>
 <p>Système {fusil + balle}, pseudo-isolé pendant le tir. La poussée des gaz est une force intérieure.</p>
 <p>Avant : \(\vec p=\vec 0\). Après : \(m_1\vec v_1\,'+m_2\vec v_2\,'\).</p>
-<p>Sur \((Ox)\), dans le sens de la balle : \(0=4\,v_1'+0{,}01\times800\), donc \(v_1'=-\dfrac84=-2\ms\).
+<p>Sur \((Ox)\), dans le sens de la balle : \(0=m_1v_1'+m_2v_2'\), donc <u>\(v_1'=-\dfrac{m_2}{m_1}\,v_2'\)</u>.</p>
+<p>Application numérique : \(v_1'=-\dfrac{0{,}01}{4}\times800=-2\ms\).
 <u>Le fusil recule à \(2\ms\).</u></p>""", volet("Qui reçoit le plus d'énergie ?",
-                  r"<p>La balle : \(\frac12\times0{,}01\times800^2=3200\ \mathrm J\). Le fusil : "
-                  r"\(\frac12\times4\times2^2=8\ \mathrm J\).</p>"
+                  r"<p>La balle : \(\frac12m_2v_2'^2=\frac12\times0{,}01\times800^2=3200\ \mathrm J\). Le fusil : "
+                  r"\(\frac12m_1v_1'^2=\frac12\times4\times2^2=8\ \mathrm J\).</p>"
                   r"<p>Les élans sont égaux, les énergies non. Avant le tir, l'énergie cinétique était nulle : elle vient de la "
                   r"poudre. Elle n'est donc pas conservée ici.</p>"))
     + cas("Avant, pendant, après : le problème complet", figure("chocs-pendule",
@@ -103,11 +130,12 @@ tonnes : l'unité se simplifie dans la fraction.)</p>
 hauteur \(h\) l'ensemble monte-t-il ? On prend \(g=10\mss\).</p>
 <p><strong>Pendant le choc.</strong> La balle reste dans le bloc : choc mou. Juste à cet instant, le fil est vertical : la tension et
 les poids sont verticaux, donc la quantité de mouvement se conserve <strong>sur l'axe horizontal</strong>.
-\(mv=(M+m)\,V\), donc \(V=\dfrac{0{,}02\times200}{2}\), <u>\(V=2\ms\)</u>.</p>
+\(mv=(M+m)\,V\), donc <u>\(V=\dfrac{mv}{M+m}\)</u>. Application numérique : \(V=\dfrac{0{,}02\times200}{2}\), <u>\(V=2\ms\)</u>.</p>
 <p><strong>Après le choc.</strong> TEC pour l'ensemble, jusqu'au point le plus haut, où la vitesse est nulle :</p>
 <p>\(0-\frac12(M+m)V^2=W(\vec P)+W(\vec T)\).</p>
 <p>\(W(\vec T)=0\), car le fil est toujours perpendiculaire à la trajectoire. \(W(\vec P)=-(M+m)gh\), car l'ensemble monte.</p>
-<p>Donc \(h=\dfrac{V^2}{2g}=\dfrac{4}{20}\), <u>\(h=0{,}2\ \mathrm m\)</u>.</p>
+<p>Donc <u>\(h=\dfrac{V^2}{2g}\)</u>. Si on demande \(h\) avec les données de départ : \(h=\dfrac{m^2v^2}{2g\,(M+m)^2}\).</p>
+<p>Application numérique : \(h=\dfrac{4}{20}\), <u>\(h=0{,}2\ \mathrm m\)</u>.</p>
 <p><strong>Avec le piège</strong>, on aurait écrit \(\frac12mv^2=(M+m)gh\), soit \(h=20\ \mathrm m\) : cent fois trop. En réalité, le choc
 transforme \(396\ \mathrm J\) sur \(400\) en chaleur et en déformation.</p>"""),
 
@@ -129,36 +157,36 @@ l'outil à côté de chaque question.</p>
             (r"Calcule la vitesse \(v_1\) de \(B_1\) juste avant le choc.",
              r"<p>Cherche d'abord la hauteur \(h\) de la descente. Le fil vertical mesure \(L\) ; quand il est incliné, sa hauteur "
              r"n'est plus que \(L\cos60^\circ\).</p>",
-             r"<p>\(h=L-L\cos60^\circ=1{,}6-0{,}8=0{,}8\ \mathrm m\).</p>"
+             r"<p>\(h=L-L\cos60^\circ=L(1-\cos60^\circ)=0{,}8\ \mathrm m\).</p>"
              r"<p>TEC : \(\frac12m_1v_1^2-0=W(\vec P)+W(\vec T)\). \(W(\vec T)=0\) (tension perpendiculaire à la trajectoire) et "
              r"\(W(\vec P)=m_1gh\) (elle descend).</p>"
-             r"<p>\(v_1=\sqrt{2gh}=\sqrt{16}\), <u>\(v_1=4\ms\)</u>.</p>"),
+             r"<p><u>\(v_1=\sqrt{2gh}=\sqrt{2gL(1-\cos60^\circ)}\)</u>. Application numérique : \(v_1=\sqrt{16}\), <u>\(v_1=4\ms\)</u>.</p>"),
             (r"Écris les deux équations du choc, projetées sur un axe horizontal dans le sens de \(\vec v_1\).",
              r"<p>« Parfaitement élastique » : deux grandeurs se conservent. \(B_2\) est immobile avant.</p>",
              r"<p>Système {\(B_1\) ; \(B_2\)}, pseudo-isolé sur l'axe horizontal pendant le choc.</p>"
-             r"<p>\(m_1v_1=m_1v_1'+m_2v_2'\), soit \(0{,}4=0{,}1\,v_1'+0{,}3\,v_2'\).</p>"
+             r"<p>\(m_1v_1=m_1v_1'+m_2v_2'\).</p>"
              r"<p>\(\frac12m_1v_1^2=\frac12m_1v_1'^2+\frac12m_2v_2'^2\).</p>"),
             (r"Calcule \(v_1'\) et \(v_2'\). Que fait \(B_1\) ?",
              r"<p>Les deux équations donnent \(v_1+v_1'=v_2'\). Remplace \(v_2'\) dans la première.</p>",
-             r"<p>\(0{,}4=0{,}1\,v_1'+0{,}3\,(4+v_1')\), donc \(0{,}4\,v_1'=-0{,}8\) : <u>\(v_1'=-2\ms\)</u> et "
-             r"<u>\(v_2'=2\ms\)</u>.</p>"
+             r"<p>\(m_1v_1=m_1v_1'+m_2(v_1+v_1')\), donc <u>\(v_1'=\dfrac{m_1-m_2}{m_1+m_2}\,v_1\)</u>. Puis \(v_2'=v_1+v_1'\), <u>\(v_2'=\dfrac{2m_1}{m_1+m_2}\,v_1\)</u>.</p>"
+             r"<p>Application numérique : \(v_1'=\dfrac{-0{,}2}{0{,}4}\times4\), <u>\(v_1'=-2\ms\)</u>. \(v_2'=\dfrac{0{,}2}{0{,}4}\times4\), <u>\(v_2'=2\ms\)</u>.</p>"
              r"<p>Le signe moins dit que \(B_1\) <strong>repart en arrière</strong>. C'est normal : elle est plus légère que "
              r"\(B_2\).</p>"),
             (r"De quelle hauteur \(h'\) la boule \(B_1\) remonte-t-elle ? Quel angle \(\beta\) fait alors le fil avec la "
              r"verticale ?",
              r"<p>TEC après le choc, jusqu'à l'arrêt. Puis reprends la relation entre hauteur et angle de la question 1.</p>",
-             r"<p>\(0-\frac12m_1v_1'^2=-m_1gh'\), donc \(h'=\dfrac{4}{20}\), <u>\(h'=0{,}2\ \mathrm m\)</u>.</p>"
-             r"<p>\(h'=L(1-\cos\beta)\), donc \(\cos\beta=1-\dfrac{0{,}2}{1{,}6}=0{,}875\), <u>\(\beta\approx29^\circ\)</u>.</p>"),
+             r"<p>\(0-\frac12m_1v_1'^2=-m_1gh'\), donc <u>\(h'=\dfrac{v_1'^2}{2g}\)</u> \(=\dfrac{4}{20}\), <u>\(h'=0{,}2\ \mathrm m\)</u>.</p>"
+             r"<p>\(h'=L(1-\cos\beta)\), donc <u>\(\cos\beta=1-\dfrac{h'}{L}\)</u> \(=1-\dfrac{0{,}2}{1{,}6}=0{,}875\), <u>\(\beta\approx29^\circ\)</u>.</p>"),
             (r"\(B_2\) glisse ensuite sur le sol, avec un frottement constant \(f=0{,}3\ \mathrm N\). Sur quelle distance \(d\) "
              r"s'arrête-t-elle ?",
              r"<p>TEC pour \(B_2\) seule. Quelle est sa vitesse au départ de ce morceau ?</p>",
              r"<p>\(0-\frac12m_2v_2'^2=W(\vec P)+W(\vec R_N)+W(\vec f)\)</p><p>\(=0+0-f\,d\).</p>"
-             r"<p>\(\frac12\times0{,}3\times4=0{,}6\ \mathrm J\), donc \(d=\dfrac{0{,}6}{0{,}3}\), "
+             r"<p>Donc <u>\(d=\dfrac{m_2v_2'^2}{2f}\)</u>. Application numérique : \(d=\dfrac{0{,}3\times4}{2\times0{,}3}\), "
              r"<u>\(d=2\ \mathrm m\)</u>.</p>"),
             (r"On recommence avec de la pâte à modeler entre les boules : elles restent collées. Calcule leur vitesse juste après, et "
              r"l'énergie cinétique perdue.",
              r"<p>Le type de choc a changé : combien d'inconnues ? Combien d'équations ?</p>",
-             r"<p>\(m_1v_1=(m_1+m_2)\,v'\), donc \(v'=\dfrac{0{,}4}{0{,}4}\), <u>\(v'=1\ms\)</u>.</p>"
+             r"<p>\(m_1v_1=(m_1+m_2)\,v'\), donc <u>\(v'=\dfrac{m_1v_1}{m_1+m_2}\)</u> \(=\dfrac{0{,}4}{0{,}4}\), <u>\(v'=1\ms\)</u>.</p>"
              r"<p>Avant : \(\frac12\times0{,}1\times16=0{,}8\ \mathrm J\). Après : \(\frac12\times0{,}4\times1=0{,}2\ \mathrm J\). "
              r"<u>Perte : \(0{,}6\ \mathrm J\).</u></p>"),
         ], garde=3, sujet='ce problème'),
@@ -197,7 +225,7 @@ les chariots n'ont pas la même vitesse après.</p>""", r"<p>Mou et élastique s
                r"<p>6. On remplace \(S_2\) par un solide de même masse qui reste collé à \(S_1\). Quelle distance l'ensemble "
                r"parcourt-il sur \(CD\) ? Quelle énergie cinétique le choc fait-il perdre ?</p>", r"<p>Trois morceaux : avant, pendant, après le choc. Pour la question 3, sers-toi de la démonstration du choc élastique. Pour les "
                r"questions 5 et 6, la hauteur est \(h=d\sin\alpha\).</p>", r"""<p>1. TEC pour \(S_1\) entre \(A\) et \(B\) : </p><p>\(\frac12m_1v_B^2-0=W(\vec P)+W(\vec R_N)\)</p><p>\(=m_1g\,AB\sin\alpha+0\).
-\(v_B=\sqrt{2\times10\times0{,}8}\), <u>\(v_B=4\ms\)</u>.</p>
+<u>\(v_B=\sqrt{2g\,AB\sin\alpha}\)</u> \(=\sqrt{2\times10\times0{,}8}\), <u>\(v_B=4\ms\)</u>.</p>
 <p>2. Entre \(B\) et \(C\), \(\vec P\) et \(\vec R_N\) ne travaillent pas : \(\frac12m_1v_C^2-\frac12m_1v_B^2=-f\,BC\), donc
 \(v_C=\sqrt{v_B^2-\dfrac{2f\,BC}{m_1}}=\sqrt{16-7}\), <u>\(v_C=3\ms\)</u>.</p>
 <p>3. Système {\(S_1\) ; \(S_2\)}, pseudo-isolé pendant le choc. Sur l'axe \(\overrightarrow{BC}\) :</p>
@@ -208,7 +236,7 @@ les chariots n'ont pas la même vitesse après.</p>""", r"<p>Mou et élastique s
 <p>Avant : \(\frac12\times0{,}2\times9=0{,}9\ \mathrm J\). Après : \(0{,}1+0{,}8=0{,}9\ \mathrm J\). Elle se conserve.</p>
 <p>5. TEC pour \(S_2\), jusqu'à l'arrêt : \(0-\frac12m_2v_2'^2=-m_2g\,d\sin\alpha\) (il monte, le travail du poids est négatif), donc
 \(d=\dfrac{v_2'^2}{2g\sin\alpha}=\dfrac{16}{10}\), <u>\(d=1{,}6\ \mathrm m\)</u>.</p>
-<p>6. Choc mou : \(m_1v_C=(m_1+m_2)\,v'\), donc \(v'=\dfrac{0{,}6}{0{,}3}=2\ms\). Puis \(d'=\dfrac{v'^2}{2g\sin\alpha}\),
+<p>6. Choc mou : \(m_1v_C=(m_1+m_2)\,v'\), donc \(v'=\dfrac{m_1v_C}{m_1+m_2}=\dfrac{0{,}6}{0{,}3}=2\ms\). Puis \(d'=\dfrac{v'^2}{2g\sin\alpha}\),
 <u>\(d'=0{,}4\ \mathrm m\)</u>.</p>
 <p>Énergie : \(0{,}9\ \mathrm J\) avant, \(\frac12\times0{,}3\times4=0{,}6\ \mathrm J\) après. <u>Perte : \(0{,}3\ \mathrm J\).</u></p>""", r"<p>À la question 3, « établis » demande la démonstration. Donner seulement les formules ne suffit pas.</p>")
     + en_plus('les boules de pétanque (★)', r"<p><strong>Les boules de pétanque.</strong> Une boule de \(700\ \mathrm g\) arrive à \(5\ms\) sur une boule identique, "
@@ -219,6 +247,16 @@ les chariots n'ont pas la même vitesse après.</p>""", r"<p>Mou et élastique s
 <p>b) \(v_1'=\dfrac{700-14}{714}\times5\), <u>\(v_1'\approx4{,}8\ms\)</u>. \(v_2'=\dfrac{2\times700}{714}\times5\),
 <u>\(v_2'\approx9{,}8\ms\)</u>.</p>
 <p>La boule est à peine freinée, et le cochonnet part presque à \(2v_1=10\ms\).</p>""")
+    + en_plus('les deux palets (★★)', r"<p><strong>Les deux palets.</strong> Sur une table à coussin d'air, un palet de masse \(m_1=0{,}3\ \mathrm{kg}\) arrive à \(v_1=4\ms\) sur un palet "
+               r"immobile de masse \(m_2=0{,}5\ \mathrm{kg}\). Après le choc, le premier palet part <strong>perpendiculairement</strong> à sa direction de départ, à \(v_1'=2\ms\).</p>"
+               r"<p>a) Fais un schéma, puis projette la conservation de la quantité de mouvement sur \((Ox)\) et sur \((Oy)\).</p>"
+               r"<p>b) Exprime \(\tan\beta\), puis \(v_2'\), en fonction des données. Calcule-les.</p><p>c) Le choc est-il élastique ?</p>",
+               r"<p>Ici \(\alpha=90^\circ\). Sur \((Ox)\), le premier palet n'apporte plus rien après le choc.</p>", r"""<p>a) Système {deux palets}, pseudo-isolé. Sur \((Ox)\) : \(m_1v_1=m_2v_2'\cos\beta\). \((1)\)</p>
+<p>Sur \((Oy)\) : \(0=m_1v_1'-m_2v_2'\sin\beta\). \((2)\)</p>
+<p>b) On divise \((2)\) par \((1)\) : <u>\(\tan\beta=\dfrac{v_1'}{v_1}\)</u> \(=0{,}5\), <u>\(\beta\approx27^\circ\)</u>.</p>
+<p>On élève au carré et on ajoute : <u>\(v_2'=\dfrac{m_1}{m_2}\sqrt{v_1^2+v_1'^2}\)</u> \(=0{,}6\times\sqrt{20}\), <u>\(v_2'\approx2{,}7\ms\)</u>.</p>
+<p>c) Avant : \(\frac12m_1v_1^2=2{,}4\ \mathrm J\). Après : \(\frac12m_1v_1'^2+\frac12m_2v_2'^2=0{,}6+1{,}8=2{,}4\ \mathrm J\). <u>Oui, il est élastique.</u></p>
+<p>L'angle entre les deux palets vaut \(90^\circ+27^\circ\), pas \(90^\circ\) : les masses ne sont pas égales.</p>""")
     + en_plus('le canon sur roues (★★)', r"<p><strong>Le canon sur roues.</strong> Un canon de \(1000\ \mathrm{kg}\), immobile sur un sol horizontal, tire "
                r"horizontalement un obus de \(10\ \mathrm{kg}\) à \(200\ms\).</p>"
                r"<p>a) Calcule la vitesse de recul du canon.</p>"
@@ -228,10 +266,10 @@ les chariots n'ont pas la même vitesse après.</p>""", r"<p>Mou et élastique s
                r"<p>d) On veut réduire le recul de moitié avec la même force \(f\). Un élève propose de doubler la masse du canon. "
                r"A-t-il raison ?</p>", r"<p>a) Tout est immobile avant. b) Une distance, sans durée. c) Une durée. d) Écris la distance avec des lettres, en "
                r"remplaçant la vitesse de recul par son expression.</p>", r"""<p>a) Système {canon + obus}, pseudo-isolé pendant le tir. Sur un axe dans le sens de l'obus :
-\(0=1000\,v_1'+10\times200\), donc \(v_1'=-2\ms\). <u>Il recule à \(2\ms\).</u></p>
-<p>b) TEC pour le canon : \(0-\frac12\times1000\times2^2=-500\,d\) (le poids et la réaction ne travaillent pas), donc
-<u>\(d=4\ \mathrm m\)</u>.</p>
-<p>c) TCI sur l'axe du recul : \(-f=Ma\), donc \(a=-0{,}5\mss\). \(\Delta t=\dfrac{\Delta v}{a}=\dfrac{0-2}{-0{,}5}\),
+\(0=Mv_1'+mv\), donc <u>\(v_1'=-\dfrac{m}{M}\,v\)</u> \(=-\dfrac{10}{1000}\times200=-2\ms\). <u>Il recule à \(2\ms\).</u></p>
+<p>b) TEC pour le canon : \(0-\frac12Mv_1'^2=-f\,d\) (le poids et la réaction ne travaillent pas), donc
+<u>\(d=\dfrac{Mv_1'^2}{2f}\)</u> \(=\dfrac{1000\times4}{1000}\), <u>\(d=4\ \mathrm m\)</u>.</p>
+<p>c) TCI sur l'axe du recul : \(-f=Ma\), donc \(a=-\dfrac fM=-0{,}5\mss\). \(\Delta t=\dfrac{\Delta v}{a}=\dfrac{0-2}{-0{,}5}\),
 <u>\(\Delta t=4\ \mathrm s\)</u>.</p>
 <p>d) \(d=\dfrac{Mv_1'^2}{2f}\) et \(v_1'=\dfrac{mv}{M}\) (en valeur), donc \(d=\dfrac{(mv)^2}{2fM}\). Si \(M\) double, \(d\) est
 divisée par 2. <u>Il a raison</u> : \(d=2\ \mathrm m\).</p>"""),
@@ -259,6 +297,7 @@ divisée par 2. <u>Il a raison</u> : \(d=2\ \mathrm m\).</p>"""),
         r"Choc mou : une seule vitesse après, et l'énergie cinétique diminue.",
         r"Choc élastique : l'énergie cinétique se conserve aussi. Deux inconnues, deux équations.",
         r"Recul : le total est nul avant, donc nul après. Les deux parties s'éloignent en sens contraires.",
+        r"Billard : deux directions, donc deux axes. À masses égales, choc élastique : les boules partent à \(90^\circ\).",
         r"Je choisis un axe et je garde les signes. Une vitesse négative veut dire « dans l'autre sens ».",
         r"Problème long : TEC avant, quantité de mouvement pendant, TEC après.",
     ]),
@@ -287,16 +326,19 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
     + figure("rect-descente", alt="Un solide descend un plan incliné : poids vertical, réaction perpendiculaire au plan, "
                    "frottement vers le haut de la pente.")
     + p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(AB=6\ \mathrm m\), \(f=4\ \mathrm N\), \(g=10\mss\), départ sans vitesse.")
+    + figure("rect-descente-h", alt="Le triangle rectangle de la rampe : AB est l'hypoténuse, h est le côté en face de l'angle alpha.",
+             legende=r"En rose, la hauteur descendue \(h\). Elle est en face de l'angle \(\alpha\) : \(h=AB\sin\alpha\).")
     + copie(p(r"<strong>La vitesse.</strong> Pas de durée dans la question : TEC entre \(A\) et \(B\).",
               r"\(\frac12mv_B^2-\frac12mv_A^2=W(\vec P)+W(\vec R_N)+W(\vec f)\)",
               r"\(v_A=0\) : elle part immobile. \(W(\vec R_N)=0\) : \(\vec R_N\) est perpendiculaire au déplacement. \(W(\vec f)=-f\,AB\) : \(\vec f\) est opposé au déplacement.",
               r"\(W(\vec P)=mgh\), et dans le triangle rectangle \(\sin\alpha=\dfrac{h}{AB}\), donc \(h=AB\sin\alpha\).",
-              r"\(v_B^2=2\,AB\left(g\sin\alpha-\dfrac fm\right)=12\times(5-2)=36\), <u>\(v_B=6\ms\)</u>."),
+              r"<u>\(v_B=\sqrt{2\,AB\left(g\sin\alpha-\dfrac fm\right)}\)</u>",
+              r"Application numérique : \(v_B=\sqrt{12\times(5-2)}=\sqrt{36}\), <u>\(v_B=6\ms\)</u>."),
             "La vitesse, sur la copie")
     + copie(p(r"<strong>La durée.</strong> Il faut l'accélération : TCI, \(\vec P+\vec R_N+\vec f=m\vec a\).",
-              r"Sur \((Ox)\), le long de la rampe, dans le sens du mouvement : \(mg\sin\alpha+0-f=ma\), donc \(a=g\sin\alpha-\dfrac fm\), <u>\(a=3\mss\)</u>.",
+              r"Sur \((Ox)\), le long de la rampe, dans le sens du mouvement : \(mg\sin\alpha+0-f=ma\), donc <u>\(a=g\sin\alpha-\dfrac fm\)</u> \(=5-2\), <u>\(a=3\mss\)</u>.",
               r"Sur \((Oy)\), perpendiculaire : \(-mg\cos\alpha+R_N+0=0\), donc <u>\(R_N=mg\cos\alpha\approx17{,}3\ \mathrm N\)</u>.",
-              r"On veut un temps, on connaît la variation de vitesse : \(a=\dfrac{\Delta v}{\Delta t}\), donc \(\Delta t=\dfrac{6-0}{3}\), <u>\(\Delta t=2\ \mathrm s\)</u>."),
+              r"On veut un temps, on connaît la variation de vitesse : \(a=\dfrac{\Delta v}{\Delta t}\), donc <u>\(\Delta t=\dfrac{v_B-0}{a}\)</u> \(=\dfrac{6}{3}\), <u>\(\Delta t=2\ \mathrm s\)</u>."),
             "La durée, sur la copie")
     + retenir(corps=r"<p>Quand \(a\) est constante :</p>\[a=\dfrac{\Delta v}{\Delta t}\]<p>si la question parle de <strong>temps</strong> ;</p>"
               r"\[a=\dfrac{\Delta (v^2)}{2\,d}\]<p>si elle parle de <strong>distance</strong>. \(\Delta(v^2)\), c'est \(v^2\) à l'arrivée moins \(v^2\) au départ.</p>"
@@ -322,11 +364,11 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                r"Donc \(a_1=-\left(g\sin\alpha+\dfrac fm\right)\).<br>Quand il redescend, l'axe et \(\vec f\) se retournent : on retrouve \(a_2=g\sin\alpha-\dfrac fm\).",
                r"Garder la même accélération à l'aller et au retour. Et avant de dire qu'il redescend, vérifie que \(mg\sin\alpha\gt f\).",
                p(r"\(m=2\ \mathrm{kg}\), \(\alpha=30^\circ\), \(f=2\ \mathrm N\), lancé de \(O\) à \(6\ms\).",
-              r"<strong>Montée.</strong> Sur \((Ox)\) vers le haut : \(-mg\sin\alpha-f=ma_1\), donc \(a_1=-5-1=-6\mss\).",
-              r"\(0-6^2=2\times(-6)\,d\), donc <u>\(d=3\ \mathrm m\)</u>. Durée : \(0=-6t+6\), <u>\(t=1\ \mathrm s\)</u>.",
+              r"<strong>Montée.</strong> Sur \((Ox)\) vers le haut : \(-mg\sin\alpha-f=ma_1\), donc <u>\(a_1=-\left(g\sin\alpha+\dfrac fm\right)\)</u> \(=-5-1=-6\mss\).",
+              r"<strong>Distance</strong> : \(0-v_0^2=2a_1d\), donc <u>\(d=-\dfrac{v_0^2}{2a_1}\)</u> \(=\dfrac{36}{12}\), <u>\(d=3\ \mathrm m\)</u>. <strong>Durée</strong> : \(0=a_1t+v_0\), donc <u>\(t=-\dfrac{v_0}{a_1}\)</u>, <u>\(t=1\ \mathrm s\)</u>.",
               r"<strong>Redescend-il ?</strong> \(mg\sin\alpha=10\ \mathrm N\) et \(f=2\ \mathrm N\) : oui.",
-              r"<strong>Descente.</strong> \(\vec f\) est maintenant vers le haut : \(mg\sin\alpha-f=ma_2\), donc \(a_2=5-1=4\mss\).",
-              r"\(v^2=2\times4\times3=24\), <u>\(v\approx4{,}9\ms\)</u>. C'est moins que \(6\ms\).",
+              r"<strong>Descente.</strong> \(\vec f\) est maintenant vers le haut : \(mg\sin\alpha-f=ma_2\), donc <u>\(a_2=g\sin\alpha-\dfrac fm\)</u> \(=5-1=4\mss\).",
+              r"<u>\(v=\sqrt{2a_2d}\)</u> \(=\sqrt{2\times4\times3}\), <u>\(v\approx4{,}9\ms\)</u>. C'est moins que \(6\ms\).",
               r"<strong>Contrôle par le TEC</strong> sur l'aller-retour : le poids a un travail total nul (il revient à la même hauteur). "
               r"\(\frac12mv^2-\frac12mv_0^2=-f\times2d\), soit \(\frac12\times2\times v^2=36-12=24\)."))
     + variante("La rampe devient plate : freiner", figure("rect-freinage", alt="Une voiture lancée à la vitesse v0, avec une force de freinage f vers l'arrière, s'arrête "
@@ -338,10 +380,10 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                p(r"Une voiture de \(1000\ \mathrm{kg}\) roule à \(20\ms\) et freine avec \(f=5000\ \mathrm N\).",
               r"<strong>Façon 1, le TEC</strong>, de \(v_0\) jusqu'à l'arrêt : \(0-\frac12mv_0^2=W(\vec P)+W(\vec R_N)+W(\vec f)\). "
               r"\(\vec P\) et \(\vec R_N\) sont perpendiculaires au déplacement : travaux nuls. \(W(\vec f)=-f\,d\).",
-              r"\(d=\dfrac{1000\times400}{2\times5000}\), <u>\(d=40\ \mathrm m\)</u>.",
-              r"<strong>Façon 2, le TCI.</strong> Sur \((Ox)\) : \(-f=ma\), donc \(a=-5\mss\). "
-              r"\(0-v_0^2=2a\,d\), donc \(d=\dfrac{400}{10}=40\ \mathrm m\).",
-              r"<strong>La durée</strong> : \(0=at+v_0\), donc \(t=\dfrac{20}{5}\), <u>\(t=4\ \mathrm s\)</u>."))
+              r"Donc <u>\(d=\dfrac{mv_0^2}{2f}\)</u> \(=\dfrac{1000\times400}{2\times5000}\), <u>\(d=40\ \mathrm m\)</u>.",
+              r"<strong>Façon 2, le TCI.</strong> Sur \((Ox)\) : \(-f=ma\), donc \(a=-\dfrac fm=-5\mss\). "
+              r"\(0-v_0^2=2a\,d\), donc \(d=-\dfrac{v_0^2}{2a}=\dfrac{400}{10}=40\ \mathrm m\).",
+              r"<strong>La durée</strong> : \(0=at+v_0\), donc <u>\(t=-\dfrac{v_0}{a}\)</u> \(=\dfrac{20}{5}\), <u>\(t=4\ \mathrm s\)</u>."))
     + variante("On tire la caisse avec une corde", figure("rect-traction", alt="Une caisse tirée vers la droite par une force F inclinée d'un angle alpha vers le haut, avec "
                  "le poids, la réaction normale et le frottement vers la gauche.",
                  legende=r"La corde tire en avant, et un peu vers le haut. Dans la vidéo, cet angle s'appelle \(\theta\)."),
@@ -352,8 +394,8 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                p(r"\(m=10\ \mathrm{kg}\), \(F=50\ \mathrm N\), \(\cos\alpha=0{,}8\), \(\sin\alpha=0{,}6\), \(f=20\ \mathrm N\), "
             r"\(g=10\mss\). La caisse part du repos. Vitesse après \(3\ \mathrm s\) ?",
             r"Système : la caisse. Référentiel terrestre supposé galiléen. TCI : \(\vec P+\vec R_N+\vec F+\vec f=m\vec a\).",
-            r"Sur \((Ox)\) : \(0+0+F\cos\alpha-f=ma\), donc \(a=\dfrac{40-20}{10}\), <u>\(a=2\mss\)</u>.",
-            r"Sur \((Oy)\) : \(-mg+R_N+F\sin\alpha+0=0\), donc \(R_N=100-30\), <u>\(R_N=70\ \mathrm N\)</u>.",
+            r"Sur \((Ox)\) : \(0+0+F\cos\alpha-f=ma\), donc <u>\(a=\dfrac{F\cos\alpha-f}{m}\)</u> \(=\dfrac{40-20}{10}\), <u>\(a=2\mss\)</u>.",
+            r"Sur \((Oy)\) : \(-mg+R_N+F\sin\alpha+0=0\), donc <u>\(R_N=mg-F\sin\alpha\)</u> \(=100-30\), <u>\(R_N=70\ \mathrm N\)</u>.",
             r"\(v=at+0=2\times3\), <u>\(v=6\ms\)</u>."))
     + variante("Plus de rampe du tout : la chute libre", figure("rect-chute", alt="À gauche, une bille lâchée d'une hauteur H, axe vers le bas. À droite, une bille lancée vers le haut "
                    "depuis une hauteur h, axe vers le haut."),
@@ -361,14 +403,14 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                r"<br>TCI : \(\vec P=m\vec a\).<br>Axe vers le bas : \(mg=ma\), donc \(a=g\).<br>Axe vers le haut : \(-mg=ma\), donc \(a=-g\).<br>"
                r"La masse se simplifie : tous les objets tombent de la même façon.",
                r"Découper un lancer vers le haut en deux mouvements. Avec un axe vers le haut, \(a=-g\) tout le temps, à la montée comme à la descente : une seule équation suffit.",
-               p(r"<strong>Lâcher</strong> de \(H=20\ \mathrm m\). Axe vers le bas : \(z=\frac12gt^2\). \(20=5t^2\), donc "
-              r"<u>\(t=2\ \mathrm s\)</u> et \(v=gt\), <u>\(v=20\ms\)</u>.",
+               p(r"<strong>Lâcher</strong> de \(H=20\ \mathrm m\). Axe vers le bas : \(z=\frac12gt^2\). Au sol, \(z=H\) : <u>\(t=\sqrt{\dfrac{2H}{g}}\)</u> et <u>\(v=\sqrt{2gH}\)</u>. Application numérique : "
+              r"<u>\(t=2\ \mathrm s\)</u> et <u>\(v=20\ms\)</u>.",
               r"<strong>Lancer</strong> vers le haut à \(15\ms\), d'une hauteur \(h=20\ \mathrm m\). Axe vers le haut, origine au sol : "
-              r"\(z=-5t^2+15t+20\) et \(v=-10t+15\).",
-              r"<strong>Hauteur maximale</strong> : au sommet, \(v=0\), donc \(t=1{,}5\ \mathrm s\). "
-              r"\(z_{\max}=-11{,}25+22{,}5+20\), <u>\(z_{\max}=31{,}25\ \mathrm m\)</u>.",
-              r"<strong>Arrivée au sol</strong> : \(z=0\), soit \(t^2-3t-4=0\). Solutions : \(-1\) et \(4\). Une date après le lancer est "
-              r"positive : <u>\(t=4\ \mathrm s\)</u>. \(v=-40+15\), <u>\(v=-25\ms\)</u> : elle descend à \(25\ms\).")),
+              r"\(z=-\frac12gt^2+v_0t+h\) et \(v=-gt+v_0\).",
+              r"<strong>Hauteur maximale</strong> : au sommet, \(v=0\), donc \(t=\dfrac{v_0}{g}=1{,}5\ \mathrm s\) et <u>\(z_{\max}=h+\dfrac{v_0^2}{2g}\)</u>. "
+              r"\(z_{\max}=20+\dfrac{225}{20}\), <u>\(z_{\max}=31{,}25\ \mathrm m\)</u>.",
+              r"<strong>Arrivée au sol</strong> : \(z=0\), soit \(-5t^2+15t+20=0\), ou \(t^2-3t-4=0\). Solutions : \(-1\) et \(4\). Une date après le lancer est "
+              r"positive : <u>\(t=4\ \mathrm s\)</u>. \(v=-gt+v_0=-40+15\), <u>\(v=-25\ms\)</u> : elle descend à \(25\ms\).")),
 
     # 3. Exercice guidé
     p(r"Un skieur descend une piste, puis s'arrête sur le plat. <strong>Écris d'abord l'outil</strong> à côté de chaque question.")
@@ -378,22 +420,23 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
             + figure("rect-guide", alt="Le skieur sur la pente AB, puis la partie horizontale où il s'arrête en C."),
             [(r"Calcule l'accélération sur \(AB\).", p(r"\((Ox)\) le long de la pente, vers le bas. Le poids se projette avec un sinus."),
               p(r"Système : le skieur. Référentiel terrestre supposé galiléen. TCI : \(\vec P+\vec R_N+\vec f=m\vec a_1\).",
-                r"Sur \((Ox)\) : \(mg\sin\alpha-f=ma_1\), donc \(a_1=5-\dfrac{160}{80}\), <u>\(a_1=3\mss\)</u>.")),
+                r"Sur \((Ox)\) : \(mg\sin\alpha-f=ma_1\), donc <u>\(a_1=g\sin\alpha-\dfrac fm\)</u> \(=5-\dfrac{160}{80}\), <u>\(a_1=3\mss\)</u>.")),
              (r"Calcule la vitesse \(v_B\) et la durée de la descente.", p(r"La relation sans le temps, puis \(v=at\)."),
-              p(r"\(v_B^2=2\times3\times24=144\), <u>\(v_B=12\ms\)</u>. \(t_1=\dfrac{12}{3}\), <u>\(t_1=4\ \mathrm s\)</u>.",
-                r"Avec le TEC : \(\frac12\times80\,v_B^2=(400-160)\times24=5760\ \mathrm J\), donc \(v_B^2=144\).")),
+              p(r"<u>\(v_B=\sqrt{2a_1\,AB}\)</u> \(=\sqrt{144}\), <u>\(v_B=12\ms\)</u>.",
+                r"<u>\(t_1=\dfrac{v_B}{a_1}\)</u> \(=\dfrac{12}{3}\), <u>\(t_1=4\ \mathrm s\)</u>.",
+                r"Avec le TEC : \(\frac12mv_B^2=(mg\sin\alpha-f)\,AB\)</p><p>\(=240\times24=5760\ \mathrm J\), donc \(v_B^2=144\).")),
              (r"Sur quelle distance \(BC\) s'arrête-t-il ?", p(r"TEC entre \(B\) et \(C\). Sur le plat, quelles forces travaillent ?"),
-              p(r"\(0-\frac12mv_B^2=0+0-f\,BC\), donc \(BC=\dfrac{5760}{160}\), <u>\(BC=36\ \mathrm m\)</u>."))])
+              p(r"\(0-\frac12mv_B^2=0+0-f\,BC\), donc <u>\(BC=\dfrac{mv_B^2}{2f}\)</u> \(=\dfrac{5760}{160}\), <u>\(BC=36\ \mathrm m\)</u>."))])
     + volet("Pour aller plus loin (facultatif) : trois questions de plus sur le skieur",
             "".join(p("<strong>" + q + "</strong>") + '<details class="indice"><summary>Un indice</summary><div class="prof">' + i + "</div></details>"
                     + volet("Voir la réponse", copie(r, "Réponse")) for q, i, r in [
                 (r"Calcule la réaction normale sur la pente.", p(r"Projette sur \((Oy)\), perpendiculaire à la pente. Que vaut \(a_y\) ?"),
-              p(r"\(R_N-mg\cos\alpha=0\), donc \(R_N=800\times0{,}866\), <u>\(R_N\approx693\ \mathrm N\)</u>.")),
+              p(r"\(R_N-mg\cos\alpha=0\), donc \(R_N=mg\cos\alpha=800\times0{,}866\), <u>\(R_N\approx693\ \mathrm N\)</u>.")),
                 (r"Combien de temps dure ce freinage ?", p(r"Il faut la nouvelle accélération."),
-              p(r"Sur l'horizontale : \(-f=ma_2\), donc \(a_2=-2\mss\). \(0=-2t_2+12\), <u>\(t_2=6\ \mathrm s\)</u>.")),
+              p(r"Sur l'horizontale : \(-f=ma_2\), donc \(a_2=-\dfrac fm=-2\mss\). \(0=a_2t_2+v_B\), donc \(t_2=-\dfrac{v_B}{a_2}\), <u>\(t_2=6\ \mathrm s\)</u>.")),
                 (r"Avec le même frottement, quelle pente \(\alpha'\) lui ferait garder une vitesse constante ?",
               p(r"Vitesse constante en ligne droite : les forces se compensent, donc \(a=0\)."),
-              p(r"\(mg\sin\alpha'-f=0\), donc \(\sin\alpha'=\dfrac{160}{800}=0{,}2\), <u>\(\alpha'\approx11{,}5^\circ\)</u>."))])),
+              p(r"\(mg\sin\alpha'-f=0\), donc \(\sin\alpha'=\dfrac{f}{mg}=\dfrac{160}{800}=0{,}2\), <u>\(\alpha'\approx11{,}5^\circ\)</u>."))])),
 
     # 4. Seul : un moyen, un type bac ; le reste est facultatif
     exercice(1, "★★",
@@ -402,9 +445,9 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                  r"a) Calcule son accélération. Est-ce la valeur attendue sans frottement ?", r"b) Déduis-en le frottement \(f\).",
                  r"c) Calcule \(v_B\), puis vérifie ta valeur de \(f\) avec le TEC."),
              p(r"a) \(x=\frac12at^2\). b) TCI le long de la pente, mais cette fois l'inconnue est \(f\)."),
-             p(r"a) \(1{,}2=\frac12a\times1^2\), <u>\(a=2{,}4\mss\)</u>. Sans frottement, on aurait \(g\sin30^\circ=5\mss\) : il y a donc un "
+             p(r"a) \(AB=\frac12at^2\), donc <u>\(a=\dfrac{2\,AB}{t^2}\)</u>, <u>\(a=2{,}4\mss\)</u>. Sans frottement, on aurait \(g\sin30^\circ=5\mss\) : il y a donc un "
                  r"frottement.",
-                 r"b) \(mg\sin\alpha-f=ma\), donc \(f=0{,}5\,(5-2{,}4)\), <u>\(f=1{,}3\ \mathrm N\)</u>.",
+                 r"b) \(mg\sin\alpha-f=ma\), donc <u>\(f=m\,(g\sin\alpha-a)\)</u> \(=0{,}5\,(5-2{,}4)\), <u>\(f=1{,}3\ \mathrm N\)</u>.",
                  r"c) \(v_B=at\), <u>\(v_B=2{,}4\ms\)</u>. \(\frac12mv_B^2=1{,}44\ \mathrm J\). Travaux : "
                  r"\(mg\,AB\sin\alpha-f\,AB=3-1{,}56=1{,}44\ \mathrm J\). C'est cohérent."))
     + exercice(2, "★★★ type bac",
@@ -419,12 +462,12 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                p(r"Montée et descente sont deux exercices différents. Refais le schéma pour la descente : \(\vec f\) a changé de sens."),
                p(r"1. Forces : \(\vec P\) vertical, \(\vec R_N\) perpendiculaire au plan, \(\vec f\) vers le bas du plan (opposée à la vitesse).",
                  r"2. Dans un référentiel galiléen, la somme des forces extérieures est égale à la masse multipliée par l'accélération du "
-                 r"centre d'inertie. Axe \((Ox)\) vers le haut du plan : \(-mg\sin\alpha-f=ma_1\), <u>\(a_1=-8\mss\)</u>. Sur \((Oy)\) : "
+                 r"centre d'inertie. Axe \((Ox)\) vers le haut du plan : \(-mg\sin\alpha-f=ma_1\), donc <u>\(a_1=-\left(g\sin\alpha+\dfrac fm\right)\)</u>, <u>\(a_1=-8\mss\)</u>. Sur \((Oy)\) : "
                  r"\(R_N=mg\cos\alpha\), <u>\(R_N=8\ \mathrm N\)</u>.",
-                 r"3. \(v=-8t+8\) et \(x=-4t^2+8t\). \(v=0\) pour <u>\(t_1=1\ \mathrm s\)</u>, et \(x=-4+8\), <u>\(x=4\ \mathrm m\)</u>.",
+                 r"3. \(v=a_1t+v_0=-8t+8\) et \(x=\frac12a_1t^2+v_0t=-4t^2+8t\). \(v=0\) pour \(t_1=-\dfrac{v_0}{a_1}\), <u>\(t_1=1\ \mathrm s\)</u>, et \(d=-\dfrac{v_0^2}{2a_1}\), <u>\(d=4\ \mathrm m\)</u>.",
                  r"4. \(mg\sin\alpha=6\ \mathrm N\gt f=2\ \mathrm N\) : il redescend. Axe vers le bas, \(\vec f\) vers le haut : "
-                 r"\(mg\sin\alpha-f=ma_2\), <u>\(a_2=4\mss\)</u>.",
-                 r"5. \(v^2=2\times4\times4=32\), <u>\(v\approx5{,}7\ms\)</u>. \(t_2=\dfrac{5{,}66}{4}\approx1{,}4\ \mathrm s\). Durée totale : "
+                 r"\(mg\sin\alpha-f=ma_2\), donc <u>\(a_2=g\sin\alpha-\dfrac fm\)</u>, <u>\(a_2=4\mss\)</u>.",
+                 r"5. \(v=\sqrt{2a_2d}=\sqrt{32}\), <u>\(v\approx5{,}7\ms\)</u>. \(t_2=\dfrac{v}{a_2}=\dfrac{5{,}66}{4}\approx1{,}4\ \mathrm s\). Durée totale : "
                  r"<u>environ \(2{,}4\ \mathrm s\)</u>."),
                p(r"La question 4 demande une justification avant le calcul : compare \(mg\sin\alpha\) et \(f\)."))
     + en_plus("le sac de riz (★)",
@@ -434,8 +477,8 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                r"c) Quel serait le mouvement si on tirait plus fort ?"),
               p(r"« Vitesse constante » en ligne droite : que vaut \(a\) ? Puis projette sur les deux axes."),
               p(r"Principe de l'inertie : \(\vec P+\vec R_N+\vec F+\vec f=\vec 0\).",
-               r"a) Sur \((Ox)\) : \(F\cos60^\circ-f=0\), <u>\(f=50\ \mathrm N\)</u>.",
-               r"b) Sur \((Oy)\) : \(R_N+F\sin60^\circ-mg=0\), donc \(R_N=500-86{,}6\), <u>\(R_N\approx413\ \mathrm N\)</u>.",
+               r"a) Sur \((Ox)\) : \(F\cos60^\circ-f=0\), donc \(f=F\cos60^\circ\), <u>\(f=50\ \mathrm N\)</u>.",
+               r"b) Sur \((Oy)\) : \(R_N+F\sin60^\circ-mg=0\), donc \(R_N=mg-F\sin60^\circ=500-86{,}6\), <u>\(R_N\approx413\ \mathrm N\)</u>.",
                r"c) \(F\cos60^\circ\) dépasserait \(f\) : \(a\gt0\), le mouvement serait accéléré."))
     + en_plus("les deux mangues (★★)",
               p(r"<strong>Les deux mangues.</strong> Du haut d'un immeuble de \(45\ \mathrm m\), on lâche une mangue \(M_1\) sans vitesse. "
@@ -445,9 +488,9 @@ tous les autres mouvements en ligne droite : lancer vers le haut, sol plat, cord
                  r"c) Calcule les deux vitesses d'arrivée au sol."),
               p(r"Axe vers le bas, origine en haut. \(M_2\) a une seconde de moins pour faire la même distance."),
               p(r"Une seule force, le poids : \(\vec a=\vec g\).",
-                 r"a) \(45=5t^2\), <u>\(t=3\ \mathrm s\)</u>.",
-                 r"b) \(M_2\) tombe pendant \(2\ \mathrm s\) : \(45=5\times4+v_0\times2\), <u>\(v_0=12{,}5\ms\)</u>.",
-                 r"c) \(v_1=10\times3\), <u>\(v_1=30\ms\)</u>. \(v_2=12{,}5+20\), <u>\(v_2=32{,}5\ms\)</u>.")),
+                 r"a) \(H=\frac12gt^2\), donc \(t=\sqrt{\dfrac{2H}{g}}\), <u>\(t=3\ \mathrm s\)</u>.",
+                 r"b) \(M_2\) tombe pendant \(2\ \mathrm s\) : \(H=\frac12gt'^2+v_0t'\), donc \(v_0=\dfrac{H-\frac12gt'^2}{t'}=\dfrac{45-20}{2}\), <u>\(v_0=12{,}5\ms\)</u>.",
+                 r"c) \(v_1=gt=10\times3\), <u>\(v_1=30\ms\)</u>. \(v_2=gt'+v_0=20+12{,}5\), <u>\(v_2=32{,}5\ms\)</u>.")),
 
     qcm("sortie", [
         (r"Une caisse est tirée par une corde inclinée vers le haut, sur un sol horizontal. La réaction normale est :",

@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\fill[matiere] (-3,0) arc (180:0:3) -- cycle; \draw[sol] (-3.4,0) -- (3.4,0) (-3,0) arc (180:0:3); \coordinate (M) at (50:3); \fill[mnbleu!12] (0,0) -- (M) -- (0,0 |- M) -- cycle; \fill (0,0) circle (1.5pt) node[below] {$O$}; \draw[dashed,mngris] (0,0) -- (0,3) node[above=2pt,black] {$S$};
+\draw (0,0) -- (M) node[midway,below right=-2pt] {$R$}; \draw[solide] (50:3.16) circle (.16) node[right=4pt] {$M$}; \draw (0,.9) arc (90:50:.9); \node at (70:1.2) {$\theta$};
+\draw[dashed,mngris] (M) -- (-1,0 |- M) (0,3) -- (-1,3); \draw[cote] (-.8,0) -- (-.8,0 |- M) node[midway,left,black] {$R\cos\theta$}; \draw[cherche] (-.8,0 |- M) -- (-.8,3); \node[mnrose,right] at (-.8,2.65) {$h$ ?};
+\end{tikzpicture}

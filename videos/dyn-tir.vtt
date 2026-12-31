@@ -5,426 +5,810 @@ WEBVTT
 Bonjour !
 
 2
-00:00:02.718 --> 00:00:07.477
-Un ballon est lancé à vingt mètres par seconde, avec un angle alpha au-dessus du sol.
+00:00:02.718 --> 00:00:07.406
+Un ballon est lancé avec une vitesse v zéro, qui fait un angle alpha avec le sol.
 
 3
-00:00:08.457 --> 00:00:10.019
+00:00:08.386 --> 00:00:09.948
 Il monte, il redescend.
 
 4
-00:00:10.999 --> 00:00:11.909
-À quelle hauteur ?
+00:00:10.928 --> 00:00:13.002
+On veut savoir où il est à chaque instant.
 
 5
-00:00:12.889 --> 00:00:14.110
-À quelle distance ?
+00:00:13.982 --> 00:00:16.539
+Pour y arriver, on suit toujours la même chaîne :
 
 6
-00:00:15.090 --> 00:00:19.096
-Tout le monde a peur de ce chapitre, et pourtant il n'y a qu'une seule force.
+00:00:16.852 --> 00:00:21.880
+l'accélération, puis la vitesse, puis la position, puis la trajectoire.
 
 7
-00:00:20.133 --> 00:00:20.744
-Laquelle ?
+00:00:22.874 --> 00:00:24.565
+Et on garde les lettres jusqu'au bout.
 
 8
-00:00:21.745 --> 00:00:24.429
-Pendant le vol, le pied ne touche plus le ballon.
+00:00:25.545 --> 00:00:27.065
+Les nombres viendront après.
 
 9
-00:00:25.409 --> 00:00:27.015
-L'air, on le néglige.
+00:00:28.102 --> 00:00:30.403
+Première étape, l'accélération.
 
 10
-00:00:27.995 --> 00:00:29.302
-Il ne reste que le poids.
+00:00:31.404 --> 00:00:32.270
+Quelles forces ?
 
 11
-00:00:30.282 --> 00:00:32.015
-Théorème du centre d'inertie :
+00:00:33.250 --> 00:00:35.935
+Pendant le vol, le pied ne touche plus le ballon.
 
 12
-00:00:32.355 --> 00:00:33.549
-le poids égale m a.
+00:00:36.915 --> 00:00:38.520
+L'air, on le néglige.
 
 13
-00:00:34.529 --> 00:00:35.509
-La masse s'en va :
+00:00:39.500 --> 00:00:40.807
+Il ne reste que le poids.
 
 14
-00:00:35.779 --> 00:00:38.023
-a égale g, du début à la fin.
+00:00:41.787 --> 00:00:43.520
+Théorème du centre d'inertie :
 
 15
-00:00:39.060 --> 00:00:39.969
-Je projette.
+00:00:43.861 --> 00:00:45.054
+le poids égale m a.
 
 16
-00:00:40.956 --> 00:00:42.874
-Sur O x, l'horizontale :
+00:00:46.035 --> 00:00:47.640
+Le poids, c'est m g.
 
 17
-00:00:43.186 --> 00:00:45.430
-le poids est vertical, il ne donne rien.
+00:00:48.620 --> 00:00:50.537
+La masse s'en va, et il reste :
 
 18
-00:00:46.410 --> 00:00:47.632
-a x égale zéro.
+00:00:50.807 --> 00:00:51.631
+a égale g.
 
 19
-00:00:48.612 --> 00:00:51.283
-Sur O y, qui monte, le poids descend :
+00:00:52.668 --> 00:00:53.634
+Dessinons g.
 
 20
-00:00:51.524 --> 00:00:52.675
-a y égale moins g.
+00:00:54.621 --> 00:00:57.618
+C'est une flèche verticale, dirigée vers le bas.
 
 21
-00:00:53.655 --> 00:00:54.791
-Voilà toute l'idée :
+00:00:58.598 --> 00:00:59.606
+Je la projette.
 
 22
-00:00:55.118 --> 00:00:57.035
-le ballon fait deux mouvements à la fois.
+00:01:00.587 --> 00:01:02.547
+Sur O x, l'horizontale :
 
 23
-00:00:58.016 --> 00:01:03.513
-Il avance sans jamais accélérer, et il monte puis retombe, comme si on l'avait lancé tout droit.
+00:01:02.930 --> 00:01:04.763
+une flèche verticale ne donne rien.
 
 24
-00:01:04.550 --> 00:01:06.680
-La vitesse de départ, maintenant.
+00:01:05.743 --> 00:01:07.291
+Donc g x égale zéro.
 
 25
-00:01:07.667 --> 00:01:10.238
-Elle est de travers, donc on la coupe en deux.
+00:01:08.271 --> 00:01:09.862
+Sur O y, qui monte :
 
 26
-00:01:11.218 --> 00:01:13.732
-Le côté qui touche l'angle, horizontal :
+00:01:10.118 --> 00:01:12.604
+g descend, donc g y égale moins g.
 
 27
-00:01:14.031 --> 00:01:15.522
-v zéro cosinus alpha.
+00:01:13.584 --> 00:01:15.132
+On l'écrit avec une accolade :
 
 28
-00:01:16.517 --> 00:01:18.676
-Le côté en face, vertical :
+00:01:15.374 --> 00:01:18.626
+en haut la coordonnée sur x, en bas la coordonnée sur y.
 
 29
-00:01:18.960 --> 00:01:20.380
-v zéro sinus alpha.
+00:01:19.606 --> 00:01:22.462
+Et comme a égale g, elles ont les mêmes coordonnées :
 
 30
-00:01:21.360 --> 00:01:24.443
-Ici, seize, et douze mètres par seconde.
-
-31
-00:01:25.479 --> 00:01:28.832
-De l'accélération à la vitesse, on prend une primitive.
-
-32
-00:01:29.833 --> 00:01:31.949
-Sur O x, rien ne change :
-
-33
-00:01:32.233 --> 00:01:34.677
-la vitesse reste v zéro cosinus alpha.
-
-34
-00:01:35.657 --> 00:01:38.000
-Sur O y, elle perd g chaque seconde :
-
-35
-00:01:38.299 --> 00:01:40.841
-moins g t, plus la vitesse de départ.
-
-36
-00:01:41.807 --> 00:01:44.492
-Encore une primitive, et on a la position.
-
-37
-00:01:45.472 --> 00:01:48.370
-x égale v zéro cosinus alpha, fois t.
-
-38
-00:01:48.384 --> 00:01:53.143
-y égale moins un demi de g t carré, plus v zéro sinus alpha, fois t.
-
-39
-00:01:54.123 --> 00:01:56.751
-On part de l'origine, donc on n'ajoute rien.
-
-40
-00:01:57.937 --> 00:01:58.861
-Avec nos nombres :
-
-41
-00:01:59.102 --> 00:02:03.250
-x égale seize t, y égale moins cinq t carré, plus douze t.
-
-42
-00:02:04.237 --> 00:02:06.453
-Ces deux lignes suffisent pour tout le reste.
-
-43
-00:02:07.433 --> 00:02:10.728
-Pour avoir le dessin de la trajectoire, on élimine le temps.
-
-44
-00:02:11.723 --> 00:02:15.742
-De la première, je tire t égale x sur v zéro cosinus alpha.
-
-45
-00:02:16.737 --> 00:02:18.171
-Et je le mets dans la seconde :
-
-46
-00:02:18.498 --> 00:02:20.501
-voilà l'équation de la trajectoire.
-
-47
-00:02:21.481 --> 00:02:22.390
-Du x carré :
-
-48
-00:02:22.674 --> 00:02:23.825
-c'est une parabole.
-
-49
-00:02:25.012 --> 00:02:25.992
-Première question :
-
-50
-00:02:26.290 --> 00:02:27.597
-la hauteur maximale.
-
-51
-00:02:28.584 --> 00:02:32.391
-Au sommet, le ballon ne monte plus, et ne descend pas encore.
-
-52
-00:02:33.371 --> 00:02:35.729
-C'est v y qui est nulle, pas la vitesse :
-
-53
-00:02:36.041 --> 00:02:37.078
-il avance toujours.
-
-54
-00:02:38.072 --> 00:02:40.331
-Donc t égale un virgule deux seconde.
-
-55
-00:02:41.311 --> 00:02:42.561
-Je mets cette date dans y :
-
-56
-00:02:42.803 --> 00:02:43.712
-sept mètres vingt.
-
-57
-00:02:44.748 --> 00:02:45.785
-Deuxième question :
-
-58
-00:02:46.027 --> 00:02:46.851
-où retombe-t-il ?
-
-59
-00:02:47.838 --> 00:02:49.315
-Au sol, y est nul.
-
-60
-00:02:50.295 --> 00:02:51.261
-Deux solutions :
-
-61
-00:02:51.559 --> 00:02:53.661
-t égale zéro, c'est le départ.
-
-62
-00:02:54.642 --> 00:02:57.994
-Et t égale deux virgule quatre secondes, c'est la chute.
-
-63
-00:02:58.974 --> 00:03:00.025
-Je la mets dans x :
-
-64
-00:03:00.323 --> 00:03:01.687
-trente-huit mètres quarante.
-
-65
-00:03:02.724 --> 00:03:03.775
-Troisième question :
-
-66
-00:03:04.087 --> 00:03:05.593
-passe-t-il au-dessus d'un mur ?
-
-67
-00:03:06.580 --> 00:03:09.336
-Le mur est à dix mètres, il fait deux mètres de haut.
-
-68
-00:03:10.330 --> 00:03:13.299
-Je calcule la hauteur du ballon juste au-dessus du mur :
-
-69
-00:03:13.597 --> 00:03:14.961
-cinq mètres cinquante.
-
-70
-00:03:15.941 --> 00:03:16.992
-C'est plus que deux :
-
-71
-00:03:17.290 --> 00:03:18.001
-il passe.
-
-72
-00:03:18.981 --> 00:03:22.802
-N'oublie jamais d'écrire la comparaison, c'est elle qui rapporte les points.
-
-73
-00:03:24.088 --> 00:03:25.509
-On change de situation.
-
-74
-00:03:26.496 --> 00:03:32.618
-Une bille quitte une table, à vingt mètres du sol, avec une vitesse horizontale de quinze mètres par seconde.
-
-75
-00:03:33.598 --> 00:03:34.706
-Quelle est la force ?
-
-76
-00:03:35.686 --> 00:03:37.575
-Toujours le poids, tout seul.
-
-77
-00:03:38.556 --> 00:03:39.592
-Donc a égale g.
-
-78
-00:03:39.607 --> 00:03:42.064
+00:01:22.675 --> 00:01:25.104
 a x égale zéro, a y égale moins g.
 
+31
+00:01:26.290 --> 00:01:28.478
+Deuxième étape, la vitesse.
+
+32
+00:01:29.465 --> 00:01:32.434
+L'accélération, c'est la dérivée de la vitesse.
+
+33
+00:01:33.414 --> 00:01:36.738
+Donc pour revenir à la vitesse, on fait le chemin inverse :
+
+34
+00:01:37.022 --> 00:01:38.286
+on prend une primitive.
+
+35
+00:01:39.280 --> 00:01:43.101
+Attention, une primitive s'accompagne toujours d'une constante.
+
+36
+00:01:44.096 --> 00:01:44.848
+Sur x :
+
+37
+00:01:45.090 --> 00:01:47.022
+quelle fonction a pour dérivée zéro ?
+
+38
+00:01:48.002 --> 00:01:49.010
+Une constante.
+
+39
+00:01:49.990 --> 00:01:50.971
+Je l'appelle C un.
+
+40
+00:01:51.951 --> 00:01:52.434
+Sur y :
+
+41
+00:01:52.775 --> 00:01:57.760
+la primitive de moins g, c'est moins g t, plus une autre constante, C deux.
+
+42
+00:01:58.740 --> 00:02:02.022
+Voilà le vecteur vitesse, avec deux constantes à trouver.
+
+43
+00:02:03.058 --> 00:02:04.010
+Comment les trouver ?
+
+44
+00:02:04.997 --> 00:02:06.204
+Avec ce que l'on connaît :
+
+45
+00:02:06.545 --> 00:02:09.074
+la vitesse au départ, à t égale zéro.
+
+46
+00:02:10.054 --> 00:02:10.920
+C'est v zéro.
+
+47
+00:02:11.901 --> 00:02:14.372
+Elle est inclinée, donc je la coupe en deux.
+
+48
+00:02:15.352 --> 00:02:16.830
+Le côté qui touche l'angle :
+
+49
+00:02:17.142 --> 00:02:18.648
+v zéro cosinus alpha.
+
+50
+00:02:19.628 --> 00:02:21.233
+Le côté en face de l'angle :
+
+51
+00:02:21.574 --> 00:02:23.037
+v zéro sinus alpha.
+
+52
+00:02:24.017 --> 00:02:26.744
+Ce sont les conditions initiales de la vitesse.
+
+53
+00:02:27.781 --> 00:02:30.196
+Je remplace t par zéro dans mes deux lignes.
+
+54
+00:02:31.183 --> 00:02:35.856
+Sur x, il reste C un, donc C un égale v zéro cosinus alpha.
+
+55
+00:02:36.850 --> 00:02:39.876
+Sur y, moins g fois zéro, ça fait zéro.
+
+56
+00:02:40.856 --> 00:02:44.663
+Il reste C deux, donc C deux égale v zéro sinus alpha.
+
+57
+00:02:45.643 --> 00:02:47.561
+Je remets ces valeurs à leur place.
+
+58
+00:02:48.541 --> 00:02:50.430
+Et voilà la vitesse à chaque instant.
+
+59
+00:02:51.410 --> 00:02:53.512
+Sur x, elle ne change jamais.
+
+60
+00:02:54.492 --> 00:02:57.177
+Sur y, elle diminue de g chaque seconde.
+
+61
+00:02:58.464 --> 00:03:00.623
+Troisième étape, la position.
+
+62
+00:03:01.624 --> 00:03:02.590
+Même travail.
+
+63
+00:03:03.570 --> 00:03:06.226
+La vitesse, c'est la dérivée de la position.
+
+64
+00:03:07.206 --> 00:03:09.223
+Donc je prends encore une primitive.
+
+65
+00:03:10.204 --> 00:03:10.956
+Sur x :
+
+66
+00:03:11.212 --> 00:03:14.536
+la primitive d'une constante, c'est cette constante fois t.
+
+67
+00:03:15.516 --> 00:03:19.351
+Donc v zéro cosinus alpha, fois t, plus C trois.
+
+68
+00:03:20.331 --> 00:03:20.843
+Sur y :
+
+69
+00:03:21.212 --> 00:03:24.919
+la primitive de moins g t, c'est moins un demi de g t carré.
+
+70
+00:03:25.900 --> 00:03:30.516
+Celle de v zéro sinus alpha, c'est v zéro sinus alpha, fois t.
+
+71
+00:03:31.496 --> 00:03:32.775
+Et plus C quatre.
+
+72
+00:03:33.769 --> 00:03:35.118
+Encore deux constantes.
+
+73
+00:03:36.155 --> 00:03:37.973
+Où est le ballon à t égale zéro ?
+
+74
+00:03:38.960 --> 00:03:40.324
+Il part de l'origine O.
+
+75
+00:03:41.318 --> 00:03:43.974
+Donc x égale zéro, et y égale zéro.
+
+76
+00:03:44.955 --> 00:03:46.446
+Je remplace t par zéro :
+
+77
+00:03:46.759 --> 00:03:48.719
+tous les termes avec t disparaissent.
+
+78
+00:03:49.699 --> 00:03:53.207
+Il reste C trois égale zéro, et C quatre égale zéro.
+
 79
-00:03:43.044 --> 00:03:44.067
-Rien n'a changé.
+00:03:54.188 --> 00:03:56.020
+Ce sont les équations horaires.
 
 80
-00:03:45.104 --> 00:03:47.178
-Ce qui change, c'est le départ.
+00:03:57.000 --> 00:03:59.117
+Et si le ballon partait d'une hauteur h ?
 
 81
-00:03:48.164 --> 00:03:49.713
-La vitesse est horizontale :
+00:04:00.111 --> 00:04:01.574
+C quatre vaudrait h.
 
 82
-00:03:50.011 --> 00:03:52.596
-v zéro sur O x, et zéro sur O y.
+00:04:02.554 --> 00:04:05.153
+Voilà à quoi servent les conditions initiales.
 
 83
-00:03:53.576 --> 00:03:55.182
-Et la bille part de la hauteur h.
+00:04:06.440 --> 00:04:09.366
+Il y a une deuxième façon, beaucoup plus directe.
 
 84
-00:03:55.253 --> 00:03:56.503
-x égale v zéro t.
+00:04:10.353 --> 00:04:15.609
+Quand l'accélération est constante, on connaît déjà la forme de la réponse, sur chaque axe.
 
 85
-00:03:56.517 --> 00:03:59.514
-y égale moins un demi de g t carré, plus h.
+00:04:16.589 --> 00:04:23.933
+x égale un demi de a x t carré, plus la vitesse de départ sur x, fois t, plus la position de départ.
 
 86
-00:04:00.494 --> 00:04:02.227
-Elle touche le sol quand y est nul :
+00:04:24.913 --> 00:04:26.262
+Et la même chose pour y.
 
 87
-00:04:02.483 --> 00:04:04.343
-deux secondes, à trente mètres.
+00:04:27.299 --> 00:04:30.609
+Il ne reste qu'à aller chercher les coordonnées, une par une.
 
 88
-00:04:05.324 --> 00:04:06.091
-Et remarque :
+00:04:31.596 --> 00:04:32.704
+L'accélération :
 
 89
-00:04:06.389 --> 00:04:08.292
-v zéro n'intervient pas dans la durée.
+00:04:32.974 --> 00:04:34.479
+zéro, et moins g.
 
 90
-00:04:09.272 --> 00:04:13.122
-Lancée plus vite, elle va plus loin, mais elle tombe dans le même temps.
+00:04:35.459 --> 00:04:36.766
+La vitesse de départ :
 
 91
-00:04:14.159 --> 00:04:16.204
-Et si on te demande la vitesse au sol ?
+00:04:37.022 --> 00:04:40.289
+v zéro cosinus alpha, et v zéro sinus alpha.
 
 92
-00:04:17.191 --> 00:04:18.569
-Pas besoin de tout cela.
+00:04:41.283 --> 00:04:42.761
+La position de départ :
 
 93
-00:04:19.549 --> 00:04:24.052
-Énergie cinétique, une ligne, et on trouve vingt-cinq mètres par seconde.
+00:04:43.016 --> 00:04:44.380
+zéro, et zéro.
 
 94
-00:04:25.339 --> 00:04:26.120
-On résume.
+00:04:45.360 --> 00:04:47.448
+Et je remplace, directement.
 
 95
-00:04:27.107 --> 00:04:29.238
-Le projectile, c'est une chaîne.
+00:04:48.428 --> 00:04:51.241
+On retrouve exactement les mêmes équations horaires.
 
 96
-00:04:30.218 --> 00:04:32.263
-Le théorème donne l'accélération.
+00:04:52.221 --> 00:04:54.835
+La première façon montre d'où viennent les formules.
 
 97
-00:04:33.257 --> 00:04:35.218
-Une primitive donne la vitesse.
+00:04:55.815 --> 00:04:57.320
+La seconde va plus vite.
 
 98
-00:04:36.198 --> 00:04:37.817
-Une autre donne la position.
+00:04:58.300 --> 00:05:03.542
+Choisis celle que tu préfères, mais si l'énoncé dit « établir », montre d'où ça vient.
 
 99
-00:04:38.797 --> 00:04:40.885
-Ensuite, je traduis la question.
+00:05:04.829 --> 00:05:07.130
+Quatrième étape, la trajectoire :
 
 100
-00:04:41.865 --> 00:04:42.576
-Le sommet :
+00:05:07.400 --> 00:05:08.849
+c'est le dessin de la courbe.
 
 101
-00:04:42.874 --> 00:04:43.911
-v y égale zéro.
+00:05:09.836 --> 00:05:12.449
+Une relation entre y et x, sans le temps.
 
 102
-00:04:44.891 --> 00:04:45.530
-La chute :
+00:05:13.443 --> 00:05:14.708
+Donc on chasse le temps.
 
 103
-00:04:45.786 --> 00:04:46.681
-y égale zéro.
+00:05:15.688 --> 00:05:17.804
+De la première ligne, je tire t :
 
 104
-00:04:47.661 --> 00:04:48.485
-L'obstacle :
+00:05:18.131 --> 00:05:20.844
+t égale x, sur v zéro cosinus alpha.
 
 105
-00:04:48.769 --> 00:04:50.715
-je calcule y, et je compare.
+00:05:21.824 --> 00:05:24.651
+Et je le mets dans la deuxième, partout où il y a t.
 
 106
-00:04:51.695 --> 00:04:54.195
-À toi de jouer, avec le lancer du poids.
+00:05:25.631 --> 00:05:26.639
+Le premier terme :
 
 107
-00:04:55.175 --> 00:04:55.928
+00:05:26.966 --> 00:05:27.932
+j'élève au carré.
+
+108
+00:05:28.912 --> 00:05:29.708
+Le deuxième :
+
+109
+00:05:30.006 --> 00:05:34.466
+v zéro se simplifie, et sinus sur cosinus, c'est la tangente.
+
+110
+00:05:35.446 --> 00:05:37.563
+Voilà l'équation de la trajectoire.
+
+111
+00:05:38.543 --> 00:05:39.452
+Du x carré :
+
+112
+00:05:39.736 --> 00:05:40.887
+c'est une parabole.
+
+113
+00:05:42.173 --> 00:05:44.503
+Maintenant, on peut répondre aux questions.
+
+114
+00:05:45.490 --> 00:05:46.300
+La première :
+
+115
+00:05:46.584 --> 00:05:47.990
+quelle est la hauteur maximale ?
+
+116
+00:05:48.970 --> 00:05:51.925
+C'est cette distance, H, du sol au sommet.
+
+117
+00:05:52.905 --> 00:05:56.712
+Au sommet, le ballon ne monte plus, et ne descend pas encore.
+
+118
+00:05:57.692 --> 00:06:00.050
+C'est v y qui est nulle, pas la vitesse :
+
+119
+00:06:00.362 --> 00:06:01.399
+il avance toujours.
+
+120
+00:06:02.393 --> 00:06:03.856
+J'en tire la date du sommet :
+
+121
+00:06:04.155 --> 00:06:06.399
+v zéro sinus alpha, sur g.
+
+122
+00:06:07.379 --> 00:06:09.837
+Je mets cette date dans y, et je trouve H :
+
+123
+00:06:10.149 --> 00:06:13.615
+v zéro carré, sinus carré alpha, sur deux g.
+
+124
+00:06:14.652 --> 00:06:15.831
+Voilà l'expression.
+
+125
+00:06:16.832 --> 00:06:18.749
+Beaucoup d'exercices s'arrêtent là.
+
+126
+00:06:19.730 --> 00:06:22.684
+Et si on te donne des nombres, tu remplaces à la fin.
+
+127
+00:06:23.664 --> 00:06:27.215
+Avec vingt mètres par seconde, et un sinus de zéro virgule six :
+
+128
+00:06:27.514 --> 00:06:30.070
+cent quarante-quatre sur vingt, sept mètres vingt.
+
+129
+00:06:31.257 --> 00:06:32.294
+Deuxième question :
+
+130
+00:06:32.536 --> 00:06:33.359
+où retombe-t-il ?
+
+131
+00:06:34.346 --> 00:06:37.386
+On cherche la distance O I, qu'on appelle la portée.
+
+132
+00:06:38.381 --> 00:06:39.858
+Au sol, y est nul.
+
+133
+00:06:40.838 --> 00:06:42.258
+Je mets t en facteur.
+
+134
+00:06:43.238 --> 00:06:44.204
+Deux solutions :
+
+135
+00:06:44.503 --> 00:06:46.605
+t égale zéro, c'est le départ.
+
+136
+00:06:47.585 --> 00:06:49.133
+L'autre, c'est la chute :
+
+137
+00:06:49.346 --> 00:06:51.790
+deux v zéro sinus alpha, sur g.
+
+138
+00:06:52.770 --> 00:06:53.835
+Je la mets dans x :
+
+139
+00:06:54.062 --> 00:06:55.980
+et j'obtiens l'expression de la portée.
+
+140
+00:06:56.960 --> 00:07:00.298
+Deux sinus cosinus, c'est le sinus de deux alpha.
+
+141
+00:07:01.278 --> 00:07:02.202
+Avec les nombres :
+
+142
+00:07:02.486 --> 00:07:03.878
+trente-huit mètres quarante.
+
+143
+00:07:05.064 --> 00:07:06.116
+Troisième question :
+
+144
+00:07:06.414 --> 00:07:07.905
+passe-t-il au-dessus du mur ?
+
+145
+00:07:08.907 --> 00:07:11.605
+Il est à dix mètres, et il fait deux mètres de haut.
+
+146
+00:07:12.600 --> 00:07:16.336
+Ici, on ne parle pas de temps, mais d'une position x.
+
+147
+00:07:17.316 --> 00:07:19.617
+On prend donc l'équation de la trajectoire :
+
+148
+00:07:19.943 --> 00:07:22.699
+et je remplace x par la distance du mur, d.
+
+149
+00:07:22.813 --> 00:07:25.341
+C'est la hauteur du ballon juste au-dessus du mur.
+
+150
+00:07:26.321 --> 00:07:27.245
+Avec les nombres :
+
+151
+00:07:27.543 --> 00:07:28.906
+cinq mètres cinquante.
+
+152
+00:07:29.887 --> 00:07:30.938
+C'est plus que deux :
+
+153
+00:07:31.236 --> 00:07:31.946
+il passe.
+
+154
+00:07:32.926 --> 00:07:36.747
+N'oublie jamais d'écrire la comparaison, c'est elle qui rapporte les points.
+
+155
+00:07:38.034 --> 00:07:39.455
+On change de situation.
+
+156
+00:07:40.442 --> 00:07:45.399
+Une bille quitte une table, à la hauteur h, avec une vitesse horizontale v zéro.
+
+157
+00:07:46.393 --> 00:07:47.501
+Quelle est la force ?
+
+158
+00:07:48.481 --> 00:07:50.371
+Toujours le poids, tout seul.
+
+159
+00:07:51.351 --> 00:07:53.055
+Théorème du centre d'inertie :
+
+160
+00:07:53.339 --> 00:07:54.220
+a égale g.
+
+161
+00:07:55.214 --> 00:07:58.311
+Donc a x égale zéro, et a y égale moins g.
+
+162
+00:07:59.291 --> 00:08:00.314
+Rien n'a changé.
+
+163
+00:08:01.351 --> 00:08:02.302
+Une primitive :
+
+164
+00:08:02.586 --> 00:08:04.760
+C un, et moins g t plus C deux.
+
+165
+00:08:05.747 --> 00:08:07.806
+La vitesse de départ est horizontale :
+
+166
+00:08:08.105 --> 00:08:10.448
+v zéro sur x, et zéro sur y.
+
+167
+00:08:11.428 --> 00:08:14.639
+Donc C un égale v zéro, et C deux égale zéro.
+
+168
+00:08:15.619 --> 00:08:16.997
+Encore une primitive.
+
+169
+00:08:17.977 --> 00:08:21.826
+Pour simplifier, je place x égale zéro au bord de la table.
+
+170
+00:08:22.806 --> 00:08:25.519
+Au départ, la bille est à la hauteur h.
+
+171
+00:08:26.499 --> 00:08:30.235
+Donc C trois égale zéro, et cette fois C quatre égale h.
+
+172
+00:08:31.215 --> 00:08:33.928
+Voilà les équations horaires du tir horizontal.
+
+173
+00:08:35.115 --> 00:08:38.723
+Au bout de combien de temps touche-t-elle le sol, et à quelle distance ?
+
+174
+00:08:39.724 --> 00:08:41.187
+Au sol, y est nul :
+
+175
+00:08:41.471 --> 00:08:43.531
+un demi de g t carré égale h.
+
+176
+00:08:44.511 --> 00:08:46.997
+Donc t égale racine de deux h sur g.
+
+177
+00:08:47.977 --> 00:08:50.207
+Et x, c'est v zéro fois ce temps.
+
+178
+00:08:51.187 --> 00:08:54.185
+Avec vingt mètres de haut, et quinze mètres par seconde :
+
+179
+00:08:54.383 --> 00:08:56.187
+deux secondes, à trente mètres.
+
+180
+00:08:57.167 --> 00:08:57.920
+Et remarque :
+
+181
+00:08:58.233 --> 00:09:00.236
+v zéro n'est pas dans la formule du temps.
+
+182
+00:09:01.216 --> 00:09:05.065
+Lancée plus vite, elle va plus loin, mais elle tombe dans le même temps.
+
+183
+00:09:06.252 --> 00:09:07.317
+Dernière question :
+
+184
+00:09:07.601 --> 00:09:09.562
+avec quelle vitesse arrive-t-elle au sol ?
+
+185
+00:09:10.563 --> 00:09:13.375
+Une vitesse, une hauteur, pas de temps :
+
+186
+00:09:13.716 --> 00:09:15.662
+théorème de l'énergie cinétique.
+
+187
+00:09:16.657 --> 00:09:18.191
+Le poids donne m g h.
+
+188
+00:09:19.171 --> 00:09:24.057
+La masse se simplifie, et v égale racine de v zéro carré plus deux g h.
+
+189
+00:09:25.037 --> 00:09:28.091
+Une ligne, et on trouve vingt-cinq mètres par seconde.
+
+190
+00:09:29.378 --> 00:09:30.159
+On résume.
+
+191
+00:09:31.146 --> 00:09:33.277
+Le projectile, c'est une chaîne.
+
+192
+00:09:34.257 --> 00:09:36.700
+À chaque primitive, une constante.
+
+193
+00:09:37.694 --> 00:09:40.180
+Et les conditions initiales donnent sa valeur.
+
+194
+00:09:41.160 --> 00:09:43.248
+Ensuite, je traduis la question.
+
+195
+00:09:44.228 --> 00:09:44.939
+Le sommet :
+
+196
+00:09:45.237 --> 00:09:46.274
+v y égale zéro.
+
+197
+00:09:47.254 --> 00:09:47.893
+La chute :
+
+198
+00:09:48.149 --> 00:09:49.044
+y égale zéro.
+
+199
+00:09:50.024 --> 00:09:50.848
+L'obstacle :
+
+200
+00:09:51.132 --> 00:09:53.078
+je calcule y, et je compare.
+
+201
+00:09:54.058 --> 00:09:56.728
+D'abord l'expression, ensuite les nombres.
+
+202
+00:09:57.723 --> 00:10:00.223
+À toi de jouer, avec le lancer du poids.
+
+203
+00:10:01.203 --> 00:10:01.956
 À bientôt !
 

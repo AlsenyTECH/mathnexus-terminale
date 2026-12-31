@@ -94,6 +94,9 @@ modifié : on y reprend seulement les bons exercices.
 
 - 31/12/2026 : toutes les étapes de cours sont au format court ; la dynamique s'arrête là. La gravitation (`PLAN-gravitation.md`) et la chimie (`PLAN-chimie.md`) se font
   dans d'autres conversations (demande d'Alseny). Reste : relecture, évaluations inchangées, puis retour sur la cinématique au format court (7 étapes, `PLAN-cinematique.md`).
+- 31/12/2026 (Alseny, relecture de la v12) : ajouter le choc élastique à deux dimensions (billard) ; donner les expressions littérales avant les nombres partout ; figures qui
+  montrent la grandeur cherchée ; projectile refait avec les constantes d'intégration et la deuxième façon directe ; questions écrites à l'écran dans les vidéos ; « M. » corrigé.
+  Les neuf vidéos `dyn-*` au format court ont été refaites. Formules contrôlées par `outils/verif_dynamique_litteral.py`.
 - Règles communes à tous les parcours : `METHODE-PARCOURS.md`.
 
 ## Technique
