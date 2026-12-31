@@ -1,0 +1,11 @@
+% L'arbre d'identification (oxydant en excès)
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \tikzset{q/.style={draw=mnbleu, rounded corners=5pt, fill=mnbleu!8, align=center, font=\sffamily, minimum height=1cm, inner sep=6pt}, r/.style={draw=mnrose, rounded corners=5pt, fill=mnrose!8, align=center, font=\sffamily, line width=1pt, minimum height=1.15cm, inner sep=6pt}}
+  \node[q] (a) at (0,0) {La solution orange\\ devient-elle verte ?};
+  \node[r] (t) at (5.6,0) {alcool\\ \textbf{tertiaire}};
+  \node[q] (b) at (0,-2.4) {Le produit donne-t-il un\\ pr\'ecipit\'e jaune avec la DNPH ?};
+  \node[r] (p) at (5.6,-2.4) {acide carboxylique,\\ alcool \textbf{primaire}};
+  \node[r] (s) at (0,-4.8) {c\'etone,\\ alcool \textbf{secondaire}};
+  \draw[donne] (a)--(t) node[midway, above, note] {non}; \draw[donne] (a)--(b) node[midway, right, note] {oui};
+  \draw[donne] (b)--(p) node[midway, above, note] {non}; \draw[donne] (b)--(s) node[midway, right, note] {oui};
+\end{tikzpicture}

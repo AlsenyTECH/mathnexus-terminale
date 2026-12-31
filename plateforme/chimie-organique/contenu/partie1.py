@@ -248,3 +248,213 @@ forme quatre liaisons.</p>""",
         r"Masse obtenue : \(m'=\eta\times\dfrac{m}{M}\times M'\). On passe toujours par les moles.",
     ]),
 ))
+
+
+# ---------------------------------------------------------------- Étape 2 : l'oxydation ménagée
+CORPS["oxydation"] = M(etape(
+    qcm("entree", [
+        (r"Le 2-méthylpropan-2-ol [[CH3-C(CH3)(OH)-CH3]] est un alcool :",
+         [r"primaire", r"secondaire", r"tertiaire"], 2,
+         r"Trois carbones sont attachés au carbone qui porte [[OH]]."),
+        (r"Un oxydant est une espèce qui :",
+         [r"capte des électrons", r"cède des électrons", r"cède des protons"], 0,
+         r"L'oxydant capte les électrons que le réducteur cède. Ici, l'alcool sera le réducteur."),
+        (r"Dans une demi-équation en milieu acide, on équilibre les atomes d'oxygène avec :",
+         [r"\(\mathrm{O_2}\)", r"\(\mathrm{H_2O}\)", r"\(\mathrm{H^+}\)"], 1,
+         r"L'oxygène avec \(\mathrm{H_2O}\), l'hydrogène avec \(\mathrm{H^+}\), puis les charges avec les électrons."),
+    ]),
+
+    # 1. Comprendre
+    r"""<h4>Qui est dans chaque flacon ?</h4>
+<p>Tu connais les quatre alcools \(\mathrm{C_4H_{10}O}\) de l'étagère. Mais lequel est dans quel flacon ? On verse dans chacun une solution <strong>orange</strong> de
+dichromate de potassium, en milieu acide. Trois mélanges deviennent verts. <strong>Le quatrième reste orange.</strong></p>
+<p>Tu vas comprendre pourquoi, écrire les équations, puis mettre un nom sur chaque flacon.</p>
+"""
+    + video("chi-oxydation.mp4", "L'oxydation ménagée : ce qui part, les équations, l'enquête sur les quatre flacons", "6 min 42")
+    + retenir(corps=r"<p>L'oxydation est <strong>ménagée</strong> quand la chaîne de carbones reste entière. Seul le carbone fonctionnel est transformé.</p>"
+              r"<p>L'alcool perd <strong>deux H</strong> : celui de [[OH]], et un H du carbone fonctionnel. À la place, une double liaison \(\mathrm{C{=}O}\) se forme.</p>",
+              label="L'idée de l'étape")
+    + figure("oxy-principe",
+             alt="Alcool primaire : deux H sur le carbone fonctionnel. Secondaire : un H. Tertiaire : aucun H, pas de réaction.",
+             legende=r"Je regarde le carbone fonctionnel, en jaune, et je compte ses H, en orange.")
+    + p(r"<strong>Pourquoi le tertiaire ne réagit-il pas ?</strong> Son carbone fonctionnel n'a aucun H à perdre. Pour l'oxyder, il faudrait casser la chaîne : ce ne serait plus une oxydation ménagée.")
+    + tableau(["Alcool", "En défaut", "En excès"], [
+        [r"primaire", r"aldéhyde", r"<strong>acide</strong>"],
+        [r"secondaire", r"cétone", r"cétone"],
+        [r"tertiaire", r"rien", r"rien"],
+      ])
+    + modele("l'alcool secondaire",
+             figure("oxy-secondaire",
+                    alt="Le butan-2-ol perd le H de son groupe OH et le H de son carbone fonctionnel. Une double liaison C=O se forme : c'est la butanone.",
+                    legende="En orange, les deux H qui partent et la double liaison qui se forme. En rose, le produit.")
+             + p(r"<strong>Ce qui casse.</strong> \(\mathrm{O{-}H}\), et \(\mathrm{C{-}H}\) sur le carbone fonctionnel.",
+                 r"<strong>Ce qui part.</strong> Deux H, c'est-à-dire deux \(\mathrm{H^+}\) et deux électrons. L'oxydant prend les électrons.",
+                 r"<strong>Ce qui se lie.</strong> \(\mathrm C\) et \(\mathrm O\), une deuxième fois."),
+             r"L'équation-bilan de l'oxydation du butan-2-ol par l'ion dichromate \(\mathrm{Cr_2O_7^{2-}}\) en milieu acide.",
+             r"Deux demi-équations. Le nombre d'électrons cédés doit être égal au nombre d'électrons captés.",
+             r"\[\mathrm{3\,C_4H_{10}O+Cr_2O_7^{2-}+8\,H^+}\]\[\mathrm{\longrightarrow3\,C_4H_8O+2\,Cr^{3+}+7\,H_2O}\]"
+             r"<p>L'ion \(\mathrm{Cr_2O_7^{2-}}\) est <strong>orange</strong>, l'ion \(\mathrm{Cr^{3+}}\) est <strong>vert</strong> : le changement de couleur prouve que l'alcool a été oxydé.</p>",
+             r"Oublier de simplifier les \(\mathrm{H^+}\). Il y en a 14 à gauche et 6 à droite : il en reste 8 à gauche.",
+             r"""<p>L'alcool cède 2 électrons :</p><p>\(\mathrm{C_4H_{10}O\longrightarrow C_4H_8O+2\,H^++2\,e^-}\) \((\times3)\)</p>
+<p>L'ion dichromate en capte 6 :</p><p>\(\mathrm{Cr_2O_7^{2-}+14\,H^++6\,e^-}\)</p><p>\(\mathrm{\longrightarrow2\,Cr^{3+}+7\,H_2O}\) \((\times1)\)</p>
+<p>On ajoute, les électrons disparaissent, et on simplifie les \(\mathrm{H^+}\) :</p>
+<p><u>\(\mathrm{3\,C_4H_{10}O+Cr_2O_7^{2-}+8\,H^+}\)</u></p><p><u>\(\mathrm{\longrightarrow3\,C_4H_8O+2\,Cr^{3+}+7\,H_2O}\)</u></p>
+<p>Contrôle des charges : à gauche \(-2+8=+6\), à droite \(2\times3=+6\).</p>""",
+             volet(r"Et si l'énoncé écrit \(\mathrm{H_3O^+}\) ?",
+                   r"<p>\(\mathrm{H_3O^+}\), c'est \(\mathrm{H^+}\) porté par une molécule d'eau. On ajoute donc autant de \(\mathrm{H_2O}\) des deux côtés : ici, 8.</p>"
+                   r"<p>\(\mathrm{3\,C_4H_{10}O+Cr_2O_7^{2-}+8\,H_3O^+}\)</p><p>\(\mathrm{\longrightarrow3\,C_4H_8O+2\,Cr^{3+}+15\,H_2O}\)</p>")),
+
+    # 2. Les cas voisins
+    p(r"<strong>Les cas voisins.</strong> Même méthode. Demande-toi : <strong>quelle classe ? L'oxydant est-il en excès ? Combien d'électrons l'alcool cède-t-il ?</strong>")
+    + cas("L'alcool primaire",
+          figure("oxy-primaire",
+                 alt="Le butan-1-ol donne le butanal si l'oxydant est en défaut, et l'acide butanoïque si l'oxydant est en excès.",
+                 legende="En rose, le produit. C'est la quantité d'oxydant qui décide."),
+          r"Le produit, puis l'équation quand l'oxydant est en excès.",
+          r"Le mot de l'énoncé. « En défaut » : aldéhyde. « En excès » : on écrit <strong>directement l'acide carboxylique</strong>, avec le couple acide / alcool.",
+          r"<p><strong>En excès</strong>, l'alcool cède 4 électrons :</p>\[\mathrm{C_4H_{10}O+H_2O\longrightarrow C_4H_8O_2+4\,H^++4\,e^-}\]"
+          r"\[\mathrm{3\,C_4H_{10}O+2\,Cr_2O_7^{2-}+16\,H^+}\]\[\mathrm{\longrightarrow3\,C_4H_8O_2+4\,Cr^{3+}+11\,H_2O}\]"
+          r"<p><strong>En défaut</strong>, il en cède 2 et donne le butanal. L'équation est celle de la situation modèle, avec les mêmes coefficients.</p>",
+          r"Garder 2 électrons pour l'acide. Il y a un \(\mathrm O\) de plus dans l'acide : il vient de l'eau, et le nombre d'électrons passe à 4.",
+          r"""<p><strong>Dans certains alcootests, le conducteur souffle sur des cristaux orange de dichromate. S'il a bu, ils verdissent. L'oxydant est en excès. Écris l'équation.</strong></p>
+<p>L'éthanol [[CH3-CH2-OH]] est primaire et l'oxydant est en excès : on obtient l'acide éthanoïque [[CH3-COOH]].</p>
+<p>\(\mathrm{C_2H_6O+H_2O\longrightarrow C_2H_4O_2+4\,H^++4\,e^-}\) \((\times3)\)</p>
+<p>\(\mathrm{Cr_2O_7^{2-}+14\,H^++6\,e^-}\)</p><p>\(\mathrm{\longrightarrow2\,Cr^{3+}+7\,H_2O}\) \((\times2)\)</p>
+<p>12 électrons des deux côtés. On simplifie \(\mathrm{H^+}\) (\(28-12=16\)) et \(\mathrm{H_2O}\) (\(14-3=11\)) :</p>
+<p><u>\(\mathrm{3\,C_2H_6O+2\,Cr_2O_7^{2-}+16\,H^+}\)</u></p><p><u>\(\mathrm{\longrightarrow3\,C_2H_4O_2+4\,Cr^{3+}+11\,H_2O}\)</u></p>""")
+    + variante("Avec l'ion permanganate", "",
+               r"L'oxydant est \(\mathrm{MnO_4^-}\), violet. Il capte 5 électrons et devient \(\mathrm{Mn^{2+}}\), incolore :</p><p>\(\mathrm{MnO_4^-+8\,H^++5\,e^-\longrightarrow Mn^{2+}+4\,H_2O}\)",
+               r"Le même produit organique. Seuls les coefficients changent.",
+               r"Copier les coefficients du dichromate. On refait toujours le compte des électrons.",
+               r"""<p><strong>Équilibre l'oxydation du butan-2-ol par l'ion permanganate.</strong></p>
+<p>L'alcool cède 2 électrons (\(\times5\)), \(\mathrm{MnO_4^-}\) en capte 5 (\(\times2\)). Total : 10.</p>
+<p>\(\mathrm{H^+}\) : \(16-10=6\).</p>
+<p><u>\(\mathrm{5\,C_4H_{10}O+2\,MnO_4^-+6\,H^+}\)</u></p><p><u>\(\mathrm{\longrightarrow5\,C_4H_8O+2\,Mn^{2+}+8\,H_2O}\)</u></p>
+<p>Contrôle des charges : \(-2+6=+4\) et \(2\times2=+4\).</p>""")
+    + cas("Reconnaître le produit : les tests",
+          figure("oxy-arbre",
+                 alt="Oxydant en excès. La solution ne verdit pas : alcool tertiaire. Elle verdit et le produit donne un précipité jaune avec la DNPH : cétone, alcool secondaire. "
+                     "Pas de précipité : acide, alcool primaire.",
+                 legende="L'enquête, quand l'oxydant est en excès. En rose, la conclusion."),
+          r"La fonction du produit, puis la classe de l'alcool.",
+          r"Les tests. La DNPH voit le groupe \(\mathrm{C{=}O}\) d'un aldéhyde <strong>ou</strong> d'une cétone. Les autres tests ne voient que l'aldéhyde.",
+          tableau(["Test", "Aldéhyde", "Cétone"], [
+              [r"DNPH", r"jaune", r"jaune"],
+              [r"Schiff", r"rose violacé", r"rien"],
+              [r"Fehling, à chaud", r"rouge brique", r"rien"],
+              [r"Tollens", r"miroir d'argent", r"rien"],
+          ]) + r"<p>L'acide carboxylique ne répond à aucun de ces tests. Il fait rougir le papier pH.</p>",
+          r"Conclure « cétone » après la seule DNPH. Il faut aussi un test négatif : Schiff, Fehling ou Tollens. Quand l'oxydant est en excès, l'aldéhyde est exclu, et la DNPH suffit.",
+          r"""<p><strong>Les quatre flacons. L'oxydant est en excès.</strong></p>
+<p>Flacon 1 : reste orange. Alcool tertiaire : <u>2-méthylpropan-2-ol</u>.</p>
+<p>Flacon 2 : verdit, précipité jaune avec la DNPH. Cétone, donc alcool secondaire : <u>butan-2-ol</u>.</p>
+<p>Flacons 3 et 4 : verdissent, pas de précipité, papier pH rouge. Deux acides, donc les deux alcools primaires. L'oxydation ne les sépare pas.</p>
+<p>On déshydrate alors chaque alcool, puis on hydrate l'alcène obtenu. Pour le flacon 3, on obtient surtout un alcool qui <strong>ne s'oxyde pas</strong> : un tertiaire. L'alcène était
+le 2-méthylpropène, donc le flacon 3 contient <u>le 2-méthylpropan-1-ol</u>. Le flacon 4 contient <u>le butan-1-ol</u>.</p>""")
+    + modele("le volume d'oxydant", "",
+             r"Quel volume minimal \(V\) de solution de dichromate, de concentration \(C\), faut-il pour oxyder une masse \(m\) de butan-2-ol ?",
+             r"Les coefficients de l'équation : 3 moles d'alcool pour 1 mole de \(\mathrm{Cr_2O_7^{2-}}\).",
+             r"\[V=\frac{m}{3\,M\,C}\]",
+             r"Écrire \(n_{\text{alcool}}=n_{\text{oxydant}}\). Les quantités ne sont égales que si les coefficients sont égaux.",
+             r"""<p>Proportions de l'équation : \(\dfrac{n_{\text{alcool}}}{3}=\dfrac{n_{\text{oxydant}}}{1}\).</p>
+<p>\(n_{\text{alcool}}=\dfrac{m}{M}\) et \(n_{\text{oxydant}}=C\,V\), donc \(C\,V=\dfrac{m}{3M}\) et <u>\(V=\dfrac{m}{3\,M\,C}\)</u>.</p>
+<p>Avec \(m=4{,}44\g\), \(M=74\gmol\) et \(C=0{,}10\ \mathrm{mol\cdot L^{-1}}\) : \(V=\dfrac{4{,}44}{3\times74\times0{,}10}\), <u>\(V=0{,}20\ \mathrm L\)</u>.</p>""")
+    + volet("Pour aller plus loin (facultatif) : oxyder l'éthanol avec l'air",
+            r"<p>Un fil de cuivre chauffé, placé au-dessus de l'éthanol, reste rouge sans flamme : c'est la <strong>lampe sans flamme</strong>. Le cuivre est le catalyseur, le dioxygène de l'air est l'oxydant.</p>"
+            r"<p>\(\mathrm{C_2H_6O+\tfrac12\,O_2\longrightarrow C_2H_4O+H_2O}\) : l'éthanal, qui rosit le réactif de Schiff.</p>"
+            r"<p>\(\mathrm{C_2H_6O+O_2\longrightarrow C_2H_4O_2+H_2O}\) : l'acide éthanoïque, qui rougit le papier pH.</p>"
+            r"<p>Avec beaucoup de dioxygène et une flamme, c'est la combustion : la chaîne est détruite. L'oxydation n'est plus ménagée.</p>"),
+
+    # 3. Avec un guide
+    guide_court(r"<p>On oxyde \(m=6{,}0\g\) d'un alcool \(A\) de formule \(\mathrm{C_3H_8O}\) par une solution acidifiée de permanganate de potassium <strong>en excès</strong>. "
+        r"On obtient un composé \(B\) qui donne un précipité jaune avec la DNPH.</p><p>\(M_A=60\gmol\) ; \(M_B=58\gmol\).</p>", [
+            (r"Quelle est la fonction de \(B\) ? En déduire la classe de \(A\).",
+             r"<p>La DNPH positive laisse deux possibilités. Lequel des deux est impossible quand l'oxydant est en excès ?</p>",
+             r"<p>La DNPH dit : aldéhyde ou cétone. L'oxydant est en excès, donc un alcool primaire aurait donné un acide. <u>\(B\) est une cétone</u>, et <u>\(A\) est un alcool secondaire</u>.</p>"),
+            (r"Donne les formules semi-développées et les noms de \(A\) et de \(B\).",
+             r"<p>Trois carbones, et [[OH]] sur un carbone qui a deux voisins : il n'y a qu'une place.</p>",
+             r"<p>\(A\) : [[CH3-CH(OH)-CH3]], <u>propan-2-ol</u>.</p><p>\(B\) : [[CH3-CO-CH3]], <u>propanone</u> (ou acétone).</p>"),
+            (r"Écris les deux demi-équations, puis l'équation-bilan.",
+             r"<p>\(A\) perd 2 H : combien d'électrons ? \(\mathrm{MnO_4^-}\) en capte 5. Cherche le plus petit multiple commun.</p>",
+             r"<p>\(\mathrm{C_3H_8O\longrightarrow C_3H_6O+2\,H^++2\,e^-}\) \((\times5)\)</p>"
+             r"<p>\(\mathrm{MnO_4^-+8\,H^++5\,e^-}\)</p><p>\(\mathrm{\longrightarrow Mn^{2+}+4\,H_2O}\) \((\times2)\)</p>"
+             r"<p><u>\(\mathrm{5\,C_3H_8O+2\,MnO_4^-+6\,H^+}\)</u></p><p><u>\(\mathrm{\longrightarrow5\,C_3H_6O+2\,Mn^{2+}+8\,H_2O}\)</u></p>"),
+            (r"On recueille \(m_B=4{,}64\g\) de \(B\). Exprime le rendement, puis calcule-le.",
+             r"<p>Les coefficients de \(A\) et de \(B\) sont égaux : une mole de \(A\) donne au mieux une mole de \(B\).</p>",
+             r"<p><u>\(\eta=\dfrac{m_B}{M_B}\times\dfrac{M_A}{m}\)</u>. Application numérique : \(\eta=\dfrac{4{,}64}{58}\times\dfrac{60}{6{,}0}=0{,}080\times10\), <u>\(\eta=80\,\%\)</u>.</p>"),
+        ], garde=3, sujet="cet exercice"),
+
+    # 4. Seul
+    exercice(1, "★★", r"<p><strong>L'enquête.</strong> Trois flacons \(A\), \(B\), \(C\) contiennent, dans le désordre : le pentan-3-ol, le 3-méthylbutan-1-ol et le 2-méthylbutan-2-ol. "
+               r"On les traite par une solution acidifiée de dichromate de potassium en excès, puis on isole le produit et on le teste (DNPH, papier pH).</p>"
+               + tableau(["", "Couleur finale", "DNPH", "pH"], [
+                   [r"\(A\)", r"orange", r"—", r"—"], [r"\(B\)", r"verte", r"rien", r"rouge"], [r"\(C\)", r"verte", r"précipité jaune", r"inchangé"]])
+               + r"<p>a) Associe chaque flacon à son alcool, en justifiant.</p>"
+               r"<p>b) Donne la formule semi-développée et le nom des produits obtenus avec \(B\) et \(C\).</p>"
+               r"<p>c) Un élève dit : « \(B\) ne donne rien avec la DNPH, donc \(B\) n'a pas réagi. » Que lui réponds-tu ?</p>",
+               r"<p>Écris d'abord les trois formules et leur classe. Ensuite, suis l'arbre d'identification.</p>",
+               r"""<p>a) Pentan-3-ol [[CH3-CH2-CH(OH)-CH2-CH3]] : secondaire. 3-méthylbutan-1-ol [[CH3-CH(CH3)-CH2-CH2-OH]] : primaire. 2-méthylbutan-2-ol : tertiaire.</p>
+<p>\(A\) reste orange : pas de réaction, tertiaire. <u>\(A\) est le 2-méthylbutan-2-ol.</u></p>
+<p>\(B\) donne un acide : primaire. <u>\(B\) est le 3-méthylbutan-1-ol.</u></p>
+<p>\(C\) donne une cétone : secondaire. <u>\(C\) est le pentan-3-ol.</u></p>
+<p>b) Avec \(B\) : [[CH3-CH(CH3)-CH2-COOH]], <u>acide 3-méthylbutanoïque</u>. Avec \(C\) : [[CH3-CH2-CO-CH2-CH3]], <u>pentan-3-one</u>.</p>
+<p>c) La solution est devenue verte : l'alcool <strong>a</strong> réagi. La DNPH est négative parce que le produit est un acide, qu'elle ne détecte pas.</p>""",
+               r"<p>Deux tests différents répondent à deux questions différentes. La couleur dit si l'alcool a réagi, la DNPH dit ce qu'il est devenu.</p>")
+    + exercice(2, "★★★ type bac", r"<p><strong>L'alcool de l'arôme de banane.</strong> Un alcool \(B\), primaire et saturé, sert à fabriquer l'arôme de banane. On oxyde une masse \(m=2{,}20\g\) de \(B\) par du "
+               r"dichromate de potassium acidifié en excès. L'acide \(D\) obtenu est isolé en totalité, puis dissous dans l'eau : on obtient une solution \(S\) de volume \(V=250\ \mathrm{mL}\).</p>"
+               r"<p>On dose \(V_a=10{,}0\ \mathrm{mL}\) de \(S\) par une solution d'hydroxyde de sodium de concentration \(C_b=0{,}050\ \mathrm{mol\cdot L^{-1}}\). L'équivalence est atteinte pour \(V_b=20{,}0\ \mathrm{mL}\).</p>"
+               + figure("oxy-dosage", alt="L'alcool B est oxydé en acide D, dissous dans la solution S. On prélève un volume Va, dosé par la soude.")
+               + r"<p>1. Établis l'expression de la concentration \(C_a\) de \(S\), puis calcule-la.</p>"
+               r"<p>2. Montre que la masse molaire de \(B\) est \(M=\dfrac{m\,V_a}{C_b\,V_b\,V}\). Calcule-la, puis donne la formule brute de \(B\).</p>"
+               r"<p>3. La chaîne de \(B\) a une seule branche. Écris les deux formules possibles et nomme-les.</p>"
+               r"<p>4. La déshydratation de \(B\) donne un alcène. L'hydratation de cet alcène donne surtout un alcool <strong>secondaire</strong>. Identifie \(B\).</p>"
+               r"<p>5. Écris l'équation-bilan de l'oxydation de \(B\), avec les formules brutes.</p>"
+               r"<p>6. Exprime, puis calcule le volume minimal \(V_0\) de solution de dichromate à \(C_0=0{,}10\ \mathrm{mol\cdot L^{-1}}\) nécessaire.</p>",
+               r"<p>2. Une mole de \(B\) donne une mole de \(D\). Attention : \(D\) est dans toute la solution \(S\), pas seulement dans le prélèvement. 4. Déshydrate, puis hydrate chacun des deux candidats.</p>",
+               r"""<p>1. À l'équivalence, l'acide et la soude ont réagi mole à mole : \(C_aV_a=C_bV_b\), donc <u>\(C_a=\dfrac{C_bV_b}{V_a}\)</u>.</p>
+<p>\(C_a=\dfrac{0{,}050\times20{,}0}{10{,}0}\), <u>\(C_a=0{,}10\ \mathrm{mol\cdot L^{-1}}\)</u>.</p>
+<p>2. Dans \(S\) : \(n_D=C_aV\). Une mole de \(B\) donne une mole de \(D\), donc \(n_B=n_D\).</p>
+<p>\(M=\dfrac{m}{n_B}=\dfrac{m}{C_aV}\), donc <u>\(M=\dfrac{m\,V_a}{C_b\,V_b\,V}\)</u>.</p>
+<p>\(M=\dfrac{2{,}20}{0{,}10\times0{,}250}\), <u>\(M=88\gmol\)</u>.</p>
+<p>\(n=\dfrac{M-18}{14}=5\) : <u>\(\mathrm{C_5H_{12}O}\)</u>.</p>
+<p>3. Alcool primaire, une seule branche :</p><p>[[CH3-CH2-CH(CH3)-CH2-OH]], <u>2-méthylbutan-1-ol</u> ;</p><p>[[CH3-CH(CH3)-CH2-CH2-OH]], <u>3-méthylbutan-1-ol</u>.</p>
+<p>4. Le 2-méthylbutan-1-ol donne le 2-méthylbut-1-ène [[CH3-CH2-C(CH3)=CH2]], dont l'hydratation donne surtout un tertiaire. Exclu.</p>
+<p>Le 3-méthylbutan-1-ol donne le 3-méthylbut-1-ène [[CH3-CH(CH3)-CH=CH2]], qui donne surtout le 3-méthylbutan-2-ol, secondaire. <u>\(B\) est le 3-méthylbutan-1-ol.</u></p>
+<p>5. \(\mathrm{C_5H_{12}O+H_2O\longrightarrow C_5H_{10}O_2+4\,H^++4\,e^-}\) \((\times3)\), et la demi-équation du dichromate \((\times2)\) :</p>
+<p><u>\(\mathrm{3\,C_5H_{12}O+2\,Cr_2O_7^{2-}+16\,H^+}\)</u></p><p><u>\(\mathrm{\longrightarrow3\,C_5H_{10}O_2+4\,Cr^{3+}+11\,H_2O}\)</u></p>
+<p>6. \(\dfrac{n_B}{3}=\dfrac{C_0V_0}{2}\), donc <u>\(V_0=\dfrac{2\,m}{3\,M\,C_0}\)</u> \(=\dfrac{2\times2{,}20}{3\times88\times0{,}10}\), <u>\(V_0\approx0{,}17\ \mathrm L\)</u>.</p>""",
+               r"<p>L'erreur la plus fréquente à la question 2 : garder le volume du prélèvement au lieu du volume total de \(S\).</p>")
+    + en_plus("l'oxydant en défaut (★)", r"<p><strong>L'oxydant en défaut.</strong> On oxyde le 2-méthylpropan-1-ol par du dichromate de potassium acidifié <strong>en défaut</strong>.</p>"
+              r"<p>a) Donne la formule et le nom du produit.</p><p>b) Que donne-t-il avec la DNPH ? Avec le réactif de Schiff ?</p><p>c) Écris l'équation-bilan.</p>",
+              r"<p>Alcool primaire, oxydant en défaut. Combien d'électrons sont cédés ?</p>",
+              r"""<p>a) [[CH3-CH(CH3)-CHO]], <u>2-méthylpropanal</u>, un aldéhyde.</p>
+<p>b) Précipité jaune avec la DNPH, coloration rose violacé avec le réactif de Schiff.</p>
+<p>c) L'alcool cède 2 électrons :</p><p><u>\(\mathrm{3\,C_4H_{10}O+Cr_2O_7^{2-}+8\,H^+}\)</u></p><p><u>\(\mathrm{\longrightarrow3\,C_4H_8O+2\,Cr^{3+}+7\,H_2O}\)</u></p>
+<p>C'est la même équation, en formules brutes, que pour le butan-2-ol. Seules les formules semi-développées font la différence.</p>"""),
+
+    qcm("sortie", [
+        (r"Un alcool ne fait pas changer la couleur du dichromate acidifié. Il est :",
+         [r"primaire", r"secondaire", r"tertiaire"], 2,
+         r"Son carbone fonctionnel n'a pas de H à perdre."),
+        (r"Le propan-1-ol, avec un oxydant <strong>en excès</strong>, donne :",
+         [r"le propanal", r"l'acide propanoïque", r"la propanone"], 1,
+         r"Alcool primaire et oxydant en excès : directement l'acide carboxylique."),
+        (r"Un produit donne un précipité jaune avec la DNPH, et rien avec le réactif de Schiff. C'est :",
+         [r"une cétone", r"un aldéhyde", r"un acide carboxylique"], 0,
+         r"La DNPH dit « aldéhyde ou cétone ». Schiff négatif élimine l'aldéhyde."),
+        (r"Quand un alcool primaire devient un acide carboxylique, une molécule d'alcool cède :",
+         [r"2 électrons", r"4 électrons", r"6 électrons"], 1,
+         r"2 électrons pour l'aldéhyde ou la cétone, 4 pour l'acide."),
+        (r"Pendant la réaction, la solution de dichromate passe :",
+         [r"du violet à l'incolore", r"du vert à l'orange", r"de l'orange au vert"], 2,
+         r"\(\mathrm{Cr_2O_7^{2-}}\) est orange, \(\mathrm{Cr^{3+}}\) est vert. Le violet, c'est le permanganate."),
+    ]),
+    a_retenir([
+        r"Oxydation ménagée : la chaîne reste entière. L'alcool perd le H de [[OH]] et un H du carbone fonctionnel.",
+        r"Primaire : aldéhyde si l'oxydant est en défaut, directement l'acide carboxylique s'il est en excès.",
+        r"Secondaire : cétone. Tertiaire : rien, car il n'a pas de H à perdre.",
+        r"Électrons cédés : 2 pour l'aldéhyde ou la cétone, 4 pour l'acide. Captés : 6 par \(\mathrm{Cr_2O_7^{2-}}\), 5 par \(\mathrm{MnO_4^-}\).",
+        r"DNPH : aldéhyde ou cétone. Schiff, Fehling, Tollens : aldéhyde seulement. Acide : papier pH rouge.",
+        r"Volume d'oxydant : je divise chaque quantité par son coefficient, puis j'écris l'égalité.",
+    ]),
+))

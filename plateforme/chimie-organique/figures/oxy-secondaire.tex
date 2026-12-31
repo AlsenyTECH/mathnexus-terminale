@@ -1,0 +1,9 @@
+% Butan-2-ol -> butanone
+\begin{tikzpicture}
+  \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{C} \A{d}{3,0}{\ch3} \A{o}{2,1.1}{\Or} \A{h}{3,1.1}{\Hm} \A{g}{2,-1.1}{\Hm}
+  \draw[liaison] (a)--(b)--(c)--(d) (c)--(o); \draw[casse] (o)--(h) (c)--(g); \croix{o}{h} \croix{c}{g}
+  \node[nom] at (.6,-1.1) {butan-2-ol};
+  \draw[donne] (3.65,0) -- (5,0) node[midway, above, note] {oxydant} node[midway, below, note] {-- 2 H};
+  \begin{scope}[shift={(5.6,0)}] \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{\textcolor{mnorange}{\bfseries C}} \A{d}{3,0}{\ch3} \A{o}{2,1.1}{\Oo}
+    \draw[liaison] (a)--(b)--(c)--(d); \draw[dblo] (c)--(o); \node[cherche] at (1.5,-1.1) {butanone : une c\'etone}; \end{scope}
+\end{tikzpicture}

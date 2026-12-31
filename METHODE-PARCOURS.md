@@ -44,7 +44,7 @@ KaTeX : `{\vec v}^{\,\prime}`, jamais `\vec v\,'`. Lire les symboles en toutes l
     python3 prof.py tutos/X.py                                                                                  # rendu : environ 4 min, deux en parallèle possibles
 
 **Chimie** (31/12/2026) : `molecule(p, x, y, atomes, liens)` pose une formule semi-développée dont chaque morceau a son nom ; `bouge` déplace un groupe, `casse` barre une
-liaison, `liaison(…, double=True)` se casse à moitié en effaçant `id + "b"`. Modèle : `tutos/chi-alcools.py`. Dans la voix, écrire « O H », « C H trois », et dire les noms plutôt que les formules.
+liaison, `liaison(…, double=True)` se casse à moitié en effaçant `id + "b"`. Modèles : `tutos/chi-alcools.py`, `chi-oxydation.py`. Ne pas donner à une liaison le nom d'un atome (`uo` serait l'atome o de la molécule u). Dans la voix, écrire « O H », « C H trois », et dire les noms plutôt que les formules.
 Dans le texte des étapes, `[[CH3-CH(OH)-CH3]]` devient la formule en couleur (`contenu/_molecules.py`) : le site ne connaît pas `\textcolor`.
 
 ## Installation dans une nouvelle session

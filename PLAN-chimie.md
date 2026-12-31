@@ -59,3 +59,6 @@ OH rouge, C=C vert, H qui se déplace orange, liaison nouvelle bleue, C=O orange
 | Clé | Texte | Calculs contrôlés | Vidéo | Statut |
 |---|---|---|---|---|
 | alcools | écrit le 31/12/2026, à relire par Alseny dans l'app | `outils/verif_chimie_organique.py` | `chi-alcools.mp4`, 7 min 40, à relire | publie (brouillon dans l'app) |
+| oxydation | écrit le 31/12/2026, à relire par Alseny dans l'app | `outils/verif_chimie_organique.py` | `chi-oxydation.mp4`, 6 min 42, à relire | publie (brouillon dans l'app) |
+
+Prochaine étape : `amines`, puis `acides-derives`.

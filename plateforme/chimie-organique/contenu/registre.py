@@ -9,7 +9,8 @@ PARTIES = [
           "Reconnaître un alcool, donner sa classe et son nom, le fabriquer par hydratation, le déshydrater, calculer une masse avec un rendement.",
           statut="publie"),
         E('oxydation', "L'oxydation ménagée", 50,
-          "Écrire et équilibrer l'oxydation d'un alcool, et retrouver l'alcool grâce aux tests.", ['alcools']),
+          "Écrire et équilibrer l'oxydation d'un alcool, et retrouver l'alcool grâce aux tests.", ['alcools'],
+          statut="publie"),
         E('amines', 'Les amines', 35, "Donner la classe et le nom d'une amine, expliquer pourquoi c'est une base.", ['alcools']),
     ], cle='alcools-et-amines'),
 
