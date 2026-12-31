@@ -28,4 +28,4 @@ def figure(nom, alt, legende=None):
              'style="max-width:100%%;height:auto;background:#fff;border-radius:6px;padding:4px">'
              % (base64.b64encode(svg).decode("ascii"), html.escape(alt, quote=True), largeur))
     bas = "<figcaption>%s</figcaption>" % legende if legende else ""
-    return '<figure class="fig-tikz" style="text-align:center;margin:1.2em 0">%s%s</figure>' % (image, bas)
+    return '<figure class="fig-tikz" style="text-align:center;margin:10px 0">%s%s</figure>' % (image, bas)

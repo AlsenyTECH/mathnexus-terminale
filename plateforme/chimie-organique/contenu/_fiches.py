@@ -7,7 +7,7 @@ Le nom commence par « _ » : le moteur ne le lit pas comme du cours (c'est une 
 
 def copie(corps, label="Sur la copie"):
     """La rédaction attendue, comme sur une copie."""
-    return '<div class="copie"><p class="lab">%s</p>%s</div>' % (label, corps)
+    return '<div class="copie" style="margin:10px 0"><p class="lab">%s</p>%s</div>' % (label, corps)
 
 
 def volet(titre, corps):
@@ -44,6 +44,16 @@ def guide(enonce, questions):
             % (enonce, corps))
 
 
+def serre(*lignes):
+    """Des lignes qui vont ensemble, presque sans espace entre elles (la plateforme espace beaucoup les paragraphes isolés)."""
+    return '<div style="display:grid;gap:5px;margin:10px 0">%s</div>' % "".join('<p style="margin:0">%s</p>' % l for l in lignes if l)
+
+
+def points(*paires):
+    """Une liste courte : un mot-clé en gras, puis une idée. points(("Ce qui casse", "…"), …)"""
+    return serre(*("<strong>%s.</strong> %s" % c for c in paires if c[1]))
+
+
 def p(*lignes):
     """Une ligne = un paragraphe."""
     return "".join("<p>%s</p>" % l for l in lignes)
@@ -67,8 +77,8 @@ def tableau(entetes, lignes):
 
 def variante(titre, schema, change, donne, piege, exemple, resume="Voir un exemple corrigé"):
     """Un cas voisin de la situation modèle, en trois lignes ; l'exemple corrigé est dans un volet."""
-    return ("<h4>%s</h4>%s<p><strong>Ce qui change.</strong> %s</p><p><strong>Ce que cela donne.</strong> %s</p>"
-            "<p><strong>Le piège.</strong> %s</p>%s" % (titre, schema, change, donne, piege, volet(resume, copie(exemple, "Exemple corrigé"))))
+    return "<h4>%s</h4>%s%s%s" % (titre, schema, points(("Ce qui change", change), ("Ce que cela donne", donne), ("Le piège", piege)),
+                                  volet(resume, copie(exemple, "Exemple corrigé")))
 
 
 def en_plus(titre, enonce, indice, correction):
@@ -82,9 +92,9 @@ def en_plus(titre, enonce, indice, correction):
 
 def cas(titre, schema, cherche, outil, resultat, piege, exemple, demonstration=""):
     """Un cas voisin : ce que je cherche, l'outil, le résultat, le piège ; l'exemple corrigé est dans un volet."""
-    return ("<h4>%s</h4>%s<p><strong>Ce que je cherche.</strong> %s</p><p><strong>L'outil.</strong> %s</p>%s"
-            "<p><strong>Le piège.</strong> %s</p>%s%s"
-            % (titre, schema, cherche, outil, resultat, piege, volet("Voir un exemple corrigé", copie(exemple, "Exemple corrigé")), demonstration))
+    return ("<h4>%s</h4>%s%s%s%s%s%s"
+            % (titre, schema, points(("Ce que je cherche", cherche), ("L'outil", outil)), resultat, points(("Le piège", piege)),
+               volet("Voir un exemple corrigé", copie(exemple, "Exemple corrigé")), demonstration))
 
 
 def guide_court(enonce, questions, garde=3, sujet="cet exercice"):
@@ -100,6 +110,6 @@ def guide_court(enonce, questions, garde=3, sujet="cet exercice"):
 
 def modele(titre, schema, cherche, outil, resultat, piege, exemple, demonstration=""):
     """La situation modèle de l'étape : même contenu que `cas`, mais la rédaction est visible."""
-    return ("<h4>L'essentiel à l'écrit : %s</h4>%s<p><strong>Ce que je cherche.</strong> %s</p><p><strong>L'outil.</strong> %s</p>%s%s"
-            "<p><strong>Le piège.</strong> %s</p>%s"
-            % (titre, schema, cherche, outil, copie(exemple, "Sur la copie"), resultat, piege, demonstration))
+    return ("<h4>L'essentiel à l'écrit : %s</h4>%s%s%s%s%s%s"
+            % (titre, schema, points(("Ce que je cherche", cherche), ("L'outil", outil)), copie(exemple, "Sur la copie"), resultat,
+               points(("Le piège", piege)), demonstration))
