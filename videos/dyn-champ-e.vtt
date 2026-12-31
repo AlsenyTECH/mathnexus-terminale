@@ -189,174 +189,226 @@ q E égale m a y.
 Et comme E, c'est U sur d, a y égale q U sur m d.
 
 48
-00:02:24.798 --> 00:02:26.602
-Ensuite, les primitives.
+00:02:24.742 --> 00:02:26.560
+Voilà le vecteur accélération :
 
 49
-00:02:27.603 --> 00:02:30.288
-Sur O x, il avance à vitesse constante :
+00:02:26.830 --> 00:02:29.216
+zéro sur x, et une constante sur y.
 
 50
-00:02:30.586 --> 00:02:32.007
-x égale v zéro t.
+00:02:30.253 --> 00:02:32.497
+Une primitive, pour la vitesse.
 
 51
-00:02:32.987 --> 00:02:35.118
-Sur O y, il part sans vitesse :
+00:02:33.484 --> 00:02:35.913
+Sur x, la primitive de zéro :
 
 52
-00:02:35.345 --> 00:02:37.078
-y égale un demi de a y t carré.
+00:02:36.197 --> 00:02:37.660
+une constante, C un.
 
 53
-00:02:38.058 --> 00:02:42.675
-Je chasse le temps, t égale x sur v zéro, et je trouve la trajectoire.
+00:02:38.655 --> 00:02:39.180
+Sur y :
 
 54
-00:02:43.655 --> 00:02:44.578
-Du x carré :
+00:02:39.322 --> 00:02:41.282
+a y fois t, plus C deux.
 
 55
-00:02:44.905 --> 00:02:47.135
-une parabole, comme le projectile.
+00:02:42.263 --> 00:02:46.197
+À t égale zéro, la vitesse est v zéro, toute sur x.
 
 56
-00:02:48.322 --> 00:02:49.358
-Question classique :
+00:02:47.177 --> 00:02:50.388
+Donc C un égale v zéro, et C deux égale zéro.
 
 57
-00:02:49.671 --> 00:02:51.290
-sort-il sans toucher la plaque ?
+00:02:51.368 --> 00:02:53.882
+Encore une primitive, pour la position :
 
 58
-00:02:52.277 --> 00:02:55.701
-La sortie, c'est au bout des plaques, en x égale l.
+00:02:54.152 --> 00:02:58.314
+v zéro t plus C trois, et un demi de a y t carré plus C quatre.
 
 59
-00:02:56.681 --> 00:02:58.328
-Je calcule y à cet endroit :
+00:02:59.294 --> 00:03:00.501
+Elle entre à l'origine O :
 
 60
-00:02:58.641 --> 00:03:00.161
-un virgule huit millimètre.
+00:03:00.814 --> 00:03:02.319
+les deux constantes sont nulles.
 
 61
-00:03:01.141 --> 00:03:02.220
-Je compare à quoi ?
+00:03:03.506 --> 00:03:04.472
+Il reste donc :
 
 62
-00:03:03.200 --> 00:03:04.450
-Il est entré au milieu.
+00:03:04.742 --> 00:03:06.205
+x égale v zéro t.
 
 63
-00:03:05.431 --> 00:03:09.919
-Il n'a donc devant lui que la moitié de l'écart, d sur deux, dix millimètres.
+00:03:07.192 --> 00:03:09.308
+Et y égale un demi de a y t carré.
 
 64
-00:03:10.899 --> 00:03:11.482
-C'est moins :
+00:03:10.289 --> 00:03:11.311
+Je chasse le temps :
 
 65
-00:03:11.766 --> 00:03:12.433
-il sort.
+00:03:11.666 --> 00:03:14.862
+t égale x sur v zéro, et je trouve la trajectoire.
 
 66
-00:03:13.414 --> 00:03:15.658
-Le piège, c'est de comparer à d.
+00:03:15.843 --> 00:03:16.766
+Du x carré :
 
 67
-00:03:16.695 --> 00:03:17.760
-Troisième étape.
+00:03:17.093 --> 00:03:19.323
+une parabole, comme le projectile.
 
 68
-00:03:18.747 --> 00:03:23.221
-Après S, il n'y a plus de plaques, donc plus de champ, plus de force.
+00:03:20.509 --> 00:03:21.546
+Question classique :
 
 69
-00:03:24.201 --> 00:03:25.508
-Principe de l'inertie :
+00:03:21.859 --> 00:03:23.478
+sort-il sans toucher la plaque ?
 
 70
-00:03:25.807 --> 00:03:28.605
-il continue tout droit, à vitesse constante.
+00:03:24.465 --> 00:03:27.888
+La sortie, c'est au bout des plaques, en x égale l.
 
 71
-00:03:29.599 --> 00:03:31.403
-Et une propriété très pratique :
+00:03:28.869 --> 00:03:30.516
+Je calcule y à cet endroit :
 
 72
-00:03:31.772 --> 00:03:36.787
-si on prolonge cette droite vers l'arrière, elle passe exactement par le milieu C des plaques.
+00:03:30.829 --> 00:03:32.349
+un virgule huit millimètre.
 
 73
-00:03:37.823 --> 00:03:40.863
-Du coup, un simple triangle rectangle suffit.
+00:03:33.329 --> 00:03:34.408
+Je compare à quoi ?
 
 74
-00:03:41.850 --> 00:03:44.790
-Le côté en face de l'angle, c'est la déviation Y.
+00:03:35.388 --> 00:03:36.638
+Il est entré au milieu.
 
 75
-00:03:45.771 --> 00:03:49.748
-Le côté qui le touche, c'est L, la distance de C à l'écran.
+00:03:37.619 --> 00:03:42.107
+Il n'a donc devant lui que la moitié de l'écart, d sur deux, dix millimètres.
 
 76
-00:03:50.728 --> 00:03:52.106
-Opposé sur adjacent :
+00:03:43.087 --> 00:03:43.670
+C'est moins :
 
 77
-00:03:52.418 --> 00:03:53.299
-la tangente.
+00:03:43.954 --> 00:03:44.621
+il sort.
 
 78
-00:03:54.279 --> 00:03:55.941
-Y égale L tangente alpha.
+00:03:45.602 --> 00:03:47.846
+Le piège, c'est de comparer à d.
 
 79
-00:03:56.921 --> 00:04:01.183
-Et la même tangente, dans le petit triangle, c'est y S sur l sur deux.
+00:03:48.883 --> 00:03:49.948
+Troisième étape.
 
 80
-00:04:02.163 --> 00:04:04.805
-On trouve un virgule huit centimètre sur l'écran.
+00:03:50.935 --> 00:03:55.409
+Après S, il n'y a plus de plaques, donc plus de champ, plus de force.
 
 81
-00:04:06.091 --> 00:04:06.873
-On résume.
+00:03:56.389 --> 00:03:57.696
+Principe de l'inertie :
 
 82
-00:04:07.860 --> 00:04:08.669
-Accélérer :
+00:03:57.995 --> 00:04:00.793
+il continue tout droit, à vitesse constante.
 
 83
-00:04:08.982 --> 00:04:10.317
-énergie cinétique.
+00:04:01.787 --> 00:04:03.591
+Et une propriété très pratique :
 
 84
-00:04:11.297 --> 00:04:11.880
-Dévier :
+00:04:03.960 --> 00:04:08.975
+si on prolonge cette droite vers l'arrière, elle passe exactement par le milieu C des plaques.
 
 85
-00:04:12.235 --> 00:04:15.800
-théorème du centre d'inertie, puis la chaîne du projectile.
+00:04:10.011 --> 00:04:13.051
+Du coup, un simple triangle rectangle suffit.
 
 86
-00:04:16.780 --> 00:04:19.380
-Pour la sortie, je compare à d sur deux.
+00:04:14.038 --> 00:04:16.978
+Le côté en face de l'angle, c'est la déviation Y.
 
 87
-00:04:20.360 --> 00:04:22.604
-Et après les plaques, une ligne droite.
+00:04:17.958 --> 00:04:21.936
+Le côté qui le touche, c'est L, la distance de C à l'écran.
 
 88
-00:04:23.584 --> 00:04:26.368
-Et si on te demande le signe des plaques, pense-y :
+00:04:22.916 --> 00:04:24.294
+Opposé sur adjacent :
 
 89
-00:04:26.709 --> 00:04:29.735
-la particule va toujours vers la plaque de signe contraire.
+00:04:24.606 --> 00:04:25.487
+la tangente.
 
 90
-00:04:30.729 --> 00:04:31.482
+00:04:26.467 --> 00:04:28.129
+Y égale L tangente alpha.
+
+91
+00:04:29.109 --> 00:04:33.370
+Et la même tangente, dans le petit triangle, c'est y S sur l sur deux.
+
+92
+00:04:34.351 --> 00:04:37.049
+Donc Y égale deux L y S, sur l.
+
+93
+00:04:38.030 --> 00:04:40.672
+On trouve un virgule huit centimètre sur l'écran.
+
+94
+00:04:41.958 --> 00:04:42.740
+On résume.
+
+95
+00:04:43.727 --> 00:04:44.536
+Accélérer :
+
+96
+00:04:44.849 --> 00:04:46.184
+énergie cinétique.
+
+97
+00:04:47.164 --> 00:04:47.746
+Dévier :
+
+98
+00:04:48.102 --> 00:04:51.667
+théorème du centre d'inertie, puis la chaîne du projectile.
+
+99
+00:04:52.647 --> 00:04:55.246
+Pour la sortie, je compare à d sur deux.
+
+100
+00:04:56.227 --> 00:04:58.471
+Et après les plaques, une ligne droite.
+
+101
+00:04:59.451 --> 00:05:02.235
+Et si on te demande le signe des plaques, pense-y :
+
+102
+00:05:02.576 --> 00:05:05.602
+la particule va toujours vers la plaque de signe contraire.
+
+103
+00:05:06.596 --> 00:05:07.349
 À bientôt !
 

@@ -1,0 +1,5 @@
+\begin{tikzpicture}
+\coordinate (A) at (150:6.4); \coordinate (H) at (A |- 0,0); \fill[mnbleu!8] (A) -- (0,0) -- (H) -- cycle; \draw[sol] (A) -- (0,0) node[right] {$B$} -- (H); \draw (A) node[above] {$A$}; \node[below] at (H) {$H$}; \draw (H) rectangle ++(.25,.25);
+\draw (-1.1,0) arc (180:150:1.1); \node at (165:1.45) {$\alpha$}; \node[above right] at (150:3.2) {$AB$};
+\draw[cherche] (H) -- (A) node[midway,left] {$h$ ?}; \begin{scope}[shift={(150:5.7)},rotate=-30] \draw[solide] (-.4,0) rectangle (.4,.5); \end{scope}
+\end{tikzpicture}

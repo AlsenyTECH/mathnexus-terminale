@@ -113,138 +113,146 @@ La réaction, non :
 elle est perpendiculaire.
 
 29
-00:01:18.188 --> 00:01:20.333
-v B égale huit mètres par seconde.
+00:01:18.188 --> 00:01:20.461
+v B égale racine de deux g h.
 
 30
-00:01:21.370 --> 00:01:22.407
-On passe le relais :
+00:01:21.441 --> 00:01:23.984
+Avec les nombres, huit mètres par seconde.
 
 31
-00:01:22.776 --> 00:01:25.901
-ces huit mètres par seconde sont le départ du morceau suivant.
+00:01:25.020 --> 00:01:26.057
+On passe le relais :
 
 32
-00:01:26.888 --> 00:01:27.783
-De B à C :
+00:01:26.427 --> 00:01:29.552
+ces huit mètres par seconde sont le départ du morceau suivant.
 
 33
-00:01:28.110 --> 00:01:31.149
-sur le plat, le poids et la réaction ne travaillent pas.
+00:01:30.539 --> 00:01:31.433
+De B à C :
 
 34
-00:01:32.129 --> 00:01:34.132
-Seul le frottement prend de l'énergie.
+00:01:31.760 --> 00:01:34.800
+sur le plat, le poids et la réaction ne travaillent pas.
 
 35
-00:01:35.112 --> 00:01:38.493
-Il reste six mètres par seconde, juste avant le choc.
+00:01:35.780 --> 00:01:37.783
+Seul le frottement prend de l'énergie.
 
 36
-00:01:39.530 --> 00:01:40.354
-Le choc.
+00:01:38.763 --> 00:01:43.465
+J'isole v C, et il reste six mètres par seconde, juste avant le choc.
 
 37
-00:01:41.341 --> 00:01:43.187
-C'est ici que les points se perdent.
+00:01:44.501 --> 00:01:45.325
+Le choc.
 
 38
-00:01:44.167 --> 00:01:46.937
-On n'écrit jamais l'énergie cinétique par-dessus.
+00:01:46.312 --> 00:01:48.159
+C'est ici que les points se perdent.
 
 39
-00:01:47.917 --> 00:01:50.971
-Système, les deux solides, pseudo-isolé :
+00:01:49.139 --> 00:01:51.909
+On n'écrit jamais l'énergie cinétique par-dessus.
 
 40
-00:01:51.213 --> 00:01:53.883
-m v C, égale deux m, fois V.
+00:01:52.889 --> 00:01:55.943
+Système, les deux solides, pseudo-isolé :
 
 41
-00:01:54.863 --> 00:01:56.582
-Je projette sur l'horizontale :
+00:01:56.184 --> 00:01:58.855
+m v C, égale deux m, fois V.
 
 42
-00:01:56.852 --> 00:01:58.244
-trois mètres par seconde.
+00:01:59.835 --> 00:02:01.554
+Je projette sur l'horizontale :
 
 43
-00:01:59.224 --> 00:02:02.335
-La masse a doublé, la vitesse est divisée par deux.
+00:02:01.824 --> 00:02:03.216
+trois mètres par seconde.
 
 44
-00:02:03.372 --> 00:02:04.380
-Dernier morceau.
+00:02:04.196 --> 00:02:07.307
+La masse a doublé, la vitesse est divisée par deux.
 
 45
-00:02:05.367 --> 00:02:06.560
-Ils quittent la table.
+00:02:08.343 --> 00:02:09.352
+Dernier morceau.
 
 46
-00:02:07.541 --> 00:02:09.416
-Une seule force, le poids.
+00:02:10.339 --> 00:02:11.532
+Ils quittent la table.
 
 47
-00:02:10.396 --> 00:02:11.546
-Donc a égale g.
+00:02:12.512 --> 00:02:14.387
+Une seule force, le poids.
 
 48
-00:02:12.526 --> 00:02:14.089
-Sur O x, rien :
+00:02:15.367 --> 00:02:16.518
+Donc a égale g.
 
 49
-00:02:14.373 --> 00:02:15.495
-x égale trois t.
+00:02:17.498 --> 00:02:19.075
+Sur O x, rien :
 
 50
-00:02:16.475 --> 00:02:18.066
-Sur O y, vers le bas :
+00:02:19.373 --> 00:02:20.680
+x égale V fois t.
 
 51
-00:02:18.421 --> 00:02:19.742
-y égale cinq t carré.
+00:02:21.660 --> 00:02:23.251
+Sur O y, vers le bas :
 
 52
-00:02:20.722 --> 00:02:22.654
-Le sol est à quatre-vingts centimètres :
+00:02:23.620 --> 00:02:25.367
+y égale un demi de g t carré.
 
 53
-00:02:22.952 --> 00:02:24.600
-zéro virgule quatre seconde.
+00:02:26.347 --> 00:02:28.549
+Le sol est à la hauteur H sous la table :
 
 54
-00:02:25.580 --> 00:02:28.052
-Et x égale un mètre vingt du pied de la table.
+00:02:28.904 --> 00:02:33.208
+donc t égale racine de deux H sur g, zéro virgule quatre seconde.
 
 55
-00:02:29.339 --> 00:02:31.924
-Voilà la méthode, pour tous les problèmes.
+00:02:34.188 --> 00:02:35.793
+Et x égale V fois ce temps :
 
 56
-00:02:32.911 --> 00:02:35.155
-Je lis tout, et je refais le schéma.
+00:02:36.191 --> 00:02:37.952
+un mètre vingt du pied de la table.
 
 57
-00:02:36.135 --> 00:02:37.811
-Je coupe quand les forces changent.
+00:02:39.239 --> 00:02:41.824
+Voilà la méthode, pour tous les problèmes.
 
 58
-00:02:38.792 --> 00:02:40.723
-Je choisis un outil par morceau.
+00:02:42.811 --> 00:02:45.056
+Je lis tout, et je refais le schéma.
 
 59
-00:02:41.703 --> 00:02:43.323
-Et la vitesse passe le relais.
+00:02:46.036 --> 00:02:47.712
+Je coupe quand les forces changent.
 
 60
-00:02:44.303 --> 00:02:50.880
-Et si une question te bloque, mais que l'énoncé donne le résultat, écris « on admet que », et avance.
+00:02:48.692 --> 00:02:50.624
+Je choisis un outil par morceau.
 
 61
-00:02:51.856 --> 00:02:53.561
-Les points de la suite t'attendent.
+00:02:51.604 --> 00:02:53.223
+Et la vitesse passe le relais.
 
 62
-00:02:54.544 --> 00:02:55.297
+00:02:54.203 --> 00:03:00.780
+Et si une question te bloque, mais que l'énoncé donne le résultat, écris « on admet que », et avance.
+
+63
+00:03:01.757 --> 00:03:03.461
+Les points de la suite t'attendent.
+
+64
+00:03:04.445 --> 00:03:05.198
 À bientôt !
 

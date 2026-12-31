@@ -68,8 +68,8 @@ chariot ? La pente, c'est la réaction \(\vec R_N\).</p>
 <p><strong>Loi</strong> : d'après le TCI, \(\vec P+\vec R_N=m_1\vec a\).</p>
 <p><strong>Projection</strong>, avec \((Ox)\) le long de la pente dans le sens du mouvement et \((Oy)\) perpendiculaire à la
 pente :</p>
-<p>sur \((Ox)\) : \(m_1g\sin\alpha+0=m_1a\), donc \(a=g\sin\alpha=10\times0{,}5\), <u>\(a=5\mss\)</u> ;</p>
-<p>sur \((Oy)\) : \(R_N-m_1g\cos\alpha=0\) (pas de mouvement sur cet axe), donc <u>\(R_N\approx17{,}3\ \mathrm N\)</u>.</p>""")
+<p>sur \((Ox)\) : \(m_1g\sin\alpha+0=m_1a\), donc <u>\(a=g\sin\alpha\)</u> \(=10\times0{,}5\), <u>\(a=5\mss\)</u> ;</p>
+<p>sur \((Oy)\) : \(R_N-m_1g\cos\alpha=0\) (pas de mouvement sur cet axe), donc <u>\(R_N=m_1g\cos\alpha\)</u>, <u>\(R_N\approx17{,}3\ \mathrm N\)</u>.</p>""")
     + r"""
 <p>On connaît l'accélération. Pour la <strong>durée</strong>, il y a plusieurs façons. En voici deux.</p>
 """
@@ -77,10 +77,10 @@ pente :</p>
 \(\Delta t=\dfrac{\Delta v}{a}\).</p>
 <p>Il faut \(v_B\) : \(v_B^2-v_A^2=2a\,AB\), avec \(v_A=0\) (il part sans vitesse). Donc
 \(v_B^2=2\times5\times2{,}5=25\) et \(v_B=5\ms\).</p>
-<p>\(\Delta t=\dfrac{5-0}{5}\), <u>\(\Delta t=1\ \mathrm s\)</u>.</p>
+<p>\(\Delta t=\dfrac{v_B-v_A}{a}=\dfrac{5-0}{5}\), <u>\(\Delta t=1\ \mathrm s\)</u>.</p>
 <p><strong>Façon 2, avec l'équation horaire.</strong> \(x=\frac12at^2+v_0t+x_0\), avec \(v_0=0\) et \(x_0=0\) (origine en
 \(A\)).</p>
-<p>En \(B\) : \(2{,}5=\frac12\times5\times t^2\), <u>\(t=1\ \mathrm s\)</u>.</p>""")
+<p>En \(B\) : \(AB=\frac12at^2\), donc <u>\(t=\sqrt{\dfrac{2\,AB}{a}}\)</u>, <u>\(t=1\ \mathrm s\)</u>.</p>""")
     + r"""
 <p>Dans la première copie, regarde les mots en gras : <strong>système, référentiel, forces, loi, projection</strong>. C'est la méthode en cinq
 temps. Tu l'écriras dans tous les exercices.</p>
@@ -102,7 +102,7 @@ qui se passe entre les deux. Il y a deux façons de le faire.</p>
 <p>\(W(\vec P)=m_1gh\), positif car il descend de la hauteur \(h\).</p>
 <p><strong>La hauteur</strong> : dans le triangle de la pente, \(\sin\alpha=\dfrac{h}{AB}\), donc
 \(h=AB\sin\alpha=2{,}5\times0{,}5=1{,}25\ \mathrm m\).</p>
-<p>Donc \(\frac12m_1v_B^2=m_1gh\), et \(v_B=\sqrt{2gh}=\sqrt{25}\), <u>\(v_B=5\ms\)</u>.</p>""")
+<p>Donc \(\frac12m_1v_B^2=m_1gh\), et <u>\(v_B=\sqrt{2gh}\)</u> \(=\sqrt{25}\), <u>\(v_B=5\ms\)</u>.</p>""")
     + r"""
 <p><strong>Façon 2 : l'énergie mécanique.</strong> C'est la somme de l'énergie cinétique (liée à la vitesse) et de l'énergie
 potentielle (liée à la hauteur) : \(E_m=E_c+E_p\), avec \(E_p=mgz\).</p>
@@ -168,7 +168,7 @@ total ne change pas.</p>
               label="Outil 5. La quantité de mouvement")
     + copie(r"""<p>Système {deux chariots}, pseudo-isolé pendant le choc.</p>
 <p>Avant : \(m_1v_C+0\). Après, ils roulent ensemble : \((m_1+m_2)\,v'\).</p>
-<p>Sur l'axe du mouvement : \(2\times5+0=(2+3)\,v'\), donc \(10=5\,v'\), <u>\(v'=2\ms\)</u>.</p>
+<p>Sur l'axe du mouvement : \(m_1v_C+0=(m_1+m_2)\,v'\), donc <u>\(v'=\dfrac{m_1v_C}{m_1+m_2}\)</u> \(=\dfrac{2\times5}{2+3}\), <u>\(v'=2\ms\)</u>.</p>
 <p>Énergie cinétique : \(25\ \mathrm J\) avant, \(10\ \mathrm J\) après. Elle ne se conserve pas : c'est bien un choc mou. Le
 reste est parti en chaleur et en déformation.</p>""")
     + r"""
@@ -183,10 +183,10 @@ force de plus.</p>
              legende=r"\(\vec f\) est opposé au déplacement : son travail est \(-f\times DE\).")
     + copie(r"""<p>Système {deux chariots accrochés}. TEC entre \(D\) et \(E\) :</p>
 <p>\(E_c(E)-E_c(D)=W(\vec P)+W(\vec R_N)+W(\vec f)\).</p>
-<p>\(E_c(E)=0\), car ils sont arrêtés. \(E_c(D)=\frac12\times5\times2^2=10\ \mathrm J\).</p>
+<p>\(E_c(E)=0\), car ils sont arrêtés. \(E_c(D)=\frac12(m_1+m_2)v'^2=\frac12\times5\times2^2=10\ \mathrm J\).</p>
 <p>\(W(\vec P)=W(\vec R_N)=0\), car ces forces sont perpendiculaires au déplacement.</p>
 <p>\(W(\vec f)=-f\times DE\), négatif car \(\vec f\) est opposé au déplacement.</p>
-<p>Donc \(0-10=-5\times DE\), <u>\(DE=2\ \mathrm m\)</u>.</p>""")
+<p>Donc \(0-\frac12(m_1+m_2)v'^2=-f\,DE\), et <u>\(DE=\dfrac{(m_1+m_2)\,v'^2}{2f}\)</u> \(=\dfrac{10}{5}\), <u>\(DE=2\ \mathrm m\)</u>.</p>""")
     + volet("L'autre façon : le TCI",
             r"<p>Sur l'axe du mouvement : \(-f=(m_1+m_2)\,a\), donc \(a=-\dfrac55=-1\mss\).</p>"
             r"<p>\(v_E^2-v_D^2=2a\,DE\) : \(0-4=-2\,DE\), donc \(DE=2\ \mathrm m\).</p>")
@@ -300,17 +300,17 @@ et écris à côté de chacune le nom de l'outil. Vérifie ton choix, puis lance
              r"<u>\(R_N=200\ \mathrm N\)</u>.</p>"),
             (r"Calcule l'accélération de la caisse.",
              r"<p>Même relation, projetée sur l'horizontale. \(\vec F\) compte en plus, \(\vec f\) en moins.</p>",
-             r"<p>\(F-f=ma\), donc \(a=\dfrac{80-40}{20}\), <u>\(a=2\mss\)</u>.</p>"),
+             r"<p>\(F-f=ma\), donc <u>\(a=\dfrac{F-f}{m}\)</u> \(=\dfrac{80-40}{20}\), <u>\(a=2\mss\)</u>.</p>"),
             (r"La caisse arrive en \(B\), avec \(AB=4\ \mathrm m\). Calcule sa vitesse \(v_B\).",
              r"<p>Quatre forces, mais deux ne travaillent pas. Lesquelles sont perpendiculaires au déplacement ?</p>",
-             r"<p>\(\frac12mv_B^2-0=F\,AB-f\,AB\), donc \(\frac12mv_B^2=(80-40)\times4=160\ \mathrm J\).</p>"
-             r"<p>\(v_B^2=16\), donc <u>\(v_B=4\ms\)</u>. Vérification avec le TCI : \(v_B^2=2\times2\times4=16\).</p>"),
+             r"<p>\(\frac12mv_B^2-0=F\,AB-f\,AB\), donc <u>\(v_B=\sqrt{\dfrac{2(F-f)\,AB}{m}}\)</u>.</p>"
+             r"<p>\(v_B=\sqrt{\dfrac{2\times40\times4}{20}}=\sqrt{16}\), <u>\(v_B=4\ms\)</u>. Vérification avec le TCI : \(v_B^2=2a\,AB=16\).</p>"),
             (r"Combien de temps a duré le trajet \(AB\) ?",
              r"<p>Une durée : le TEC ne suffit plus. Sers-toi de l'accélération.</p>",
-             r"<p>\(v_B=a\,t\), donc \(t=\dfrac42\), <u>\(t=2\ \mathrm s\)</u>.</p>"),
+             r"<p>\(v_B=a\,t\), donc <u>\(t=\dfrac{v_B}{a}\)</u> \(=\dfrac42\), <u>\(t=2\ \mathrm s\)</u>.</p>"),
             (r"En \(B\), on lâche la corde. Quelle distance \(BC\) la caisse parcourt-elle encore ?",
              r"<p>Refais le bilan des forces : \(\vec F\) a disparu. Puis demande-toi si l'on parle de durée.</p>",
-             r"<p>TEC entre \(B\) et \(C\) : \(0-\frac12\times20\times4^2=-40\times BC\), donc "
+             r"<p>TEC entre \(B\) et \(C\) : \(0-\frac12mv_B^2=-f\,BC\), donc <u>\(BC=\dfrac{mv_B^2}{2f}\)</u>. Application numérique : "
              r"\(BC=\dfrac{160}{40}\), <u>\(BC=4\ \mathrm m\)</u>.</p>"),
             (r"Quelle force faudrait-il pour garder une vitesse constante de \(4\ms\) après \(B\) ?",
              r"<p>Vitesse constante en ligne droite : quel principe ?</p>",
@@ -350,7 +350,7 @@ et écris à côté de chacune le nom de l'outil. Vérifie ton choix, puis lance
                r"\(\vec a\) est vers le bas : sa projection est négative.</p>",
                r"""<p>Système : l'ascenseur. Référentiel terrestre supposé galiléen. Forces : \(\vec P\) et \(\vec T\).</p>
 <p>TCI : \(\vec P+\vec T=m\vec a\). Sur l'axe vers le haut : \(T-mg=ma_z\), donc \(T=m(g+a_z)\).</p>
-<p>a) \(a_z=2\mss\) : <u>\(T=500\times12=6000\ \mathrm N\)</u>.</p>
+<p>a) \(a_z=2\mss\) : <u>\(T=m(g+a_z)=500\times12=6000\ \mathrm N\)</u>.</p>
 <p>b) \(a_z=0\) : <u>\(T=5000\ \mathrm N\)</u>, égale au poids.</p>
 <p>c) \(a_z=-2\mss\) : <u>\(T=500\times8=4000\ \mathrm N\)</u>.</p>""",
                r"<p>L'ascenseur monte dans les trois cas. La tension dépend de l'accélération, pas de la vitesse.</p>")

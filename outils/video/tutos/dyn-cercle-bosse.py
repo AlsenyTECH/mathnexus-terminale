@@ -16,6 +16,7 @@ vol = lambda t: (OX + R * sin(fi) + k * v * cos(fi) * t, OY - R * cos(fi) + k * 
 tv = next(t / 1000 for t in range(1, 2000) if vol(t / 1000)[1] > OY - 16)
 
 T.section("Le problème", "Une piste peut pousser. Elle ne peut jamais tirer.")
+T.question("À quel endroit l'objet décolle-t-il ?")
 T.montre(0.4, cercle("s", ox=OX, oy=OY, th=-180, sens=-1, rs=-1, nR=1, bo=1, obj=1, haut=1, lT=125))
 T.dit("Bonjour ! Dans la première vidéo, le fil ou la piste retenait l'objet sur son cercle. Mais regarde celui-ci. Il est posé en haut d'un dôme bien lisse. Une toute petite poussée, ", [c(1.6, th=-180 + 48.2)], "il glisse, il glisse, ",
       [c(0.05, obj=0), _g("mobile", 0, 0.05, id="b", x=vol(0)[0], y=vol(0)[1], forme="balle", r=16, couleur="bleu"), _g("suit", 0, 1.3, id="b", pts=echant(vol, 0, tv), trace="gris", tirets=True)], "et à un moment, il décolle. La question est simple : à quel endroit ?")
@@ -23,11 +24,13 @@ T.dit("Pour répondre, il faut une seule idée nouvelle. ", [efface(["b"]), c(0.
       [formule("d1", 40, 95, r"\text{contact : }R_N\ge0", taille=34), formule("d2", 40, 155, r"\text{décollage : }R_N=0", taille=34, couleur="rouge")], "elle devient nulle. Notre plan est donc tout trouvé : on calcule la réaction, et on cherche où elle s'annule.", apres=0.9)
 
 T.section("La vitesse", "Comme toujours sur un cercle : théorème de l'énergie cinétique.")
-T.dit([efface(["d1", "d2"], d=0.4), c(T=.12)], "D'abord la vitesse. Énergie cinétique, du sommet S jusqu'au point M. ", [ecrire("S", OX - 34, OY - R - 62, "S", couleur="noir", taille=32), c(mM=1, mx=34, my=-14), formule("p1", 40, 95, r"\tfrac12mv^2-0=mg\,h+0", taille=33)], "Au départ, la vitesse est presque nulle. La réaction est perpendiculaire à la piste : elle ne travaille pas. Il reste le poids, m g h.")
-T.dit("Et h ? ", [c(vert=1, ray=1, ang=1, hM=1, qM=70, vl=-R), trait("vs", OX, OY, OX, OY - R, couleur="gris", epaisseur=2.5)], "L'angle thêta part de la verticale. S est à la hauteur R au-dessus de O. M est à la hauteur R cosinus thêta. ", [c(h=1, hS=1, hx=-34)], "Il est donc descendu de la différence : ", [formule("p2", 40, 155, r"h=R-R\cos\theta=R(1-\cos\theta)", taille=33, couleur="vert")],
+T.question("Étape 1 : quelle est sa vitesse au point M ?")
+T.dit([efface(["d1", "d2"], d=0.4), c(T=.12)], "D'abord la vitesse. Énergie cinétique, entre le sommet S et le point M du dôme. ", [ecrire("S", OX - 34, OY - R - 62, "S", couleur="noir", taille=32), c(mM=1, mx=34, my=-14), formule("p1", 40, 95, r"\tfrac12mv^2-0=mg\,h+0", taille=33)], "Au départ, la vitesse est presque nulle. La réaction est perpendiculaire à la piste : elle ne travaille pas. Il reste le poids, m g h.")
+T.dit("Et h ? ", [c(vert=1, ray=1, ang=1, hM=1, qM=70, vl=-R), trait("vs", OX, OY, OX, OY - R, couleur="gris", epaisseur=2.5)], "L'angle thêta part de la verticale. Le sommet S est à la hauteur R au-dessus de O, et le point M est à la hauteur R cosinus thêta. ", [c(h=1, hS=1, hx=-34)], "Il est donc descendu de la différence : ", [formule("p2", 40, 155, r"h=R-R\cos\theta=R(1-\cos\theta)", taille=33, couleur="vert")],
       "R, facteur de un moins cosinus thêta. Et la masse se simplifie : ", [formule("p3", 40, 215, r"v^2=2gR(1-\cos\theta)", taille=34)], "v carré égale deux g R, facteur de un moins cosinus thêta.", apres=0.9)
 
 T.section("La réaction", "Le centre est en bas : n est vers le bas, comme le poids.")
+T.question("Étape 2 : quelle est la réaction du dôme ?")
 T.dit("La force ensuite. Théorème du centre d'inertie : ", [efface(["vs"]), c(h=0, hM=0, ang=0, mM=0, P=1, T=1), formule("a1", 40, 285, Pv + "+" + Rv + r"=m\,\vec a", taille=36)], "le poids, plus la réaction, égale m a. Les axes, maintenant. ", [c(ax=1)], "Tau suit le mouvement. Et n ? Toujours vers le centre. ", [c(ay=1)], "Mais le centre, ici, il est en bas, sous le dôme. Donc n est vers le bas. C'est toute la différence avec le creux.")
 T.dit("Je coupe le poids en deux. ", [c(ang=1, dT=1, cN=1, cT=1, nN=1, nT=1, nTx=48, nTy=-18, qM=40, nNx=-72, nNy=8, T=.12)], "L'angle entre le poids et le rayon, c'est encore thêta : le rayon fait thêta avec la verticale, et le poids est vertical. Donc m g cosinus thêta le long du rayon, m g sinus thêta le long de la tangente.")
 T.dit("Je projette. Sur tau : ", [formule("l1", 40, 350, TA + r"mg\sin\theta+0=m\,a_\tau", taille=33)], "plus m g sinus thêta, plus zéro : il accélère. Sur n : ", [formule("l2", 40, 405, NO + r"mg\cos\theta-R_N=m\,\dfrac{v^2}{R}", taille=33, couleur="vert"), c(T=1)],
@@ -35,9 +38,10 @@ T.dit("Je projette. Sur tau : ", [formule("l1", 40, 350, TA + r"mg\sin\theta+0=m
 T.dit("J'isole la réaction, et je remplace v carré. ", [formule("r1", 40, 497, r"R_N=mg\cos\theta-2mg(1-\cos\theta)", taille=30), formule("r2", 40, 553, r"R_N=mg\,(3\cos\theta-2)", taille=35, cadre="rouge")], "On trouve m g, facteur de trois cosinus thêta moins deux. Au sommet, le cosinus vaut un, et la réaction vaut m g. Puis plus il descend, plus elle diminue.", apres=0.9)
 
 T.section("Le décollage", "La réaction nulle donne l'angle.")
+T.question("Étape 3 : pour quel angle décolle-t-il ? À quelle vitesse ?")
 T.dit([efface(["p1", "p2", "a1", "l1", "l2", "r1"], d=0.5), c(cN=0, cT=0, nN=0, nT=0, dT=0, ax=0, ay=0)], "Et voilà la réponse. Il décolle quand la réaction s'annule : ", [formule("n1", 40, 95, r"3\cos\theta-2=0\ \Rightarrow\ \cos\theta=\dfrac23", taille=34)], "trois cosinus thêta moins deux égale zéro. Donc cosinus thêta égale deux tiers. ", [c(1.2, th=-180 + 48.2, T=0), formule("n2", 580, 112, r"\theta\approx48^\circ", taille=36, couleur="rouge")],
       "L'angle est de quarante-huit degrés. Et regarde ce qui manque : ni la masse, ni le rayon. Une bille ou un gros bloc, sur un petit ou un grand dôme, tous décollent au même angle.")
-T.dit("Sa vitesse à ce moment-là, on l'a déjà. Pour un dôme de quatre-vingt-dix centimètres : ", [formule("n3", 40, 290, r"v^2=2\times10\times0{,}9\times\left(1-\tfrac23\right)=6", taille=31), formule("n4", 40, 350, r"v\approx2{,}4\ \text{m/s}", taille=34, couleur="rouge")], "deux fois dix fois zéro virgule neuf, fois un tiers, ça fait six. Environ deux virgule quatre mètres par seconde. ",
+T.dit("Sa vitesse à ce moment-là, on l'a déjà. Pour un dôme de quatre-vingt-dix centimètres : ", [formule("n3", 40, 290, r"v^2=2gR\left(1-\tfrac23\right)=\tfrac23\,gR=6", taille=32), formule("n4", 40, 350, r"v=\sqrt{\tfrac23\,gR}\approx2{,}4\ \text{m/s}", taille=34, couleur="rouge")], "deux g R, fois un tiers, donc deux tiers de g R. Avec les nombres, ça fait six. Environ deux virgule quatre mètres par seconde. ",
       [c(0.05, obj=0, P=0), _g("mobile", 0, 0.05, id="b", x=vol(0)[0], y=vol(0)[1], forme="balle", r=16, couleur="bleu"), _g("suit", 0, 1.5, id="b", pts=echant(vol, 0, tv), trace="gris", tirets=True)], "Ensuite, il n'y a plus que le poids : c'est un projectile.", apres=1.0)
 
 LX, LY, LR = 1015, 395, 150
@@ -49,6 +53,7 @@ def elan(t):
     return (LX - LR * .7 + (LR * .7) * (q - 1) / .2, Y0 - 16)
 
 T.section("Nouveau schéma : le looping", "Au sommet, la piste est au-dessus. Même routine.")
+T.question("De quelle hauteur h partir pour faire le tour complet ?")
 T.dit([efface(["p3", "r2", "n1", "n2", "n3", "n4", "b", "s", "S"], d=0.5), cercle("l", ox=LX, oy=LY, R=LR, th=0, obj=0, ra=1, pi=1, p1=0, p2=-360, nR=1, vl=0, lP=120, lT=70), _g("mobile", 0, 0.4, id="q", x=X0 - 20, y=YA - 16, forme="balle", r=16, couleur="bleu")],
       "On change de situation. Un solide part de A, sans vitesse, ", [_g("suit", 0, 1.3, id="q", pts=[[X0 - 20, YA - 16]] + echant(elan, 0, 1))], "il prend de l'élan, ", [efface(["q"], d=0.05), regle("l", 0.05, obj=1), regle("l", 1.7, lineaire=True, th=-360)], "et il fait le tour complet. À condition de partir d'assez haut. La question : de quelle hauteur, au minimum ?")
 T.dit("Où est-ce qu'il risque de tomber ? ", [regle("l", 0.8, th=-180), ecrire("S", LX - 8, LY - LR - 70, "S", couleur="noir", taille=32), ecrire("A", X0 - 60, YA - 48, "A", couleur="noir", taille=32)], "Au sommet S : c'est là qu'il est le plus lent. Donc on étudie le sommet. La vitesse d'abord. ", [fleche("h1", X0 - 44, (YA + Y0) / 2, X0 - 44, Y0, couleur="vert"), fleche("h2", X0 - 44, (YA + Y0) / 2, X0 - 44, YA + 4, couleur="vert"), formule("hh", X0 - 80, (YA + Y0) / 2 - 22, "h", couleur="vert", taille=34)],

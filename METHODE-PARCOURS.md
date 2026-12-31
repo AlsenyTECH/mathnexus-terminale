@@ -9,6 +9,12 @@
 - **Une seule vidéo par sujet** : une situation expliquée à fond, puis on la transforme pour passer tous les cas en revue. Rien n'est répété.
 - **À chaque nouveau schéma, la routine complète est réécrite** (en mécanique : forces, TCI, projection sur chaque axe terme par terme, zéros compris).
 - **Le juste milieu** : 4 à 10 min de vidéo, 40 à 50 min par étape. Essentiel bien dit, bon rythme ; le reste en facultatif.
+- **Les lettres d'abord, les nombres à la fin** (31/12/2026), à l'écrit comme en vidéo : chaque grandeur a son expression littérale soulignée ou encadrée, puis
+  seulement l'application numérique. Jamais un mélange des deux dans une même suite de lignes : certains exercices ne demandent que l'expression.
+- **Une primitive s'écrit avec sa constante** (C1, C2, puis C3, C4), trouvée par les conditions initiales. Les vecteurs s'écrivent avec une accolade. La formule directe
+  (½at² + v₀t + x₀ sur chaque axe) vient ensuite, comme deuxième façon.
+- **La figure montre ce qu'on cherche**, en rose (style `cherche` du préambule, avec « ? ») : hauteur, distance, angle. Un élève qui n'a pas vu la vidéo doit comprendre
+  l'écrit seul. Si la figure des forces est chargée, on fait une figure à part pour la géométrie (`circ-montee-h`, `rect-descente-h`…).
 - Montrer les deux façons quand il y en a deux. TEC d'abord en TS2 (l'énergie mécanique sert rarement). g = 10 m/s² en dynamique.
 - Programme officiel S2 seulement : https://officedubac.sn/wp-content/uploads/2026/01/Programme_Sciences-Physiques_Tle_LS.pdf
 - Sources du projet (Wahab Diop, fascicules, annales) = inspiration ; énoncés réécrits, jamais recopiés. Calculs contrôlés par un script `outils/verif_*.py`.
@@ -30,6 +36,8 @@ Sur téléphone : une équation par ligne, pas de longue égalité en ligne. Les
 Paragraphes entiers, gestes placés dans la phrase juste avant le mot. Formules à gauche (x de 40 à 640), schéma à droite (x de 640 à 1260), y de 95 à 640.
 Dessins : `ligne` (qui se trace, `fond=` pour remplir), `vec` (vecteur nommé), `lettre`, `disque`, `mobile` + `suit` (animation, `echant(f, a, b)`), `table`/`cellule`
 (la ligne 0 est l'en-tête), `formule`, `ecrire`, `efface` ; schémas vivants `pente`, `zoom`, `cercle`. Modèles courts : `tutos/dyn-tir.py`, `dyn-choc.py`, `dyn-fluide.py`.
+**La question traitée est toujours écrite à l'écran** : `T.question("Question 1 : …")` après `T.section(...)` la met en haut, à la place du titre, jusqu'à la suivante.
+Ne jamais finir une phrase par « M. » (la voix lit « monsieur ») : écrire « le point M du schéma ».
 KaTeX : `{\vec v}^{\,\prime}`, jamais `\vec v\,'`. Lire les symboles en toutes lettres dans la voix.
 
     python3 prof.py tutos/X.py --images /tmp/x && python3 ../controle/planche.py /tmp/x 1 40 /tmp/planche.png   # regarder CHAQUE paragraphe

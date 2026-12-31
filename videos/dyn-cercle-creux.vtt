@@ -89,718 +89,718 @@ on néglige l'air.
 La vitesse, donc.
 
 23
-00:01:01.397 --> 00:01:02.732
+00:01:01.397 --> 00:01:02.718
 Pas de temps dans la question :
 
 24
-00:01:03.073 --> 00:01:06.070
-théorème de l'énergie cinétique, de A jusqu'à B.
+00:01:03.059 --> 00:01:07.235
+théorème de l'énergie cinétique, du point A au point B, tout en bas.
 
 25
-00:01:07.050 --> 00:01:10.956
+00:01:08.215 --> 00:01:12.121
 Ce que la boule gagne, c'est le total des travaux du poids et de la tension.
 
 26
-00:01:11.993 --> 00:01:13.328
+00:01:13.158 --> 00:01:14.493
 On la lâche sans vitesse :
 
 27
-00:01:13.584 --> 00:01:14.721
+00:01:14.749 --> 00:01:15.885
 zéro au départ.
 
 28
-00:01:15.707 --> 00:01:17.284
+00:01:16.872 --> 00:01:18.449
 La tension, maintenant.
 
 29
-00:01:18.264 --> 00:01:19.287
+00:01:19.429 --> 00:01:20.452
 Regarde le fil :
 
 30
-00:01:19.571 --> 00:01:20.921
+00:01:20.736 --> 00:01:22.085
 c'est un rayon du cercle.
 
 31
-00:01:21.901 --> 00:01:24.798
+00:01:23.065 --> 00:01:25.963
 Et la vitesse, elle, est tangente au cercle.
 
 32
-00:01:25.778 --> 00:01:28.932
+00:01:26.943 --> 00:01:30.097
 Un rayon et une tangente, c'est toujours un angle droit.
 
 33
-00:01:29.912 --> 00:01:34.671
+00:01:31.077 --> 00:01:35.835
 Donc la tension est perpendiculaire au mouvement, tout le long, et son travail est nul.
 
 34
-00:01:35.707 --> 00:01:36.616
+00:01:36.872 --> 00:01:37.781
 Reste le poids.
 
 35
-00:01:37.603 --> 00:01:40.132
+00:01:38.768 --> 00:01:41.296
 Son travail ne dépend que de la hauteur descendue :
 
 36
-00:01:40.430 --> 00:01:41.297
+00:01:41.595 --> 00:01:42.461
 m g h.
 
 37
-00:01:42.277 --> 00:01:44.294
+00:01:43.441 --> 00:01:45.458
 Et h, où est-elle sur le schéma ?
 
 38
-00:01:45.274 --> 00:01:47.319
+00:01:46.439 --> 00:01:48.484
 C'est l'écart de hauteur entre A et B.
 
 39
-00:01:48.356 --> 00:01:50.941
+00:01:49.521 --> 00:01:52.106
 Pour la calculer, je mesure tout depuis O.
 
 40
-00:01:51.928 --> 00:01:54.798
+00:01:53.093 --> 00:01:55.962
 B est juste en dessous de O, à la distance L.
 
 41
-00:01:55.792 --> 00:01:56.459
+00:01:56.957 --> 00:01:57.624
 Et A ?
 
 42
-00:01:57.440 --> 00:01:59.371
+00:01:58.604 --> 00:02:00.536
 Regarde ce triangle rectangle.
 
 43
-00:02:00.352 --> 00:02:02.923
+00:02:01.516 --> 00:02:04.087
 L'hypoténuse, c'est le fil, L.
 
 44
-00:02:03.917 --> 00:02:05.806
+00:02:05.082 --> 00:02:06.971
 Le côté vertical touche l'angle :
 
 45
-00:02:06.104 --> 00:02:07.184
+00:02:07.269 --> 00:02:08.349
 c'est le cosinus.
 
 46
-00:02:08.164 --> 00:02:10.721
+00:02:09.329 --> 00:02:11.886
 A est donc à L cosinus thêta zéro sous O.
 
 47
-00:02:11.715 --> 00:02:13.988
+00:02:12.880 --> 00:02:15.153
 La hauteur h, c'est la différence :
 
 48
-00:02:14.187 --> 00:02:16.602
+00:02:15.351 --> 00:02:17.766
 L, moins L cosinus thêta zéro.
 
 49
-00:02:17.638 --> 00:02:20.138
+00:02:18.803 --> 00:02:21.303
 Je remplace, et la masse se simplifie :
 
 50
-00:02:20.493 --> 00:02:24.954
+00:02:21.658 --> 00:02:26.118
 v B carré égale deux g L, facteur de un moins cosinus thêta zéro.
 
 51
-00:02:25.941 --> 00:02:26.892
+00:02:27.105 --> 00:02:28.057
 Avec les nombres :
 
 52
-00:02:27.148 --> 00:02:29.137
+00:02:28.313 --> 00:02:30.301
 cosinus soixante, un demi.
 
 53
-00:02:30.131 --> 00:02:32.915
+00:02:31.296 --> 00:02:34.080
 On trouve neuf, donc trois mètres par seconde.
 
 54
-00:02:34.102 --> 00:02:38.960
+00:02:35.267 --> 00:02:40.124
 Pour la force, il nous faut le théorème du centre d'inertie, donc l'accélération.
 
 55
-00:02:39.947 --> 00:02:42.503
+00:02:41.111 --> 00:02:43.668
 Et c'est ici que le cercle change quelque chose.
 
 56
-00:02:43.484 --> 00:02:45.316
+00:02:44.648 --> 00:02:46.481
 Regarde la flèche de la vitesse :
 
 57
-00:02:45.572 --> 00:02:46.680
+00:02:46.736 --> 00:02:47.844
 elle tourne sans arrêt.
 
 58
-00:02:47.660 --> 00:02:51.197
+00:02:48.824 --> 00:02:52.361
 Même si sa longueur ne changeait pas, sa direction change.
 
 59
-00:02:52.177 --> 00:02:55.018
+00:02:53.342 --> 00:02:56.182
 Et changer de direction, c'est déjà accélérer.
 
 60
-00:02:56.055 --> 00:02:58.640
+00:02:57.219 --> 00:02:59.804
 Tu le sens dans une voiture qui prend un virage.
 
 61
-00:02:59.627 --> 00:03:02.752
+00:03:00.791 --> 00:03:03.916
 Cette accélération est dirigée vers le centre du cercle.
 
 62
-00:03:03.732 --> 00:03:07.624
+00:03:04.897 --> 00:03:08.789
 On l'appelle l'accélération normale, et elle vaut v carré sur le rayon.
 
 63
-00:03:08.604 --> 00:03:12.425
+00:03:09.769 --> 00:03:13.590
 Plus tu vas vite, plus le virage est serré, plus elle est grande.
 
 64
-00:03:13.405 --> 00:03:18.462
+00:03:14.570 --> 00:03:19.627
 Et si la valeur de la vitesse change aussi, il y a une deuxième accélération, tangente :
 
 65
-00:03:18.661 --> 00:03:19.115
+00:03:19.826 --> 00:03:20.280
 a tau.
 
 66
-00:03:20.095 --> 00:03:22.112
+00:03:21.260 --> 00:03:23.277
 Celle-là, tu la connais déjà.
 
 67
-00:03:23.149 --> 00:03:25.507
+00:03:24.314 --> 00:03:26.672
 On prend donc deux axes qui suivent la boule.
 
 68
-00:03:26.494 --> 00:03:29.761
+00:03:27.659 --> 00:03:30.926
 Tau, tangent au cercle, dans le sens du mouvement.
 
 69
-00:03:30.756 --> 00:03:33.327
+00:03:31.920 --> 00:03:34.491
 Et n, vers le centre, toujours.
 
 70
-00:03:34.307 --> 00:03:35.756
+00:03:35.471 --> 00:03:36.920
 Voilà la seule nouveauté :
 
 71
-00:03:36.040 --> 00:03:40.031
+00:03:37.204 --> 00:03:41.196
 on ne projette plus sur O x et O y, on projette sur tau et sur n.
 
 72
-00:03:41.218 --> 00:03:43.121
+00:03:42.383 --> 00:03:44.286
 Revenons en B, tout en bas.
 
 73
-00:03:44.108 --> 00:03:45.799
+00:03:45.273 --> 00:03:46.963
 Théorème du centre d'inertie :
 
 74
-00:03:46.012 --> 00:03:48.867
+00:03:47.176 --> 00:03:50.031
 le poids, plus la tension, égale m a.
 
 75
-00:03:49.847 --> 00:03:51.509
+00:03:51.012 --> 00:03:52.674
 On projette, dans l'ordre.
 
 76
-00:03:52.489 --> 00:03:54.605
+00:03:53.654 --> 00:03:55.770
 Sur tau, qui est horizontal ici :
 
 77
-00:03:54.875 --> 00:03:57.247
+00:03:56.040 --> 00:03:58.412
 le poids donne zéro, la tension aussi.
 
 78
-00:03:58.227 --> 00:03:59.776
+00:03:59.392 --> 00:04:00.941
 Sur n, qui monte :
 
 79
-00:04:00.017 --> 00:04:01.892
+00:04:01.182 --> 00:04:03.057
 le poids descend, moins m g.
 
 80
-00:04:02.872 --> 00:04:04.818
+00:04:04.037 --> 00:04:05.983
 La tension monte, plus T.
 
 81
-00:04:05.813 --> 00:04:09.279
+00:04:06.977 --> 00:04:10.443
 Et l'accélération sur n, c'est v B carré sur le rayon.
 
 82
-00:04:10.259 --> 00:04:13.114
+00:04:11.424 --> 00:04:14.279
 Le rayon, ici, c'est la longueur du fil.
 
 83
-00:04:14.151 --> 00:04:15.273
+00:04:15.315 --> 00:04:16.438
 Je sors la tension :
 
 84
-00:04:15.557 --> 00:04:18.014
+00:04:16.722 --> 00:04:19.179
 m g, plus m v B carré sur L.
 
 85
-00:04:19.001 --> 00:04:20.777
+00:04:20.166 --> 00:04:21.942
 Le fil fait deux choses à la fois :
 
 86
-00:04:21.132 --> 00:04:23.334
+00:04:22.297 --> 00:04:24.498
 il porte la boule, et il la fait tourner.
 
 87
-00:04:24.314 --> 00:04:25.265
+00:04:25.478 --> 00:04:26.430
 Avec les nombres :
 
 88
-00:04:25.493 --> 00:04:27.666
+00:04:26.657 --> 00:04:28.831
 un, plus un, deux newtons.
 
 89
-00:04:28.646 --> 00:04:29.825
+00:04:29.811 --> 00:04:30.990
 Le double du poids !
 
 90
-00:04:30.805 --> 00:04:33.376
+00:04:31.970 --> 00:04:34.541
 Le piège, c'est d'écrire T égale m g :
 
 91
-00:04:33.717 --> 00:04:35.805
+00:04:34.882 --> 00:04:36.970
 c'est vrai seulement quand la boule ne bouge pas.
 
 92
-00:04:36.992 --> 00:04:42.475
+00:04:38.157 --> 00:04:43.640
 Au bac, on demande souvent la même chose en un point M quelconque, quand le fil fait un angle thêta.
 
 93
-00:04:43.462 --> 00:04:45.266
+00:04:44.627 --> 00:04:46.431
 On refait exactement pareil.
 
 94
-00:04:46.246 --> 00:04:49.229
+00:04:47.411 --> 00:04:50.394
 La vitesse d'abord, par l'énergie cinétique.
 
 95
-00:04:50.209 --> 00:04:52.922
-La hauteur descendue va maintenant de A jusqu'à M.
+00:04:51.374 --> 00:04:55.394
+La hauteur descendue, maintenant, c'est l'écart entre les points A et M :
 
 96
-00:04:52.936 --> 00:04:56.928
-M est à L cosinus thêta sous O, A est à L cosinus thêta zéro :
+00:04:55.649 --> 00:05:00.436
+le point M est à L cosinus thêta sous O, le point A est à L cosinus thêta zéro :
 
 97
-00:04:57.226 --> 00:04:58.945
+00:05:00.735 --> 00:05:02.439
 h, c'est la différence.
 
 98
-00:04:59.925 --> 00:05:02.155
+00:05:03.419 --> 00:05:05.649
 Et donc v carré égale deux g h.
 
 99
-00:05:03.192 --> 00:05:04.456
+00:05:06.686 --> 00:05:07.950
 La force ensuite.
 
 100
-00:05:05.443 --> 00:05:06.366
+00:05:08.937 --> 00:05:09.861
 Même théorème :
 
 101
-00:05:06.679 --> 00:05:08.241
+00:05:10.173 --> 00:05:11.736
 poids plus tension égale m a.
 
 102
-00:05:09.221 --> 00:05:11.409
+00:05:12.716 --> 00:05:14.903
 Cette fois, le poids est de travers :
 
 103
-00:05:11.650 --> 00:05:12.503
+00:05:15.145 --> 00:05:15.997
 on le coupe en deux.
 
 104
-00:05:13.483 --> 00:05:14.207
+00:05:16.977 --> 00:05:17.701
 Où est thêta ?
 
 105
-00:05:15.187 --> 00:05:19.122
+00:05:18.682 --> 00:05:22.616
 Le poids est parallèle à la verticale, et ce trait prolonge le fil.
 
 106
-00:05:20.102 --> 00:05:21.437
+00:05:23.596 --> 00:05:24.932
 C'est donc le même angle.
 
 107
-00:05:22.417 --> 00:05:25.031
+00:05:25.912 --> 00:05:28.525
 Le côté qui touche l'angle, le long du fil :
 
 108
-00:05:25.216 --> 00:05:26.579
+00:05:28.710 --> 00:05:30.074
 m g cosinus thêta.
 
 109
-00:05:27.559 --> 00:05:30.301
+00:05:31.054 --> 00:05:33.795
 Le côté en face, le long de la tangente :
 
 110
-00:05:30.514 --> 00:05:31.764
+00:05:34.008 --> 00:05:35.258
 m g sinus thêta.
 
 111
-00:05:32.801 --> 00:05:33.710
+00:05:36.295 --> 00:05:37.204
 Je projette.
 
 112
-00:05:34.697 --> 00:05:35.350
+00:05:38.191 --> 00:05:38.845
 Sur tau :
 
 113
-00:05:35.563 --> 00:05:38.674
+00:05:39.058 --> 00:05:42.168
 plus m g sinus thêta, et la tension donne zéro.
 
 114
-00:05:39.654 --> 00:05:42.041
+00:05:43.148 --> 00:05:45.535
 Tant que la boule descend, elle accélère.
 
 115
-00:05:43.021 --> 00:05:43.660
+00:05:46.515 --> 00:05:47.154
 Sur n :
 
 116
-00:05:43.958 --> 00:05:48.234
+00:05:47.452 --> 00:05:51.728
 moins m g cosinus thêta, plus T, égale m v carré sur L.
 
 117
-00:05:49.271 --> 00:05:52.836
+00:05:52.765 --> 00:05:56.330
 J'isole T, et je remplace v carré par ce qu'on a trouvé.
 
 118
-00:05:53.823 --> 00:06:00.144
+00:05:57.317 --> 00:06:03.638
 L se simplifie, et il reste m g, facteur de trois cosinus thêta moins deux cosinus thêta zéro.
 
 119
-00:06:01.124 --> 00:06:02.218
+00:06:04.618 --> 00:06:05.712
 On vérifie en bas :
 
 120
-00:06:02.530 --> 00:06:05.357
+00:06:06.024 --> 00:06:08.851
 trois, moins deux fois un demi, égale deux.
 
 121
-00:06:06.337 --> 00:06:07.360
+00:06:09.831 --> 00:06:10.854
 Deux fois le poids.
 
 122
-00:06:08.340 --> 00:06:09.604
+00:06:11.834 --> 00:06:13.098
 C'est bien ce qu'on avait.
 
 123
-00:06:10.641 --> 00:06:12.147
+00:06:14.135 --> 00:06:15.641
 Une remarque importante.
 
 124
-00:06:13.133 --> 00:06:18.659
+00:06:16.628 --> 00:06:22.153
 Sur la rampe, on utilisait delta v sur delta t, et delta de v carré sur deux d.
 
 125
-00:06:19.639 --> 00:06:21.258
+00:06:23.133 --> 00:06:24.753
 Ici, c'est interdit :
 
 126
-00:06:21.614 --> 00:06:23.716
+00:06:25.108 --> 00:06:27.210
 l'accélération change à chaque instant.
 
 127
-00:06:24.696 --> 00:06:28.588
+00:06:28.190 --> 00:06:32.082
 Sur un cercle, la vitesse vient toujours de l'énergie cinétique.
 
 128
-00:06:29.875 --> 00:06:32.290
+00:06:33.369 --> 00:06:35.784
 Maintenant, je change la situation.
 
 129
-00:06:33.276 --> 00:06:34.271
+00:06:36.771 --> 00:06:37.765
 Plus de fil.
 
 130
-00:06:35.251 --> 00:06:39.427
+00:06:38.745 --> 00:06:42.921
 Un solide glisse, sans frottement, à l'intérieur d'un quart de cercle.
 
 131
-00:06:40.407 --> 00:06:41.274
+00:06:43.901 --> 00:06:44.768
 Quelles forces ?
 
 132
-00:06:42.254 --> 00:06:43.759
+00:06:45.748 --> 00:06:47.254
 Le poids, toujours.
 
 133
-00:06:44.740 --> 00:06:46.742
+00:06:48.234 --> 00:06:50.237
 Et la piste, qui pousse le solide :
 
 134
-00:06:46.998 --> 00:06:48.376
+00:06:50.492 --> 00:06:51.870
 c'est la réaction normale.
 
 135
-00:06:49.356 --> 00:06:53.021
+00:06:52.850 --> 00:06:56.515
 Elle est perpendiculaire à la piste, donc dirigée vers le centre.
 
 136
-00:06:54.001 --> 00:06:56.103
+00:06:57.495 --> 00:06:59.598
 Exactement comme la tension du fil.
 
 137
-00:06:57.083 --> 00:06:58.376
+00:07:00.578 --> 00:07:01.870
 C'est le même problème !
 
 138
-00:06:59.413 --> 00:07:00.989
+00:07:02.907 --> 00:07:04.484
 Attention à une seule chose :
 
 139
-00:07:01.217 --> 00:07:01.714
+00:07:04.711 --> 00:07:05.208
 l'angle.
 
 140
-00:07:02.701 --> 00:07:05.101
+00:07:06.195 --> 00:07:08.596
 Ici, thêta part de l'horizontale.
 
 141
-00:07:06.096 --> 00:07:07.218
+00:07:09.590 --> 00:07:10.712
 La vitesse d'abord :
 
 142
-00:07:07.559 --> 00:07:10.911
+00:07:11.053 --> 00:07:14.405
 la réaction est perpendiculaire au mouvement, elle ne travaille pas.
 
 143
-00:07:11.905 --> 00:07:15.854
+00:07:15.400 --> 00:07:19.348
 Le solide est descendu de h, et cette fois h est en face de l'angle :
 
 144
-00:07:16.138 --> 00:07:17.417
+00:07:19.633 --> 00:07:20.911
 c'est R sinus thêta.
 
 145
-00:07:18.397 --> 00:07:21.152
+00:07:21.891 --> 00:07:24.647
 Donc v carré égale deux g R sinus thêta.
 
 146
-00:07:22.189 --> 00:07:23.084
+00:07:25.684 --> 00:07:26.578
 La force.
 
 147
-00:07:24.085 --> 00:07:25.776
+00:07:27.580 --> 00:07:29.270
 Théorème du centre d'inertie :
 
 148
-00:07:25.989 --> 00:07:28.943
+00:07:29.483 --> 00:07:32.438
 le poids, plus la réaction, égale m a.
 
 149
-00:07:29.923 --> 00:07:31.244
+00:07:33.418 --> 00:07:34.739
 Je coupe le poids en deux.
 
 150
-00:07:32.224 --> 00:07:35.406
+00:07:35.719 --> 00:07:38.901
 Comme l'angle part de l'horizontale, les rôles s'échangent :
 
 151
-00:07:35.690 --> 00:07:39.483
+00:07:39.185 --> 00:07:42.977
 le sinus est le long du rayon, le cosinus le long de la tangente.
 
 152
-00:07:40.520 --> 00:07:41.159
+00:07:44.014 --> 00:07:44.653
 Sur tau :
 
 153
-00:07:41.358 --> 00:07:43.758
+00:07:44.852 --> 00:07:47.253
 m g cosinus thêta, plus zéro.
 
 154
-00:07:44.745 --> 00:07:45.384
+00:07:48.240 --> 00:07:48.879
 Sur n :
 
 155
-00:07:45.683 --> 00:07:49.958
+00:07:49.177 --> 00:07:53.453
 moins m g sinus thêta, plus R N, égale m v carré sur R.
 
 156
-00:07:50.938 --> 00:07:52.259
+00:07:54.433 --> 00:07:55.754
 Je remplace v carré :
 
 157
-00:07:52.615 --> 00:07:55.541
+00:07:56.109 --> 00:07:59.035
 un, plus deux, trois m g sinus thêta.
 
 158
-00:07:56.521 --> 00:07:58.410
+00:08:00.015 --> 00:08:01.904
 Tout en bas, le sinus vaut un :
 
 159
-00:07:58.737 --> 00:08:00.512
+00:08:02.231 --> 00:08:04.007
 la piste porte trois fois le poids.
 
 160
-00:08:01.549 --> 00:08:02.899
+00:08:05.043 --> 00:08:06.393
 Et si la piste frotte ?
 
 161
-00:08:03.885 --> 00:08:09.752
+00:08:07.380 --> 00:08:13.246
 La réaction ne travaille toujours pas, mais le frottement, lui, prend de l'énergie sur tout le chemin :
 
 162
-00:08:10.064 --> 00:08:12.266
+00:08:13.559 --> 00:08:15.761
 moins f, fois la longueur de l'arc.
 
 163
-00:08:13.246 --> 00:08:15.448
+00:08:16.741 --> 00:08:18.942
 Pas la hauteur, pas la ligne droite :
 
 164
-00:08:15.746 --> 00:08:16.300
+00:08:19.241 --> 00:08:19.795
 l'arc.
 
 165
-00:08:17.280 --> 00:08:19.937
+00:08:20.775 --> 00:08:23.431
 Pour un quart de cercle, c'est pi R sur deux.
 
 166
-00:08:21.223 --> 00:08:22.473
+00:08:24.718 --> 00:08:25.968
 Dernière situation.
 
 167
-00:08:23.475 --> 00:08:29.540
+00:08:26.969 --> 00:08:33.034
 Le solide arrive en bas, en B, à quatre mètres par seconde, et il monte sur un arc d'un mètre de rayon.
 
 168
-00:08:30.520 --> 00:08:31.600
+00:08:34.014 --> 00:08:35.094
 Jusqu'où va-t-il ?
 
 169
-00:08:32.580 --> 00:08:35.151
-Énergie cinétique, de B jusqu'à M.
+00:08:36.074 --> 00:08:39.739
+Énergie cinétique, entre le point B et le point M du schéma.
 
 170
-00:08:35.165 --> 00:08:36.145
+00:08:40.719 --> 00:08:41.841
 Deux différences.
 
 171
-00:08:37.125 --> 00:08:39.540
+00:08:42.821 --> 00:08:45.236
 Au départ, il a déjà de la vitesse :
 
 172
-00:08:39.781 --> 00:08:41.046
+00:08:45.477 --> 00:08:46.742
 ce terme n'est pas nul.
 
 173
-00:08:42.026 --> 00:08:42.750
+00:08:47.722 --> 00:08:48.446
 Et il monte :
 
 174
-00:08:43.006 --> 00:08:45.662
+00:08:48.702 --> 00:08:51.358
 le poids freine, son travail est négatif.
 
 175
-00:08:46.699 --> 00:08:49.838
+00:08:52.395 --> 00:08:55.534
 L'angle part de la verticale, comme pour le pendule.
 
 176
-00:08:50.839 --> 00:08:54.319
+00:08:56.535 --> 00:09:00.015
 Donc h égale R, facteur de un moins cosinus thêta.
 
 177
-00:08:55.299 --> 00:08:57.047
+00:09:00.995 --> 00:09:02.743
 Il s'arrête quand sa vitesse est nulle :
 
 178
-00:08:57.430 --> 00:08:59.476
+00:09:03.126 --> 00:09:05.172
 h égale v B carré sur deux g.
 
 179
-00:09:00.456 --> 00:09:01.336
+00:09:06.152 --> 00:09:07.032
 Seize sur vingt :
 
 180
-00:09:01.649 --> 00:09:04.547
+00:09:07.345 --> 00:09:10.243
 il monte de quatre-vingts centimètres, puis il redescend.
 
 181
-00:09:05.583 --> 00:09:07.458
+00:09:11.279 --> 00:09:13.154
 La force, pour finir.
 
 182
-00:09:08.459 --> 00:09:09.397
+00:09:14.155 --> 00:09:15.093
 Même théorème :
 
 183
-00:09:09.709 --> 00:09:11.215
+00:09:15.405 --> 00:09:16.911
 poids plus réaction égale m a.
 
 184
-00:09:11.329 --> 00:09:13.545
+00:09:17.025 --> 00:09:19.241
 Tau suit le mouvement, donc il monte.
 
 185
-00:09:14.539 --> 00:09:16.130
+00:09:20.235 --> 00:09:21.826
 Le poids est à contresens :
 
 186
-00:09:16.371 --> 00:09:17.820
+00:09:22.067 --> 00:09:23.516
 moins m g sinus thêta.
 
 187
-00:09:18.800 --> 00:09:20.633
+00:09:24.496 --> 00:09:26.329
 Il ralentit, c'est normal.
 
 188
-00:09:21.613 --> 00:09:23.630
+00:09:27.309 --> 00:09:29.326
 Et sur n, rien n'a changé :
 
 189
-00:09:23.942 --> 00:09:28.374
+00:09:29.638 --> 00:09:34.070
 moins m g cosinus thêta, plus R N, égale m v carré sur R.
 
 190
-00:09:29.354 --> 00:09:33.261
+00:09:35.050 --> 00:09:38.957
 Que l'on monte ou que l'on descende, n regarde toujours vers le centre.
 
 191
-00:09:34.547 --> 00:09:35.385
+00:09:40.243 --> 00:09:41.081
 On rassemble.
 
 192
-00:09:36.372 --> 00:09:40.691
+00:09:42.068 --> 00:09:46.387
 Sur un cercle, deux questions, deux outils, toujours dans cet ordre.
 
 193
-00:09:41.671 --> 00:09:44.185
+00:09:47.367 --> 00:09:49.881
 La vitesse, par l'énergie cinétique :
 
 194
-00:09:44.469 --> 00:09:48.148
+00:09:50.165 --> 00:09:53.844
 la tension et la réaction ne travaillent pas, tout vient de la hauteur.
 
 195
-00:09:49.128 --> 00:09:54.142
+00:09:54.824 --> 00:09:59.838
 La force, par le théorème du centre d'inertie, projeté sur tau et sur n.
 
 196
-00:09:55.122 --> 00:09:58.475
+00:10:00.818 --> 00:10:04.171
 Et c'est n, vers le centre, qui donne la force.
 
 197
-00:09:59.511 --> 00:10:03.063
+00:10:05.207 --> 00:10:08.759
 Avant d'écrire la hauteur, regarde toujours d'où part l'angle.
 
 198
-00:10:04.049 --> 00:10:06.521
+00:10:09.745 --> 00:10:12.217
 De la verticale, c'est un cosinus.
 
 199
-00:10:07.501 --> 00:10:09.859
+00:10:13.197 --> 00:10:15.555
 De l'horizontale, c'est un sinus.
 
 200
-00:10:10.839 --> 00:10:13.297
+00:10:16.535 --> 00:10:18.993
 À toi de jouer, avec la balançoire.
 
 201
-00:10:14.291 --> 00:10:15.044
+00:10:19.987 --> 00:10:20.740
 À bientôt !
 

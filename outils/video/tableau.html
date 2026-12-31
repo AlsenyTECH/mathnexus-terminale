@@ -15,6 +15,9 @@ body{background:#fbfcfe;font-family:Caveat,'DejaVu Sans',sans-serif;color:#1c3bb
   border-bottom:2px solid #bd1f2b;padding:0 4px 2px 0}
 #signature{position:absolute;right:30px;top:22px;font-family:Kalam,sans-serif;font-size:18px;color:#0a7441}
 #section{position:absolute;right:30px;top:50px;font-family:Kalam,sans-serif;font-size:16px;color:#7a849c}
+#question{position:absolute;left:30px;top:8px;max-width:1010px;font-size:36px;font-weight:700;color:#fff;background:#bd1f2b;border-radius:9px;
+  line-height:1.15;padding:3px 18px 6px;white-space:nowrap;display:none}
+#question .katex{font-size:.8em}
 #note{position:absolute;left:30px;right:30px;top:654px;height:44px;border:2px solid #0a7441;border-radius:8px;background:#e9f5ee;
   font-family:Kalam,sans-serif;font-size:21px;color:#0a7441;padding:6px 16px;display:none;white-space:nowrap;overflow:hidden}
 #note .katex{font-size:1em}
@@ -60,7 +63,7 @@ svg text{font-family:Caveat,sans-serif;font-weight:700}
 <div id="titre"></div><div id="signature">Tuto MathNexus</div><div id="section"></div>
 <svg id="traits"></svg>
 <div id="scene"></div>
-<div id="note"></div>
+<div id="note"></div><div id="question"></div>
 <div id="pause"><div class="t"></div><div class="m"></div><div class="barre"><i></i></div></div>
 <script>
 let PLAN = null;
@@ -81,9 +84,11 @@ function rendre(t){
   const scene = document.getElementById('scene'), svg = document.getElementById('traits');
   scene.innerHTML = ''; svg.innerHTML = '';
   const O = {};
-  let section = '', note = '', pauseOn = null;
-  for (const b of PLAN.beats){ if (b.debut <= t){ section = b.section || ''; note = b.note || ''; } }
+  let section = '', note = '', question = '', pauseOn = null;
+  for (const b of PLAN.beats){ if (b.debut <= t){ section = b.section || ''; note = b.note || ''; question = b.question || ''; } }
   document.getElementById('section').textContent = section;
+  const qu = document.getElementById('question'); qu.style.display = question ? 'block' : 'none'; if (qu.dataset.q !== question){ qu.dataset.q = question; qu.innerHTML = riche(question); }
+  document.getElementById('titre').style.display = question ? 'none' : 'block';
   const nt = document.getElementById('note'); nt.style.display = note ? 'block' : 'none'; nt.innerHTML = riche(note);
   for (const a of PLAN.actions){
     if (a.debut > t) break;

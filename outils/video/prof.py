@@ -25,10 +25,14 @@ VOIX, DEBIT, HZ = "fr-FR-HenriNeural", "-12%", 24000
 class Cours:
     def __init__(self, nom, titre, voix=VOIX, debit=DEBIT):
         self.nom, self.titre, self.voix, self.debit = nom, titre, voix, debit
-        self.par, self._s, self._n = [], "", ""
+        self.par, self._s, self._n, self._q = [], "", "", ""
 
     def section(self, s, note=""):
-        self._s, self._n = s, note
+        self._s, self._n, self._q = s, note, ""
+
+    def question(self, texte=""):
+        """La question traitée, écrite en haut à la place du titre jusqu'à la suivante (règle d'Alseny, 31/12/2026)."""
+        self._q = texte
 
     def dit(self, *morceaux, apres=0.75):
         texte, gestes = "", []
@@ -37,13 +41,13 @@ class Cours:
                 texte += m
             else:
                 gestes += [(len(texte), g) for g in m]
-        self.par.append(dict(type="voix", texte=texte, gestes=gestes, apres=apres, section=self._s, note=self._n))
+        self.par.append(dict(type="voix", texte=texte, gestes=gestes, apres=apres, section=self._s, note=self._n, question=self._q))
 
     def montre(self, duree, *gestes):
-        self.par.append(dict(type="silence", duree=duree, gestes=[(0, g) for g in gestes], apres=0, section=self._s, note=self._n))
+        self.par.append(dict(type="silence", duree=duree, gestes=[(0, g) for g in gestes], apres=0, section=self._s, note=self._n, question=self._q))
 
     def pause(self, texte, s=8):
-        self.par.append(dict(type="pause", texte=texte, duree=s, gestes=[], apres=0.3, section=self._s, note=self._n))
+        self.par.append(dict(type="pause", texte=texte, duree=s, gestes=[], apres=0.3, section=self._s, note=self._n, question=self._q))
 
 
 def pente(id, d=0.6, **st): return _g("pente", 0, d, id=id, st=st)
@@ -103,7 +107,7 @@ def assembler(T):
                 if k: cues.append((t + k[0][1], t + k[-1][2], ph.group().strip()))
         else:
             d = r["duree"]; sons.append(np.zeros(int(d * HZ), np.float32)); quand = lambda pos: 0
-        beats.append(dict(debut=t, fin=t + d, section=r["section"], note=r["note"]))
+        beats.append(dict(debut=t, fin=t + d, section=r["section"], note=r["note"], question=r["question"]))
         for pos, g in r["gestes"]:
             g = dict(g); g.pop("a", None); g["duree"] = g.pop("d"); g["debut"] = round(t + max(0, quand(pos) - .12), 3); actions.append(g)
         if r["type"] == "pause":

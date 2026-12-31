@@ -1,4 +1,5 @@
 \begin{tikzpicture}
 \fill[matiere] (-4,-2.4) -- (0,-2.4) arc (270:360:2.4) -- (2.8,0) -- (2.8,-2.7) -- (-4,-2.7) -- cycle; \draw[sol] (-4,-2.4) -- (0,-2.4) arc (270:360:2.4);
 \fill (0,0) circle (1.5pt) node[above] {$O$}; \draw[dashed,mngris] (0,-2.4) node[below,black] {$B$} -- (0,0) -- (2.4,0) node[right,black] {$C$}; \draw[solide] (-3.9,-2.4) rectangle (-3.3,-1.9); \node[below] at (-3.6,-2.4) {$A$}; \draw[traction] (-3.3,-2.15) -- ++(1.4,0) node[above] {$\vec F$}; \node[right] at (1.2,.25) {$R$};
+\coordinate (M) at (315:2.25); \draw[dashed,mngris] (0,0) -- (M); \draw[solide] (M) circle (.15); \node[right=3pt] at (M) {$M$}; \draw (0,-.7) arc (270:315:.7); \node at (292:.98) {$\theta$}; \draw[dashed,mngris] (M) -- (-.75,0 |- M); \draw[cherche] (-.6,-2.4) -- (-.6,0 |- M) node[midway,left] {$h$ ?};
 \end{tikzpicture}

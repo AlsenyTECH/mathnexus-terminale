@@ -1,7 +1,7 @@
 % Le style commun des figures du parcours « Dynamique ».
 % Chaque figure (figures/<nom>.tex) ne contient qu'un environnement tikzpicture ; outils/figures.py la compile.
 % Une couleur par force, la même dans tout le parcours :
-%   poids rouge, réaction vert, frottement orange, traction / tension / force motrice bleu, vitesse et accélération violet.
+%   poids rouge, réaction vert, frottement orange, traction / tension / force motrice bleu, vitesse et accélération violet, grandeur cherchée rose.
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb}
@@ -13,6 +13,7 @@
 \definecolor{mnvert}{HTML}{1E8449}
 \definecolor{mnorange}{HTML}{C2620A}
 \definecolor{mnviolet}{HTML}{6C3483}
+\definecolor{mnrose}{HTML}{C2187A}
 \definecolor{mngris}{HTML}{6B7280}
 
 \tikzset{
@@ -24,6 +25,7 @@
   solide/.style={draw=black!75, fill=mnbleu!10, line width=.8pt},
   sol/.style={black!75, line width=1pt},
   matiere/.style={fill=mngris!14},
+  cherche/.style={{Stealth[length=5pt]}-{Stealth[length=5pt]}, mnrose, line width=1.2pt},  % ce que l'on cherche : toujours en rose
   cote/.style={{Stealth[length=4pt]}-{Stealth[length=4pt]}, mngris, thin}}
 \newcommand{\pointG}[1]{\fill (#1) circle (1.5pt)}
 % Aides : une pente qui descend vers la droite (angle, longueur), un repère, une plaque de condensateur
