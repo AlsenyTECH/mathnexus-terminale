@@ -27,11 +27,13 @@ body{background:#fbfcfe;font-family:Caveat,'DejaVu Sans',sans-serif;color:#1c3bb
 .code{font-family:'DejaVu Sans Mono',monospace;font-size:.85em;white-space:pre;font-weight:400}
 .ec .katex{font-size:.78em}
 .ec sub{font-size:.62em;vertical-align:-.25em;line-height:0}
-.bleu{color:#1c3bb0}.rouge{color:#bd1f2b}.vert{color:#0a7441}.gris{color:#7a849c}.noir{color:#1b2233}.orange{color:#b15c00}.violet{color:#6c3483}
+.bleu{color:#1c3bb0}.rouge{color:#bd1f2b}.vert{color:#0a7441}.gris{color:#7a849c}.noir{color:#1b2233}.orange{color:#b15c00}.violet{color:#6c3483}.rose{color:#c2187a}
 .gras{font-weight:700}
+.atome{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-family:Kalam,sans-serif;line-height:1;padding:5px 4px 1px;background:#fbfcfe;border-radius:22px}
+.atome sub{font-size:.62em;vertical-align:-.22em;line-height:0}
 .plume{position:absolute;width:10px;height:10px;border-radius:50%;background:#1c3bb0;margin-top:-5px}
 .fo{color:#1c3bb0}
-.fo.rouge{color:#bd1f2b}.fo.vert{color:#0a7441}.fo.noir{color:#1b2233}.fo.orange{color:#b15c00}.fo.violet{color:#6c3483}
+.fo.rouge{color:#bd1f2b}.fo.vert{color:#0a7441}.fo.noir{color:#1b2233}.fo.orange{color:#b15c00}.fo.violet{color:#6c3483}.fo.rose{color:#c2187a}
 .tab th .katex{font-size:1.45em}
 .cadre{border:2.5px solid #bd1f2b;border-radius:8px;background:#fff;padding:6px 16px}
 .cadre.vert{border-color:#0a7441;background:#f3faf6}
@@ -68,7 +70,7 @@ svg text{font-family:Caveat,sans-serif;font-weight:700}
 <script>
 let PLAN = null;
 const KC = new Map();
-const COUL = {rouge:'#bd1f2b', vert:'#0a7441', bleu:'#1c3bb0', orange:'#b15c00', gris:'#7a849c', noir:'#1b2233', violet:'#6c3483'};
+const COUL = {rouge:'#bd1f2b', vert:'#0a7441', bleu:'#1c3bb0', orange:'#b15c00', gris:'#7a849c', noir:'#1b2233', violet:'#6c3483', rose:'#c2187a'};
 const FOND = {rouge:'rgba(189,31,43,.22)', vert:'rgba(10,116,65,.22)', bleu:'rgba(28,59,176,.2)', orange:'rgba(230,140,20,.3)', jaune:'rgba(255,205,60,.5)'};
 function tex(s, d){ const k = (d?'D':'I') + s; if (!KC.has(k)) KC.set(k, katex.renderToString(s, {displayMode: !!d, throwOnError: false, trust: true, strict: false, macros: {'\\P': '\\mathbb{P}', '\\card': '\\operatorname{card}'}})); return KC.get(k); }
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
@@ -126,6 +128,9 @@ function appliquer(a, p, O, scene, svg){
       const el = document.createElement('div'); el.className = 'o fo ' + (a.couleur || '') + (a.cadre ? ' cadre ' + a.cadre : '');
       el.style.fontSize = (a.taille || 30) + 'px'; place(el, a); el.innerHTML = tex(a.tex, false);
       scene.appendChild(el); revele(el, p, scene, !a.cadre); O[a.id] = {type:'el', el}; break; }
+    // Chimie : un atome ou un groupe (CH3, OH…), centré en (x, y) ; « bouge » le déplace. Les liaisons sont des lignes, dessous.
+    case 'atome': { const el = document.createElement('div'); el.className = 'atome'; place(el, a); el.style.fontSize = (a.taille || 38) + 'px'; el.style.color = COUL[a.couleur] || a.couleur; if (a.fond) { el.style.background = a.fond; el.style.padding = '12px 9px 7px'; } else if (a.net) el.style.background = 'none';
+      el.style.opacity = lisse(p); el.innerHTML = esc(a.texte).replace(/([A-Za-z)])(\d+)/g, '$1<sub>$2</sub>'); scene.appendChild(el); O[a.id] = {type:'el', el}; break; }
     case 'colore': { if (!o) break; o.el.style.color = COUL[a.couleur] || a.couleur; if (a.fond) { o.el.style.background = FOND[a.fond] || a.fond; o.el.style.borderRadius = '6px'; } break; }
     case 'bouge': { if (!o) break; const q = lisse(p);
       const x0 = parseFloat(o.el.style.left), y0 = parseFloat(o.el.style.top);

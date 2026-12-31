@@ -1,0 +1,22 @@
+% Hydratation du but-1-ène : ce qui casse, où vont H et OH
+\begin{tikzpicture}
+  \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{\textcolor{mnvert}{\bfseries CH}} \A{d}{3.1,0}{\textcolor{mnvert}{\bfseries \ch2}}
+  \draw[liaison] (a)--(b)--(c); \draw[dbl] (c)--(d);
+  \node at (4,0) {\Large +};
+  \A{h}{4.8,0}{\Hm} \A{o}{5.8,0}{\OH} \draw[casse] (h)--(o); \croix{h}{o}
+  \node[note, mnvert] at (2.55,.62) {une des deux liaisons s'ouvre};
+  \node[note, mnorange] at (5.3,-.62) {H--OH casse};
+  \node[nom] at (1.55,-.75) {but-1-\`ene}; 
+  \draw[donne] (3.4,-1.35) -- (3.4,-2.2) node[midway, right, note] {H$_2$SO$_4$ dilu\'e (catalyseur), on chauffe};
+  \begin{scope}[shift={(-.6,-3.75)}]
+    \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{CH} \A{d}{3,0}{\ch2} \A{o}{2,1.1}{\OH} \A{h}{3,1.1}{\Hm}
+    \draw[liaison] (a)--(b)--(c)--(d); \draw[neuve] (c)--(o) (d)--(h);
+    \node[nom] at (1.5,-.75) {\textbf{butan-2-ol}}; \node[cherche] at (1.5,-1.3) {majoritaire};
+  \end{scope}
+  \node[nom] at (3.4,-3.75) {et};
+  \begin{scope}[shift={(4.2,-3.75)}]
+    \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{CH} \A{d}{3,0}{\ch2} \A{o}{3,1.1}{\OH} \A{h}{2,1.1}{\Hm}
+    \draw[liaison] (a)--(b)--(c)--(d); \draw[neuve] (d)--(o) (c)--(h);
+    \node[nom] at (1.5,-.75) {butan-1-ol}; \node[note] at (1.5,-1.3) {minoritaire};
+  \end{scope}
+\end{tikzpicture}

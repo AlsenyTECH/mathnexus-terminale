@@ -1,0 +1,9 @@
+% Combustion : où vont les atomes de l'alcool
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \tikzset{boite/.style={draw=black!60, rounded corners=5pt, minimum height=1cm, inner xsep=9pt, align=center, font=\sffamily}}
+  \node[boite, fill=mnrouge!7] (a) at (0,0) {1 mol de C$_{\textcolor{mnrose}{\mathbf n}}$H$_{2n+2}$O};
+  \node[boite, fill=mngris!12] (c) at (7,.85) {\textcolor{mnrose}{\boldmath$n$} mol de CO$_2$};
+  \node[boite, fill=mnbleu!9] (h) at (7,-.85) {$(n+1)$ mol de H$_2$O};
+  \draw[donne] (a.east) -- (c.west) node[midway, above, sloped, note] {les C};
+  \draw[donne] (a.east) -- (h.west) node[midway, below, sloped, note] {les H, par 2};
+\end{tikzpicture}

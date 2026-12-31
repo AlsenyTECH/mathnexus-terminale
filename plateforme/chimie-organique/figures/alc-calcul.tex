@@ -1,0 +1,11 @@
+% De la masse d'alcène à la masse d'alcool
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \tikzset{boite/.style={draw=black!60, rounded corners=5pt, fill=mnbleu!8, minimum width=2.1cm, minimum height=1.25cm, align=center, font=\sffamily\small}}
+  \node[boite] (a) at (0,0) {alc\`ene\\[2pt] $m$ (g)};
+  \node[boite] (b) at (3.6,0) {alc\`ene\\[2pt] $n$ (mol)};
+  \node[boite] (c) at (7.2,0) {alcool obtenu\\[2pt] $n'$ (mol)};
+  \node[boite, draw=mnrose, fill=mnrose!8, line width=1.2pt] (d) at (10.8,0) {alcool obtenu\\[2pt] \textcolor{mnrose}{\boldmath$m'$ ?} (g)};
+  \draw[donne] (a)--(b) node[midway, above] {$\div M$};
+  \draw[donne] (b)--(c) node[midway, above] {$\times\,\eta$};
+  \draw[donne] (c)--(d) node[midway, above] {$\times M'$};
+\end{tikzpicture}

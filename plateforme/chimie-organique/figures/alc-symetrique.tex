@@ -1,0 +1,12 @@
+% Alcène symétrique : les deux façons donnent la même molécule
+\begin{tikzpicture}
+  \A{a}{0,0}{\ch3} \A{b}{1,0}{\textcolor{mnvert}{\bfseries CH}} \A{c}{2.1,0}{\textcolor{mnvert}{\bfseries CH}} \A{d}{3.1,0}{\ch3}
+  \draw[liaison] (a)--(b) (c)--(d); \draw[dbl] (b)--(c); \node[nom] at (1.55,-.75) {but-2-\`ene};
+  \draw[mngris, dashed] (1.55,-.45) -- (1.55,.75) node[above, note] {m\^emes voisins des deux c\^ot\'es};
+  \draw[donne] (3.75,0) -- (5,0) node[midway, above, note] {+ H$_2$O};
+  \begin{scope}[shift={(5.6,0)}]
+    \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{CH} \A{d}{3,0}{\ch3} \A{o}{2,1.1}{\OH}
+    \draw[liaison] (a)--(b)--(c)--(d); \draw[neuve] (c)--(o);
+    \node[nom] at (1.5,-.75) {\textbf{butan-2-ol}}; \node[cherche] at (1.5,-1.3) {un seul alcool};
+  \end{scope}
+\end{tikzpicture}

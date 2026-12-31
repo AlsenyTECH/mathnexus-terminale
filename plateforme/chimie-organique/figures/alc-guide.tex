@@ -1,0 +1,7 @@
+% L'alcène de l'exercice guidé
+\begin{tikzpicture}
+  \A{a}{0,0}{\ch3} \A{b}{1,0}{\textcolor{mnvert}{\bfseries C}} \A{c}{2.1,0}{\textcolor{mnvert}{\bfseries CH}} \A{d}{3.1,0}{\ch3} \A{m}{1,1.1}{\ch3}
+  \draw[liaison] (a)--(b) (c)--(d) (b)--(m); \draw[dbl] (b)--(c); \node at (3.95,0) {\Large +}; \A{h}{4.7,0}{\Hm} \A{o}{5.6,0}{\OH} \draw[liaison] (h)--(o);
+  \draw[-{Stealth[length=6pt]}, mnrose, line width=1.1pt] (1,-1.05) node[below, font=\small\sffamily] {OH ici ?} -- (1,-.4);
+  \draw[-{Stealth[length=6pt]}, mnrose, line width=1.1pt] (2.1,-1.05) node[below, font=\small\sffamily] {ou ici ?} -- (2.1,-.4);
+\end{tikzpicture}

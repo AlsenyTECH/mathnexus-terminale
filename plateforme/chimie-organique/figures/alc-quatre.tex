@@ -1,0 +1,20 @@
+% Les quatre alcools C4H10O : le carbone fonctionnel est en jaune, on compte ses voisins carbonés
+\begin{tikzpicture}
+  \newcommand{\legende}[3]{\node[nom] at (#1) {\textbf{#2}}; \node[cherche, font=\bfseries\sffamily\small, below] at ($(#1)+(0,-.28)$) {#3};}
+  \begin{scope}
+    \node[fonctionnel] at (3,0) {}; \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{\ch2} \A{d}{3,0}{\ch2} \A{o}{4,0}{\OH}
+    \draw[liaison] (a)--(b)--(c)--(d)--(o); \legende{2,-1.05}{butan-1-ol}{1 carbone voisin : primaire (I)}
+  \end{scope}
+  \begin{scope}[shift={(5.7,0)}]
+    \node[fonctionnel] at (2,0) {}; \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{CH} \A{d}{3,0}{\ch3} \A{o}{2,1.1}{\OH}
+    \draw[liaison] (a)--(b)--(c)--(d) (c)--(o); \legende{1.5,-1.05}{butan-2-ol}{2 carbones voisins : secondaire (II)}
+  \end{scope}
+  \begin{scope}[shift={(.5,-3.6)}]
+    \node[fonctionnel] at (2,0) {}; \A{a}{0,0}{\ch3} \A{b}{1,0}{CH} \A{c}{2,0}{\ch2} \A{o}{3,0}{\OH} \A{m}{1,1.1}{\ch3}
+    \draw[liaison] (a)--(b)--(c)--(o) (b)--(m); \legende{1.5,-1.05}{2-m\'ethylpropan-1-ol}{1 carbone voisin : primaire (I)}
+  \end{scope}
+  \begin{scope}[shift={(6.2,-3.6)}]
+    \node[fonctionnel] at (1,0) {}; \A{a}{0,0}{\ch3} \A{b}{1,0}{C} \A{c}{2,0}{\ch3} \A{o}{1,1.1}{\OH} \A{m}{1,-1.1}{\ch3}
+    \draw[liaison] (a)--(b)--(c) (b)--(o) (b)--(m); \legende{1,-1.95}{2-m\'ethylpropan-2-ol}{3 carbones voisins : tertiaire (III)}
+  \end{scope}
+\end{tikzpicture}

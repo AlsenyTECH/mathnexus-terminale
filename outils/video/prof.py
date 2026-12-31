@@ -17,7 +17,7 @@ import sys
 
 import numpy as np
 
-from tuto import _g, charger, ecrire, formule, table, cellule, efface, colore, entoure, trait, fleche, lire_audio, ICI, RACINE, IPS  # noqa: F401
+from tuto import _g, charger, ecrire, formule, table, cellule, bouge, efface, colore, entoure, trait, fleche, lire_audio, ICI, RACINE, IPS  # noqa: F401
 
 VOIX, DEBIT, HZ = "fr-FR-HenriNeural", "-12%", 24000
 
@@ -63,6 +63,35 @@ def regle(id, d=0.7, lineaire=False, **vers): return _g("regle", 0, d, id=id, ve
 def echant(f, a, b, n=70): return [list(map(float, f(a + (b - a) * i / n))) for i in range(n + 1)]
 def surligne(id, cible, off=False): return _g("surligne", 0, 0.4, id=id, cible=cible, off=off)
 def barre(id, sur, cible, valeur="0"): return _g("barre", 0, 0.6, id=sur, cible=cible, valeur=valeur, id2=id)
+
+
+# ── Chimie : des molécules dont on déplace les morceaux (31/12/2026). Une couleur par groupe : OH rouge, C=C vert, H mobile orange, NH2 bleu ──
+DX, DY = 98, 84   # une liaison horizontale, une liaison verticale
+
+
+def atome(id, x, y, texte, couleur="noir", d=0.4, **k): return _g("atome", 0, d, id=id, x=x, y=y, texte=texte, couleur=couleur, **k)
+
+
+def liaison(id, x1, y1, x2, y2, couleur="noir", w=4, d=0.4, double=False, **k):
+    """Une liaison (ou deux, avec double=True : la seconde s'appelle id + "b", on peut donc l'effacer seule)."""
+    if not double: return [ligne(id, [[x1, y1], [x2, y2]], couleur, w, d, **k)]
+    n = max(1, ((x2 - x1) ** 2 + (y2 - y1) ** 2) ** .5); u, v = -(y2 - y1) / n * 5, (x2 - x1) / n * 5
+    return [ligne(id, [[x1 - u, y1 - v], [x2 - u, y2 - v]], couleur, w, d), ligne(id + "b", [[x1 + u, y1 + v], [x2 + u, y2 + v]], couleur, w, d)]
+
+
+def molecule(p, x, y, atomes, liens, d=0.5, dx=DX, dy=DY, **k):
+    """atomes : {nom: (colonne, ligne, texte, couleur)} ; ligne positive vers le haut. liens : ["ab", "bc=", …] (« = » : double, en vert).
+    Les atomes s'appellent p + nom, les liaisons p + "ab"."""
+    pos = {n: (x + a[0] * dx, y - a[1] * dy) for n, a in atomes.items()}; g = []
+    for l in liens:
+        a, b = l[0], l[1]; g += liaison(p + a + b, *pos[a], *pos[b], couleur="vert" if "=" in l else "noir", double="=" in l, d=d)
+    return g + [atome(p + n, *pos[n], a[2], a[3] if len(a) > 3 else "noir", d=d, **k) for n, a in atomes.items()]
+
+
+def casse(id, x1, y1, x2, y2, d=0.5):
+    """La croix orange sur une liaison qui casse."""
+    x, y = (x1 + x2) / 2, (y1 + y2) / 2
+    return [ligne(id + "1", [[x - 11, y - 11], [x + 11, y + 11]], "orange", 6, d), ligne(id + "2", [[x - 11, y + 11], [x + 11, y - 11]], "orange", 6, d)]
 
 
 def dire(texte, voix, debit):
