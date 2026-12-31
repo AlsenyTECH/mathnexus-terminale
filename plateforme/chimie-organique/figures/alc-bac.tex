@@ -1,0 +1,7 @@
+% Le chemin du problème : A et A' donnent le même alcène B
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \tikzset{boite/.style={draw=mnrose, rounded corners=5pt, fill=mnrose!7, minimum height=1cm, minimum width=2.5cm, align=center, font=\sffamily, line width=1pt}}
+  \node[boite] (a) at (0,.8) {alcool A ?}; \node[boite] (p) at (0,-.8) {alcool A$'$ ?}; \node[boite] (b) at (5.4,0) {alc\`ene B ?}; \node[boite] (c) at (11.2,0) {surtout A};
+  \draw[donne] (a.east) -- (b.west); \draw[donne] (p.east) -- (b.west); \node[note] at (2.9,1.05) {-- H$_2$O}; \node[note] at (2.9,-1.05) {-- H$_2$O};
+  \draw[donne] (b)--(c) node[midway, above, note] {+ H$_2$O, avec H$_2$SO$_4$};
+\end{tikzpicture}

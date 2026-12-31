@@ -1,0 +1,37 @@
+% Le style commun des figures de chimie organique.
+% Chaque figure (figures/<nom>.tex) ne contient qu'un environnement tikzpicture ; outils/figures.py la compile.
+% Une couleur par groupe, la même dans tout le parcours, dans les figures, le texte et les vidéos :
+%   OH rouge, C=C vert, H qui se déplace orange, C=O orange foncé, COOH violet, NH2 bleu ; ce que l'on cherche : rose.
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+
+\definecolor{mnbleu}{HTML}{12408F}
+\definecolor{mnrouge}{HTML}{C0392B}
+\definecolor{mnvert}{HTML}{1E8449}
+\definecolor{mnorange}{HTML}{C2620A}
+\definecolor{mnviolet}{HTML}{6C3483}
+\definecolor{mnrose}{HTML}{C2187A}
+\definecolor{mngris}{HTML}{6B7280}
+
+\tikzset{
+  x=1.32cm, y=.95cm,
+  atome/.style={inner sep=2pt, font=\large\sffamily, minimum height=.52cm},
+  liaison/.style={line width=1.1pt, black!80},
+  dbl/.style={line width=1.1pt, mnvert, double distance=2.6pt},
+  casse/.style={line width=1.3pt, mnorange, densely dashed},
+  neuve/.style={line width=2pt, mnbleu},
+  fonctionnel/.style={circle, fill=yellow!55!orange!45, inner sep=0pt, minimum size=.82cm},
+  cherche/.style={mnrose, font=\bfseries\sffamily},
+  donne/.style={-{Stealth[length=8pt]}, line width=1.2pt},
+  note/.style={font=\small\sffamily, mngris}, nom/.style={font=\sffamily}}
+% \A[options]{nom}{position}{formule} : un atome ou un groupe
+\newcommand{\A}[4][]{\node[atome,#1] (#2) at (#3) {#4};}
+\newcommand{\OH}{\textcolor{mnrouge}{\bfseries OH}}
+\newcommand{\Hm}{\textcolor{mnorange}{\bfseries H}}
+\newcommand{\Rx}{\textcolor{mnrose}{\bfseries ?}}
+\newcommand{\ch}[1]{CH$_{#1}$}
+% \croix{A}{B} : la liaison qui casse, barrée
+\newcommand{\croix}[2]{\path (#1) -- (#2) coordinate[midway] (mil); \draw[mnorange, line width=1.6pt] ($(mil)+(-3.5pt,-3.5pt)$) -- ++(7pt,7pt) ($(mil)+(-3.5pt,3.5pt)$) -- ++(7pt,-7pt);}

@@ -1,0 +1,32 @@
+# Chimie organique (TS2) : chapitres C1, C2 et C3 du programme. Plan, règles et état : PLAN-chimie.md, à la racine du dépôt.
+# Le slug et les clés ne changent jamais (cles.lock).
+[parcours]
+titre = "Chimie organique"
+titre_long = "Chimie · Chimie organique"
+sous_titre = "Des alcools au savon, réaction par réaction"
+description = "Les réactions de la chimie organique au bac S2 : alcools, oxydation ménagée, amines, acides carboxyliques et dérivés, esters, amides, saponification. Pour chacune : ce qui casse, ce qui part, ce qui se lie."
+auteur = "MathNexus"
+slug = "chimie-organique"
+matiere = "Sciences physiques"
+cycle = "lycee"
+theme = "Chimie"
+niveau = "Terminale"
+couverture_symbole = "R–OH"
+couverture_couleur = "#8e2b5e"
+
+[site]
+url = "https://alsenytech.github.io/mathnexus-terminale/"
+videos = "../../videos"        # les vidéos sont à la racine du dépôt : le site public les sert depuis /videos/
+
+[gabarit]                        # les quatre temps de chaque étape
+temps = [
+  { nom = "Comprendre", consigne = "Lis l'idée et la méthode, regarde la vidéo." },
+  { nom = "Les cas voisins", consigne = "Un cas à la fois : ce qui change, ce que cela donne, le piège." },
+  { nom = "Avec un guide", consigne = "Fais l'exercice guidé question par question." },
+  { nom = "Seul", consigne = "Sur une feuille, sans le cours. Puis le test de sortie." },
+]
+
+[mathjax.macros]                 # développées dans le paquet : la plateforme (KaTeX) ne les connaît pas
+gmol = '\ \mathrm{g\cdot mol^{-1}}'
+mol = '\ \mathrm{mol}'
+g = '\ \mathrm{g}'

@@ -1,0 +1,21 @@
+% Déshydratation du butan-2-ol : OH part avec un H d'un carbone voisin
+\begin{tikzpicture}
+  \begin{scope}[shift={(2.2,0)}]
+    \A{a}{0,0}{\ch3} \A{b}{1.1,0}{CH} \A{c}{2.2,0}{CH} \A{d}{3.3,0}{\ch3} \A{h}{1.1,1.15}{\Hm} \A{o}{2.2,1.15}{\OH}
+    \draw[liaison] (a)--(b)--(c)--(d); \draw[casse] (b)--(h) (c)--(o); \croix{b}{h} \croix{c}{o}
+    \draw[mnbleu, dashed, rounded corners=6pt, line width=1pt] (.72,.82) rectangle (2.62,1.5); \node[mnbleu, font=\small\sffamily, right] at (2.7,1.2) {l'eau s'en va};
+    \node[nom] at (1.65,-.75) {butan-2-ol};
+  \end{scope}
+  \draw[donne] (3.85,-1.3) -- (3.85,-2.15) node[midway, right, note] {alumine Al$_2$O$_3$, vers 350\,$^\circ$C};
+  \begin{scope}[shift={(-.3,-3.1)}]
+    \A{a}{0,0}{\ch3} \A{b}{1,0}{\textcolor{mnvert}{\bfseries CH}} \A{c}{2.1,0}{\textcolor{mnvert}{\bfseries CH}} \A{d}{3.1,0}{\ch3}
+    \draw[liaison] (a)--(b) (c)--(d); \draw[dbl] (b)--(c);
+    \node[nom] at (1.55,-.75) {\textbf{but-2-\`ene}}; \node[cherche] at (1.55,-1.3) {majoritaire};
+  \end{scope}
+  \node[nom] at (3.65,-3.1) {et};
+  \begin{scope}[shift={(4.5,-3.1)}]
+    \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{c}{2,0}{\textcolor{mnvert}{\bfseries CH}} \A{d}{3.1,0}{\textcolor{mnvert}{\bfseries \ch2}}
+    \draw[liaison] (a)--(b)--(c); \draw[dbl] (c)--(d);
+    \node[nom] at (1.55,-.75) {but-1-\`ene}; \node[note] at (1.55,-1.3) {minoritaire};
+  \end{scope}
+\end{tikzpicture}

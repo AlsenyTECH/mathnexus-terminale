@@ -1,0 +1,11 @@
+% Éther-oxyde : deux molécules d'alcool perdent une molécule d'eau
+\begin{tikzpicture}
+  \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{o}{2.1,0}{\OH} \node at (2.8,0) {\Large +}; \A{h}{3.5,0}{\Hm} \A{p}{4.5,0}{\textcolor{mnrouge}{\bfseries O}} \A{c}{5.5,0}{\ch2} \A{d}{6.5,0}{\ch3}
+  \draw[liaison] (a)--(b) (p)--(c)--(d); \draw[casse] (b)--(o) (h)--(p); \croix{b}{o} \croix{h}{p}
+  \draw[mnbleu, dashed, rounded corners=6pt, line width=1pt] (1.72,-.42) rectangle (3.8,.42); \node[mnbleu, font=\small\sffamily] at (2.76,.72) {l'eau s'en va};
+  \draw[donne] (3.25,-.8) -- (3.25,-1.65) node[midway, right, note] {H$_2$SO$_4$ concentr\'e, vers 140\,$^\circ$C};
+  \begin{scope}[shift={(1.25,-2.5)}]
+    \A{a}{0,0}{\ch3} \A{b}{1,0}{\ch2} \A{p}{2,0}{\textcolor{mnrouge}{\bfseries O}} \A{c}{3,0}{\ch2} \A{d}{4,0}{\ch3}
+    \draw[liaison] (a)--(b) (p)--(c)--(d); \draw[neuve] (b)--(p); \node[cherche] at (2,-.75) {un \'ether-oxyde : R--O--R$'$};
+  \end{scope}
+\end{tikzpicture}
