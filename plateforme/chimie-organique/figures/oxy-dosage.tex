@@ -1,0 +1,9 @@
+% Le chemin du problème type bac
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \tikzset{boite/.style={draw=black!60, rounded corners=5pt, fill=mnbleu!8, minimum height=1.3cm, minimum width=2.5cm, align=center, font=\sffamily\small}}
+  \node[boite, draw=mnrose, fill=mnrose!7, line width=1.1pt] (a) at (0,0) {alcool B\\[2pt] $m$, \textcolor{mnrose}{\boldmath$M$ ?}};
+  \node[boite] (b) at (4,0) {acide D dans S\\[2pt] volume $V$};
+  \node[boite] (c) at (4,-2.6) {pr\'el\`evement\\[2pt] $V_a$ de S};
+  \node[boite] (d) at (0,-2.6) {soude\\[2pt] $C_b$, $V_b$};
+  \draw[donne] (a)--(b) node[midway, above, note] {oxydation}; \draw[donne] (b)--(c); \draw[donne] (d)--(c) node[midway, above, note] {dosage};
+\end{tikzpicture}

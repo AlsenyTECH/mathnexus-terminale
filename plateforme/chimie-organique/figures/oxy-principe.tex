@@ -1,0 +1,7 @@
+% Les trois classes : combien de H sur le carbone fonctionnel ?
+\begin{tikzpicture}
+  \newcommand{\bas}[2]{\node[nom] at (0,-1.75) {#1}; \node[cherche, align=center, font=\bfseries\sffamily\small, below] at (0,-2.05) {#2};}
+  \node[fonctionnel] at (0,0) {}; \A{c}{0,0}{C} \A{r}{-1,0}{R} \A{o}{0,1.1}{\OH} \A{h}{1,0}{\Hm} \A{g}{0,-1.1}{\Hm} \draw[liaison] (r)--(c)--(o) (c)--(h) (c)--(g); \bas{primaire}{2 H \`a perdre}
+  \begin{scope}[shift={(3.5,0)}] \node[fonctionnel] at (0,0) {}; \A{c}{0,0}{C} \A{r}{-1,0}{R} \A{o}{0,1.1}{\OH} \A{h}{1,0}{R$'$} \A{g}{0,-1.1}{\Hm} \draw[liaison] (r)--(c)--(o) (c)--(h) (c)--(g); \bas{secondaire}{1 H \`a perdre}\end{scope}
+  \begin{scope}[shift={(7,0)}] \node[fonctionnel] at (0,0) {}; \A{c}{0,0}{C} \A{r}{-1,0}{R} \A{o}{0,1.1}{\OH} \A{h}{1,0}{R$'$} \A{g}{0,-1.1}{R$''$} \draw[liaison] (r)--(c)--(o) (c)--(h) (c)--(g); \bas{tertiaire}{aucun H : pas de r\'eaction}\end{scope}
+\end{tikzpicture}

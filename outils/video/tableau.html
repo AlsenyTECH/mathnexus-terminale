@@ -129,7 +129,7 @@ function appliquer(a, p, O, scene, svg){
       el.style.fontSize = (a.taille || 30) + 'px'; place(el, a); el.innerHTML = tex(a.tex, false);
       scene.appendChild(el); revele(el, p, scene, !a.cadre); O[a.id] = {type:'el', el}; break; }
     // Chimie : un atome ou un groupe (CH3, OH…), centré en (x, y) ; « bouge » le déplace. Les liaisons sont des lignes, dessous.
-    case 'atome': { const el = document.createElement('div'); el.className = 'atome'; place(el, a); el.style.fontSize = (a.taille || 38) + 'px'; el.style.color = COUL[a.couleur] || a.couleur; if (a.fond) { el.style.background = a.fond; el.style.padding = '12px 9px 7px'; } else if (a.net) el.style.background = 'none';
+    case 'atome': { if (o) o.el.remove(); const el = document.createElement('div'); el.className = 'atome'; place(el, a); el.style.fontSize = (a.taille || 38) + 'px'; el.style.color = COUL[a.couleur] || a.couleur; if (a.fond) { el.style.background = a.fond; el.style.padding = '12px 9px 7px'; } else if (a.net) el.style.background = 'none';
       el.style.opacity = lisse(p); el.innerHTML = esc(a.texte).replace(/([A-Za-z)])(\d+)/g, '$1<sub>$2</sub>'); scene.appendChild(el); O[a.id] = {type:'el', el}; break; }
     case 'colore': { if (!o) break; o.el.style.color = COUL[a.couleur] || a.couleur; if (a.fond) { o.el.style.background = FOND[a.fond] || a.fond; o.el.style.borderRadius = '6px'; } break; }
     case 'bouge': { if (!o) break; const q = lisse(p);

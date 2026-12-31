@@ -18,7 +18,7 @@ def _teinte(s, c):
     return '<strong style="color:%s">%s</strong>' % (c, _indices(s))
 
 
-def f(formule, groupes=("OH",)):
+def f(formule, groupes=("COOH", "CHO", "CO", "OH", "NH2")):
     """La formule, avec les groupes demandés en couleur. « = » est une double liaison (ses deux carbones sont en vert)."""
     morceaux = []
     for m in re.split(r"(-)", formule):
