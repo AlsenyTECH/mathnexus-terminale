@@ -5,7 +5,7 @@ de 2024 à 2026, chimie-tle-s, fascicule du lycée de Bambey Sérère, sujets de
 """
 from moteur.blocs import a_retenir, etape, exercice, qcm, retenir, video
 
-from _fiches import cas, copie, en_plus, guide_court, modele, p, tableau, variante, volet
+from _fiches import cas, copie, en_plus, guide_court, modele, p, points, serre, tableau, variante, volet
 from _figures import figure
 from _molecules import M
 
@@ -33,8 +33,9 @@ CORPS["alcools"] = M(etape(
     + video("chi-alcools.mp4", "Les alcools : reconnaître, nommer, fabriquer, déshydrater", "7 min 40")
     + retenir(corps=r"<p>Un alcool contient un groupe [[OH]] porté par un carbone qui n'a que des liaisons simples. "
               r"Ce carbone s'appelle le <strong>carbone fonctionnel</strong>.</p>"
-              r"<p>Alcool saturé à \(n\) carbones :</p>\[\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}\]\[M=14n+18\]"
-              r"<p>(en \(\mathrm{g\cdot mol^{-1}}\))</p>", label="Un alcool")
+              r"<p>Un alcool saturé qui a \(n\) carbones s'écrit \(\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}\).</p>"
+              r"<p>Je pèse ses atomes : \(n\) carbones à 12, \(2n+2\) hydrogènes à 1, un oxygène à 16.</p>"
+              r"\[M=12n+(2n+2)+16\]\[M=14n+18\quad(\mathrm{g\cdot mol^{-1}})\]", label="Un alcool")
     + r"""<h4>L'essentiel à l'écrit : la classe</h4>
 <p>Je mets le doigt sur le carbone qui porte [[OH]], et je compte <strong>les carbones attachés à lui</strong>. Un : primaire. Deux : secondaire. Trois :
 tertiaire. C'est tout.</p>
@@ -45,41 +46,40 @@ tertiaire. C'est tout.</p>
              legende=r"Les quatre flacons. En jaune, le carbone fonctionnel. En rose, ce que l'on cherche : la classe. "
                      r"Le méthanol [[CH3-OH]], qui n'a aucun carbone voisin, est rangé avec les primaires.")
     + r"""<h4>L'essentiel à l'écrit : le nom</h4>
-<p>Trois gestes, toujours dans cet ordre.</p>
-<p><strong>1.</strong> La chaîne principale : la plus longue <strong>qui contient le carbone fonctionnel</strong>. Elle donne le début du nom (propan, butan…).</p>
-<p><strong>2.</strong> Je la numérote du côté le plus proche de [[OH]], pour que [[OH]] ait le plus petit numéro.</p>
-<p><strong>3.</strong> J'écris les branches avec leur numéro, puis la chaîne, puis le numéro de [[OH]] et « ol ».</p>
+<ol><li>La chaîne principale : la plus longue <strong>qui contient le carbone fonctionnel</strong>. Elle donne le début du nom (propan, butan…).</li>
+<li>Je la numérote du côté le plus proche de [[OH]].</li>
+<li>J'écris les branches avec leur numéro, puis la chaîne, puis le numéro de [[OH]] et « ol ».</li></ol>
 """
     + figure("alc-nommer",
              alt="Une chaîne de quatre carbones numérotée depuis le carbone qui porte OH, avec un groupe méthyle en position 2 : le 2-méthylbutan-1-ol.",
              legende="Un alcool à cinq carbones. En rose, les numéros que l'on cherche.")
-    + modele("fabriquer un alcool par hydratation d'un alcène",
-             figure("alc-hydratation",
-                    alt="Le but-1-ène et l'eau. La double liaison s'ouvre, la liaison entre H et OH casse. On obtient surtout le butan-2-ol, "
-                        "avec OH sur le carbone 2, et un peu de butan-1-ol.",
-                    legende="En orange, la liaison qui casse et le H qui se déplace. En bleu, les liaisons nouvelles.")
-             + p(r"<strong>Ce qui casse.</strong> Une des deux liaisons de [[C=C]], et la liaison [[H-OH]] de l'eau. La chaîne de "
-                 r"carbones reste entière.",
-                 r"<strong>Ce qui part.</strong> Rien : toute la molécule d'eau est ajoutée. C'est une <strong>addition</strong>.",
-                 r"<strong>Ce qui se lie.</strong> \(\mathrm H\) se fixe sur un des deux carbones de la double liaison, [[OH]] sur l'autre.")
-             + p(r"<strong>Qui va où ?</strong> \(\mathrm H\) préfère le carbone qui a <strong>déjà le plus de H</strong> (règle de Markovnikov). "
-                 r"Ici, \(\mathrm{CH_2}\) en a deux et \(\mathrm{CH}\) un seul : \(\mathrm H\) va sur \(\mathrm{CH_2}\), donc [[OH]] va sur \(\mathrm{CH}\). "
-                 r"On obtient surtout l'alcool de la classe la plus élevée.")
-             + p(r"<strong>Les caractéristiques.</strong> Lente sans catalyseur : la double liaison ne s'ouvre pas toute seule. On ajoute de l'acide sulfurique dilué et on "
-                 r"chauffe. Limitée : l'alcool peut reperdre son eau et redonner l'alcène. Le rendement n'atteint donc pas \(100\,\%\).")
-             + figure("alc-calcul",
-                      alt="Le chemin du calcul : masse d'alcène, divisée par M, donne n ; multipliée par le rendement, donne n prime ; multipliée par M prime, donne m prime.",
-                      legende=r"Le chemin du calcul, de gauche à droite. En rose, la masse cherchée."),
-             r"Avec \(m=14\g\) de but-1-ène et un rendement \(\eta=80\,\%\) en butan-2-ol, quelle masse \(m'\) de butan-2-ol obtient-on ? "
-             r"\(M=56\gmol\) pour l'alcène, \(M'=74\gmol\) pour l'alcool.",
-             r"On passe par les moles. L'équation dit : une mole d'alcène donne au mieux une mole d'alcool.",
-             r"\[m'=\eta\times\frac{m}{M}\times M'\]",
-             r"Multiplier directement la masse d'alcène par le rendement. \(0{,}8\times14=11{,}2\g\) est faux : l'alcool a gagné une molécule d'eau, "
-             r"sa masse molaire n'est plus la même. Le rendement compare des <strong>moles</strong> d'alcool, ou des masses du même produit.",
-             r"""<p>Équation : \(\mathrm{C_4H_8+H_2O\longrightarrow C_4H_{10}O}\).</p>
-<p>Quantité d'alcène : <u>\(n=\dfrac{m}{M}\)</u>.</p>
-<p>Si tout réagissait, on aurait \(n\) moles d'alcool. Le rendement est la part réellement obtenue : \(\eta=\dfrac{n'}{n}\), donc <u>\(n'=\eta\,n\)</u>.</p>
-<p>Masse d'alcool : \(m'=n'M'\), donc <u>\(m'=\eta\times\dfrac{m}{M}\times M'\)</u>.</p>
+    + "<h4>L'essentiel à l'écrit : fabriquer un alcool par hydratation d'un alcène</h4>"
+    + figure("alc-hydratation",
+             alt="Le but-1-ène et l'eau. La double liaison s'ouvre, la liaison entre H et OH casse. On obtient surtout le butan-2-ol, "
+                 "avec OH sur le carbone 2, et un peu de butan-1-ol.",
+             legende="En orange, la liaison qui casse et le H qui se déplace. En bleu, les liaisons nouvelles.")
+    + points(
+        ("Ce qui casse", r"Une des deux liaisons de [[C=C]], et la liaison [[H-OH]] de l'eau."),
+        ("Ce qui part", r"Rien : toute l'eau est ajoutée. C'est une <strong>addition</strong>."),
+        ("Ce qui se lie", r"H sur un carbone de la double liaison, [[OH]] sur l'autre."),
+        ("Qui va où", r"H va sur le carbone qui a <strong>déjà le plus de H</strong> (règle de Markovnikov). Ici, c'est \(\mathrm{CH_2}\). "
+                      r"[[OH]] va donc sur \(\mathrm{CH}\) : on obtient surtout le butan-2-ol."),
+        ("Conditions", r"Acide sulfurique dilué (le catalyseur), et on chauffe."),
+        ("Caractéristiques", r"Lente sans catalyseur, et limitée : l'alcool peut reperdre son eau. Le rendement est donc inférieur à \(100\,\%\)."))
+    + modele("calculer la masse d'alcool obtenue",
+             figure("alc-calcul",
+                    alt="Le chemin du calcul : la masse d'alcène, divisée par M, donne les moles d'alcène ; multipliées par le rendement, elles donnent "
+                        "les moles d'alcool ; multipliées par M prime, elles donnent la masse m prime d'alcool.",
+                    legende=r"Le chemin du calcul, de gauche à droite. En rose, la masse cherchée."),
+             r"La masse \(m'\) de butan-2-ol obtenue avec \(m=14\g\) de but-1-ène et un rendement \(\eta=80\,\%\). "
+             r"Alcène : \(M=56\gmol\). Alcool : \(M'=74\gmol\).",
+             r"Les moles, car l'équation compte des moles : une mole d'alcène donne au mieux une mole d'alcool.",
+             "",
+             r"Écrire \(0{,}8\times14=11{,}2\g\). L'alcool a gagné une molécule d'eau : il n'a pas la même masse molaire que l'alcène.",
+             r"""<p>\(\mathrm{C_4H_8+H_2O\longrightarrow C_4H_{10}O}\)</p>
+<p>1. Moles d'alcène au départ : <u>\(n_{\text{alcène}}=\dfrac{m}{M}\)</u>.</p>
+<p>2. Je n'en récupère que la part \(\eta\) en alcool : <u>\(n_{\text{alcool}}=\eta\times n_{\text{alcène}}\)</u>.</p>
+<p>3. Je reviens en grammes : \(m'=n_{\text{alcool}}\times M'\), donc <u>\(m'=\eta\times\dfrac{m}{M}\times M'\)</u>.</p>
 <p>Application numérique : \(m'=0{,}8\times\dfrac{14}{56}\times74\), <u>\(m'=14{,}8\g\)</u>.</p>"""),
 
     # 2. Les cas voisins
@@ -99,14 +99,15 @@ tertiaire. C'est tout.</p>
           figure("alc-deshydratation",
                  alt="Le butan-2-ol perd OH et un H du carbone voisin. L'eau s'en va. On obtient surtout le but-2-ène, et un peu de but-1-ène.",
                  legende="Le chemin inverse de l'hydratation. En rose, l'alcène que l'on obtient surtout."),
-          r"L'alcène obtenu quand l'alcool perd une molécule d'eau.",
-          r"Deux liaisons cassent : [[C-OH]], et \(\mathrm{C{-}H}\) sur un carbone <strong>voisin</strong>. \(\mathrm{H}\) et [[OH]] partent ensemble : c'est l'eau. "
-          r"Les deux carbones se lient une deuxième fois. C'est une <strong>élimination</strong>.",
-          r"\[\mathrm{C_4H_{10}O\xrightarrow[350\,^\circ C]{Al_2O_3}C_4H_8+H_2O}\]"
-          r"<p><strong>Conditions.</strong> Vapeurs d'alcool sur de l'alumine chaude. L'alumine est le catalyseur. À froid, rien ne se passe : casser deux liaisons demande de l'énergie.</p>"
-          r"<p><strong>Quel alcène ?</strong> S'il y a deux voisins possibles, on obtient surtout l'alcène dont la double liaison porte <strong>le moins de H</strong>. "
-          r"Donc \(\mathrm H\) part du voisin qui en a le moins.</p>",
-          r"Prendre \(\mathrm H\) et [[OH]] sur le même carbone. Il faut un carbone voisin qui possède au moins un \(\mathrm H\).",
+          "", "",
+          points(
+              ("Ce qui casse", r"[[C-OH]], et C–H sur un carbone <strong>voisin</strong>."),
+              ("Ce qui part", r"H et [[OH]] ensemble : c'est l'eau. C'est une <strong>élimination</strong>."),
+              ("Ce qui se lie", r"Les deux carbones, une deuxième fois : [[C=C]]."),
+              ("Quel alcène", r"H part du carbone voisin qui a <strong>le moins de H</strong>. Ici, \(\mathrm{CH_2}\) plutôt que \(\mathrm{CH_3}\) : surtout le but-2-ène."),
+              ("Conditions", r"Vapeurs d'alcool sur de l'alumine (le catalyseur), vers \(350\,^\circ\mathrm C\)."))
+          + r"\[\mathrm{C_4H_{10}O\xrightarrow[350\,^\circ C]{Al_2O_3}C_4H_8+H_2O}\]",
+          r"Prendre H et [[OH]] sur le même carbone.",
           r"""<p><strong>Le butan-1-ol et le butan-2-ol peuvent-ils donner le même alcène ?</strong></p>
 <p>Butan-1-ol [[CH3-CH2-CH2-CH2-OH]] : le carbone fonctionnel est au bout, il n'a qu'un voisin. Un seul alcène : <u>le but-1-ène</u>.</p>
 <p>Butan-2-ol : deux voisins. Le carbone 3 (\(\mathrm{CH_2}\)) a moins de H que le carbone 1 (\(\mathrm{CH_3}\)). On obtient surtout <u>le but-2-ène</u>, avec un peu de but-1-ène.</p>
@@ -123,25 +124,35 @@ tertiaire. C'est tout.</p>
 <p>2 [[CH3-CH2-OH]] ⟶ [[CH3-CH2-O-CH2-CH3]] + H<sub>2</sub>O</p>
 <p>C'est <u>l'éthoxyéthane</u>, qu'on appelle souvent l'éther.</p>
 <p>Contrôle : \(\mathrm{4\,C}\), \(\mathrm{12\,H}\) et \(\mathrm{2\,O}\) de chaque côté.</p>""")
-    + cas("Trouver la formule brute",
-          figure("alc-combustion",
-                 alt="Une mole d'alcool CnH2n+2O donne n moles de dioxyde de carbone et n plus 1 moles d'eau.",
-                 legende=r"La combustion complète. En rose, le nombre \(n\) que l'on cherche."),
-          r"Le nombre \(n\) de carbones de l'alcool \(\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}\).",
-          r"Ce que donne l'énoncé : la masse molaire, le pourcentage d'oxygène, ou les produits de la combustion.",
-          r"<p><strong>Avec la masse molaire</strong> (ou la densité de vapeur, \(M=29\,d\)) :</p>\[n=\frac{M-18}{14}\]"
-          r"<p><strong>Avec le pourcentage d'oxygène</strong> : la molécule a un seul \(\mathrm O\).</p>\[\%\mathrm O=\frac{16}{M}\times100\]\[M=\frac{1600}{\%\mathrm O}\]"
-          r"<p><strong>Avec la combustion</strong> :</p>\[\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}+\tfrac{3n}{2}\,\mathrm{O_2}\longrightarrow n\,\mathrm{CO_2}+(n+1)\,\mathrm{H_2O}\]"
-          r"\[n_{\text{alcool}}=n_{\mathrm{H_2O}}-n_{\mathrm{CO_2}}\]\[n=\frac{n_{\mathrm{CO_2}}}{n_{\text{alcool}}}\]",
-          r"Compter \(\frac{3n+1}{2}\,\mathrm{O_2}\) comme pour un alcane. L'alcool apporte déjà un \(\mathrm O\) : c'est \(\frac{3n}{2}\).",
-          r"""<p><strong>Un alcool contient, en masse, \(21{,}6\,\%\) d'oxygène. Quelle est sa formule brute ?</strong></p>
+    + r"<h4>Trouver la formule brute</h4>"
+    + serre(r"Un alcool saturé s'écrit \(\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}\). Il manque une seule chose : <strong>\(n\), le nombre de carbones</strong>.",
+            r"Ne le confonds pas avec les moles. Ici, une quantité de matière porte toujours un nom en indice : \(n_{\text{alcool}}\), \(n_{\mathrm{CO_2}}\).")
+    + retenir(corps=r"<p>La masse molaire dépend de \(n\) : \(M=14n+18\). J'isole \(n\) :</p>"
+                    r"\[14n=M-18\]\[n=\frac{M-18}{14}\]<p>Exemple : \(M=74\gmol\) donne \(n=\dfrac{74-18}{14}=4\), donc \(\mathrm{C_4H_{10}O}\).</p>",
+              label="De la masse molaire au nombre de carbones")
+    + p(r"<strong>L'énoncé ne donne pas \(M\) ?</strong> Je la calcule d'abord :")
+    + serre(r"<strong>Il donne la densité de vapeur \(d\).</strong> \(M=29\,d\), car 29 g/mol est la masse molaire moyenne de l'air.",
+            r"<strong>Il donne le pourcentage d'oxygène.</strong> Une mole d'alcool pèse \(M\) grammes, dont 16 g d'oxygène (un seul O) :")
+    + r"\[\%\mathrm O=\frac{16}{M}\times100\quad\text{donc}\quad M=\frac{1600}{\%\mathrm O}\]"
+    + p(r"<strong>Il donne la combustion ?</strong> Je n'ai pas besoin de \(M\) : je lis \(n\) dans l'équation.")
+    + figure("alc-combustion",
+             alt="Une mole d'alcool CnH2n+2O donne n moles de dioxyde de carbone et n plus 1 moles d'eau.",
+             legende=r"Une mole d'alcool donne \(n\) moles de \(\mathrm{CO_2}\) et \(n+1\) moles d'eau.")
+    + r"\[\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}+\tfrac{3n}{2}\,\mathrm{O_2}\]\[\longrightarrow n\,\mathrm{CO_2}+(n+1)\,\mathrm{H_2O}\]"
+    + serre(r"<strong>1. Les moles d'alcool.</strong> Chaque mole d'alcool donne une mole d'eau de plus que de \(\mathrm{CO_2}\). L'écart compte donc les moles d'alcool : "
+            r"\(n_{\text{alcool}}=n_{\mathrm{H_2O}}-n_{\mathrm{CO_2}}\).",
+            r"<strong>2. Le nombre de carbones.</strong> Chaque mole d'alcool donne \(n\) moles de \(\mathrm{CO_2}\) : \(n_{\mathrm{CO_2}}=n\times n_{\text{alcool}}\), donc :")
+    + r"\[n=\frac{n_{\mathrm{CO_2}}}{n_{\text{alcool}}}\]"
+    + points(("Exemple", r"\(0{,}20\mol\) de \(\mathrm{CO_2}\) et \(0{,}25\mol\) d'eau. \(n_{\text{alcool}}=0{,}25-0{,}20=0{,}05\mol\), puis \({n=\dfrac{0{,}20}{0{,}05}=4}\)."),
+             ("Le piège", r"Écrire \(\frac{3n+1}{2}\,\mathrm{O_2}\), comme pour un alcane. L'alcool apporte déjà un O : c'est \(\frac{3n}{2}\)."))
+    + volet("Voir deux exemples corrigés", copie(
+        r"""<p><strong>a) Un alcool saturé contient, en masse, \(21{,}6\,\%\) d'oxygène.</strong></p>
 <p>\(\%\mathrm O=\dfrac{16}{M}\times100\), donc <u>\(M=\dfrac{1600}{\%\mathrm O}\)</u>. Application numérique : \(M=\dfrac{1600}{21{,}6}\approx74\gmol\).</p>
-<p>\(M=14n+18\), donc <u>\(n=\dfrac{M-18}{14}\)</u>. Application numérique : \(n=\dfrac{56}{14}\), <u>\(n=4\)</u>.</p>
-<p>La formule est \(\mathrm{C_4H_{10}O}\) : ce sont nos quatre flacons.</p>""",
-          volet(r"D'où vient \(n_{\text{alcool}}=n_{\mathrm{H_2O}}-n_{\mathrm{CO_2}}\) ?",
-                r"<p>Pour \(x\) moles d'alcool brûlées, il se forme \(n\,x\) moles de \(\mathrm{CO_2}\) et \((n+1)\,x\) moles de \(\mathrm{H_2O}\).</p>"
-                r"<p>La différence vaut \((n+1)\,x-n\,x=x\). C'est la quantité d'alcool.</p>"
-                r"<p>Ce raccourci marche pour un alcool saturé non cyclique. Sur une copie, écris ces deux lignes avant de l'utiliser.</p>"))
+<p>\(M=14n+18\), donc <u>\(n=\dfrac{M-18}{14}\)</u>. Application numérique : \(n=\dfrac{74-18}{14}=4\).</p>
+<p>Formule : <u>\(\mathrm{C_4H_{10}O}\)</u>. Ce sont nos quatre flacons.</p>
+<p><strong>b) Un alcool saturé a une densité de vapeur \(d=2{,}07\).</strong></p>
+<p><u>\(M=29\,d\)</u> \(=29\times2{,}07\approx60\gmol\), puis \(n=\dfrac{60-18}{14}=3\).</p>
+<p>Formule : <u>\(\mathrm{C_3H_8O}\)</u>.</p>""", "Exemples corrigés"))
     + r"<h4>Au bac : lire les indices</h4><p>L'énoncé ne dit pas « l'alcène est symétrique ». Il le laisse deviner.</p>"
     + tableau(["Ce que dit l'énoncé", "Ce que j'en déduis"], [
         [r"« un seul alcool »", r"alcène symétrique"],
@@ -167,8 +178,8 @@ tertiaire. C'est tout.</p>
              r"<p><u>\(A\) est le 2-méthylbutan-2-ol</u>, l'alcool de la classe la plus élevée.</p>"
              r"<p>\(\mathrm{C_5H_{10}+H_2O\longrightarrow C_5H_{12}O}\).</p>"),
             (r"On recueille \(m'=6{,}6\g\) de \(A\). Exprime le rendement \(\eta\) en fonction de \(m\), \(m'\), \(M\) et \(M'\), puis calcule-le.",
-             r"<p>Le rendement compare la quantité obtenue \(n'\) à la quantité qu'on aurait eue si tout l'alcène avait donné \(A\).</p>",
-             r"<p>\(\eta=\dfrac{n'}{n}\), avec \(n'=\dfrac{m'}{M'}\) et \(n=\dfrac{m}{M}\). Donc <u>\(\eta=\dfrac{m'}{M'}\times\dfrac{M}{m}\)</u>.</p>"
+             r"<p>Le rendement compare les moles de \(A\) obtenues aux moles d'alcène de départ.</p>",
+             r"<p>\(\eta=\dfrac{n_A}{n_{\text{alcène}}}\), avec \(n_A=\dfrac{m'}{M'}\) et \(n_{\text{alcène}}=\dfrac{m}{M}\). Donc <u>\(\eta=\dfrac{m'}{M'}\times\dfrac{M}{m}\)</u>.</p>"
              r"<p>Application numérique : \(\eta=\dfrac{6{,}6}{88}\times\dfrac{70}{7{,}0}=0{,}075\times10\), <u>\(\eta=75\,\%\)</u>.</p>"),
             (r"On fait passer les vapeurs de \(A\) sur de l'alumine à \(350\,^\circ\mathrm C\). Quels alcènes peut-on obtenir ? Lequel est majoritaire ?",
              r"<p>Le carbone fonctionnel a trois voisins : deux \(\mathrm{CH_3}\) et un \(\mathrm{CH_2}\). D'où peut partir \(\mathrm H\) ?</p>",
@@ -202,7 +213,7 @@ forme quatre liaisons.</p>""",
                r"<p>6. On hydrate une masse \(m_B=4{,}2\g\) de \(B\) et on recueille \(m_A=4{,}5\g\) de \(A\). Exprime le rendement en fonction des masses et des masses molaires, puis calcule-le.</p>",
                r"<p>2. Avec \(n_A\) moles d'alcool, combien de moles de \(\mathrm{CO_2}\) et d'eau se forment ? 5. Où \(\mathrm H\) se fixe-t-il sur la double liaison ?</p>",
                r"""<p>1. \(\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}+\frac{3n}{2}\,\mathrm{O_2}\)</p><p>\(\longrightarrow n\,\mathrm{CO_2}+(n+1)\,\mathrm{H_2O}\)</p>
-<p>2. \(n_{\mathrm{CO_2}}=n\,n_A\) et \(n_{\mathrm{H_2O}}=(n+1)\,n_A\). La différence donne <u>\(n_A=n_{\mathrm{H_2O}}-n_{\mathrm{CO_2}}\)</u>, puis <u>\(n=\dfrac{n_{\mathrm{CO_2}}}{n_A}\)</u>.</p>
+<p>2. \(n_{\mathrm{CO_2}}=n\,n_A\) et \(n_{\mathrm{H_2O}}=(n+1)\,n_A\). Je soustrais : \((n+1)\,n_A-n\,n_A=n_A\). Donc <u>\(n_A=n_{\mathrm{H_2O}}-n_{\mathrm{CO_2}}\)</u>, puis <u>\(n=\dfrac{n_{\mathrm{CO_2}}}{n_A}\)</u>.</p>
 <p>\(n_{\mathrm{CO_2}}=\dfrac{m_1}{M_{\mathrm{CO_2}}}=\dfrac{6{,}6}{44}=0{,}15\mol\) et \(n_{\mathrm{H_2O}}=\dfrac{m_2}{M_{\mathrm{H_2O}}}=\dfrac{3{,}6}{18}=0{,}20\mol\).</p>
 <p>\(n_A=0{,}05\mol\) et \(n=\dfrac{0{,}15}{0{,}05}=3\) : <u>\(\mathrm{C_3H_8O}\)</u>.</p>
 <p>Vérification : \(M=\dfrac{m}{n_A}=\dfrac{3{,}0}{0{,}05}=60\gmol\), et \(14\times3+18=60\). C'est cohérent.</p>
@@ -236,10 +247,11 @@ forme quatre liaisons.</p>""",
          r"C'est ce qui permet aux deux carbones voisins de former la double liaison."),
         (r"\(0{,}20\mol\) d'alcène donnent \(0{,}15\mol\) d'alcool. Le rendement vaut :",
          [r"\(75\,\%\)", r"\(133\,\%\)", r"\(15\,\%\)"], 0,
-         r"\(\eta=\dfrac{n'}{n}=\dfrac{0{,}15}{0{,}20}\). Un rendement ne dépasse jamais \(100\,\%\)."),
+         r"\(\eta=\dfrac{n_{\text{alcool}}}{n_{\text{alcène}}}=\dfrac{0{,}15}{0{,}20}\). Un rendement ne dépasse jamais \(100\,\%\)."),
     ]),
     a_retenir([
         r"Alcool : [[OH]] sur un carbone à liaisons simples. \(\mathrm{C}_n\mathrm{H}_{2n+2}\mathrm{O}\), \(M=14n+18\).",
+        r"Formule brute : je trouve \(M\), puis le nombre de carbones \(n=\dfrac{M-18}{14}\).",
         r"Classe : je compte les carbones attachés au carbone fonctionnel. Un, deux, trois : primaire, secondaire, tertiaire.",
         r"Nom : la chaîne la plus longue qui porte [[OH]], numérotée du côté de [[OH]].",
         r"Hydratation : \(\mathrm H\) va sur le carbone qui a déjà le plus de \(\mathrm H\). Catalyseur : acide sulfurique dilué. Lente et limitée.",
@@ -287,12 +299,11 @@ dichromate de potassium, en milieu acide. Trois mélanges deviennent verts. <str
              figure("oxy-secondaire",
                     alt="Le butan-2-ol perd le H de son groupe OH et le H de son carbone fonctionnel. Une double liaison C=O se forme : c'est la butanone.",
                     legende="En orange, les deux H qui partent et la double liaison qui se forme. En rose, le produit.")
-             + p(r"<strong>Ce qui casse.</strong> \(\mathrm{O{-}H}\), et \(\mathrm{C{-}H}\) sur le carbone fonctionnel.",
-                 r"<strong>Ce qui part.</strong> Deux H, c'est-à-dire deux \(\mathrm{H^+}\) et deux électrons. L'oxydant prend les électrons.",
-                 r"<strong>Ce qui se lie.</strong> \(\mathrm C\) et \(\mathrm O\), une deuxième fois."),
+             + points(("Ce qui casse", r"O–H, et C–H sur le carbone fonctionnel."),
+                      ("Ce qui part", r"Deux H, c'est-à-dire deux \(\mathrm{H^+}\) et deux électrons. L'oxydant prend les électrons."),
+                      ("Ce qui se lie", r"C et O, une deuxième fois.")),
              r"L'équation-bilan de l'oxydation du butan-2-ol par l'ion dichromate \(\mathrm{Cr_2O_7^{2-}}\) en milieu acide.",
              r"Deux demi-équations. Le nombre d'électrons cédés doit être égal au nombre d'électrons captés.",
-             r"\[\mathrm{3\,C_4H_{10}O+Cr_2O_7^{2-}+8\,H^+}\]\[\mathrm{\longrightarrow3\,C_4H_8O+2\,Cr^{3+}+7\,H_2O}\]"
              r"<p>L'ion \(\mathrm{Cr_2O_7^{2-}}\) est <strong>orange</strong>, l'ion \(\mathrm{Cr^{3+}}\) est <strong>vert</strong> : le changement de couleur prouve que l'alcool a été oxydé.</p>",
              r"Oublier de simplifier les \(\mathrm{H^+}\). Il y en a 14 à gauche et 6 à droite : il en reste 8 à gauche.",
              r"""<p>L'alcool cède 2 électrons :</p><p>\(\mathrm{C_4H_{10}O\longrightarrow C_4H_8O+2\,H^++2\,e^-}\) \((\times3)\)</p>
@@ -312,10 +323,12 @@ dichromate de potassium, en milieu acide. Trois mélanges deviennent verts. <str
                  legende="En rose, le produit. C'est la quantité d'oxydant qui décide."),
           r"Le produit, puis l'équation quand l'oxydant est en excès.",
           r"Le mot de l'énoncé. « En défaut » : aldéhyde. « En excès » : on écrit <strong>directement l'acide carboxylique</strong>, avec le couple acide / alcool.",
-          r"<p><strong>En excès</strong>, l'alcool cède 4 électrons :</p>\[\mathrm{C_4H_{10}O+H_2O\longrightarrow C_4H_8O_2+4\,H^++4\,e^-}\]"
-          r"\[\mathrm{3\,C_4H_{10}O+2\,Cr_2O_7^{2-}+16\,H^+}\]\[\mathrm{\longrightarrow3\,C_4H_8O_2+4\,Cr^{3+}+11\,H_2O}\]"
-          r"<p><strong>En défaut</strong>, il en cède 2 et donne le butanal. L'équation est celle de la situation modèle, avec les mêmes coefficients.</p>",
-          r"Garder 2 électrons pour l'acide. Il y a un \(\mathrm O\) de plus dans l'acide : il vient de l'eau, et le nombre d'électrons passe à 4.",
+          serre(r"<strong>En défaut.</strong> L'alcool perd 2 H, donc 2 électrons, et donne le butanal. L'équation est celle du modèle, avec les mêmes coefficients.",
+                r"<strong>En excès.</strong> L'acide a un O de plus que l'alcool. Cet O vient de l'eau, et l'alcool cède cette fois 4 électrons :")
+          + r"\[\mathrm{C_4H_{10}O+H_2O\longrightarrow C_4H_8O_2+4\,H^++4\,e^-}\]"
+          r"<p>Le dichromate en capte 6. Je prends 3 alcools et 2 dichromates : 12 électrons de chaque côté.</p>"
+          r"\[\mathrm{3\,C_4H_{10}O+2\,Cr_2O_7^{2-}+16\,H^+}\]\[\mathrm{\longrightarrow3\,C_4H_8O_2+4\,Cr^{3+}+11\,H_2O}\]",
+          r"Garder 2 électrons pour l'acide : c'est 4.",
           r"""<p><strong>Dans certains alcootests, le conducteur souffle sur des cristaux orange de dichromate. S'il a bu, ils verdissent. L'oxydant est en excès. Écris l'équation.</strong></p>
 <p>L'éthanol [[CH3-CH2-OH]] est primaire et l'oxydant est en excès : on obtient l'acide éthanoïque [[CH3-COOH]].</p>
 <p>\(\mathrm{C_2H_6O+H_2O\longrightarrow C_2H_4O_2+4\,H^++4\,e^-}\) \((\times3)\)</p>
@@ -323,7 +336,7 @@ dichromate de potassium, en milieu acide. Trois mélanges deviennent verts. <str
 <p>12 électrons des deux côtés. On simplifie \(\mathrm{H^+}\) (\(28-12=16\)) et \(\mathrm{H_2O}\) (\(14-3=11\)) :</p>
 <p><u>\(\mathrm{3\,C_2H_6O+2\,Cr_2O_7^{2-}+16\,H^+}\)</u></p><p><u>\(\mathrm{\longrightarrow3\,C_2H_4O_2+4\,Cr^{3+}+11\,H_2O}\)</u></p>""")
     + variante("Avec l'ion permanganate", "",
-               r"L'oxydant est \(\mathrm{MnO_4^-}\), violet. Il capte 5 électrons et devient \(\mathrm{Mn^{2+}}\), incolore :</p><p>\(\mathrm{MnO_4^-+8\,H^++5\,e^-\longrightarrow Mn^{2+}+4\,H_2O}\)",
+               r"L'oxydant est \(\mathrm{MnO_4^-}\), violet. Il capte 5 électrons et devient \(\mathrm{Mn^{2+}}\), incolore :<br>\(\mathrm{MnO_4^-+8\,H^++5\,e^-\longrightarrow Mn^{2+}+4\,H_2O}\)",
                r"Le même produit organique. Seuls les coefficients changent.",
                r"Copier les coefficients du dichromate. On refait toujours le compte des électrons.",
                r"""<p><strong>Équilibre l'oxydation du butan-2-ol par l'ion permanganate.</strong></p>
@@ -354,11 +367,12 @@ le 2-méthylpropène, donc le flacon 3 contient <u>le 2-méthylpropan-1-ol</u>. 
     + modele("le volume d'oxydant", "",
              r"Quel volume minimal \(V\) de solution de dichromate, de concentration \(C\), faut-il pour oxyder une masse \(m\) de butan-2-ol ?",
              r"Les coefficients de l'équation : 3 moles d'alcool pour 1 mole de \(\mathrm{Cr_2O_7^{2-}}\).",
-             r"\[V=\frac{m}{3\,M\,C}\]",
+             "",
              r"Écrire \(n_{\text{alcool}}=n_{\text{oxydant}}\). Les quantités ne sont égales que si les coefficients sont égaux.",
-             r"""<p>Proportions de l'équation : \(\dfrac{n_{\text{alcool}}}{3}=\dfrac{n_{\text{oxydant}}}{1}\).</p>
-<p>\(n_{\text{alcool}}=\dfrac{m}{M}\) et \(n_{\text{oxydant}}=C\,V\), donc \(C\,V=\dfrac{m}{3M}\) et <u>\(V=\dfrac{m}{3\,M\,C}\)</u>.</p>
-<p>Avec \(m=4{,}44\g\), \(M=74\gmol\) et \(C=0{,}10\ \mathrm{mol\cdot L^{-1}}\) : \(V=\dfrac{4{,}44}{3\times74\times0{,}10}\), <u>\(V=0{,}20\ \mathrm L\)</u>.</p>""")
+             r"""<p>1. Il faut trois fois moins d'oxydant que d'alcool : \(n_{\text{oxydant}}=\dfrac{n_{\text{alcool}}}{3}\).</p>
+<p>2. Je remplace : \(n_{\text{oxydant}}=C\,V\) et \(n_{\text{alcool}}=\dfrac{m}{M}\), donc \(C\,V=\dfrac{m}{3M}\).</p>
+<p>3. J'isole \(V\) : <u>\(V=\dfrac{m}{3\,M\,C}\)</u>.</p>
+<p>Application numérique, avec \(m=4{,}44\g\), \(M=74\gmol\) et \(C=0{,}10\ \mathrm{mol\cdot L^{-1}}\) : \(V=\dfrac{4{,}44}{3\times74\times0{,}10}\), <u>\(V=0{,}20\ \mathrm L\)</u>.</p>""")
     + volet("Pour aller plus loin (facultatif) : oxyder l'éthanol avec l'air",
             r"<p>Un fil de cuivre chauffé, placé au-dessus de l'éthanol, reste rouge sans flamme : c'est la <strong>lampe sans flamme</strong>. Le cuivre est le catalyseur, le dioxygène de l'air est l'oxydant.</p>"
             r"<p>\(\mathrm{C_2H_6O+\tfrac12\,O_2\longrightarrow C_2H_4O+H_2O}\) : l'éthanal, qui rosit le réactif de Schiff.</p>"
@@ -416,7 +430,7 @@ le 2-méthylpropène, donc le flacon 3 contient <u>le 2-méthylpropan-1-ol</u>. 
 <p>2. Dans \(S\) : \(n_D=C_aV\). Une mole de \(B\) donne une mole de \(D\), donc \(n_B=n_D\).</p>
 <p>\(M=\dfrac{m}{n_B}=\dfrac{m}{C_aV}\), donc <u>\(M=\dfrac{m\,V_a}{C_b\,V_b\,V}\)</u>.</p>
 <p>\(M=\dfrac{2{,}20}{0{,}10\times0{,}250}\), <u>\(M=88\gmol\)</u>.</p>
-<p>\(n=\dfrac{M-18}{14}=5\) : <u>\(\mathrm{C_5H_{12}O}\)</u>.</p>
+<p>\(M=14n+18\), donc \(n=\dfrac{M-18}{14}=\dfrac{88-18}{14}=5\) : <u>\(\mathrm{C_5H_{12}O}\)</u>.</p>
 <p>3. Alcool primaire, une seule branche :</p><p>[[CH3-CH2-CH(CH3)-CH2-OH]], <u>2-méthylbutan-1-ol</u> ;</p><p>[[CH3-CH(CH3)-CH2-CH2-OH]], <u>3-méthylbutan-1-ol</u>.</p>
 <p>4. Le 2-méthylbutan-1-ol donne le 2-méthylbut-1-ène [[CH3-CH2-C(CH3)=CH2]], dont l'hydratation donne surtout un tertiaire. Exclu.</p>
 <p>Le 3-méthylbutan-1-ol donne le 3-méthylbut-1-ène [[CH3-CH(CH3)-CH=CH2]], qui donne surtout le 3-méthylbutan-2-ol, secondaire. <u>\(B\) est le 3-méthylbutan-1-ol.</u></p>

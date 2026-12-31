@@ -15,6 +15,10 @@
   (½at² + v₀t + x₀ sur chaque axe) vient ensuite, comme deuxième façon.
 - **La figure montre ce qu'on cherche**, en rose (style `cherche` du préambule, avec « ? ») : hauteur, distance, angle. Un élève qui n'a pas vu la vidéo doit comprendre
   l'écrit seul. Si la figure des forces est chargée, on fait une figure à part pour la géométrie (`circ-montee-h`, `rect-descente-h`…).
+- **Aucune formule sans son origine** (31/12/2026) : on part de la relation connue, on isole, on obtient la formule, puis un mini-exemple chiffré. Elle est rappelée là où on s'en sert,
+  même si elle a été vue plus haut. Une lettre n'a qu'un sens : `n` seul = nombre de carbones, les moles portent un indice (`n_alcool`, `n_CO2`).
+- **Condensé et pratique** (31/12/2026) : une idée par ligne, avec un mot-clé (`points(...)`, `serre(...)`), pas de résultat répété après la copie, pas de grands blancs.
+  En chimie, `M()` resserre les titres et les formules isolées (`contenu/_molecules.py`).
 - Montrer les deux façons quand il y en a deux. TEC d'abord en TS2 (l'énergie mécanique sert rarement). g = 10 m/s² en dynamique.
 - Programme officiel S2 seulement : https://officedubac.sn/wp-content/uploads/2026/01/Programme_Sciences-Physiques_Tle_LS.pdf
 - Sources du projet (Wahab Diop, fascicules, annales) = inspiration ; énoncés réécrits, jamais recopiés. Calculs contrôlés par un script `outils/verif_*.py`.

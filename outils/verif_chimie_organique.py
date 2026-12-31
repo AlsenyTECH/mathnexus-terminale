@@ -74,6 +74,8 @@ ok(bilan([(1, "C5H10"), (1, "H2O")], [(1, "C5H12O")]) and bilan([(1, "C3H6"), (1
 ok(all(bilan([(1, "C%dH%dO" % (n, 2*n + 2)), (Q(3*n, 2), "O2")], [(n, "CO2"), (n + 1, "H2O")]) for n in range(1, 9)), "combustion : 3n/2 O2")
 ok(M("C4H8") == 56 and M("C4H10O") == 74 and Q(8, 10)*Q(14, 56)*74 == Q(148, 10), "modèle : 14,8 g de butan-2-ol")
 ok(round(1600/21.6) == 74 and (74 - 18)//14 == 4, "21,6 % d'oxygène : n = 4")
+ok(round(29*2.07) == 60 == M("C3H8O") and (60 - 18)//14 == 3, "densité 2,07 : n = 3")
+ok(Q(20, 100)/(Q(25, 100) - Q(20, 100)) == 4, "combustion : 0,20 mol de CO2 et 0,25 mol d'eau, n = 4")
 ok(M("C5H10") == 70 and M("C5H12O") == 88 and Q(66, 10)/88*70/7 == Q(3, 4), "guidé : rendement 75 %")
 nc, nh = Q(66, 10)/M("CO2"), Q(36, 10)/M("H2O")
 ok(nc == Q(15, 100) and nh == Q(20, 100) and nc/(nh - nc) == 3 and 3/(nh - nc) == 60 == M("C3H8O"), "type bac : C3H8O, M = 60")
